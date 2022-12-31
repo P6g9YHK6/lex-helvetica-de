@@ -4,7 +4,7 @@ nr: "140"
 title: "Gesetz über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft"
 short: "Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/140"
-version_date: "2022-01-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2017-09-28"
 in_force_since: "2002-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL)
 
-Vom 28.09.2017 (Stand 01.01.2022)
+Vom 28.09.2017 (Stand 01.01.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -127,7 +127,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Verordnungen, wichtige Beschlüsse und Wahlen, die der Regierungsrat vornimmt, sind im Amtsblatt zu veröffentlichen.
 
-<sup>2</sup> Die Verordnungen sind überdies in die chronologische Gesetzessammlung (GS) aufzunehmen.
+<sup>2</sup> …
 
 #### § 11 Geschäftsordnung <a id="art-11"></a>
 
@@ -279,4 +279,4 @@ GS 2017.083
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/11519)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/20959)
