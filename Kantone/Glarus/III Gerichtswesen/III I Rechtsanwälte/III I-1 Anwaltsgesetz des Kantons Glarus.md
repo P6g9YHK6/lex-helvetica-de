@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III I/1"
 title: "Anwaltsgesetz des Kantons Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-I.1"
-version_date: "2022-07-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2002-05-05"
 in_force_since: "2002-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Anwaltsgesetz des Kantons Glarus
 
-Vom 05.05.2002 (Stand 01.07.2022)
+Vom 05.05.2002 (Stand 01.01.2023)
 
 Die Landsgemeinde,
 
@@ -29,6 +29,12 @@ beschliesst:
 ### Art. 2 Geltungsbereich <a id="art-2"></a>
 
 <sup>1</sup> Dieses Gesetz gilt für Personen, die über ein Anwaltspatent verfügen und Parteien vor glarnerischen Gerichten vertreten oder im Kanton Glarus mit entsprechender Berufsbezeichnung beratend tätig sind.
+
+### Art. 2a Zugang zu amtlichen Dokumenten <a id="art-2a"></a>
+
+<sup>1</sup> Die Bestimmungen über den informationsrechtlichen Zugang zu amtlichen Dokumenten nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^art_2a-1] finden im Aufgabenbereich der Anwaltskommission keine Anwendung.
+
+[^art_2a-1]: GS [I F/1](https://gesetze.gl.ch/data/I-F.1/de)
 
 ### Art. 3 Berechtigung zur Parteivertretung <a id="art-3"></a>
 
@@ -240,3 +246,4 @@ SBE VIII/4 227
 | 02.05.2010 | 01.01.2011 | Art. 3 Abs. 1 | geändert | SBE XI/6 404 |
 | 02.05.2010 | 01.01.2011 | Art. 18 | aufgehoben | SBE XI/6 421 |
 | 05.09.2021 | 01.07.2022 | Art. 7 Abs. 1, k. | aufgehoben | SBE 2022 10 |
+| 05.09.2021 | 01.01.2023 | Art. 2a | eingefügt | SBE 2022 47 |
