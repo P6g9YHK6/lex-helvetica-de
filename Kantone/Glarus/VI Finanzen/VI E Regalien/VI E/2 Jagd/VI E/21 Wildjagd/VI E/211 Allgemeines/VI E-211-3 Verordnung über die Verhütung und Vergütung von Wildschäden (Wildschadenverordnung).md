@@ -4,7 +4,7 @@ nr: "VI E/211/3"
 title: "Verordnung über die Verhütung und Vergütung von Wildschäden"
 short: "Wildschadenverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.211.3"
-version_date: "2011-01-01"
+version_date: "2023-01-01"
 type: "Dekret"
 adopted: "1992-12-09"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Wildschadenverordnung)
 
-Vom 09.12.1992 (Stand 01.01.2011)
+Vom 09.12.1992 (Stand 01.01.2023)
 
 Der Landrat,
 
@@ -46,7 +46,7 @@ verordnet:
 
 <sup>4</sup> Für Massnahmen, die im Rahmen von forstlich subventionierten Projekten zur Durchführung gelangen, sowie für Einzäunungen und Einfriedungen privat- und landwirtschaftlicher Nutzung werden keine Beiträge ausgerichtet.
 
-<sup>5</sup> Über Beiträge zur Schadenverhütung entscheidet die nach dem Finanzhaushaltgesetz zuständige Behörde.
+<sup>5</sup> Über Beiträge zur Schadenverhütung entscheidet bis 25 000 Franken das zuständige Departement, über höhere Beiträge beschliesst der Regierungsrat.
 
 ### Art. 3 Abschuss schadenstiftender Tiere <a id="art-3"></a>
 
