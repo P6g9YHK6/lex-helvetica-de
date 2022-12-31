@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [510.91](510.91%20Bundesgesetz%20%C3%BCber%20die%20milit%C3%A4rischen%20Informationssysteme%20%28MIG%29.md) | Bundesgesetz über die militärischen Informationssysteme (MIG) | MIG | 2010-01-01 | 2022-01-01 ([AS 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
+| [510.91](510.91%20Bundesgesetz%20%C3%BCber%20die%20milit%C3%A4rischen%20Informationssysteme%20%28MIG%29.md) | Bundesgesetz über die militärischen Informationssysteme (MIG) | MIG | 2010-01-01 | 2023-01-01 ([AS 2022 725](https://fedlex.data.admin.ch/eli/oc/2022/725)) |
 | [510.911](510.911%20Verordnung%20%C3%BCber%20die%20milit%C3%A4rischen%20Informationssysteme%20%28MIV%29.md) | Verordnung über die militärischen Informationssysteme (MIV) | MIV | 2010-01-01 | 2022-01-01 ([AS 2021 800](https://fedlex.data.admin.ch/eli/oc/2021/800)) |
 | [510.921](510.921%20Verordnung%20%C3%BCber%20die%20milit%C3%A4rische%20Cyberabwehr%20%28MCAV%29.md) | Verordnung vom 30. Januar 2019 über die militärische Cyberabwehr (MCAV) | MCAV | 2019-03-01 | 2019-03-01 ([AS 2019 565](https://fedlex.data.admin.ch/eli/oc/2019/94)) |
