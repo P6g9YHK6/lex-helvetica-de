@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [411.3](411.3%20Bundesgesetz%20%C3%BCber%20Beitr%C3%A4ge%20f%C3%BCr%20die%20kantonale%20franz%C3%B6sischsprachige%20Schule%20in%20Bern.md) | Bundesgesetz vom 19. Juni 1981 über Beiträge für die kantonale französischsprachige Schule in Bern |  | 1982-08-01 | 1982-08-01 ([AS 1982 1461](https://fedlex.data.admin.ch/eli/oc/1982/1461_1461_1461)) |
+| [411.3](411.3%20Bundesgesetz%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20kantonale%20Schule%20franz%C3%B6sischer%20Sprache%20in%20Bern.md) | Bundesgesetz vom 17. Juni 2022 über die Beiträge an die kantonale Schule französischer Sprache in Bern |  | 2023-01-01 | 2023-01-01 ([AS 2022 786](https://fedlex.data.admin.ch/eli/oc/2022/786)) |
