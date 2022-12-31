@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 259](https://img.shields.io/badge/Erlasse-259-A3261F)
+![Erlasse: 260](https://img.shields.io/badge/Erlasse-260-A3261F)
 
 ## Erlasse
 
@@ -242,6 +242,7 @@
 | [412.101.222.36](412.101.222.36%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Druckausr%C3%BCsterin-Druckausr%C3%BCster%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 14. Juli 2021 über die berufliche Grundbildung Druckausrüsterin/Druckausrüster mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2022-01-01 | 2022-01-01 ([AS 2021 456](https://fedlex.data.admin.ch/eli/oc/2021/456)) |
 | [412.101.222.37](412.101.222.37%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Bindetechnologin-Bindetechnologe%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 14. Juli 2021 über die berufliche Grundbildung Bindetechnologin/Bindetechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2022-01-01 | 2022-01-01 ([AS 2021 457](https://fedlex.data.admin.ch/eli/oc/2021/457)) |
 | [412.101.222.38](412.101.222.38%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Kapit%C3%A4nin%20der%20Binnenschifffahrt-Kapit%C3%A4n%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 15. Juli 2022 über die berufliche Grundbildung Kapitänin der Binnenschifffahrt / Kapitän der Binnenschifffahrt mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2022-08-01 | 2022-08-01 ([AS 2022 426](https://fedlex.data.admin.ch/eli/oc/2022/426)) |
+| [412.101.222.39](412.101.222.39%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Entwicklerin%20digitales%20Business-Entwickler%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 28. Oktober 2022 über die berufliche Grundbildung Entwicklerin digitales Business / Entwickler digitales Business mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2023-01-01 | 2023-01-01 ([AS 2022 674](https://fedlex.data.admin.ch/eli/oc/2022/674)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6%20%282006%29.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2014-03-04 ([AS 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.243](412.101.243%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Qualifikationsverfahren%202022%20in%20den%20beruflichen%20Grundbildungen%E2%80%A6.md) | Verordnung des SBFI vom 18. März 2022 über die Qualifikationsverfahren 2022 in den beruflichen Grundbildungen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung Qualifikationsverfahren berufliche Grundbildung 2022) |  | 2022-04-01 | 2022-04-01 ([AS 2022 191](https://fedlex.data.admin.ch/eli/oc/2022/191)) |
 | [412.101.243](412.101.243%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Qualifikationsverfahren%20der%20beruflichen%20Grundbildung%202020%E2%80%A6.md) | Verordnung vom 16. April 2020 über die Durchführung der Qualifikationsverfahren der beruflichen Grundbildung 2020 im Zusammenhang mit dem Coronavirus (COVID-19-Verordnung Qualifikationsverfahren berufliche Grundbildung) |  | 2020-04-17 | 2020-04-17 ([AS 2020 1241](https://fedlex.data.admin.ch/eli/oc/2020/236)) |
