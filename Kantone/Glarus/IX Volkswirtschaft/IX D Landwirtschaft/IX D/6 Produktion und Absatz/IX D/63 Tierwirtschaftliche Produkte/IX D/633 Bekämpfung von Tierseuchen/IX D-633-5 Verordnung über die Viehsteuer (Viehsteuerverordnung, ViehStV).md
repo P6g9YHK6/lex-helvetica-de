@@ -4,7 +4,7 @@ nr: "IX D/633/5"
 title: "Verordnung über die Viehsteuer"
 short: "Viehsteuerverordnung, ViehStV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.633.5"
-version_date: "2018-01-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "2014-04-22"
 in_force_since: "2010-04-01"
@@ -13,9 +13,9 @@ source_format: "lexwork"
 
 # Verordnung über die Viehsteuer
 
-(Viehsteuerverordnung, ViehStv)
+(Viehsteuerverordnung, ViehStV)
 
-Vom 22.04.2014 (Stand 01.01.2018)
+Vom 22.04.2014 (Stand 01.01.2023)
 
 Der Regierungsrat,
 
@@ -31,9 +31,9 @@ verordnet:
 
 - a. Pferd, Maulesel, Maultier · 5.00 Franken;
 - b. Pony, Kleinpferde, Esel · 2.50 Franken;
-- c. Rindvieh älter als 120 Tage · 2.50 Franken;
+- c. Rindvieh · 2.50 Franken;
 - d. Schwein (ohne Saugferkel) · 1.00 Franken;
-- e. Schaf und Ziegen älter als sechs Monate · 0.60 Franken;
+- e. Schaf und Ziegen · 0.60 Franken;
 - f. Hirsch, Lama, Alpaka · 1.80 Franken;
 - g. Kaninchen (jeden Alters) für Bestände mit mehr als 50 Zuchttieren · 0.10 Franken;
 - h. Geflügel für Bestände mit mehr als 250 Lege- oder Zuchttieren · 0.10 Franken.
