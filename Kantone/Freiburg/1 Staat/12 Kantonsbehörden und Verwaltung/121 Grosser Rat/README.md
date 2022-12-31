@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [121.1](121.1%20Grossratsgesetz%20%28GRG%29.md) | Grossratsgesetz | GRG | 2005-06-01 | 2021-01-01 ([FR 2020_193](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6379/pdf_file)) |
+| [121.1](121.1%20Grossratsgesetz%20%28GRG%29.md) | Grossratsgesetz | GRG | 2005-06-01 | 2023-01-01 ([FR 2022_110](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8517/pdf_file)) |
 | [121.2](121.2%20Parlamentsverordnung%20%C3%BCber%20die%20Stellvertretung%20in%20der%20Einb%C3%BCrgerungskommission.md) | Parlamentsverordnung über die Stellvertretung in der Einbürgerungskommission |  | 2014-11-20 | 2022-01-01 |
 | [121.3](121.3%20Gesetz%20%C3%BCber%20die%20interkantonalen%20Vertr%C3%A4ge%20%28VertragsG%29.md) | Gesetz über die interkantonalen Verträge | VertragsG | 2010-01-01 | 2016-12-01 ([FR 2016_122](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4707/pdf_file)) |
 | [121.4](121.4%20Vertrag%20%C3%BCber%20die%20Mitwirkung%20der%20Kantonsparlamente%E2%80%A6%20%28Vertrag%20%C3%BCber%20die%20Mitwirkung%20der%20Parlamente%2C%20ParlVer%29.md) | Vertrag über die Mitwirkung der Kantonsparlamente bei der Ausarbeitung, der Ratifizierung, dem Vollzug und der Änderung von interkantonalen Verträgen und von Verträgen der Kantone mit dem Ausland | Vertrag über die Mitwirkung der Parlamente, ParlVer | 2002-04-23 | 2011-01-01 ([FR 2010_111](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/477/pdf_file)) |
