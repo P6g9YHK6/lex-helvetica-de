@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [383.1](383.1%20Gesetz%20%C3%BCber%20die%20Kantonshilfskasse%20f%C3%BCr%20nichtversicherbare%20Sch%C3%A4den%20bei%20Elementarereignissen.md) | Gesetz über die Kantonshilfskasse für nichtversicherbare Schäden bei Elementarereignissen |  | 1995-01-01 | 2009-05-17 |
+| [383.1](383.1%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Kantonshilfskasse%20f%C3%BCr%20nichtversicherbare%20Sch%C3%A4den%20bei%E2%80%A6.md) | Gesetz über die Aufhebung der Kantonshilfskasse für nichtversicherbare Schäden bei Elementarereignissen |  | 1995-01-01 | 2023-01-01 ([SG 2023-001](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2254/pdf_file)) |
