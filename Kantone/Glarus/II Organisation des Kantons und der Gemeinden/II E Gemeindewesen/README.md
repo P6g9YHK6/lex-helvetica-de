@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [II E/2](II%20E-2%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 2002-08-01 | 2018-07-01 |
+| [II E/2](II%20E-2%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 2002-08-01 | 2023-01-01 ([GL SBE 2022 30](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/503/pdf_file)) |
 | [II E/2/1](II%20E-2-1%20Korporationsverordnung%20%28KorpV%29.md) | Korporationsverordnung | KorpV | 2017-07-01 | 2019-01-01 ([GL SBE 2018 47](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/332/pdf_file)) |
