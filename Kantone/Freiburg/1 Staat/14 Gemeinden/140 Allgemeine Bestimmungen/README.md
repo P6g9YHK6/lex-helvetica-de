@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [140.22](140.22%20Reglement%20%C3%BCber%20die%20Agglomerationen%20%28AggR%29.md) | Reglement über die Agglomerationen | AggR | 2021-09-01 | 2023-01-01 ([FR 2022_147](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8921/pdf_file)) |
 | [140.6](140.6%20Gesetz%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden%20%28GFHG%29.md) | Gesetz über den Finanzhaushalt der Gemeinden | GFHG | 2021-01-01 | 2021-01-01 ([FR 2018_021](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5127/pdf_file)) |
 | [140.61](140.61%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden%20%28GFHV%29.md) | Verordnung über den Finanzhaushalt der Gemeinden | GFHV | 2021-01-01 | 2021-01-01 ([FR 2019_080](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5717/pdf_file)) |
+| [140.71](140.71%20Verordnung%20%C3%BCber%20das%20Verzeichnis%20der%20B%C3%BCrgergemeinden%20%28VBV%29.md) | Verordnung über das Verzeichnis der Bürgergemeinden | VBV | 2023-01-01 | 2023-01-01 ([FR 2023_022](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8985/pdf_file)) |
