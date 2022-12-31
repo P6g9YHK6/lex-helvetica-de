@@ -4,7 +4,7 @@ nr: "256"
 title: "Verordnung über die öffentlichen Beurkundungen"
 short: "Beurkundungsverordnung, BeurkV"
 link: "https://srl.lu.ch/app/de/texts_of_law/256"
-version_date: "2016-01-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "1973-11-24"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Beurkundungsverordnung, BeurkV)
 
-vom 24.11.1973 (Stand 01.01.2016)
+vom 24.11.1973 (Stand 01.01.2023)
 
 Das Obergericht des Kantons Luzern,
 
@@ -35,11 +35,11 @@ beschliesst:
 
 - a. der Ausweis über das Ergebnis der Notariatsprüfung;
 - b. der Ausweis über die Haftpflichtversicherung;
-- c. der Ausweis über den Wohnsitz im Kanton Luzern.
+- c. der Ausweis über den Wohnsitz in der Schweiz.
 
 <sup>3</sup> Inhaber eines ausserkantonalen Anwaltspatentes haben dem Gesuch die Bewilligung zur Berufsausübung im Kanton Luzern beizulegen.
 
-<sup>4</sup> Gemeindeschreiber und vollamtliche, patentierte Gemeindeschreibersubstituten haben dem Gesuch das Fähigkeitszeugnis als Gemeindeschreiber sowie den Ausweis über die Wahl zum Gemeindeschreiber bzw. zum vollamtlichen Gemeindeschreibersubstituten beizulegen.
+<sup>4</sup> Gemeindeschreiber und ihre voll- oder hauptamtlichen, patentierten Substituten haben dem Gesuch das Fähigkeitszeugnis als Gemeindeschreiber sowie den Ausweis über die Wahl zum Gemeindeschreiber bzw. zum voll- oder hauptamtlichen Substituten beizulegen.
 
 <sup>5</sup> Andere Beamte mit Gemeindeschreiberfunktionen haben darzutun, dass für die Zuerkennung der Beurkundungsbefugnis ein Bedürfnis besteht. Ferner haben sie dem Gesuch das Fähigkeitszeugnis als Gemeindeschreiber sowie den Ausweis über die Wahl zum Beamten mit Gemeindeschreiberfunktionen beizulegen.
 
@@ -605,3 +605,5 @@ V XVIII 748
 | 12.10.2015 | 01.01.2016 | § 44 Abs. 1 | geändert | G 2015 240 |
 | 12.10.2015 | 01.01.2016 | § 45 Abs. 5 | geändert | G 2015 240 |
 | 12.10.2015 | 01.01.2016 | § 48 Abs. 1 | geändert | G 2015 240 |
+| 27.09.2022 | 01.01.2023 | § 1 Abs. 2, c. | geändert | G 2022-055 |
+| 27.09.2022 | 01.01.2023 | § 1 Abs. 4 | geändert | G 2022-055 |
