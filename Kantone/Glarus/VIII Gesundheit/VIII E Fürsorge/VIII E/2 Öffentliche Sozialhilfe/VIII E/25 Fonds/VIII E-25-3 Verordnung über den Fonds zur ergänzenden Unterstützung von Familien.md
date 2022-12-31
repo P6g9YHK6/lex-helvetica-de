@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII E/25/3"
 title: "Verordnung über den Fonds zur ergänzenden Unterstützung von Familien"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.25.3"
-version_date: "2014-09-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "2009-10-13"
 in_force_since: "1991-11-05"
@@ -14,7 +14,7 @@ source_format: "lexwork"
 
 Verordnung
 
-Vom 13.10.2009 (Stand 01.09.2014)
+Vom 13.10.2009 (Stand 01.01.2023)
 
 Der Regierungsrat,
 
@@ -48,7 +48,7 @@ verordnet:
 
 ## Art. 4 Kontrolle <a id="art-4"></a>
 
-<sup>1</sup> Berichterstattung und Rechnungslegung erfolgen im Rahmen des Amtsberichts.
+<sup>1</sup> Berichterstattung und Rechnungslegung erfolgen im Rahmen des Tätigkeitsberichts.
 
 ## Art. 5 Inkrafttreten <a id="art-5"></a>
 
