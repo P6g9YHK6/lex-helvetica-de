@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [800.200](800.200%20Verordnung%20%C3%BCber%20den%20Gesundheits-%20und%20Ethikrat.md) | Verordnung über den Gesundheits- und Ethikrat |  | 2021-10-01 | 2021-10-01 ([VS 2021-109](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1532/pdf_file)) |
 | [800.300](800.300%20Verordnung%20%C3%BCber%20die%20Versorgungsqualit%C3%A4t%20und%20Patientensicherheit%20%28VVQPS%29.md) | Verordnung über die Versorgungsqualität und Patientensicherheit | VVQPS | 2009-07-01 | 2014-09-26 |
 | [800.400](800.400%20Verordnung%20%C3%BCber%20die%20Regulierung%20der%20medizinisch-technischen%20Grossger%C3%A4te.md) | Verordnung über die Regulierung der medizinisch-technischen Grossgeräte |  | 2021-01-01 | 2021-01-01 ([VS 2021-077](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1470/pdf_file)) |
+| [800.500](800.500%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Einschr%C3%A4nkung%20der%20Bewegungsfreiheit%20in%20Gesundheitsinstitutionen.md) | Verordnung über Massnahmen zur Einschränkung der Bewegungsfreiheit in Gesundheitsinstitutionen |  | 2023-01-01 | 2023-01-01 ([VS RO/AGS 2022-093](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1921/pdf_file)) |
 | [800.9](800.9%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin%20%5B1%5D%20%28IVHSM%29.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin [1] | IVHSM | 2009-01-01 | 2009-01-01 |
 | [801.100](801.100%20Verordnung%20%C3%BCber%20die%20Gesundheitsf%C3%B6rderung%20und%20die%20Verh%C3%BCtung%20von%20nicht%C3%BCbertragbaren%20Krankheiten%E2%80%A6%20%28VVGF%29.md) | Verordnung über die Gesundheitsförderung und die Verhütung von nichtübertragbaren Krankheiten und Unfällen | VVGF | 2009-07-01 | 2012-01-01 |
 | [801.110](801.110%20Beschluss%20zur%20Festlegung%20des%20Spezialgeb%C3%BChrentarifs%20f%C3%BCr%20die%20Gesundheitsf%C3%B6rderung%20und%20die%20Verh%C3%BCtung%E2%80%A6.md) | Beschluss zur Festlegung des Spezialgebührentarifs für die Gesundheitsförderung und die Verhütung von Krankheiten |  | 2010-01-01 | 2023-01-01 ([VS RO/AGS 2022-074](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1891/pdf_file)) |
