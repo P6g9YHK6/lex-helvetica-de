@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -21,3 +21,4 @@
 | [941.22](941.22%20Verordnung%20zum%20Energiegesetz%20%28EnVSO%29.md) | Verordnung zum Energiegesetz | EnVSO | 1994-08-01 | 2011-01-01 |
 | [941.24](941.24%20Verordnung%20zum%20Energiegesetz%20%C3%BCber%20Staatsbeitr%C3%A4ge%20%28EnGVB%29.md) | Verordnung zum Energiegesetz über Staatsbeiträge | EnGVB | 1993-07-01 | 2021-01-01 ([SO GS 2020, 54](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1362/pdf_file)) |
 | [941.25](941.25%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Stromversorgung%20%28StromVG%29.md) | Einführungsverordnung zum Bundesgesetz über die Stromversorgung | StromVG | 2010-07-01 | 2010-07-01 ([SO GS 105, 8](https://bgs.so.ch/api/de/change_documents/file_dictionaries/683/pdf_file)) |
+| [941.26](941.26%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20dringliche%20Massnahmen%20zur%20kurzfristigen%20Bereitstellung%E2%80%A6.md) | Einführungsverordnung zum Bundesgesetz über dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter |  | 2023-01-01 | 2023-01-01 ([SO GS 2022, 47](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1527/pdf_file)) |
