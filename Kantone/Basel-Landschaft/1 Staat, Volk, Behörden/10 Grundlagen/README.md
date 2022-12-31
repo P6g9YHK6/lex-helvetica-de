@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,6 @@
 | [105](105%20Gesetz%20%C3%BCber%20die%20Haftung%20des%20Kantons%20und%20der%20Gemeinden%20%28Haftungsgesetz%29.md) | Gesetz über die Haftung des Kantons und der Gemeinden | Haftungsgesetz | 1995-01-01 | 2022-04-01 ([BL 2022.043](https://bl.clex.ch/api/de/change_documents/file_dictionaries/905/pdf_file)) |
 | [106](106%20Publikationsgesetz%20%28PublG%29.md) | Publikationsgesetz | PublG | 2023-01-01 | 2023-01-01 ([BL 2022.088](https://bl.clex.ch/api/de/change_documents/file_dictionaries/951/pdf_file)) |
 | [106.11](106.11%20Verordnung%20zum%20Publikationsgesetz%20%28Vo%20PublG%29.md) | Verordnung zum Publikationsgesetz | Vo PublG | 2001-05-01 | 2023-01-01 ([BL 2022.089](https://bl.clex.ch/api/de/change_documents/file_dictionaries/952/pdf_file)) |
-| [106.12](106.12%20Verordnung%20%C3%BCber%20das%20Internet-Amtsblatt.md) | Verordnung über das Internet-Amtsblatt |  | 2007-08-01 | 2007-08-01 |
 | [106.51](106.51%20Regierungsratsverordnung%20%C3%BCber%20die%20Information.md) | Regierungsratsverordnung über die Information |  | 1978-03-01 | 1978-03-01 |
 | [107](107%20Kantonales%20Statistikgesetz.md) | Kantonales Statistikgesetz |  | 2008-09-01 | 2013-01-01 |
 | [107.11](107.11%20Kantonale%20Statistikverordnung.md) | Kantonale Statistikverordnung |  | 2008-09-01 | 2022-06-01 ([BL 2022.051](https://bl.clex.ch/api/de/change_documents/file_dictionaries/915/pdf_file)) |
