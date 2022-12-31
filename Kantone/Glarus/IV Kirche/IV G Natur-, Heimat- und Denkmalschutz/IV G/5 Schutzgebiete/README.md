@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [IV G/5/5](IV%20G-5-5%20Beschluss%20%C3%BCber%20den%20Schutz%20der%20%C2%ABLochsite%C2%BB%2C%20Gemeinde%20Sool.md) | Beschluss über den Schutz der «Lochsite», Gemeinde Sool |  | 2006-05-07 | 2006-05-07 |
 | [IV G/5/6](IV%20G-5-6%20Beschluss%20%C3%BCber%20den%20Schutz%20des%20%C3%84schensees%20in%20Elm.md) | Beschluss über den Schutz des Äschensees in Elm |  | 2006-05-07 | 2006-05-07 |
 | [IV G/5/8](IV%20G-5-8%20Beschluss%20%C3%BCber%20den%20Schutz%20des%20Rieterwaldes%2C%20Mollis.md) | Beschluss über den Schutz des Rieterwaldes, Mollis |  | 2012-08-14 | 2012-08-14 ([GL XII/5 Nr. 01](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/2/pdf_file)) |
+| [IV G/5/9](IV%20G-5-9%20Beschluss%20%C3%BCber%20den%20Schutz%20der%20Landig%20am%20Linthkanal%20%28Schutzbeschluss%20Landig%29.md) | Beschluss über den Schutz der Landig am Linthkanal | Schutzbeschluss Landig | 2023-01-01 | 2023-01-01 ([GL SBE 2022 68](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/541/pdf_file)) |
