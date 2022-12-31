@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [910.1](910.1%20Landwirtschaftsgesetz.md) | Landwirtschaftsgesetz |  | 2001-05-01 | 2016-01-01 |
-| [910.11](910.11%20Landwirtschaftsverordnung%20%28LwV%29.md) | Landwirtschaftsverordnung | LwV | 2004-06-01 | 2020-12-12 |
+| [910.11](910.11%20Landwirtschaftsverordnung%20%28LwV%29.md) | Landwirtschaftsverordnung | LwV | 2004-06-01 | 2023-01-01 |
