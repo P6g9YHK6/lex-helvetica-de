@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [172.310](172.310%20Personalverordnung%20%28PeV%29.md) | Personalverordnung | PeV | 2006-01-01 | 2022-04-01 |
-| [172.311](172.311%20Standeskommissionsbeschluss%20zur%20Personalverordnung%20%28StKB%20PeV%29.md) | Standeskommissionsbeschluss zur Personalverordnung | StKB PeV | 2006-01-01 | 2022-04-01 |
+| [172.311](172.311%20Standeskommissionsbeschluss%20zur%20Personalverordnung%20%28StKB%20PeV%29.md) | Standeskommissionsbeschluss zur Personalverordnung | StKB PeV | 2006-01-01 | 2023-01-01 ([AI 2022-46](https://ai.clex.ch/api/de/change_documents/file_dictionaries/237/pdf_file)) |
 | [172.313](172.313%20Standeskommissionsbeschluss%20%C3%BCber%20die%20K%C3%BCndigungsfrist%20f%C3%BCr%20Lehrkr%C3%A4fte%20am%20Gymnasium.md) | Standeskommissionsbeschluss über die Kündigungsfrist für Lehrkräfte am Gymnasium |  | 2007-09-11 | 2017-01-01 |
 | [172.315](172.315%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Informatiknutzung.md) | Standeskommissionsbeschluss über die Informatiknutzung |  | 2012-12-18 | 2019-01-01 |
 | [172.316](172.316%20Reglement%20%C3%BCber%20Spesen%20und%20weitere%20Verg%C3%BCtungen%20%28Spesenreglement%29.md) | Reglement über Spesen und weitere Vergütungen | Spesenreglement | 2018-01-01 | 2023-01-01 ([AI 2022-47](https://ai.clex.ch/api/de/change_documents/file_dictionaries/238/pdf_file)) |
