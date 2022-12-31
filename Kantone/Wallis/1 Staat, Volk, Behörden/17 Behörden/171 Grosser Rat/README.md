@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [171.1](171.1%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20R%C3%A4te%20und%20die%20Beziehungen%20zwischen%20den%20Gewalten%20%28GORBG%29.md) | Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten | GORBG | 2005-05-01 | 2023-01-01 ([VS 2022-027](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1760/pdf_file)) |
-| [171.100](171.100%20Reglement%20des%20Grossen%20Rates%20%28RGR%29.md) | Reglement des Grossen Rates | RGR | 2002-05-01 | 2020-11-12 |
+| [171.100](171.100%20Reglement%20des%20Grossen%20Rates%20%28RGR%29.md) | Reglement des Grossen Rates | RGR | 2002-05-01 | 2023-01-01 ([VS 2022-101](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1935/pdf_file)) |
 | [171.2](171.2%20Vertrag%20%C3%BCber%20die%20Mitwirkung%20der%20Kantonsparlamente%20bei%20der%20Ausarbeitung%2C%20der%20Ratifizierung%E2%80%A6.md) | Vertrag über die Mitwirkung der Kantonsparlamente bei der Ausarbeitung, der Ratifizierung, dem Vollzug und der Änderung von interkantonalen Verträgen und von Verträgen der Kantone mit dem Ausland | Vertrag über die Mitwirkung der Parlamente, ParlVer | 2002-04-23 | 2011-03-01 |
