@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [817.002](817.002%20Vereinbarung%20betreffend%20das%20Interkantonale%20Labor%20%28IKLV%29.md) | Vereinbarung betreffend das Interkantonale Labor | IKLV | 2000-01-01 | 2010-01-01 |
+| [817.002](817.002%20Vereinbarung%20betreffend%20das%20Interkantonale%20Labor%20%28IKLV%29.md) | Vereinbarung betreffend das Interkantonale Labor | IKLV | 2000-01-01 | 2023-01-01 |
 | [817.003](817.003%20Geb%C3%BChrentarif%20f%C3%BCr%20das%20Interkantonale%20Labor.md) | Gebührentarif für das Interkantonale Labor |  | 1997-01-01 | 2010-07-01 |
 | [817.004](817.004%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20des%20Kantons%20Schaffhausen%20und%20der%20Stadt%20Schaffhausen%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit des Kantons Schaffhausen und der Stadt Schaffhausen in der Lebensmittelkontrolle und im Veterinärwesen |  | 2003-01-01 | 2003-01-01 |
 | [817.100](817.100%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%E2%80%A6%20%28Einf%C3%BChrungsgesetz%20zum%20Lebensmittelgesetz%2C%20EG%20LMG%29.md) | Gesetz über die Einführung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände | Einführungsgesetz zum Lebensmittelgesetz, EG LMG | 2008-05-01 | 2021-09-01 |
