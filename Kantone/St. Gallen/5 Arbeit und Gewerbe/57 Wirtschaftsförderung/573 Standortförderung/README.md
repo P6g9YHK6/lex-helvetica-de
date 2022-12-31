@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [573.0](573.0%20Standortf%C3%B6rderungsgesetz.md) | Standortförderungsgesetz |  | 2007-01-01 | 2015-01-01 ([SG 2015-038](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1534/pdf_file)) |
-| [573.2](573.2%20Kantonsratsbeschluss%20%C3%BCber%20das%20Mehrjahresprogramm%20der%20Standortf%C3%B6rderung%20f%C3%BCr%20die%20Jahre%202023%20bis%202027.md) | Kantonsratsbeschluss über das Mehrjahresprogramm der Standortförderung für die Jahre 2023 bis 2027 |  | 2007-01-01 | 2019-01-01 ([SG 2018-069](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1825/pdf_file)) |
+| [573.2](573.2%20Kantonsratsbeschluss%20%C3%BCber%20das%20Mehrjahresprogramm%20der%20Standortf%C3%B6rderung%20f%C3%BCr%20die%20Jahre%202023%20bis%202027.md) | Kantonsratsbeschluss über das Mehrjahresprogramm der Standortförderung für die Jahre 2023 bis 2027 |  | 2007-01-01 | 2023-01-01 ([SG 2023-003](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2261/pdf_file)) |
