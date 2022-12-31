@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/13/1"
 title: "Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.1"
-version_date: "2012-01-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1997-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-Vom 06.05.2007 (Stand 01.01.2012)
+Vom 06.05.2007 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -28,7 +28,13 @@ Vom 06.05.2007 (Stand 01.01.2012)
 
 <sup>1</sup> Der Regierungsrat legt für die stationäre Altersbetreuung die maximal anrechenbaren Tagestaxen fest.
 
-<sup>2</sup> Er orientiert sich dabei an den Kosten, die in einem dem üblichen Standard entsprechenden, wirtschaftlich geführten Heim anfallen.
+<sup>2</sup> Er orientiert sich dabei an den transparent ausgewiesenen Kosten einer wirksamen, zweckmässigen und wirtschaftlichen Leistungserbringung.
+
+<sup>3</sup> Die Tagestaxen werden direkt dem Leistungserbringer ausgerichtet.
+
+### Art. 2a Taxe für intermediäre Strukturen <a id="art-2a"></a>
+
+<sup>1</sup> Der Regierungsrat legt für die Betreuung in intermediären Strukturen die maximal anrechenbaren Tagestaxen fest. Artikel 2 Absätze 2 und 3 gelten dabei sinngemäss.
 
 ### Art. 3 Heimtaxen gemäss IFEG <a id="art-3"></a>
 
@@ -37,6 +43,10 @@ Vom 06.05.2007 (Stand 01.01.2012)
 ### Art. 4 Persönliche Auslagen für Heimbewohner <a id="art-4"></a>
 
 <sup>1</sup> Der Regierungsrat bestimmt die Höhe der anerkannten persönlichen Auslagen für Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben.
+
+### Art. 4a Mietzinshöchstbeträge <a id="art-4a"></a>
+
+<sup>1</sup> Der Regierungsrat kann Änderungen der Mietzinshöchstbeträge beantragen.
 
 ### Art. 5 Vermögensverzehr <a id="art-5"></a>
 
@@ -102,3 +112,7 @@ SBE X/5 330
 | 01.05.2011 | 01.01.2011 | Art. 6 | Sachüberschrift geänd. | SBE XII/2 98 |
 | 01.05.2011 | 01.01.2011 | Art. 6 Abs. 3 | eingefügt | SBE XII/2 98 |
 | 01.05.2012 | 01.01.2012 | Titel 2. | geändert | SBE XII/2 116 |
+| 05.09.2021 | 01.01.2023 | Art. 2 Abs. 2 | geändert | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 2 Abs. 3 | eingefügt | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 2a | eingefügt | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 4a | eingefügt | SBE 2022 53 |
