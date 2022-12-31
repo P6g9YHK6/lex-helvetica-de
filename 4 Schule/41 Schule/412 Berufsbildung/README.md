@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 234](https://img.shields.io/badge/Erlasse-234-A3261F)
+![Erlasse: 233](https://img.shields.io/badge/Erlasse-233-A3261F)
 
 ## Erlasse
 
@@ -226,7 +226,6 @@
 | [412.101.222.38](412.101.222.38%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Kapit%C3%A4nin%20der%20Binnenschifffahrt-Kapit%C3%A4n%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 15. Juli 2022 über die berufliche Grundbildung Kapitänin der Binnenschifffahrt / Kapitän der Binnenschifffahrt mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2022-08-01 | 2022-08-01 ([AS 2022 426](https://fedlex.data.admin.ch/eli/oc/2022/426)) |
 | [412.101.222.39](412.101.222.39%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Entwicklerin%20digitales%20Business-Entwickler%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 28. Oktober 2022 über die berufliche Grundbildung Entwicklerin digitales Business / Entwickler digitales Business mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2023-01-01 | 2023-01-01 ([AS 2022 674](https://fedlex.data.admin.ch/eli/oc/2022/674)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2014-03-04 ([AS 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
-| [412.101.243](412.101.243%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Qualifikationsverfahren%202022%20in%20den%20beruflichen%20Grundbildungen%E2%80%A6.md) | Verordnung des SBFI vom 18. März 2022 über die Qualifikationsverfahren 2022 in den beruflichen Grundbildungen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung Qualifikationsverfahren berufliche Grundbildung 2022) |  | 2022-04-01 | 2022-04-01 ([AS 2022 191](https://fedlex.data.admin.ch/eli/oc/2022/191)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29.md) | Verordnung des WBF über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2017-11-01 | 2022-08-01 ([AS 2022 361](https://fedlex.data.admin.ch/eli/oc/2022/361)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%2C%20BMV%29.md) | Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) | BMV | 2009-08-01 | 2016-08-23 ([AS 2016 2965](https://fedlex.data.admin.ch/eli/oc/2016/497)) |
 | [412.103.11](412.103.11%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4tspr%C3%BCfung%20%28VEBMP%29.md) | Verordnung des SBFI vom 5. Mai 2022 über die eidgenössische Berufsmaturitätsprüfung (VEBMP) | VEBMP | 2022-10-01 | 2022-10-01 ([AS 2022 303](https://fedlex.data.admin.ch/eli/oc/2022/303)) |
