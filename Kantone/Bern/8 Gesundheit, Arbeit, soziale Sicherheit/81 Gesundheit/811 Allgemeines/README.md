@@ -17,7 +17,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.01](811.01%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2022-01-01 ([BE 21-121](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4053/pdf_file)) |
+| [811.01](811.01%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2023-01-01 ([BE 22-073](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4237/pdf_file)) |
 | [811.011](811.011%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Patientinnen%E2%80%A6%20%28Patientenrechtsverordnung%2C%20PatV%29.md) | Verordnung über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen | Patientenrechtsverordnung, PatV | 2003-01-01 | 2021-08-01 ([BE 21-057](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3923/pdf_file)) |
 | [811.05](811.05%20Verordnung%20%C3%BCber%20die%20Kantonale%20Ethikkommission%20f%C3%BCr%20die%20Forschung%20%28KEKV%29.md) | Verordnung über die Kantonale Ethikkommission für die Forschung | KEKV | 2003-08-01 | 2021-08-01 ([BE 21-057](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3923/pdf_file)) |
 | [811.08](811.08%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20hoch%E2%80%A6%20%28IVHSM%29.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die hoch spezialisierte Medizin (IVHSM) |  | 2009-01-01 | 2009-01-01 |
