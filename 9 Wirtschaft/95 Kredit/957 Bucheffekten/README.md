@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [957.1](957.1%20Bundesgesetz%20%C3%BCber%20Bucheffekten%20%28Bucheffektengesetz%2C%20BEG%29.md) | Bundesgesetz vom 3. Oktober 2008 über Bucheffekten (Bucheffektengesetz, BEG) | BEG | 2009-10-01 | 2021-02-01 ([AS 2021 33](https://fedlex.data.admin.ch/eli/oc/2021/33)) |
+| [957.1](957.1%20Bundesgesetz%20%C3%BCber%20Bucheffekten%20%28Bucheffektengesetz%2C%20BEG%29.md) | Bundesgesetz vom 3. Oktober 2008 über Bucheffekten (Bucheffektengesetz, BEG) | BEG | 2009-10-01 | 2023-01-01 ([AS 2022 732](https://fedlex.data.admin.ch/eli/oc/2022/732)) |
