@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [923.1](923.1%20Gesetz%20%C3%BCber%20die%20Fischerei%20%28FiG%29.md) | Gesetz über die Fischerei | FiG | 2002-04-01 | 2002-04-01 |
+| [923.1](923.1%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 2002-04-01 | 2023-01-01 |
 | [923.11](923.11%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Fischerei%20%28FiV%29.md) | Verordnung des Regierungsrates über die Fischerei | FiV | 2004-06-01 | 2011-01-01 |
 | [923.2](923.2%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.%20Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Interkantonale Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über die Fischerei in den Grenzgewässern |  | 1996-01-01 | 1996-01-01 |
 | [923.421](923.421%20Verf%C3%BCgung%20des%20Departementes%20f%C3%BCr%20Justiz%20und%20Sicherheit%20%C3%BCber%20die%20Verpachtung%E2%80%A6.md) | Verfügung des Departementes für Justiz und Sicherheit über die Verpachtung der Gemeindefischereirechte |  | 2001-09-29 | 2001-09-29 |
