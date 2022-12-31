@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [172.010.311](172.010.311%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Eidgen%C3%B6ssischen%20Instituts%20f%C3%BCr%20Geistiges%20Eigentum%20%28IGE-OV%29.md) | Verordnung vom 25. Oktober 1995 über die Organisation des Eidgenössischen Instituts für Geistiges Eigentum (IGE-OV) | IGE-OV | 1996-01-01 | 2010-10-01 ([AS 2010 3867](https://fedlex.data.admin.ch/eli/oc/2010/559)) |
 | [172.010.321](172.010.321%20Verordnung%20%C3%BCber%20das%20Statut%20des%20Personals%20des%20Eidgen%C3%B6ssischen%20Instituts%20f%C3%BCr%20Geistiges%E2%80%A6%20%28IGE-PersV%29.md) | Verordnung vom 30. September 1996 über das Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum (IGE-PersV) | IGE-PersV | 1997-01-01 | 2010-10-01 ([AS 2010 3867](https://fedlex.data.admin.ch/eli/oc/2010/559)) |
 | [172.010.331](172.010.331%20Verordnung%20%C3%BCber%20den%20Lufttransportdienst%20des%20Bundes%20%28V-LTDB%29.md) | Verordnung vom 24. Juni 2009 über den Lufttransportdienst des Bundes (V-LTDB) | V-LTDB | 2010-01-01 | 2019-01-01 ([AS 2018 3351](https://fedlex.data.admin.ch/eli/oc/2018/544)) |
+| [172.010.422](172.010.422%20Verordnung%20%C3%BCber%20den%20Nationalen%20Terrorausschuss%20%28NATA-Verordnung%29.md) | Verordnung vom 23. November 2022 über den Nationalen Terrorausschuss (NATA-Verordnung) |  | 2023-01-01 | 2023-01-01 ([AS 2022 765](https://fedlex.data.admin.ch/eli/oc/2022/765)) |
 | [172.010.441](172.010.441%20Verordnung%20%C3%BCber%20die%20elektronische%20Gesch%C3%A4ftsverwaltung%20in%20der%20Bundesverwaltung%20%28GEVER-Verordnung%29.md) | Verordnung vom 3. April 2019 über die elektronische Geschäftsverwaltung in der Bundesverwaltung (GEVER-Verordnung) |  | 2020-04-01 | 2021-01-01 ([AS 2020 5871](https://fedlex.data.admin.ch/eli/oc/2020/988)) |
 | [172.010.442](172.010.442%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20und%20Daten%20juristischer%20Personen%20bei%E2%80%A6%20%28VBNIB%29.md) | Verordnung vom 22. Februar 2012 über die Bearbeitung von Personendaten und Daten juristischer Personen bei der Nutzung der elektronischen Infrastruktur des Bundes (VBNIB) | VBNIB | 2012-04-01 | 2021-01-01 ([AS 2020 5871](https://fedlex.data.admin.ch/eli/oc/2020/988)) |
 | [172.010.58](172.010.58%20Verordnung%20%C3%BCber%20die%20Koordination%20der%20digitalen%20Transformation%20und%20die%20IKT-Lenkung%E2%80%A6.md) | Verordnung vom 25. November 2020 über die Koordination der digitalen Transformation und die IKT-Lenkung in der Bundesverwaltung (Verordnung über die digitale Transformation und die Informatik, VDTI) | VDTI | 2021-01-01 | 2022-01-01 ([AS 2021 800](https://fedlex.data.admin.ch/eli/oc/2021/800)) |
