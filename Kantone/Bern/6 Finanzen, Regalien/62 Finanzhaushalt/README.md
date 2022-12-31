@@ -8,7 +8,7 @@
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [622](622%20Finanzkontrolle/) | Finanzkontrolle | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="622%20Finanzkontrolle/622.1%20Gesetz%20%C3%BCber%20die%20Finanzkontrolle%20%28Kantonales%20Finanzkontrollgesetz%2C%20KFKG%29.md">622.1</a> Gesetz über die Finanzkontrolle</details> |
+| [622](622%20Finanzkontrolle/) | Finanzkontrolle | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="622%20Finanzkontrolle/622.1%20Kantonales%20Finanzkontrollgesetz%20%28KFKG%29.md">622.1</a> Kantonales Finanzkontrollgesetz</details> |
 
 ## Erlasse
 
