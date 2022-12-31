@@ -3,8 +3,8 @@ sr: "272"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20220701/de"
-version_date: "2022-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230101/de"
+version_date: "2023-01-01"
 type: "Bundesgesetz"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Zivilprozessordnung, ZPO)
 
-vom 19. Dezember 2008 (Stand am 1. Juli 2022)
+vom 19. Dezember 2008 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -69,24 +69,25 @@ Die Organisation der Gerichte und der Schlichtungsbehörden ist Sache der Kanton
 - d. Streitigkeiten nach dem Bundesgesetz vom 19. Dezember 1986[^art_5-1] gegen den unlauteren Wettbewerb, sofern der Streitwert mehr als 30 000 Franken beträgt oder sofern der Bund sein Klagerecht ausübt;
 - e.[^art_5-2] Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 13. Juni 2008[^art_5-3];
 - f. Klagen gegen den Bund;
-- g. die Einsetzung eines Sonderprüfers nach Artikel 697*b* des Obligationenrechts (OR)[^art_5-4];
-- h.[^art_5-5] Streitigkeiten nach dem Kollektivanlagengesetz vom 23. Juni 2006[^art_5-6], nach dem Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^art_5-7] und nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^art_5-8];
-- i.[^art_5-9] Streitigkeiten nach dem Wappenschutzgesetz vom 21. Juni 2013[^art_5-10], dem Bundesgesetz vom 25. März 1954[^art_5-11] betreffend den Schutz des Zeichens und des Namens des Roten Kreuzes und dem Bundesgesetz vom 15. Dezember 1961[^art_5-12] zum Schutz von Namen und Zeichen der Organisation der Vereinten Nationen und anderer zwischenstaatlicher Organisationen.
+- g.[^art_5-4] Streitigkeiten über die Einleitung und Durchführung einer Sonderuntersuchung nach den Artikeln 697*c–*697*h*<sup>bis</sup> des Obligationenrechts (OR)[^art_5-5];
+- h.[^art_5-6] Streitigkeiten nach dem Kollektivanlagengesetz vom 23. Juni 2006[^art_5-7], nach dem Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^art_5-8] und nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^art_5-9];
+- i.[^art_5-10] Streitigkeiten nach dem Wappenschutzgesetz vom 21. Juni 2013[^art_5-11], dem Bundesgesetz vom 25. März 1954[^art_5-12] betreffend den Schutz des Zeichens und des Namens des Roten Kreuzes und dem Bundesgesetz vom 15. Dezember 1961[^art_5-13] zum Schutz von Namen und Zeichen der Organisation der Vereinten Nationen und anderer zwischenstaatlicher Organisationen.
 
 <sup>2</sup> Diese Instanz ist auch für die Anordnung vorsorglicher Massnahmen vor Eintritt der Rechtshängigkeit einer Klage zuständig.
 
 [^art_5-1]: [SR **241**](https://fedlex.data.admin.ch/eli/cc/1988/223_223_223)
 [^art_5-2]: Fassung gemäss Anhang 2 Ziff. 1, in Kraft seit 1. Jan. 2022 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [BBl **2007** 5397](https://fedlex.data.admin.ch/eli/fga/2007/761)).
 [^art_5-3]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43)
-[^art_5-4]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
-[^art_5-5]: Fassung gemäss Anhang Ziff. II 4 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 ([AS **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
-[^art_5-6]: [SR **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
-[^art_5-7]: [SR **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
-[^art_5-8]: [SR **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
-[^art_5-9]: Eingefügt durch Anhang 3 Ziff. II 3 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 ([AS **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [BBl **2009** 8533](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
-[^art_5-10]: [SR **232.21**](https://fedlex.data.admin.ch/eli/cc/2015/613)
-[^art_5-11]: [SR **232.22**](https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355)
-[^art_5-12]: [SR **232.23**](https://fedlex.data.admin.ch/eli/cc/1962/455_461_475)
+[^art_5-4]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_5-5]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_5-6]: Fassung gemäss Anhang Ziff. II 4 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 ([AS **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
+[^art_5-7]: [SR **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
+[^art_5-8]: [SR **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
+[^art_5-9]: [SR **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
+[^art_5-10]: Eingefügt durch Anhang 3 Ziff. II 3 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 ([AS **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [BBl **2009** 8533](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
+[^art_5-11]: [SR **232.21**](https://fedlex.data.admin.ch/eli/cc/2015/613)
+[^art_5-12]: [SR **232.22**](https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355)
+[^art_5-13]: [SR **232.23**](https://fedlex.data.admin.ch/eli/cc/1962/455_461_475)
 
 ##### Art. 6 Handelsgericht <a id="art-6"></a>
 
@@ -1400,7 +1401,7 @@ Verweigert eine Partei die Mitwirkung unberechtigterweise, so berücksichtigt di
 
 - a. zur Feststellung von Tatsachen, die sie oder eine ihr im Sinne von Artikel 165 nahestehende Person der Gefahr strafrechtlicher Verfolgung oder zivilrechtlicher Verantwortlichkeit aussetzen würde;
 - b. soweit sie sich wegen Verletzung eines Geheimnisses nach Artikel 321 StGB[^art_166-1] strafbar machen würde; ausgenommen sind die Revisorinnen und Revisoren; mit Ausnahme der Anwältinnen und Anwälte sowie der Geistlichen haben Dritte jedoch mitzuwirken, wenn sie einer Anzeigepflicht unterliegen oder wenn sie von der Geheimhaltungspflicht entbunden worden sind, es sei denn, sie machen glaubhaft, dass das Geheimhaltungsinteresse das Interesse an der Wahrheitsfindung überwiegt;
-- c. zur Feststellung von Tatsachen, die ihr als Beamtin oder Beamter im Sinne von Artikel 110 Absatz 3[^art_166-2] StGB oder als Behördenmitglied in ihrer amtlichen Eigenschaft anvertraut worden sind oder die sie bei Ausübung ihres Amtes wahrgenommen hat; sie hat auszusagen, wenn sie einer Anzeigepflicht unterliegt oder wenn sie von ihrer vorgesetzten Behörde zur Aussage ermächtigt worden ist;
+- c.[^art_166-2] zur Feststellung von Tatsachen, die ihr als Beamtin oder Beamter im Sinne von Artikel 110 Absatz 3 StGB oder als Behördenmitglied in ihrer amtlichen Eigenschaft anvertraut worden sind oder die sie bei Ausübung ihres Amtes oder bei Ausübung ihrer Hilfstätigkeit für eine Beamtin oder einen Beamten oder eine Behörde wahrgenommen hat; sie hat auszusagen, wenn sie einer Anzeigepflicht unterliegt oder wenn sie von ihrer vorgesetzten Behörde zur Aussage ermächtigt worden ist;
 - d.[^art_166-3] wenn sie als Ombudsperson, Ehe- oder Familienberaterin oder -berater, Mediatorin oder Mediator über Tatsachen aussagen müsste, die sie im Rahmen der betreffenden Tätigkeit wahrgenommen hat;
 - e. über die Identität der Autorin oder des Autors oder über Inhalt und Quellen ihrer Informationen, wenn sie sich beruflich oder als Hilfsperson mit der Veröffentlichung von Informationen im redaktionellen Teil eines periodisch erscheinenden Mediums befasst.
 
@@ -1409,7 +1410,7 @@ Verweigert eine Partei die Mitwirkung unberechtigterweise, so berücksichtigt di
 <sup>3</sup> Vorbehalten bleiben die besonderen Bestimmungen des Sozialversicherungsrechts über die Datenbekanntgabe.
 
 [^art_166-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_166-2]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG ‒ [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_166-2]: Fassung gemäss Anhang 1 Ziff. 5 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2023 ([AS **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232), [750](https://fedlex.data.admin.ch/eli/oc/2022/750); [BBl **2017** 2953](https://fedlex.data.admin.ch/eli/fga/2017/647)).
 [^art_166-3]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### Art. 167 Unberechtigte Verweigerung <a id="art-167"></a>
@@ -2238,14 +2239,15 @@ Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
   - 4. Verkauf zu einem Gesamtübernahmepreis und Art der Veräusserung von Grundstücken (Art. 585 Abs. 3 und 619 OR),
   - 5. Bezeichnung der sachverständigen Person zur Prüfung der Gewinn- und Verlustrechnung und der Bilanz der Kommanditgesellschaft (Art. 600 Abs. 3 OR),
   - 6.[^art_250-4] Ansetzung einer Frist bei ungenügender Anzahl von Mitgliedern oder bei Fehlen von notwendigen Organen (Art. 731*b*, 819, 908 und 941*a* OR),
-  - 7.[^art_250-5] Anordnung der Auskunftserteilung an Aktionäre und Gläubiger einer Aktiengesellschaft, an Mitglieder einer Gesellschaft mit beschränkter Haftung und an Genossenschafter (Art. 697 Abs. 4, 802 Abs. 4, 857 Abs. 3 und 958*e* OR),
-  - 8. Sonderprüfung bei der Aktiengesellschaft (Art. 697*a*–697*g* OR),
-  - 9. Einberufung der Generalversammlung einer Aktiengesellschaft oder einer Genossenschaft, Traktandierung eines Verhandlungsgegenstandes und Einberufung der Gesellschafterversammlung einer Gesellschaft mit beschränkter Haftung (Art. 699 Abs. 4, 805 Abs. 5 Ziff. 2 und 881 Abs. 3 OR),
-  - 10. Bezeichnung einer Vertretung der Gesellschaft oder der Genossenschaft bei Anfechtung von Generalversammlungsbeschlüssen durch die Verwaltung (Art. 706*a* Abs. 2, 808*c* und 891 Abs. 1 OR),
-  - 11. Ernennung und Abberufung der Revisionsstelle (Art. 731*b* OR),
+  - 7.[^art_250-5] Anordnung der Auskunftserteilung an Gläubiger sowie an Aktionäre, Gesellschafter einer Gesellschaft mit beschränkter Haftung und Genossenschafter (Art. 697*b*, 802 Abs. 4, 857 Abs. 3 und 958*e* OR),
+  - 8.[^art_250-6] Sonderuntersuchung (Art. 697*c*–697*h*<sup>bis</sup> OR),
+  - 9.[^art_250-7] Einberufung der Generalversammlung, Traktandierung eines Verhandlungsgegenstandes und Aufnahme von Anträgen und kurzen Begründungen in die Einladung der Generalversammlung (Art. 699 Abs. 5, 699*b* Abs. 4, 805 Abs. 5 Ziff. 2 und 3 und 881 Abs. 3 OR),
+  - 10.[^art_250-8] Bezeichnung einer Vertretung der Gesellschaft oder der Genossenschaft bei Anfechtung von Generalversammlungsbeschlüssen durch die Verwaltung (Art. 706*a* Abs. 2, 808*c* und 891 Abs. 1 OR),
+  - 11.[^art_250-9] Ernennung und Abberufung der Revisionsstelle (Art. 731*b*, 819 und 908 OR),
   - 12. Hinterlegung von Forderungsbeiträgen bei der Liquidation (Art. 744, 770, 826 Abs. 2 und 913 OR),
-  - 13.[^art_250-6] Abberufung der Verwaltung und der Revisionsstelle der Genossenschaft (Art. 890 Abs. 2 OR),
-  - 14.[^art_250-7] Wiedereintragung einer gelöschten Rechtseinheit ins Handelsregister (Art. 935 OR);
+  - 13.[^art_250-10] Abberufung der Verwaltung und der Revisionsstelle der Genossenschaft (Art. 890 Abs. 2 OR),
+  - 14.[^art_250-11] Wiedereintragung einer gelöschten Rechtseinheit ins Handelsregister (Art. 935 OR),
+  - 15.[^art_250-12] Anordnung zur Auflösung der Gesellschaft und zu ihrer Liquidation nach den Vorschriften über den Konkurs (Art. 731*b*, 819 und 908 OR);
 - c.
   Wertpapierrecht:
   - 1. Kraftloserklärung von Wertpapieren (Art. 981 OR),
@@ -2258,9 +2260,14 @@ Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
 [^art_250-2]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
 [^art_250-3]: Fassung gemäss Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 [^art_250-4]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_250-5]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_250-6]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_250-7]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_250-5]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-6]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-7]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-8]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-9]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-10]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_250-11]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_250-12]: Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109), [110](https://fedlex.data.admin.ch/eli/oc/2022/110); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### Art. 251 Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs <a id="art-251"></a>
 
@@ -2765,7 +2772,7 @@ Werden im Unterhaltsvertrag oder im Entscheid Unterhaltsbeiträge festgelegt, so
 
 [^art_301a-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-#### 2. Kapitel: Summarisches Verfahren: Geltungsbereich**[^2_kapitel_summarisches_verfahren_geltung-1]**
+#### 2. Kapitel: Summarisches Verfahren: Geltungsbereich[^2_kapitel_summarisches_verfahren_geltung-1]
 
 [^2_kapitel_summarisches_verfahren_geltung-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -2785,7 +2792,7 @@ Werden im Unterhaltsvertrag oder im Entscheid Unterhaltsbeiträge festgelegt, so
 [^art_302-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 [^art_302-5]: [SR **211.222.32**](https://fedlex.data.admin.ch/eli/cc/2009/379)
 
-#### 3. Kapitel: Unterhalts- und Vaterschaftsklage**[^3_kapitel_unterhalts_und_vaterschaftskla-1]**
+#### 3. Kapitel: Unterhalts- und Vaterschaftsklage[^3_kapitel_unterhalts_und_vaterschaftskla-1]
 
 [^3_kapitel_unterhalts_und_vaterschaftskla-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -2836,7 +2843,7 @@ Für das Verfahren gelten die Artikel 272 und 273 sinngemäss.
 
 Für das Verfahren zur Auflösung und zur Ungültigerklärung der eingetragenen Partnerschaft gelten die Bestimmungen über das Scheidungsverfahren sinngemäss.
 
-#### 3. Kapitel:**[^3_kapitel_kinderbelange_in_verfahren_bei-1]** Kinderbelange in Verfahren bei eingetragener Partnerschaft
+#### 3. Kapitel:[^3_kapitel_kinderbelange_in_verfahren_bei-1] Kinderbelange in Verfahren bei eingetragener Partnerschaft
 
 [^3_kapitel_kinderbelange_in_verfahren_bei-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 ([AS **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [BBl **2015** 877](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
@@ -3308,7 +3315,7 @@ Gegenstand eines Schiedsverfahrens kann jeder Anspruch sein, über den die Parte
 
 [^art_356-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
-### 2. Titel: Schiedsvereinbarung und Schiedsklausel**[^2_titel_schiedsvereinbarung_und_schiedsk-1]**
+### 2. Titel: Schiedsvereinbarung und Schiedsklausel[^2_titel_schiedsvereinbarung_und_schiedsk-1]
 
 [^2_titel_schiedsvereinbarung_und_schiedsk-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
@@ -3720,7 +3727,7 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz wird in Anha
 
 ### 3. Titel: Übergangsbestimmungen
 
-#### 1. Kapitel: Übergangsbestimmungen vom 19. Dezember 2008**[^1_kapitel_übergangsbestimmungen_vom_19_d-1]**
+#### 1. Kapitel: Übergangsbestimmungen vom 19. Dezember 2008[^1_kapitel_übergangsbestimmungen_vom_19_d-1]
 
 [^1_kapitel_übergangsbestimmungen_vom_19_d-1]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)).
 
@@ -3750,7 +3757,7 @@ Die Gültigkeit einer Gerichtsstandsvereinbarung bestimmt sich nach dem Recht, d
 
 <sup>4</sup> Für Verfahren vor den nach Artikel 356 zuständigen staatlichen Gerichten, die bei Inkrafttreten dieses Gesetzes rechtshängig sind, gilt das bisherige Recht.
 
-#### 2. Kapitel:**[^2_kapitel_übergangsbestimmung_zur_änderu-1]** Übergangsbestimmung zur Änderung vom 28. September 2012
+#### 2. Kapitel:[^2_kapitel_übergangsbestimmung_zur_änderu-1] Übergangsbestimmung zur Änderung vom 28. September 2012
 
 [^2_kapitel_übergangsbestimmung_zur_änderu-1]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)).
 
@@ -3758,7 +3765,7 @@ Die Gültigkeit einer Gerichtsstandsvereinbarung bestimmt sich nach dem Recht, d
 
 In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses Gesetzes rechtshängig sind, gilt für Verfahrenshandlungen ab dem Zeitpunkt des Inkrafttretens das neue Recht.
 
-#### 3. Kapitel:**[^3_kapitel_übergangsbestimmung_zur_änderu-1]** Übergangsbestimmung zur Änderung vom 20. März 2015
+#### 3. Kapitel:[^3_kapitel_übergangsbestimmung_zur_änderu-1] Übergangsbestimmung zur Änderung vom 20. März 2015
 
 [^3_kapitel_übergangsbestimmung_zur_änderu-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -3768,7 +3775,7 @@ In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses 
 
 <sup>2</sup> Neue Rechtsbegehren, die durch den Wechsel des anwendbaren Rechts veranlasst werden, sind zulässig; nicht angefochtene Teile eines Entscheids bleiben verbindlich, sofern sie sachlich nicht derart eng mit noch zu beurteilenden Rechtsbegehren zusammenhängen, dass sinnvollerweise eine Gesamtbeurteilung stattfinden muss.
 
-#### 4. Kapitel:**[^4_kapitel_übergangsbestimmung_zur_änderu-1]** Übergangsbestimmung zur Änderung vom 19. Juni 2015
+#### 4. Kapitel:[^4_kapitel_übergangsbestimmung_zur_änderu-1] Übergangsbestimmung zur Änderung vom 19. Juni 2015
 
 [^4_kapitel_übergangsbestimmung_zur_änderu-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
@@ -3778,7 +3785,7 @@ In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses 
 
 <sup>2</sup> Neue Rechtsbegehren, die durch den Wandel des anwendbaren Rechts veranlasst werden, sind zulässig; nicht angefochtene Teile des Urteils bleiben verbindlich, sofern sie sachlich nicht derart eng mit noch zu beurteilenden Rechtsbegehren zusammenhängen, dass sinnvollerweise eine Gesamtbeurteilung stattfinden muss.
 
-#### 5. Kapitel:**[^5_kapitel_übergangsbestimmung_zur_änderu-1]** Übergangsbestimmung zur Änderung vom 14. Dezember 2018
+#### 5. Kapitel:[^5_kapitel_übergangsbestimmung_zur_änderu-1] Übergangsbestimmung zur Änderung vom 14. Dezember 2018
 
 [^5_kapitel_übergangsbestimmung_zur_änderu-1]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
@@ -3826,7 +3833,7 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 #### 1. Koordination der Zivilprozessordnung mit dem neuen Kernenergiehaftpflichtgesetz
 
-*Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 2008*[^1_koordination_der_zivilprozessordnung_m-1] *(ne**u**es KHG) oder die Zivilprozessordnung vom 19. Dezember 2008 (ZPO) zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeit**i**gem Inkrafttreten die ZPO wie folgt geändert:*
+*Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 2008*[^1_koordination_der_zivilprozessordnung_m-1] *(neues KHG) oder die Zivilprozessordnung vom 19. Dezember 2008 (ZPO) zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die ZPO wie folgt geändert:*
 
 [^1_koordination_der_zivilprozessordnung_m-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43)).
 
@@ -3836,13 +3843,13 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 #### 2. Koordination von Ziffer 19 des Anhangs 1 mit dem neuen KHG
 
-*Unabhängig davon, ob das neue KHG*[^2_koordination_von_ziffer_19_des_anhangs-1] *oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkraf**t**treten Ziffer 19 des Anhangs 1 der ZPO gegenstandslos und das neue KHG wird gemäss Ziffer 20 des Anhangs 1 der ZPO geändert.*
+*Unabhängig davon, ob das neue KHG*[^2_koordination_von_ziffer_19_des_anhangs-1] *oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Ziffer 19 des Anhangs 1 der ZPO gegenstandslos und das neue KHG wird gemäss Ziffer 20 des Anhangs 1 der ZPO geändert.*
 
 [^2_koordination_von_ziffer_19_des_anhangs-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43)).
 
 #### 3. Koordination mit der Änderung vom 19. Dezember 2008 des ZGB (Erwachsenenschutz, Personenrecht und Kindesrecht)
 
-*Unabhängig davon, ob die Änderung vom 19. Dezember 2008*[^3_koordination_mit_der_änderung_vom_19_d-1] *des ZGB (Erwac**h**se**nenschutz, Persone**n**recht und Kindesrecht) oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleich**zei**t**i**gem Inkrafttreten die ZPO wie folgt geändert:*
+*Unabhängig davon, ob die Änderung vom 19. Dezember 2008*[^3_koordination_mit_der_änderung_vom_19_d-1] *des ZGB (Erwachse**nenschutz, Personenrecht und Kindesrecht) oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleich**zei**tigem Inkrafttreten die ZPO wie folgt geändert:*
 
 [^3_koordination_mit_der_änderung_vom_19_d-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
