@@ -4,7 +4,7 @@ nr: "226a"
 title: "Verordnung über die Führung des Grundbuchs mittels Informatik"
 short: "IT-Grundbuch-Verordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/226a"
-version_date: "2016-10-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "1996-12-13"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (IT-Grundbuch-Verordnung)
 
-vom 13.12.1996 (Stand 01.10.2016)
+vom 13.12.1996 (Stand 01.01.2023)
 
 Das Obergericht des Kantons Luzern,
 
@@ -56,15 +56,25 @@ beschliesst:
 
 <sup>2</sup> Der Datenbezug darf nur in dem von der Grundbuchverordnung vorgesehenen Rahmen und unter Berücksichtigung der Bestimmungen der Datenschutzgesetzgebung erfolgen.
 
-## § 6 Datenzugriff <a id="art-6"></a>
+## § 6 Öffentliche Eigentümerabfrage <a id="art-6"></a>
 
-<sup>1</sup> Das Kantonsgericht entscheidet über den Zugriff auf Daten des informatisierten Grundbuchs aufgrund eines von der Leitung Gruppe Grundbuch geprüften schriftlichen und begründeten Gesuchs.
+<sup>1</sup> Die ohne Interessennachweis einsehbaren Daten des Hauptbuches werden im Internet veröffentlicht.
 
-<sup>2</sup> Der Datenzugriff erfolgt in dem von der Grundbuchverordnung vorgesehenen Rahmen.
+<sup>2</sup> Für die Nutzung des öffentlichen Abfragedienstes ist eine Registrierung erforderlich.
 
-## § 6a Veröffentlichung der Grundbuchdaten im Internet <a id="art-6a"></a>
+<sup>3</sup> Das Auskunftssystem wird mittels Abfragelimiten vor Serienabfragen geschützt.
 
-<sup>1</sup> Das Kantonsgericht entscheidet über die Veröffentlichung von Grundbuchdaten im Internet in dem von der Grundbuchverordnung vorgesehenen Rahmen.
+## § 6a Grundstückdateninformationssystem Gravis <a id="art-6a"></a>
+
+<sup>1</sup> Für den erweiterten elektronischen Zugang auf die Daten des Hauptbuchs, des Tagebuchs und der Hilfsregister betreibt der Kanton ein Grundstückdateninformationssystem (Gravis). Der Zugriff auf Gravis erfolgt im elektronischen Abrufverfahren.
+
+<sup>2</sup> Die Leitung Gruppe Grundbuch bewilligt den Zugriff auf die Daten des informatisierten Grundbuchs aufgrund eines schriftlichen und begründeten Gesuchs. Sie schliesst mit den Zugriffsberechtigten eine Vereinbarung über die Modalitäten des erweiterten elektronischen Zugangs ab.
+
+<sup>3</sup> Der Datenzugriff erfolgt in dem von der Grundbuchverordnung und in der Vereinbarung vorgesehenen Rahmen. Dem Berechtigungs- und Rollenkonzept gemäss Anhang 1 zu dieser Verordnung sind die konkreten Zugriffsrechte zu entnehmen.
+
+## § 6b Weitere Informationssysteme <a id="art-6b"></a>
+
+<sup>1</sup> In dem von der Grundbuchverordnung vorgesehenen Rahmen können die Grundbuchdaten an weitere Informationssysteme geliefert werden.
 
 ## § 7 Datenschutz und Datensicherheit <a id="art-7"></a>
 
@@ -86,6 +96,10 @@ beschliesst:
 
 G 1997 33
 
+## Anhänge
+
+- [Anhang 1: Berechtigungs- und Rollenkonzept Gravis (§ 6a Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/4024)
+
 ## Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
@@ -104,3 +118,13 @@ G 1997 33
 | 18.05.2015 | 01.06.2015 | Ingress | geändert | G 2015 173 |
 | 19.09.2016 | 01.10.2016 | § 4 | Titel geändert | G 2016-44 |
 | 19.09.2016 | 01.10.2016 | § 4 Abs. 2 | eingefügt | G 2016-44 |
+| 08.02.2022 | 01.01.2023 | § 6 | Titel geändert | G 2023-015 |
+| 08.02.2022 | 01.01.2023 | § 6 Abs. 1 | geändert | G 2023-015 |
+| 08.02.2022 | 01.01.2023 | § 6 Abs. 2 | geändert | G 2023-015 |
+| 08.02.2022 | 01.01.2023 | § 6 Abs. 3 | eingefügt | G 2023-015 |
+| 08.02.2022 | 01.01.2023 | § 6a | Titel geändert | G 2023-015 |
+| 08.02.2022 | 01.01.2023 | § 6a Abs. 1 | geändert | G 2023-015 |
+| 08.02.2022 | 01.01.2023 | § 6a Abs. 2 | eingefügt | G 2023-015 |
+| 08.02.2022 | 01.01.2023 | § 6a Abs. 3 | eingefügt | G 2023-015 |
+| 08.02.2022 | 01.01.2023 | § 6b | eingefügt | G 2023-015 |
+| 08.02.2022 | 01.01.2023 | Anhang 1 | eingefügt | G 2023-015 |
