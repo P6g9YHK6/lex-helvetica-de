@@ -3,7 +3,7 @@ canton: "LU"
 nr: "372a"
 title: "Verordnung über den Zivilschutz"
 link: "https://srl.lu.ch/app/de/texts_of_law/372a"
-version_date: "2015-03-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "2008-04-08"
 in_force_since: "2007-07-01"
@@ -12,11 +12,11 @@ source_format: "lexwork"
 
 # Verordnung über den Zivilschutz
 
-vom 08.04.2008 (Stand 01.03.2015)
+vom 08.04.2008 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 2, 3 Absatz 2, 4 Absatz 1, 5 Absatz 2, 7 Absatz 3, 11a Absatz 1 und 18a Absatz 2 des Gesetzes über den Zivilschutz vom 19. Juni 2007[^preamble-1],
+gestützt auf die §§ 3 Absatz 6, 4 Absatz 1, 5 Absatz 2, 7 Absatz 3, 11 Absatz 3, 11a Absatz 1, 14 Absatz 3, 15 Absatz 2 und 18a Absatz 2 des Gesetzes über den Zivilschutz vom 19. Juni 2007[^preamble-1],
 
 auf Antrag des Justiz- und Sicherheitsdepartementes,
 
@@ -39,6 +39,22 @@ beschliesst:
 <sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug legt die Organisation der Zivilschutzformationen der Zivilschutzorganisationen fest. Für die restliche Organisation der Zivilschutzorganisation ist die Gemeinde zuständig.
 
 <sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug legt auch die Dienstgrade im Zivilschutz fest.
+
+### § 2a Kantonale Zivilschutzformation <a id="art-2a"></a>
+
+<sup>1</sup> Die kantonale Zivilschutzformation hat folgende Aufgaben:
+
+- a. das Betreiben des kantonalen Kommandopostens,
+- b. die Seuchenbekämpfung,
+- c. die Notstromversorgung für das mobile Sicherheitsfunksystem (Polycom),
+- d. die notfallpsychologische Betreuung,
+- e. weitere Aufgaben, die in einem Leistungsauftrag zwischen dem Justiz- und Sicherheitsdepartement und weiteren Behörden oder Organisationen enthalten sind.
+
+<sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug wählt den Kommandanten oder die Kommandantin der kantonalen Zivilschutzformation und eine Stellvertretung.
+
+<sup>3</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug ist für die Administration zuständig.
+
+<sup>4</sup> Es werden in der Regel keine Einsätze zu Gunsten der Gemeinschaft geleistet.
 
 ### § 3 Zivilschutzkommando <a id="art-3"></a>
 
@@ -68,7 +84,7 @@ beschliesst:
 
 <sup>2</sup> Sie kann zu Gunsten der Partnerorganisationen des Bevölkerungsschutzes Requisitionen nach eidgenössischem Recht vornehmen.
 
-## 3 Ausbildung, Einsatz und Aufgebot
+## 3 Ausbildung, Aufgebot, Einsatz und Kostenverrechnung
 
 ### § 7 Grundausbildung <a id="art-7"></a>
 
@@ -90,27 +106,33 @@ beschliesst:
 
 <sup>2</sup> Sie stellt den Schutzdienstpflichtigen das Aufgebot für alle Ausbildungsdienste und für die Einsätze zu Gunsten der Gemeinschaft mindestens sechs Wochen vor Dienstbeginn zu.
 
-### § 10 Katastrophen und Notlagen <a id="art-10"></a>
+### § 10 Grossereignisse, Katastrophen, Notlagen und bewaffnete Konflikte <a id="art-10"></a>
 
-<sup>1</sup> Das Aufgebot für Einsätze bei Katastrophen und Notlagen kann mündlich oder schriftlich, telefonisch oder über andere technische Hilfsmittel erfolgen und ist für die Schutzdienstpflichtigen verbindlich.
+<sup>1</sup> Das Aufgebot für Einsätze bei Schadenereignissen von grosser Tragweite (Grossereignisse), Katastrophen, Notlagen und bewaffneten Konflikten kann mündlich oder schriftlich, telefonisch oder über andere technische Hilfsmittel erfolgen und ist für die Schutzdienstpflichtigen verbindlich.
 
-<sup>2</sup> Die Zivilschutzorganisation kann ihre Schutzdienstpflichtigen zu Einsätzen bei Katastrophen und Notlagen aufbieten. Einsätze ausserhalb des eigenen Gebietes sind vorgängig durch die Dienststelle Militär, Zivilschutz und Justizvollzug zu genehmigen.
+<sup>2</sup> Die Zivilschutzorganisation kann ihre Schutzdienstpflichtigen zu Einsätzen bei Grossereignissen, Katastrophen, Notlagen und bewaffneten Konflikten aufbieten. Einsätze ausserhalb des eigenen Gebietes bedürfen der vorgängigen Genehmigung durch die Dienststelle Militär, Zivilschutz und Justizvollzug.
 
-<sup>3</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug kann die Zivilschutzorganisationen zu Katastrophen- und Notlageeinsätzen innerhalb und ausserhalb des Kantons aufbieten.
+<sup>3</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug kann die Zivilschutzorganisationen zu Einsätzen bei Grossereignissen, Katastrophen, Notlagen und bewaffneten Konflikten innerhalb und ausserhalb des Kantons aufbieten.
 
-<sup>4</sup> Die Zivilschutzformationen mit Leistungsauftrag des Kantons können vom kantonalen Führungsstab oder von der Dienststelle Militär, Zivilschutz und Justizvollzug direkt aufgeboten werden.
+<sup>4</sup> Die Zivilschutzformationen können vom Regierungsrat, vom kantonalen Führungsstab und von der Dienststelle Militär, Zivilschutz und Justizvollzug aufgeboten werden. Die anderen Partnerorganisationen können die Zivilschutzformationen zudem in ihrem eigenen örtlichen Zuständigkeitsbereich via Einsatzleitzentrale aufbieten.
+
+### § 10a Kostenverrechnung für Einsätze bei Katastrophen, Notlagen und Grossereignissen sowie für Instandstellungsarbeiten <a id="art-10a"></a>
+
+<sup>1</sup> Sofern die Kosten von Einsätzen bei Katastrophen, Notlagen und Grossereignissen sowie für Instandstellungsarbeiten gemäss § 14 Absatz 2 und § 14a des Gesetzes über den Zivilschutz weiterverrechnet werden können, betragen diese für den Sold, den Transport, die Unterkunft und die Verpflegung von Personen sowie für die Betriebsstoffe und den Transport von Mitteln pauschal 50 Franken pro Tag und Person im Einsatz. Die übrigen Kosten werden nach Aufwand verrechnet.
 
 ### § 11 Einsätze zu Gunsten der Gemeinschaft <a id="art-11"></a>
 
-<sup>1</sup> Die Schutzdienstpflichtigen können pro Jahr für höchstens 21 Tage zu Einsätzen zu Gunsten der Gemeinschaft aufgeboten werden.
+<sup>1</sup> …
 
-<sup>2</sup> Die Kosten für die Einsätze zu Gunsten der Gemeinschaft sind vorgängig zu schätzen. Die Dienststelle Militär, Zivilschutz und Justizvollzug oder die Zivilschutzorganisation legt die Höhe des Kostenanteils fest, der durch den Verursacher oder die Verursacherin des Einsatzes zu übernehmen ist.
+<sup>2</sup> Bei nationalen und kantonalen Einsätzen zu Gunsten der Gemeinschaft beträgt die Entschädigung für den Sold, den Transport, die Unterkunft und die Verpflegung von Personen, jene für die Betriebsstoffe und den Transport von Mitteln sowie jene für die Administration und Führung pauschal 90 Franken pro Tag und Person im Einsatz. Die übrigen Kosten werden nach Aufwand verrechnet.
+
+<sup>2<sup>bis</sup></sup> Ist der Verursacher oder die Verursacherin eines Einsatzes zu Gunsten der Gemeinschaft eine gemeinnützige Organisation, kann auf eine Rechnungsstellung verzichtet werden.
 
 <sup>3</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug kann Zivilschutzorganisationen zu Einsätzen zu Gunsten der Gemeinschaft im kantonalen und nationalen Interesse verpflichten.
 
 ### § 12 Bewilligung und Abrechnung <a id="art-12"></a>
 
-<sup>1</sup> Die Zivilschutzorganisationen melden der Dienststelle Militär, Zivilschutz und Justizvollzug im Jahr vor der Durchführung die geplanten Wiederholungskurse und Einsätze zur Bewilligung an.
+<sup>1</sup> Die Zivilschutzorganisationen melden der Dienststelle Militär, Zivilschutz und Justizvollzug im Jahr vor der Durchführung die geplanten Wiederholungskurse und Einsätze zur Bewilligung an. In der Bewilligung zu Einsätzen hat die Dienststelle Militär, Zivilschutz und Justizvollzug festzulegen, ob es sich um einen nationalen, kantonalen, regionalen oder kommunalen Einsatz zu Gunsten der Gemeinschaft handelt.
 
 <sup>2</sup> Kurzfristig angeordnete zusätzliche Wiederholungskurse und Einsätze bedürfen ebenfalls der vorgängigen Bewilligung der Dienststelle Militär, Zivilschutz und Justizvollzug.
 
@@ -118,17 +140,25 @@ beschliesst:
 
 ## 4 Schutzbauten, Kulturgüter und Alarmierung
 
-### § 13 Schutzanlagen <a id="art-13"></a>
+### § 12a Einsatzbereitschaft der Schutzbauten <a id="art-12a"></a>
 
-<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug bewilligt die Umnutzung der Schutzanlagen.
+<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug ist bei Schutzbauten die zuständige Behörde für Bewilligungen von baulichen und technischen Veränderungen.
 
-<sup>2</sup> Die Gemeinden sind für die Wartung und den Unterhalt der Schutzanlagen gemäss den Vorgaben des Bundes zuständig.
+<sup>2</sup> Sie ist zudem bei allen Schutzanlagen, ausser den sanitätsdienstlichen Schutzanlagen, die zuständige Behörde für die Festlegung des Grades der Betriebsbereitschaft, einschliesslich der Bewilligung für die Nutzung durch Dritte.
+
+<sup>3</sup> Der koordinierte Sanitätsdienst ist die zuständige Behörde für die Festlegung des Grades der Betriebsbereitschaft von sanitätsdienstlichen Schutzanlagen.
+
+### § 13 Bedarfsplanung von Schutzanlagen <a id="art-13"></a>
+
+<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug legt den Bedarf an Schutzanlagen fest und bewilligt deren Umnutzung.
+
+<sup>2</sup> …
 
 ### § 14 Steuerung Schutzraumbau und Zuweisungsplanung <a id="art-14"></a>
 
 <sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug führt eine Übersicht über die verfügbaren Schutzplätze für die Bevölkerung.
 
-<sup>2</sup> Sie stellt eine minimale Planung der Zuweisung der Bevölkerung zu den Schutzräumen sicher.
+<sup>2</sup> Sie stellt den Gemeinden und Partnerorganisationen auf Verlangen die Resultate der Zuweisungsplanung zur Verfügung.
 
 <sup>3</sup> Sie stellt die erforderliche Software zur Verfügung und erlässt Weisungen über die Zusammenarbeit zwischen Kanton und Gemeinden.
 
@@ -138,15 +168,15 @@ beschliesst:
 
 <sup>2</sup> Die Höhe der Ersatzbeiträge richtet sich nach dem Anhang dieser Verordnung.
 
-<sup>3</sup> Die Gemeinde stellt bei der Dienststelle Militär, Zivilschutz und Justizvollzug mit den erforderlichen Unterlagen ein Gesuch über die Verwendung der bis zum 31. Dezember 2011 verfügten und von den Gemeinden verwalteten Ersatzbeiträge.
+<sup>3</sup> Die Gemeinde stellt bei der Dienststelle Militär, Zivilschutz und Justizvollzug mit den erforderlichen Unterlagen ein Gesuch über die Verwendung der bis zum 31. Dezember 2011 verfügten und von den Gemeinden verwalteten Ersatzbeiträge. Sie erstattet der zuständigen kantonalen Behörde auf deren Verlangen Bericht über die Verwendung der Ersatzbeiträge.
 
-<sup>4</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug bewilligt die Verwendung der bis zum 31. Dezember 2011 verfügten und von den Gemeinden verwalteten Ersatzbeiträge nach der Prioritätenordnung gemäss Artikel 22 Absatz 1 der eidgenössischen Verordnung über den Zivilschutz (Zivilschutzverordnung) vom 5. Dezember 2003[^art_15-1].
+<sup>4</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug bewilligt die Verwendung der bis zum 31. Dezember 2011 verfügten und von den Gemeinden verwalteten Ersatzbeiträge nach der Prioritätenordnung gemäss Artikel 62 Absatz 3 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz (BZG) vom 20. Dezember 2019[^art_15-1].
 
-<sup>5</sup> Sie verwaltet die ab dem 1. Januar 2012 verfügten Ersatzbeiträge und verwendet sie auf Gesuch hin und von Amtes wegen. Sie kann Mittel aus dem kantonalen Ersatzbeitragsfonds für weitere Massnahmen des Zivilschutzes im Sinn von Artikel 22 Absatz 1c der eidgenössischen Zivilschutzverordnung verwenden, sofern die Finanzierung der Aufgaben gemäss Artikel 22 Absatz 1a und b der eidgenössischen Zivilschutzverordnung durch den kantonalen Ersatzbeitragsfonds und die Ersatzbeitragsfonds der Gemeinden im ganzen Kanton sichergestellt ist.
+<sup>5</sup> Sie verwaltet die ab dem 1. Januar 2012 verfügten Ersatzbeiträge und verwendet sie auf Gesuch hin und von Amtes wegen. Sie kann Mittel aus dem kantonalen Ersatzbeitragsfonds für weitere Massnahmen des Zivilschutzes im Sinn von Artikel 62 Absatz 3a-f BZG verwenden, sofern die Finanzierung der öffentlichen Schutzräume der Gemeinden und die Erneuerung der öffentlichen und privaten Schutzräume durch den kantonalen Ersatzbeitragsfonds und die Ersatzbeitragsfonds der Gemeinden im ganzen Kanton sichergestellt ist.
 
 <sup>6</sup> Der Verzugszins im Sinn von § 18a Absatz 2 des Gesetzes über den Zivilschutz beträgt 5 Prozent.
 
-[^art_15-1]: SR [520.11](https://db.clex.ch/link/Bund/520.11/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_15-1]: SR [520.1](https://db.clex.ch/link/Bund/520.1/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 16 Kulturgüterschutz <a id="art-16"></a>
 
@@ -154,17 +184,13 @@ beschliesst:
 
 <sup>2</sup> Die Zivilschutzorganisationen sind für die Planung und Durchführung der Evakuation oder der Sicherung im Katastrophenfall der internationalen (AA), nationalen (A), regionalen (B) und lokalen (C) Kulturgüter verantwortlich. Die Evakuation und die Sicherung der AA-, A- und B-Objekte sind im Einvernehmen mit der kantonalen Denkmalpflege zu planen.
 
-### § 17 Alarmierung <a id="art-17"></a>
-
-<sup>1</sup> Die Gemeinden sind für die Betriebsbereitschaft und den Unterhalt der Alarmierungsmittel nach den Vorgaben des Bundes verantwortlich.
-
-<sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug führt das Inventar der Alarmierungsmittel und ist für die Koordination unter den Partnerorganisationen zuständig.
+### § 17 … <a id="art-17"></a>
 
 ## 5 Strafbestimmungen
 
 ### § 18 <a id="art-18"></a>
 
-<sup>1</sup> Widerhandlungen gegen die Strafbestimmungen gemäss den Artikeln 68 und 69 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002[^art_18-1] sind der Dienststelle Militär, Zivilschutz und Justizvollzug durch die Zivilschutzorganisationen zu melden. Diese leitet die Anzeige den zuständigen Untersuchungsbehörden weiter.
+<sup>1</sup> Widerhandlungen gegen die Strafbestimmungen gemäss den Artikeln 68 und 69 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz (BZG) vom 20. Dezember 2019[^art_18-1] sind der Dienststelle Militär, Zivilschutz und Justizvollzug durch die Zivilschutzorganisationen zu melden. Diese leitet die Anzeige den zuständigen Untersuchungsbehörden weiter.
 
 <sup>2</sup> Bei leichten Fällen kann die Zivilschutzorganisation auf eine Meldung an die Dienststelle Militär, Zivilschutz und Justizvollzug und auf eine Strafanzeige verzichten und eine Verwarnung aussprechen.
 
@@ -198,7 +224,7 @@ G 2008 148
 
 ## Anhänge
 
-- [Anhang 1: Schutzraumbaupflicht-Ersatzbeiträge](https://srl.lu.ch/api/annex_document_dictionaries/10)
+- [Anhang 1: Schutzraumbaupflicht-Ersatzbeiträge](https://srl.lu.ch/api/annex_document_dictionaries/3874)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -214,3 +240,26 @@ G 2008 148
 | 24.02.2015 | 01.03.2015 | § 15 Abs. 4 | geändert | G 2015 84 |
 | 24.02.2015 | 01.03.2015 | § 15 Abs. 5 | geändert | G 2015 84 |
 | 24.02.2015 | 01.03.2015 | § 15 Abs. 6 | eingefügt | G 2015 84 |
+| 08.11.2022 | 01.01.2023 | Ingress | geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 2a | eingefügt | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | Titel 3 | geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 10 | Titel geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 10 Abs. 1 | geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 10 Abs. 2 | geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 10 Abs. 3 | geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 10 Abs. 4 | geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 10a | eingefügt | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 11 Abs. 1 | aufgehoben | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 11 Abs. 2 | geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 11 Abs. 2<sup>bis</sup> | eingefügt | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 12 Abs. 1 | geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 12a | eingefügt | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 13 | Titel geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 13 Abs. 1 | geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 13 Abs. 2 | aufgehoben | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 14 Abs. 2 | geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 15 Abs. 3 | geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 15 Abs. 4 | geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 15 Abs. 5 | geändert | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 17 | aufgehoben | G 2022-064 |
+| 08.11.2022 | 01.01.2023 | § 18 Abs. 1 | geändert | G 2022-064 |
