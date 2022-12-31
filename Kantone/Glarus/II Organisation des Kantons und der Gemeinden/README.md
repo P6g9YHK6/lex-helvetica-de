@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Bereiche
 
@@ -15,3 +15,4 @@
 | [II E](II%20E%20Gemeindewesen/) | Gemeindewesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20E%20Gemeindewesen/II%20E-2%20Gemeindegesetz%20%28GG%29.md">II E/2</a> Gemeindegesetz<br>📄 <a href="II%20E%20Gemeindewesen/II%20E-2-1%20Korporationsverordnung%20%28KorpV%29.md">II E/2/1</a> Korporationsverordnung</details> |
 | [II F](II%20F%20Staatshaftung/) | Staatshaftung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20F%20Staatshaftung/II%20F-2%20Gesetz%20%C3%BCber%20die%20Haftung%20der%20Gemeinwesen%20und%20ihrer%20Amtstr%C3%A4ger%20%28Staatshaftungsgesetz%29.md">II F/2</a> Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger</details> |
 | [II G](II%20G%20Beschaffungswesen/) | Beschaffungswesen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20G%20Beschaffungswesen/II%20G-1%20Vereinbarungen/">II G/1</a> Vereinbarungen (4)<br>📂 <a href="II%20G%20Beschaffungswesen/II%20G-2%20Kant/">II G/2</a> Kant. Vorschriften (2)</details> |
+| [II H](II%20H%20Digitale%20Verwaltung/) | Digitale Verwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20H%20Digitale%20Verwaltung/II%20H-1%20Gesetz%20%C3%BCber%20die%20digitale%20Verwaltung%20%28DVG%29.md">II H/1</a> Gesetz über die digitale Verwaltung</details> |
