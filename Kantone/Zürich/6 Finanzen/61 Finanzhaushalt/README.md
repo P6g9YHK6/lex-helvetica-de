@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [611](611%20Gesetz%20%C3%BCber%20Controlling%20und%20Rechnungslegung%20%28CRG%29.md) | Gesetz über Controlling und Rechnungslegung | CRG | 2001-07-01 | 2022-07-01 |
 | [611.1](611.1%20Rechnungslegungsverordnung%20%28RLV%29.md) | Rechnungslegungsverordnung | RLV | 2008-04-01 | 2022-01-01 |
-| [611.2](611.2%20Finanzcontrollingverordnung%20%28FCV%29.md) | Finanzcontrollingverordnung | FCV | 2008-04-01 | 2022-06-01 |
+| [611.2](611.2%20Finanzcontrollingverordnung%20%28FCV%29.md) | Finanzcontrollingverordnung | FCV | 2008-04-01 | 2023-01-01 |
 | [612](612%20Lotteriefondsgesetz%20%28LFG%29.md) | Lotteriefondsgesetz | LFG | 2021-01-01 | 2021-01-01 |
 | [612.1](612.1%20Verordnung%20%C3%BCber%20den%20Gemeinn%C3%BCtzigen%20Fonds%20%28VGF%29.md) | Verordnung über den Gemeinnützigen Fonds | VGF | 2021-01-01 | 2021-01-01 |
 | [612.2](612.2%20Sportfondsverordnung%20%28SfV%29.md) | Sportfondsverordnung | SfV | 2021-01-01 | 2021-01-01 |
