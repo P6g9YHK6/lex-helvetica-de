@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 87](https://img.shields.io/badge/Erlasse-87-A3261F)
+![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VIII A](VIII%20A%20Gesundheit/) | Gesundheit | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20A%20Gesundheit/VIII%20A/">VIII A</a>  (21)</details> |
+| [VIII A](VIII%20A%20Gesundheit/) | Gesundheit | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20A%20Gesundheit/VIII%20A/">VIII A</a>  (20)</details> |
 | [VIII B](VIII%20B%20Umweltschutz/) | Umweltschutz | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20B%20Umweltschutz/VIII%20B/">VIII B</a>  (22)</details> |
 | [VIII C](VIII%20C%20Arbeit/) | Arbeit | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20C%20Arbeit/VIII%20C/">VIII C</a>  (11)</details> |
 | [VIII D](VIII%20D%20Sozialversicherungen/) | Sozialversicherungen | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D/">VIII D</a>  (20)</details> |
