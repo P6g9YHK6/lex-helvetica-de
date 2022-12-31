@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII E/21/6"
 title: "Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen und deren Haftung"
 link: "https://www.lexfind.ch/fe/de/tol/6856"
-version_date: "2015-07-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 in_force_since: "2002-05-07"
 source_format: "pdf"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 ## Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen und deren Haftung *
 
-Vom 7. Mai 2002 (Stand 1. Juli 2015)
+Vom 7. Mai 2002 (Stand 1. Januar 2023)
 
 Der Regierungsrat,
 
@@ -29,7 +29,7 @@ verordnet:
 
 <sup>1</sup> …… *
 
-<sup>2</sup> Die Voraussetzungen für die Erteilung von Betriebsbewilligungen, namentlich für Behinderten-, Alters- und Pflege- sowie Kinderheime werden vom zuständigen Departement in Richtlinien festgelegt. *
+<sup>2</sup> Die Voraussetzungen für die Erteilung von Betriebsbewilligungen, namentlich für Behinderten- sowie Kinderheime werden vom zuständigen Departement in Richtlinien festgelegt. *
 
 #### Art. 2 * <a id="art-2"></a>
 
@@ -45,13 +45,13 @@ verordnet:
 
 #### Art. 4 Rechenschaftsbericht <a id="art-4"></a>
 
-<sup>1</sup> Die Einrichtungen haben der Hauptabteilung Soziales jährlich innerhalb von fünf Monaten nach Ablauf des Geschäftsjahrs den Jahresbericht mit revidierter Rechnung, die Personalliste und die Belegungsstatistik einzureichen. *
+<sup>1</sup> Die Einrichtungen haben der Hauptabteilung Soziales jährlich bis Ende April des Folgejahres den Jahresbericht mit revidierter Rechnung, die Personalliste und die Belegungsstatistik einzureichen. *
 
-## VIII E/21/6
-
-### Art. 5 Gesuch um Erteilung einer Bewilligung <a id="art-5"></a>
+#### Art. 5 Gesuch um Erteilung einer Bewilligung <a id="art-5"></a>
 
 <sup>1</sup> Gesuche sind rechtzeitig, mindestens drei Monate vor der geplanten Eröffnung, der zuständigen Stelle einzureichen.
+
+## VIII E/21/6
 
 <sup>2</sup> Dem Gesuch sind folgende Unterlagen beizulegen: a. * Angaben über die Trägerschaft, insbesondere Personen, Statuten, gegebenenfalls Handelsregisterauszug, b. Konzept/Leitbild, c. * Angaben über die Klienten und Klientinnen (Pflege- / Betreuungsbedürftigkeit), d. Angaben über die Heimleitung (Ausweise über die fachliche Qualifikation in Form von Diplomen, eidg. Fachausweisen usw. sowie ein Auszug aus dem Zentralstrafregister), e. * Angaben über die Ausbildung der Mitarbeitenden, die in der Pflege / Betreuung tätig sind, f. Anzahl Plätze, g. * Stellenplan / Personalschlüssel, h. Taxordnung, i. Revisionsstelle, j. Angaben über die ärztliche Versorgung, k. * Pläne (Situation, Grundriss, Querschnitt), l. Aufenthaltsvereinbarung, m. * Personalreglement, n. * Nachweis einer Ombudsstelle.
 
@@ -79,9 +79,13 @@ verordnet:
 
 Haftungsbegehren gegen privatrechtliche Organisationen
 
-<sup>1</sup> Haftungsbegehren gegen Organisationen des Privatrechts, die mit stationärer Betagten- oder Behindertenhilfe beauftragt sind, werden beim Departement geltend gemacht. Dieses entscheidet durch Verfügung.
+<sup>1</sup> Die Geltendmachung von Haftungsbegehren im Sinne von Artikel 11 Absatz 1 des Staatshaftungsgesetzes[^art_8a-1] gegen öffentlich beauftragte Organisationen des Privatrechts erfolgt bei dessen leitendem Organ. *
 
-<sup>2</sup> Den privatrechtlichen Organisationen steht das Beschwerderecht an das Verwaltungsgericht zu.
+<sup>1a</sup> Das leitende Organ entscheidet binnen sechs Monaten durch Verfügung über die Begehren der geschädigten Person. Diese Frist kann im Einverständnis mit der geschädigten Person verlängert werden. *
+
+<sup>2</sup> Die geschädigte Person kann innert 30 Tagen beim Departement Beschwerde führen, namentlich wenn das leitende Organ seinen Anspruch ganz oder teilweise bestritten oder nicht innert Frist entschieden hat. *
+
+[^art_8a-1]: GS II F/2
 
 ### Art. 9 Übergangsbestimmungen <a id="art-9"></a>
 
@@ -123,6 +127,11 @@ Haftungsbegehren gegen privatrechtliche Organisationen
 | 02.07.2015 | 01.07.2015 | Art. 4 Abs. 1 | geändert | SBE 2015 31 |
 | 02.07.2015 | 01.07.2015 | Titel 2. | eingefügt | SBE 2015 31 |
 | 02.07.2015 | 01.07.2015 | Art. 8a | eingefügt | SBE 2015 31 |
+| 29.11.2022 | 01.01.2023 | Art. 1 Abs. 2 | geändert | SBE 2022 55 |
+| 29.11.2022 | 01.01.2023 | Art. 4 Abs. 1 | geändert | SBE 2022 55 |
+| 29.11.2022 | 01.01.2023 | Art. 8a Abs. 1 | geändert | SBE 2022 55 |
+| 29.11.2022 | 01.01.2023 | Art. 8a Abs. 1a | eingefügt | SBE 2022 55 |
+| 29.11.2022 | 01.01.2023 | Art. 8a Abs. 2 | geändert | SBE 2022 55 |
 
 ## VIII E/21/6
 
@@ -141,6 +150,7 @@ Haftungsbegehren gegen privatrechtliche Organisationen
 |---|---|---|---|---|
 | Art. 1 Abs. 1 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 31 |
 | Art. 1 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 Abs. 2 | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
 
 ### Art. 2 <sup>22.04.2014</sup> <sup>01.09.2014</sup> aufgehoben <sup>SBE 2014 26</sup> <a id="art-2-2"></a>
 
@@ -150,6 +160,7 @@ Haftungsbegehren gegen privatrechtliche Organisationen
 |---|---|---|---|---|
 | Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 4 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 31 |
+| Art. 4 Abs. 1 | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
 | Art. 5 Abs. 2, a. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 5 Abs. 2, c. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 5 Abs. 2, e. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
@@ -164,6 +175,9 @@ Haftungsbegehren gegen privatrechtliche Organisationen
 
 ### Art. 8a <sup>02.07.2015</sup> <sup>01.07.2015</sup> eingefügt <sup>SBE 2015 31</sup> <a id="art-8a-2"></a>
 
-| Art. 9 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 8a Abs. 1 | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
 |---|---|---|---|---|
+| Art. 8a Abs. 1a | 29.11.2022 | 01.01.2023 | eingefügt | SBE 2022 55 |
+| Art. 8a Abs. 2 | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
+| Art. 9 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 10 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
