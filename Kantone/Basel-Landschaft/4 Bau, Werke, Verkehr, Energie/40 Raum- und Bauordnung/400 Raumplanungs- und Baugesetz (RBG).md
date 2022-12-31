@@ -4,7 +4,7 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2022-05-15"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (RBG)
 
-Vom 08.01.1998 (Stand 15.05.2022)
+Vom 08.01.1998 (Stand 01.01.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -1396,7 +1396,7 @@ beschliesst:[^preamble-2]
 
 #### § 126 Publikation und öffentliche Auflage <a id="art-126"></a>
 
-<sup>1</sup> Gesuche werden im Amtsblatt mit Angabe der Auflagefrist veröffentlicht. Gleichzeitig wird das Gesuch in der betreffenden Gemeinde während 10 Tagen öffentlich aufgelegt.
+<sup>1</sup> Gesuche werden im Amtsblatt mit Angabe der Auflagefrist sowie einem Verweis auf die während der Dauer der Auflage im Internet verfügbare Bezugsquelle der Baugesuchsunterlagen veröffentlicht. Gleichzeitig wird das Gesuch in der betreffenden Gemeinde während 10 Tagen öffentlich aufgelegt.
 
 <sup>2</sup> Gesuche, denen ein Umweltverträglichkeitsbericht beiliegt, werden während 30 Tagen aufgelegt.
 
@@ -1683,8 +1683,8 @@ Fundstelle: GS 33.0289
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17176)
-- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/17177)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17202)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/17203)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1776,3 +1776,6 @@ Fundstelle: GS 33.0289
 | 15.12.2021 | 15.05.2022 | § 109a | eingefügt | GS 2022.049 |
 | 15.12.2021 | 15.05.2022 | Anhang 1 | Inhalt geändert | GS 2022.049 |
 | 15.12.2021 | 15.05.2022 | Anhang 2 | Inhalt geändert | GS 2022.049 |
+| 30.06.2022 | 01.01.2023 | § 126 Abs. 1 | geändert | GS 2022.088 |
+| 30.06.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.088 |
+| 30.06.2022 | 01.01.2023 | Anhang 2 | Inhalt geändert | GS 2022.088 |
