@@ -4,7 +4,7 @@ nr: "III B/3/1"
 title: "Gesetz über Beurkundung und Beglaubigung"
 short: "Beurkundungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.3.1"
-version_date: "2014-09-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "2008-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Beurkundungsgesetz)
 
-Vom 06.05.2007 (Stand 01.09.2014)
+Vom 06.05.2007 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -91,9 +91,11 @@ Vom 06.05.2007 (Stand 01.09.2014)
 
 #### Art. 9 Pflicht zur Verschwiegenheit <a id="art-9"></a>
 
-<sup>1</sup> Die Urkundspersonen sowie ihre Mitarbeitenden und Hilfspersonen sind zur Verschwiegenheit über jene Tatsachen verpflichtet, die sie im Zusammenhang mit der Vorbereitung und Vornahme von Beurkundungen erfahren.
+<sup>1</sup> Die Urkundspersonen sowie ihre Mitarbeitenden und Hilfspersonen sind zur Verschwiegenheit über jene Tatsachen verpflichtet, die sie im Zusammenhang mit der Vorbereitung und Vornahme von Beurkundungen erfahren. Die Bestimmungen über den informationsrechtlichen Zugang zu amtlichen Dokumenten nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^art_9-1] finden keine Anwendung.
 
 <sup>2</sup> Von der Urkundsperson erstellte Urkunden sowie Wiedergaben aller Art dürfen nur den dazu Berechtigten herausgegeben werden.
+
+[^art_9-1]: GS [I F/1](https://gesetze.gl.ch/data/I-F.1/de)
 
 #### Art. 10 Form der Urkunde <a id="art-10"></a>
 

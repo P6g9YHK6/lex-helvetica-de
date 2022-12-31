@@ -4,7 +4,7 @@ nr: "V C/1/1"
 title: "Gesetz über den Brandschutz und die Feuerwehr"
 short: "Brandschutzgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-C.1.1"
-version_date: "2014-09-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Brandschutzgesetz)
 
-Vom 07.05.1995 (Stand 01.09.2014)
+Vom 07.05.1995 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1995)
 
@@ -46,6 +46,10 @@ Vom 07.05.1995 (Stand 01.09.2014)
 ### Art. 6 Zuständigkeit der Gemeinden <a id="art-6"></a>
 
 <sup>1</sup> Im Rahmen dieses Gesetzes obliegen den Gemeinden alle Massnahmen, die nicht vom Kanton wahrgenommen werden.
+
+### Art. 6a Datenbearbeitung <a id="art-6a"></a>
+
+<sup>1</sup> Die Glarnersach und die Gemeinden sind befugt, die zur Erfüllung ihrer Aufgaben geeigneten und erforderlichen Personendaten, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten. Sie dürfen Personendaten, einschliesslich besonders schützenswerter Personendaten, an Dritte bekanntgeben, sofern dies zur Erfüllung ihrer Aufgaben erforderlich ist.
 
 ### Art. 7 Sorgfaltspflicht <a id="art-7"></a>
 

@@ -4,7 +4,7 @@ nr: "III F/1"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 short: "EG StPO"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.1"
-version_date: "2022-07-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2003-05-04"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG StPO)
 
-Vom 02.05.2010 (Stand 01.07.2022)
+Vom 02.05.2010 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -226,6 +226,18 @@ Vom 02.05.2010 (Stand 01.07.2022)
 #### Art. 27 Ermächtigung (Art. 7 Abs. 2 Bst. b StPO) <a id="art-27"></a>
 
 <sup>1</sup> Die Strafverfolgung gegen Mitglieder des Regierungsrates, der vom Landrat gewählten Kommissionen, der Gerichte und der Schlichtungsbehörde sowie gegen Staatsanwälte und Jugendanwälte wegen im Amt begangener Verbrechen oder Vergehen kann nur eingeleitet werden, wenn der Landrat in geheimer Abstimmung mit absoluter Mehrheit der anwesenden Mitglieder die Ermächtigung dazu erteilt.
+
+#### Art. 27a Aktenaufbewahrung (Art. 103 StPO) <a id="art-27a"></a>
+
+<sup>1</sup> Die Akten sind bei Strafsachen, die sich auf Vergehen oder Verbrechen beziehen, 50 Jahre, in den übrigen Strafsachen sowie in Jugendstrafsachen 30 Jahre aufzubewahren. Vorbehalten bleiben die bundesrechtlichen Minimalfristen.
+
+#### Art. 27b Akteneinsicht bei abgeschlossenen Verfahren <a id="art-27b"></a>
+
+<sup>1</sup> Die Akten abgeschlossener Strafverfahren können eingesehen werden, soweit der Akteneinsicht keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen:
+
+- a. von Parteien und anderen Verfahrensbeteiligten, wenn diese ein Interesse glaubhaft machen;
+- b. von anderen Behörden, wenn sie diese für die Bearbeitung hängiger Zivil-, Straf- oder Verwaltungsverfahren benötigen;
+- c. von Dritten, wenn sie dafür ein wissenschaftliches oder ein anderes schützenswertes Interesse geltend machen.
 
 #### Art. 28 Kaution und Ordnungsbussen <a id="art-28"></a>
 
