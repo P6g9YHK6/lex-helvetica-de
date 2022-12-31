@@ -4,7 +4,7 @@ nr: "892b"
 title: "Kantonale Asylverordnung"
 short: "KAsylV"
 link: "https://srl.lu.ch/app/de/texts_of_law/892b"
-version_date: "2022-01-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "2015-11-24"
 in_force_since: "2001-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Kantonale Asylverordnung
 
-vom 24.11.2015 (Stand 01.01.2022)
+vom 24.11.2015 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -92,31 +92,31 @@ beschliesst:
 
 | Haushaltgrösse | Betrag pro Person und tatsächlichen Anwesenheitstag |
 |---|---|
-| 1 Person | Fr. 11.20 |
-| 2 Personen | Fr. 10.70 |
-| 3 Personen | Fr. 9.45 |
-| 4 Personen | Fr. 8.35 |
-| 5 Personen | Fr. 7.65 |
-| 6 Personen | Fr. 7.25 |
-| 7 Personen | Fr. 6.85 |
-| 8 Personen | Fr. 6.60 |
-| 9 Personen | Fr. 6.40 |
-| für jede weitere Person | Fr. 4.90 |
+| 1 Person | Fr. 11.50 |
+| 2 Personen | Fr. 11.00 |
+| 3 Personen | Fr. 9.70 |
+| 4 Personen | Fr. 8.60 |
+| 5 Personen | Fr. 7.85 |
+| 6 Personen | Fr. 7.45 |
+| 7 Personen | Fr. 7.05 |
+| 8 Personen | Fr. 6.80 |
+| 9 Personen | Fr. 6.60 |
+| für jede weitere Person | Fr. 5.05 |
 
 <sup>3</sup> Ansätze bei Unterbringung in individuellen Unterkünften:
 
 | Haushaltgrösse | Betrag pro Person und Tag |
 |---|---|
-| 1 Person | Fr. 13.80 |
-| 2 Personen | Fr. 12.85 |
-| 3 Personen | Fr. 11.70 |
-| 4 Personen | Fr. 10.40 |
-| 5 Personen | Fr. 9.65 |
-| 6 Personen | Fr. 9.15 |
-| 7 Personen | Fr. 8.90 |
-| 8 Personen | Fr. 8.60 |
-| 9 Personen | Fr. 8.40 |
-| für jede weitere Person | Fr. 6.70 |
+| 1 Person | Fr. 14.15 |
+| 2 Personen | Fr. 13.20 |
+| 3 Personen | Fr. 12.00 |
+| 4 Personen | Fr. 10.70 |
+| 5 Personen | Fr. 9.90 |
+| 6 Personen | Fr. 9.40 |
+| 7 Personen | Fr. 9.15 |
+| 8 Personen | Fr. 8.85 |
+| 9 Personen | Fr. 8.65 |
+| für jede weitere Person | Fr. 6.90 |
 
 ##### § 8 Wohnkosten <a id="art-8"></a>
 
@@ -295,12 +295,12 @@ beschliesst:
 
 #### § 29 Ersatzabgabe <a id="art-29"></a>
 
-<sup>1</sup> Die Ersatzabgabe für Einwohnergemeinden, die ihrer Aufnahmepflicht nicht oder nur teilweise nachkommen, beträgt pro Tag und nicht aufgenommene Person
+<sup>1</sup> Die Ersatzabgabe für Einwohnergemeinden, die ihrer Aufnahmepflicht nicht oder nur teilweise nachkommen, beträgt pro Tag und nicht aufgenommene Person 15 Franken.
 
-- a. für die ersten beiden Monate · Fr. 10.–
-- b. ab dem dritten bis zum vierten Monat · Fr. 20.–
-- c. ab dem fünften bis zum sechsten Monat · Fr. 30.–
-- d. ab dem siebten Monat · Fr. 40.–
+- a. …
+- b. …
+- c. …
+- d. …
 
 <sup>2</sup> Die Einnahmen aus der Ersatzabgabe werden an die Einwohnergemeinden verteilt, in denen mehr Asylsuchende, Schutzbedürftige, vorläufig aufgenommene Personen und Flüchtlinge leben, als nach dem Verteilschlüssel gemäss § 25 Absätze 1 und 2 vorgeschrieben ist, oder die mit dem Gesundheits- und Sozialdepartement eine Vereinbarung gemäss § 26 abgeschlossen haben. Die Verteilung der Einnahmen aus der Ersatzabgabe erfolgt im Verhältnis zu der Anzahl der dort lebenden Asylsuchenden, Schutzbedürftigen, vorläufig aufgenommenen Personen und Flüchtlinge.
 
