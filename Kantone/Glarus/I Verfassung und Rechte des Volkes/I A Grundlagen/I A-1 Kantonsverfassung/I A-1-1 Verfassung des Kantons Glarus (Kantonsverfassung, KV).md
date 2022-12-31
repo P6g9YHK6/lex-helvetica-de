@@ -4,7 +4,7 @@ nr: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 short: "Kantonsverfassung, KV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-A.1.1"
-version_date: "2022-07-01"
+version_date: "2023-01-01"
 type: "Verfassung"
 adopted: "1988-05-01"
 in_force_since: "2003-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Glarus
 
-Vom 01.05.1988 (Stand 01.07.2022)
+Vom 01.05.1988 (Stand 01.01.2023)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
 
@@ -247,9 +247,9 @@ Verfassung:
 
 <sup>1</sup> Der Kanton gewährleistet den Betrieb eines Spitals mit Standort im Kanton Glarus (Kantonsspital). Das Gesetz regelt die vom Kantonsspital zu erbringenden Leistungen und die Rechtsform.
 
-<sup>2</sup> Die Gemeinden sorgen für die stationäre Altersbetreuung.
+<sup>2</sup> Der Kanton gewährleistet die ambulante und stationäre Gesundheitsversorgung.
 
-<sup>3</sup> Sie können Alters- und Pflegeheime führen oder deren Führung an Dritte übertragen.
+<sup>3</sup> …
 
 <sup>4</sup> Das Gesetz regelt die Aufsicht.
 
@@ -1448,6 +1448,8 @@ SBE III/5 372
 | 05.09.2021 | 01.07.2022 | Art. 114 Abs. 1 | geändert | SBE 2022 09 |
 | 05.09.2021 | 01.07.2022 | Art. 114 Abs. 2 | aufgehoben | SBE 2022 09 |
 | 05.09.2021 | 01.07.2022 | Art. 114 Abs. 2a | eingefügt | SBE 2022 09 |
+| 05.09.2021 | 01.01.2023 | Art. 33 Abs. 2 | geändert | SBE 2022 52 |
+| 05.09.2021 | 01.01.2023 | Art. 33 Abs. 3 | aufgehoben | SBE 2022 52 |
 | 01.05.2022 | 01.07.2022 | Art. 62 Abs. 3 | aufgehoben | SBE 2022 29 |
 | 01.05.2022 | 01.07.2022 | Art. 90 Abs. 1, a. | geändert | SBE 2022 29 |
 | 01.05.2022 | 01.07.2022 | Titel 2.1. | geändert | SBE 2022 31 |
