@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,5 @@
 | [122.72.28](122.72.28%20Verordnung%20%C3%BCber%20die%20Einreihung%20der%20Funktion%20%C2%ABPraxisausbildner-in%20HES%20im%20Pflegebereich%C2%BB.md) | Verordnung über die Einreihung der Funktion «Praxisausbildner/in HES im Pflegebereich» |  | 2010-01-01 | 2010-01-01 ([FR 2010_056](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/303/pdf_file)) |
 | [122.72.31](122.72.31%20Verordnung%20%C3%BCber%20die%20Festsetzung%20der%20Gehaltsskalen%20des%20Staatspersonals%20f%C3%BCr%20das%20Jahr%202023.md) | Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2023 |  | 2006-01-01 | 2023-01-01 ([FR 2022_131](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8881/pdf_file)) |
 | [122.72.32](122.72.32%20Verordnung%20%C3%BCber%20die%20Festsetzung%20der%20Gehaltsskalen%20des%20Staatspersonals%20f%C3%BCr%20das%20Jahr%202017.md) | Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2017 |  | 2015-01-01 | 2017-01-01 |
+| [122.72.41](122.72.41%20Verordnung%20%C3%BCber%20die%20Anerkennungspr%C3%A4mien%20f%C3%BCr%20das%20Staatspersonal.md) | Verordnung über die Anerkennungsprämien für das Staatspersonal |  | 2023-01-01 | 2023-01-01 ([FR 2022_133](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8883/pdf_file)) |
 | [122.72.82](122.72.82%20Verordnung%20%C3%BCber%20die%20Einreihung%20subventionierter%20Funktionen.md) | Verordnung über die Einreihung subventionierter Funktionen |  | 2021-01-01 | 2022-02-01 ([FR 2022_018](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7225/pdf_file)) |
