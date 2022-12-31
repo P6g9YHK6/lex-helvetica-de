@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2022-01-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StV)
 
-vom 12.12.2000 (Stand 01.01.2022)
+vom 12.12.2000 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -114,7 +114,7 @@ beschliesst:
 - a. 10 Prozent des Brutto-Mietertrags oder des steuerbaren Mietwerts von Gebäuden, deren Erstellungsjahr zu Beginn der Steuerperiode nicht mehr als zehn Jahre zurückliegt,
 - b. 20 Prozent des Brutto-Mietertrags oder des steuerbaren Mietwerts der übrigen Gebäude.
 
-<sup>3</sup> Wird der Gebäudeunterhalt zum Teil von der Mieterschaft oder von Dritten getragen, ohne dass eine entsprechende Gegenleistung erbracht wird, ist der Pauschalabzug für Gebäudeunterhalt angemessen zu kürzen.
+<sup>3</sup> …
 
 <sup>4</sup> Die steuerpflichtige Person kann in jeder Steuerperiode für jede Liegenschaft zwischen dem Abzug der tatsächlichen Kosten und dem Pauschalabzug wählen.
 
@@ -172,7 +172,7 @@ beschliesst:
 
 ##### § 14b Kosten für die Drittbetreuung von Kindern <a id="art-14b"></a>
 
-<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 500 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 2850 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 4700 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt.
+<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 500 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 3000 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 5000 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt.
 
 ##### § 15 Geschäftsjahr <a id="art-15"></a>
 
@@ -309,7 +309,7 @@ beschliesst:
 
 <sup>1</sup> Vorauszahlungen sind entsprechend ihrem Zahlungseingang, frühestens ab 1. Januar der Steuerperiode, bis zur Fälligkeit der Steuerforderung zu verzinsen.
 
-<sup>2</sup> Die provisorische oder definitive Verrechnungssteuergutschrift wird der Veranlagungsperiode gutgeschrieben und ab Eingang der vollständigen Steuererklärung verzinst.
+<sup>2</sup> Die provisorische oder definitive Verrechnungssteuergutschrift wird der Steuerperiode, in der die steuerbare Leistung fällig wird, gutgeschrieben und ab Eingang der vollständigen Steuererklärung verzinst. Sie kann auf eine Folgeperiode übertragen werden.
 
 <sup>3</sup> …
 
@@ -321,11 +321,7 @@ beschliesst:
 
 <sup>1</sup> Soweit der definitive Rechnungsbetrag bei Fälligkeit der Abgabeforderung oder 30 Tage nach Zustellung der Rechnung in den Fällen von § 191 Absatz 2 StG nicht bezahlt ist, ist er ab diesem Zeitpunkt bis zum Eingang der ausstehenden Zahlung oder bis zur früheren Ausstellung der Schlussrechnung zu verzinsen.
 
-#### § 36 Verrechnungssteuergutschriften <a id="art-36"></a>
-
-<sup>1</sup> Die provisorische oder definitive Verrechnungssteuergutschrift für die laufende Steuerperiode wird mit der Akontorechnung der folgenden Steuerperiode verrechnet.
-
-<sup>2</sup> Die Schlussabrechnung der Verrechnungssteuergutschrift für die laufende Steuerperiode erfolgt mit der Schlussrechnung der folgenden Steuerperiode.
+#### § 36 … <a id="art-36"></a>
 
 #### § 36a Akontorechnungen <a id="art-36a"></a>
 
@@ -570,3 +566,7 @@ G 2000 430
 | 28.09.2021 | 01.01.2022 | § 8b | eingefügt | G 2021-065 |
 | 28.09.2021 | 01.01.2022 | § 22 | Titel geändert | G 2021-065 |
 | 28.09.2021 | 01.01.2022 | § 22 Abs. 1 | geändert | G 2021-065 |
+| 02.11.2022 | 01.01.2023 | § 10 Abs. 3 | aufgehoben | G 2022-062 |
+| 02.11.2022 | 01.01.2023 | § 14b Abs. 1 | geändert | G 2022-062 |
+| 02.11.2022 | 01.01.2023 | § 33 Abs. 2 | geändert | G 2022-062 |
+| 02.11.2022 | 01.01.2023 | § 36 | aufgehoben | G 2022-062 |
