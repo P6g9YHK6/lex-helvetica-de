@@ -4,7 +4,7 @@ nr: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 short: "Personalgesetz, PG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.1"
-version_date: "2022-07-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2002-05-05"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz, PG)
 
-Vom 05.05.2002 (Stand 01.07.2022)
+Vom 05.05.2002 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -93,7 +93,7 @@ Vom 05.05.2002 (Stand 01.07.2022)
 
 ### Art. 9 Anstellungsinstanzen <a id="art-9"></a>
 
-<sup>1</sup> Der Landrat wählt die Staatsanwälte oder Staatsanwältinnen und die Jugendanwälte oder Jugendanwältinnen sowie den Leiter oder die Leiterin Finanzkontrolle. Er bezeichnet den Ersten Staatsanwalt oder die Erste Staatsanwältin.
+<sup>1</sup> Der Landrat wählt die Staatsanwälte oder Staatsanwältinnen und die Jugendanwälte oder Jugendanwältinnen, den Leiter oder die Leiterin der Fachstelle Datenschutz sowie den Leiter oder die Leiterin Finanzkontrolle. Er bezeichnet den Ersten Staatsanwalt oder die Erste Staatsanwältin.
 
 <sup>2</sup> Die Verwaltungskommission der Gerichte wählt nach Massgabe des Gerichtsorganisationsgesetzes die Angestellten der Gerichtsverwaltung.
 
@@ -129,7 +129,7 @@ Vom 05.05.2002 (Stand 01.07.2022)
 
 <sup>1</sup> Die Anstellung erfolgt unter dem Vorbehalt einer abweichenden Regelung unbefristet.
 
-<sup>2</sup> Die Staatsanwälte oder Staatsanwältinnen, die Jugendanwälte oder Jugendanwältinnen sowie der Leiter oder die Leiterin der Finanzkontrolle werden auf die Amtsdauer angestellt.
+<sup>2</sup> Die Staatsanwälte oder Staatsanwältinnen, die Jugendanwälte oder Jugendanwältinnen, der Leiter oder die Leiterin der Fachstelle Datenschutz sowie der Leiter oder die Leiterin der Finanzkontrolle werden auf die Amtsdauer angestellt.
 
 ## 3. Rechte des Personals
 
@@ -231,13 +231,15 @@ Vom 05.05.2002 (Stand 01.07.2022)
 
 ### Art. 26 Geheimhaltungspflicht <a id="art-26"></a>
 
-<sup>1</sup> Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind.
+<sup>1</sup> Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^art_26-1] besteht oder wenn eine besondere gesetzliche Bestimmung dies vorsieht.
 
 <sup>2</sup> Die Geheimhaltungspflicht gilt auch nach Beendigung des Arbeitsverhältnisses.
 
 <sup>3</sup> Der Regierungsrat regelt die Entbindung von der Geheimhaltungspflicht im Rahmen der Mitwirkung von Angestellten in zivil-, straf- und verwaltungsrechtlichen Verfahren und für die Information der Öffentlichkeit.
 
 <sup>4</sup> Von der Geheimhaltungspflicht ausgenommen sind Meldungen an die Anlauf- und Meldestelle nach Artikel 5a sowie spezialgesetzliche Anzeige- und Meldepflichten.
+
+[^art_26-1]: GS [I F/1](https://gesetze.gl.ch/data/I-F.1/de)
 
 ### Art. 27 Nebenbeschäftigung, öffentliche Ämter <a id="art-27"></a>
 
@@ -262,7 +264,8 @@ Vom 05.05.2002 (Stand 01.07.2022)
 - g. die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
 - h. die ordentlichen Gerichtsschreiberinnen und -schreiber;
 - i. die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde;
-- j. der Präsident bzw. die Präsidentin sowie der Vizepräsident bzw. die Vizepräsidentin der Schlichtungsbehörde.
+- j. der Präsident bzw. die Präsidentin sowie der Vizepräsident bzw. die Vizepräsidentin der Schlichtungsbehörde;
+- k. der Leiter oder die Leiterin der Fachstelle Datenschutz.
 
 ### Art. 29 Arbeitszeit <a id="art-29"></a>
 
@@ -665,6 +668,11 @@ SBE VIII/4 238
 | 07.05.2017 | 01.07.2018 | Art. 28 Abs. 1, j. | eingefügt | SBE 2017 16 |
 | 05.09.2021 | 01.07.2022 | Art. 14 Abs. 2 | geändert | SBE 2022 10 |
 | 05.09.2021 | 01.07.2022 | Art. 28 Abs. 1, j. | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.01.2023 | Art. 9 Abs. 1 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 14 Abs. 2 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 26 Abs. 1 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 28 Abs. 1, j. | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 28 Abs. 1, k. | eingefügt | SBE 2022 47 |
 | 01.05.2022 | 01.07.2022 | Art. 19 Abs. 2 | geändert | SBE 2022 27 |
 | 01.05.2022 | 01.07.2022 | Art. 19a | Sachüberschrift geänd. | SBE 2022 27 |
 | 01.05.2022 | 01.07.2022 | Art. 19a Abs. 1 | geändert | SBE 2022 27 |
