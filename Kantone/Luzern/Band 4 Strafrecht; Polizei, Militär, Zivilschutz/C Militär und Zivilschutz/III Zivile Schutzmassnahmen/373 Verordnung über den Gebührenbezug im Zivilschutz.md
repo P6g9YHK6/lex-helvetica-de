@@ -3,7 +3,7 @@ canton: "LU"
 nr: "373"
 title: "Verordnung über den Gebührenbezug im Zivilschutz"
 link: "https://srl.lu.ch/app/de/texts_of_law/373"
-version_date: "2017-07-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "1988-06-24"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Gebührenbezug im Zivilschutz
 
-vom 24.06.1988 (Stand 01.07.2017)
+vom 24.06.1988 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -66,7 +66,7 @@ beschliesst:
 
 ### § 7 Nachkontrolle bei periodischer Schutzraumkontrolle <a id="art-7"></a>
 
-<sup>1</sup> Für jede Nachkontrolle der kantonalen Behörde, die nach der periodischen Schutzraumkontrolle durch die Organe des Zivilschutzes der Gemeinden nötig wird, beträgt die Gebühr mindestens 200 Franken.
+<sup>1</sup> Für jede Nachkontrolle der kantonalen Behörde, die nach der periodischen Schutzraumkontrolle nötig wird, beträgt die Gebühr mindestens 200 Franken.
 
 ## 3
 
