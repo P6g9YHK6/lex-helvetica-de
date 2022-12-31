@@ -4,7 +4,7 @@ nr: "V A/11/1"
 title: "Polizeigesetz"
 short: "PolG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-A.11.1"
-version_date: "2022-07-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1988-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolG)
 
-Vom 06.05.2007 (Stand 01.07.2022)
+Vom 06.05.2007 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -396,7 +396,7 @@ Vom 06.05.2007 (Stand 01.07.2022)
 
 ### Art. 30 Grundsatz <a id="art-30"></a>
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Datenschutzgesetzes[^art_30-1].
+<sup>1</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG)[^art_30-1].
 
 <sup>2–3</sup> …
 
@@ -404,9 +404,9 @@ Vom 06.05.2007 (Stand 01.07.2022)
 
 ### Art. 30a Datenbearbeitung <a id="art-30a"></a>
 
-<sup>1</sup> Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben und zur Führung ihrer Geschäftskontrolle Personendaten bearbeiten und dazu geeignete Datenbearbeitungssysteme betreiben.
+<sup>1</sup> Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben und zur Führung ihrer Geschäftskontrolle Personendaten bearbeiten, Profiling betreiben und dazu geeignete Datenbearbeitungssysteme führen.
 
-<sup>2</sup> Die Bearbeitung von besonders schützenswerten Personendaten und Persönlichkeitsprofilen ist erlaubt, soweit es für die Aufgabenerfüllung geeignet und notwendig ist.
+<sup>2</sup> Die Bearbeitung von besonders schützenswerten Personendaten und Profiling ist erlaubt, soweit es für die Aufgabenerfüllung geeignet und notwendig ist.
 
 ### Art. 31 Datenweitergabe <a id="art-31"></a>
 
@@ -415,12 +415,12 @@ Vom 06.05.2007 (Stand 01.07.2022)
 - a. wenn dies zur Abwehr einer unmittelbar drohenden Gefahr für Leib und Leben oder anderer höher zu gewichtenden Rechtsgüter geeignet und notwendig ist;
 - b. wenn das anfragende öffentliche Organ glaubhaft macht, diese zur Erfüllung einer ihr obliegenden gesetzlichen Aufgabe zu benötigen.
 
-<sup>2</sup> Öffentliche Organe gemäss Artikel 2 Absatz 1 des Datenschutzgesetzes dürfen im Einzelfall Personendaten, einschliesslich besonders schützenswerter Personendaten, an die Kantonspolizei weitergeben:
+<sup>2</sup> Öffentliche Organe gemäss Artikel 4 IDAG dürfen im Einzelfall Personendaten, einschliesslich besonders schützenswerter Personendaten, an die Kantonspolizei weitergeben:
 
 - a. wenn dies zur Abwehr einer unmittelbar drohenden Gefahr für Leib und Leben oder anderer höher zu gewichtenden Rechtsgüter geeignet und notwendig ist;
 - b. wenn die Kantonspolizei glaubhaft macht, diese zur Erfüllung einer ihr obliegenden gesetzlichen Aufgabe zu benötigen.
 
-<sup>3</sup> Im Weiteren darf die Bekanntgabe von Personendaten, einschliesslich besonders schützenwerter Personendaten, unter den Voraussetzungen von Artikel 10 des Datenschutzgesetzes erfolgen.
+<sup>3</sup> Im Weiteren darf die Bekanntgabe von Personendaten, einschliesslich besonders schützenwerter Personendaten, unter den Voraussetzungen von Artikel 22–25 IDAG erfolgen.
 
 ### Art. 32 … <a id="art-32"></a>
 
@@ -432,13 +432,15 @@ Vom 06.05.2007 (Stand 01.07.2022)
 
 ### Art. 32b Datenbearbeitung von gewaltbereiten Personen <a id="art-32b"></a>
 
-<sup>1</sup> Öffentliche Organe gemäss Artikel 2 Absatz 1 des Datenschutzgesetzes dürfen der Kantonspolizei Personen melden, bei denen Anzeichen für eine Gewaltbereitschaft gegen Dritte vorliegen. Dieses Melderecht gilt auch für Inhaber einer Berufsausübungsbewilligung gemäss Gesundheitsgesetz.
+<sup>1</sup> Öffentliche Organe gemäss Artikel 4 IDAG dürfen der Kantonspolizei Personen melden, bei denen Anzeichen für eine Gewaltbereitschaft gegen Dritte vorliegen. Dieses Melderecht gilt auch für Inhaber einer Berufsausübungsbewilligung gemäss Gesundheitsgesetz[^art_32b-1].
 
 <sup>2</sup> Die Kantonspolizei prüft die bei ihr eingehenden Meldungen. Hierzu dürfen, soweit notwendig, Personendaten, einschliesslich besonders schützenswerter Personendaten, bearbeitet und mit weiteren Stellen zur fachübergreifenden Konsultation ausgetauscht werden.
 
 <sup>3</sup> Liegen hinreichende Anzeichen für eine erhöhte Gewaltbereitschaft gegen Dritte vor, ergreift die Kantonspolizei die erforderlichen Massnahmen. Sie kann insbesondere potenzielle Opfer informieren. Die Rechte des Gefährders sind soweit als möglich zu wahren.
 
 <sup>4</sup> Ergibt die Prüfung, dass es bei der gemeldeten Person an hinreichenden Anzeichen für eine erhöhte Gewaltbereitschaft gegen Dritte fehlt, werden die über sie erhobenen Personendaten gelöscht.
+
+[^art_32b-1]: GS [VIII A/1/1](https://gesetze.gl.ch/data/VIII-A.1.1/de)
 
 ### Art. 32c Datenschutzberatung <a id="art-32c"></a>
 
@@ -664,3 +666,9 @@ SBE X/5 279
 | 05.09.2021 | 01.01.2022 | Art. 32c | eingefügt | SBE 2021 31 |
 | 05.09.2021 | 01.01.2022 | Art. 33 Abs. 1 | geändert | SBE 2021 31 |
 | 05.09.2021 | 01.07.2022 | Art. 16a Abs. 3a | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.01.2023 | Art. 30 Abs. 1 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 30a Abs. 1 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 30a Abs. 2 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 31 Abs. 2 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 31 Abs. 3 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 32b Abs. 1 | geändert | SBE 2022 47 |
