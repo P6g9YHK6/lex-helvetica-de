@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -21,7 +21,6 @@
 | [415.633](415.633%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20DAS%20und%20MAS%20in%20Finance%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge DAS und MAS in Finance an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2011-03-01 | 2011-03-01 |
 | [415.634](415.634%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20DAS%20in%20Kognitiv-verhaltenstherapeutischer%20Supervision%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang DAS in Kognitiv-verhaltenstherapeutischer Supervision an der Philosophischen Fakultät der Universität Zürich |  | 2011-06-01 | 2019-01-01 |
 | [415.635](415.635%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20Master%20in%20Public%20Health%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Master in Public Health an den Medizinischen Fakultäten der Universitäten Basel, Bern und Zürich |  | 2011-06-01 | 2017-06-01 |
-| [415.636](415.636%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20MAS%20in%20Kognitiver%20Verhaltenstherapie%20mit%20Schwerpunkt%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang MAS in Kognitiver Verhaltenstherapie mit Schwerpunkt Kinder und Jugendliche an der Philosophischen Fakultät der Universität Zürich |  | 2011-09-01 | 2019-04-01 |
 | [415.637](415.637%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20in%20Grundlagen%20der%20Forensischen%20Wissenschaften%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS in Grundlagen der Forensischen Wissenschaften sowie DAS und MAS in Forensischen Wissenschaften an der Medizinischen Fakultät der Universität Zürich |  | 2011-09-01 | 2015-04-01 |
 | [415.638](415.638%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20Executive%20Master%20in%20Art%20Market%20Studies%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Executive Master in Art Market Studies an der Philosophischen Fakultät der Universität Zürich |  | 2011-09-01 | 2015-07-01 |
 | [415.639](415.639%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20MAS%20in%20Schulpsychologie%20an%20der%20Philosophischen%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang MAS in Schulpsychologie an der Philosophischen Fakultät der Universität Zürich |  | 2011-10-01 | 2011-10-01 |
