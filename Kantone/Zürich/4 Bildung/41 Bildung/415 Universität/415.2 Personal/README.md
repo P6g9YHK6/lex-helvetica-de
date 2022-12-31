@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [415.21](415.21%20Personalverordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28PVO-UZH%29.md) | Personalverordnung der Universität Zürich | PVO-UZH | 2003-09-01 | 2021-01-01 |
+| [415.21](415.21%20Personalverordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28PVO-UZH%29.md) | Personalverordnung der Universität Zürich | PVO-UZH | 2003-09-01 | 2023-01-01 |
 | [415.211](415.211%20Reglement%20%C3%BCber%20die%20Anstellung%20von%20externen%20Lehrpersonen%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28LPR-UZH%29.md) | Reglement über die Anstellung von externen Lehrpersonen an der Universität Zürich | LPR-UZH | 2017-08-01 | 2017-08-01 |
 | [415.212](415.212%20Reglement%20%C3%BCber%20die%20Arbeitszeit%20und%20die%20Lohnzuschl%C3%A4ge%20der%20klinisch%20t%C3%A4tigen%20Ober%C3%A4rztinnen%E2%80%A6.md) | Reglement über die Arbeitszeit und die Lohnzuschläge der klinisch tätigen Oberärztinnen und Oberärzte und Assistenzärztinnen und Assistenzärzte der Vetsuisse-Fakultät der Universität Zürich |  | 2017-01-01 | 2021-01-01 |
 | [415.213](415.213%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20von%20Pikettdienst%20in%20besonderen%20Organisationseinheiten%E2%80%A6%20%28REP-UZH%29.md) | Reglement über die Entschädigung von Pikettdienst in besonderen Organisationseinheiten an der Universität Zürich | REP-UZH | 2022-01-01 | 2022-01-01 |
