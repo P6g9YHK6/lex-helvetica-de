@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,6 @@
 | [916.402](916.402%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Weiter-%20und%20Fortbildung%20der%20Personen%20im%20%C3%B6ffentlichen%20Veterin%C3%A4rwesen.md) | Verordnung vom 16. November 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen |  | 2012-01-01 | 2012-06-01 ([AS 2012 2853](https://fedlex.data.admin.ch/eli/oc/2012/333)) |
 | [916.403](916.403%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20der%20Tiergesundheitsdienste%20%28TGDV%29.md) | Verordnung vom 7. Oktober 2020 über die Unterstützung der Tiergesundheitsdienste | TGDV | 2020-12-01 | 2020-12-01 ([AS 2020 4547](https://fedlex.data.admin.ch/eli/oc/2020/802)) |
 | [916.404.1](916.404.1%20Verordnung%20%C3%BCber%20die%20Identitas%20AG%20und%20die%20Tierverkehrsdatenbank%20%28IdTVD-V%29.md) | Verordnung vom 3. November 2021 über die Identitas AG und die Tierverkehrsdatenbank (IdTVD-V) | IdTVD-V | 2022-01-01 | 2023-01-01 ([AS 2021 751](https://fedlex.data.admin.ch/eli/oc/2021/751)) |
-| [916.404.2](916.404.2%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Tierverkehr%20%28GebV-TVD%29.md) | Verordnung vom 28. Oktober 2015 über die Gebühren für den Tierverkehr (GebV-TVD) | GebV-TVD | 2016-01-01 | 2023-01-01 ([AS 2019 3673](https://fedlex.data.admin.ch/eli/oc/2019/663)) |
 | [916.407](916.407%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20an%20die%20Kosten%20der%20Entsorgung%20von%20tierischen%E2%80%A6.md) | Verordnung vom 10. November 2004 über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten |  | 2005-01-01 | 2022-01-01 ([AS 2021 751](https://fedlex.data.admin.ch/eli/oc/2021/751)) |
 | [916.408](916.408%20Verordnung%20%C3%BCber%20Informationssysteme%20des%20BLV%20f%C3%BCr%20die%20Lebensmittelkette%20%28ISLK-V%29.md) | Verordnung vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette (ISLK-V) | ISLK-V | 2022-06-01 | 2023-01-01 ([AS 2022 272](https://fedlex.data.admin.ch/eli/oc/2022/272)) |
 | [916.441.22](916.441.22%20Verordnung%20%C3%BCber%20tierische%20Nebenprodukte%20%28VTNP%29.md) | Verordnung vom 25. Mai 2011 über tierische Nebenprodukte (VTNP) | VTNP | 2011-07-01 | 2022-06-01 ([AS 2022 272](https://fedlex.data.admin.ch/eli/oc/2022/272)) |
