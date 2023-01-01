@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,3 @@
 | [BeE 370.700](BeE%20370.700%20Reglement%20f%C3%BCr%20das%20Gartenbad%20Bettingen%20%28Gartenbad-Reglement%29.md) | Reglement für das Gartenbad Bettingen | Gartenbad-Reglement | 2004-02-08 | 2022-05-02 ([BS RS-BS60-0000000028](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1305/pdf_file)) |
 | [BeE 390.860](BeE%20390.860%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20einerseits%20und%20der%20Einwohnergemeinde%20Bettingen%20anderseits%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt einerseits und der Einwohnergemeinde Bettingen anderseits betreffend den Gottesacker Bettingen [1] (nachfolgend Friedhof) [2] |  | 2012-01-01 | 2012-01-01 |
 | [BeE 390.880](BeE%20390.880%20Ordnung%20%C3%BCber%20die%20Bestattungen%20in%20der%20Gemeinde%20Bettingen%20%28Bestattungsordnung%29.md) | Ordnung über die Bestattungen in der Gemeinde Bettingen | Bestattungsordnung | 2008-07-01 | 2008-07-01 |
-| [BeE 390.890](BeE%20390.890%20Geb%C3%BChrenreglement%20f%C3%BCr%20die%20Bestattung%20Ausw%C3%A4rtiger.md) | Gebührenreglement für die Bestattung Auswärtiger |  | 2008-07-06 | 2008-07-06 |
