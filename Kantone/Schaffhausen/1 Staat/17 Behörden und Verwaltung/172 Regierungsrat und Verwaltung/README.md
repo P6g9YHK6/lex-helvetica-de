@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,6 @@
 | [172.301](172.301%20Verordnung%20%C3%BCber%20das%20Staatsarchiv%20und%20die%20Archivierung%20der%20Verwaltungsakten%20%28Archivverordnung%29.md) | Verordnung über das Staatsarchiv und die Archivierung der Verwaltungsakten | Archivverordnung | 2001-01-01 | 2020-01-01 |
 | [172.302](172.302%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Beglaubigungen%20durch%20die%20Staatskanzlei.md) | Verordnung über die Gebühren für Beglaubigungen durch die Staatskanzlei |  | 1998-08-01 | 2012-08-01 |
 | [172.500](172.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Binnenmarkt%20%28BGBM%29.md) | Einführungsgesetz zum Bundesgesetz über den Binnenmarkt (BGBM) |  | 1998-11-01 | 2007-07-01 |
-| [172.520](172.520%20Beschluss%20des%20Grossen%20Rates%20betreffend%20den%20Beitritt%20zur%20revidierten%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28IV%C3%B6B%29.md) | Beschluss des Grossen Rates betreffend den Beitritt zur revidierten Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) |  | 2003-05-06 | 2003-05-06 |
 | [172.600](172.600%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20revidierten%20Interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%E2%80%A6.md) | Gesetz über den Beitritt zur revidierten Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019 |  | 2023-01-01 | 2023-01-01 |
 | [172.601](172.601%20Vereinbarung%20%C3%BCber%20die%20E-Government-%20und%20Informatikstrategie%20sowie%20den%20gemeinsamen%20Informatikbetrieb.md) | Vereinbarung über die E-Government- und Informatikstrategie sowie den gemeinsamen Informatikbetrieb |  | 2001-07-01 | 2011-01-01 |
 | [172.610](172.610%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2023-01-01 | 2023-01-01 |
