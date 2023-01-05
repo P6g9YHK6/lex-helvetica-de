@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,4 @@
 | [215.700](215.700%20Normalarbeitsvertrag%20f%C3%BCr%20Arbeitnehmende%20im%20Haushalt%20einschliesslich%E2%80%A6%20%28NAV%20Haushalt%20BS%29.md) | Normalarbeitsvertrag für Arbeitnehmende im Haushalt einschliesslich der 24-Stunden-Betreuung im Kanton Basel-Stadt | NAV Haushalt BS | 1998-01-01 | 2020-10-01 ([BS RS-BS45-0000000280](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/928/pdf_file)) |
 | [215.800](215.800%20Normalarbeitsvertrag%20mit%20zwingenden%20Mindestl%C3%B6hnen%20f%C3%BCr%20die%20im%20Detailhandel%E2%80%A6%20%28NAV%20Detailhandel%29.md) | Normalarbeitsvertrag mit zwingenden Mindestlöhnen für die im Detailhandel Basel-Stadt angestellten Personen | NAV Detailhandel | 2017-07-01 | 2020-07-01 |
 | [215.900](215.900%20Regierungsratsbeschluss%20betreffend%20Allgemeinverbindlicherkl%C3%A4rung%20von%20Bestimmungen%E2%80%A6.md) | Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im Kanton Basel-Stadt |  | 2005-01-01 | 2019-01-01 |
-| [215.915](215.915%20Regierungsratsbeschluss%20betreffend%20Allgemeinverbindlicherkl%C3%A4rung%E2%80%A6%20%28AVE%20GAV%20Ausbaugewerbe%29.md) | Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Basler Ausbaugewerbe, abgeschlossen am 25. Juni 2013 sowie der Nachträge 2, 3 und 4 | AVE GAV Ausbaugewerbe | 2021-05-01 | 2021-05-01 |
 | [215.999](215.999%20Information%20des%20Justiz-%20und%20Sicherheitsdepartements%20des%20Kantons%20Basel-Stadt%20betreffend%E2%80%A6.md) | Information des Justiz- und Sicherheitsdepartements des Kantons Basel-Stadt betreffend Gesamtarbeitsverträge |  | 2013-06-01 | 2014-01-01 |
