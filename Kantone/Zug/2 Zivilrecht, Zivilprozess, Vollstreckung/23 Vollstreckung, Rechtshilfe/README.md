@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [231.1](231.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20SchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EG SchKG | 1997-01-01 | 2013-07-13 ([ZG 2013/035](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2219/pdf_file)) |
+| [231.1](231.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20SchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EG SchKG | 1997-01-01 | 2023-01-13 ([ZG 2023/002](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2980/pdf_file)) |
 | [231.11](231.11%20Verordnung%20der%20Justizkommission%20des%20Obergerichts%20%C3%BCber%20die%20Pr%C3%BCfung%20der%20Betreibungsbeamten.md) | Verordnung der Justizkommission des Obergerichts über die Prüfung der Betreibungsbeamten |  | 1998-06-26 | 1998-06-26 |
 | [231.12](231.12%20Verordnung%20%C3%BCber%20die%20zust%C3%A4ndige%20kantonale%20Beh%C3%B6rde%20gem%C3%A4ss%20Art.%20230a%20Abs.%203%20SchKG.md) | Verordnung über die zuständige kantonale Behörde gemäss Art. 230a Abs. 3 SchKG |  | 2005-06-18 | 2005-06-18 ([ZG 28/105](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/110/pdf_file)) |
 | [231.7](231.7%20V%C3%B6lkerrechtliche%20Erkl%C3%A4rung%20betreffend%20Gleichbehandlung%20von%20Staatsangeh%C3%B6rigen%20im%20Konkursverfahren.md) | Völkerrechtliche Erklärung betreffend Gleichbehandlung von Staatsangehörigen im Konkursverfahren |  | 1834-05-11 | 1834-05-11 |
