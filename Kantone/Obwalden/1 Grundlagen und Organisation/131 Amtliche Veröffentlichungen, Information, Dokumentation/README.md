@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [131.1](131.1%20Gesetz%20%C3%BCber%20die%20Gesetzessammlung%20und%20das%20Amtsblatt%20%28Publikationsgesetz%2C%20kPublG%29.md) | Gesetz über die Gesetzessammlung und das Amtsblatt | Publikationsgesetz, kPublG | 2005-03-01 | 2020-01-01 ([OW OGS 2019, 031 - ABl 2019, 978](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4274/pdf_file)) |
-| [131.111](131.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%E2%80%A6%20%28Informationsrichtlinien%29.md) | Ausführungsbestimmungen über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 1992-02-01 | 1992-02-01 |
 | [131.112](131.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Anzeigebedingungen%20f%C3%BCr%20das%20Amtsblatt.md) | Ausführungsbestimmungen über die Gebühren und Anzeigebedingungen für das Amtsblatt |  | 2005-01-01 | 2009-01-01 |
 | [131.21](131.21%20Verordnung%20%C3%BCber%20das%20Staatsarchiv.md) | Verordnung über das Staatsarchiv |  | 2005-07-01 | 2005-07-01 ([OW OGS 2005, 029 - ABl 2005, 553](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/775/pdf_file)) |
 | [131.3](131.3%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6%20%28KOST%29.md) | Verwaltungsvereinbarung über die Zusammenarbeit der Schweizerischen Eidgenossenschaft mit den Kantonen und dem Fürstentum Liechtenstein bezüglich Errichtung und Betrieb einer Koordinationsstelle für die dauerhafte Archivierung elektronischer Unterlagen (KOST) |  | 2004-01-20 | 2004-01-20 |
