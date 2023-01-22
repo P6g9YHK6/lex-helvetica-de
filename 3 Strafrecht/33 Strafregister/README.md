@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [331](331%20Verordnung%20%C3%BCber%20das%20Strafregister%20%28VOSTRA-Verordnung%29.md) | Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung) |  | 2007-01-01 | 2021-04-01 ([AS 2021 132](https://fedlex.data.admin.ch/eli/oc/2021/132)) |
+| [331](331%20Verordnung%20%C3%BCber%20das%20Strafregister-Informationssystem%20VOSTRA%20%28Strafregisterverordnung%2C%20StReV%29.md) | Verordnung vom 19. Oktober 2022 über das Strafregister-Informationssystem VOSTRA (Strafregisterverordnung, StReV) | StReV | 2023-01-23 | 2023-01-23 ([AS 2022 698](https://fedlex.data.admin.ch/eli/oc/2022/698)) |
