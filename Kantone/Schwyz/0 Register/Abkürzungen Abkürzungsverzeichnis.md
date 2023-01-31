@@ -3,7 +3,7 @@ canton: "SZ"
 nr: "Abkürzungen"
 title: "Abkürzungsverzeichnis"
 link: "https://www.lexfind.ch/fe/de/tol/32679"
-version_date: "2022-02-01"
+version_date: "2023-02-01"
 type: "Anderes"
 in_force_since: "2020-02-01"
 source_format: "pdf"
@@ -22,7 +22,7 @@ source_format: "pdf"
 | RGS |  | Amtliche Sammlung aller noch geltenden Gesetze und Verordnungen des Kantons Schwyz bis 1889. Neue revidierte, nach Materien geordnete Ausgabe in zwei Bänden, 1892 |
 | RRB |  | Regierungsratsbeschluss |
 | SR |  | Systematische Sammlung des Bundesrechts |
-| SRSZ |  | Systematische Gesetzsammlung des Kanton Schwyz |
+| SRSZ |  | Systematische Gesetzsammlung des Kantons Schwyz |
 | VO |  | Verordnung |
 | VV |  | Vollzugsverordnung |
 
@@ -37,6 +37,7 @@ source_format: "pdf"
 | BehiVO |  | Verordnung über Behinderteneinrichtungen |
 | BetreuVO |  | Verordnung über Betreuungseinrichtungen |
 | BFSV |  | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundausbildung (Berufsfachschulvereinbarung) |
+| BezV |  | Steuerbezugsverordnung |
 | DSG |  | Denkmalschutzgesetz |
 | DSV |  | Denkmalschutzverordnung |
 | EGzBGS |  | Einführungsgesetz zum Bundesgesetz über die Geldspiele |
@@ -123,7 +124,9 @@ source_format: "pdf"
 | LSchätzG |  | Gesetz über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe |
 | LSG |  | Gesetz über den Landschafts- und Naturschutz (Landschafts- und Naturschutzgesetz) |
 | LV |  | Landwirtschaftsverordnung |
-| MfzAG |  | Gesetz über die Motorfahrzeugabgaben (2016) |
+| MaG |  | Gesetz über die Rechtsstellung der Mitglieder des Regierungsrates und der kantonalen Gerichte (Gesetz über die Magistratspersonen) |
+| MESP |  | Verordnung zur Mitfinanzierung von Entwicklungsschwerpunkten |
+| MfzAG |  | Gesetz über die Motorfahrzeugabgaben |
 | MigG |  | Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz) |
 | MigV |  | Vollzugsverordnung zum Kantonalen Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz |
 | MSG |  | Mittelschulgesetz |
@@ -131,7 +134,7 @@ source_format: "pdf"
 | ÖDSG |  | Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz |
 | ÖDSV |  | Verordnung zum Öffentlichkeits- und Datenschutzgesetz |
 | PBG |  | Planungs- und Baugesetz |
-| PBV |  | Vollzugsverordnung zum Planungs- und Baugesetz |
+| PBV |  | Planungs- und Bauverordnung (PBV) |
 | PG |  | Personal- und Besoldungsgesetz (Personalgesetz) |
 | PGL |  | Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule |
 | PKG |  | Gesetz über die Pensionskasse des Kantons Schwyz (Pensionskassengesetz) |
@@ -152,6 +155,7 @@ source_format: "pdf"
 | StraG |  | Strassengesetz |
 | StraV |  | Strassenverordnung |
 | SZKBG |  | Gesetz über die Schwyzer Kantonalbank |
+| TPG |  | Transparenzgesetz |
 | ÜbeV |  | Verordnung über den Wechsel der zeitlichen Bemessung bei natürlichen Personen (Übergangsverordnung) |
 | ÜVStHG |  | Verordnung über die vorläufige Anpassung des kantonalen Steuerrechts an das Steuerharmonisierungsgesetz |
 | VetG |  | Veterinärgesetz |
@@ -171,3 +175,6 @@ source_format: "pdf"
 | WAG |  | Wahl- und Abstimmungsgesetz |
 | WAV |  | Wahl- und Abstimmungsverordnung |
 | WBV |  | Verordnung über den Weinbau |
+| WFV |  | Interkantonale Vereinbarung über die kantonalen |
+
+Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen (Weiterbildungsfinanzierungsvereinbarung)
