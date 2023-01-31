@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IX B](IX%20B/) | Erlasse ohne SR-Nummer | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20B/21%20Ruhetage/">IX B/21</a> Ruhetage (2)<br>📂 <a href="IX%20B/22%20Gastgewerbe/">IX B/22</a> Gastgewerbe (2)<br>📂 <a href="IX%20B/24%20Lotterien%20und%20Wetten/">IX B/24</a> Lotterien und Wetten (4)<br>📂 <a href="IX%20B/25%20Handelspolizei/">IX B/25</a> Handelspolizei (4)<br>📂 <a href="IX%20B/26%20Konsumkredit/">IX B/26</a> Konsumkredit (1)</details> |
+| [IX B](IX%20B/) | Erlasse ohne SR-Nummer | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20B/21%20Ruhetage/">IX B/21</a> Ruhetage (2)<br>📂 <a href="IX%20B/22%20Gastgewerbe/">IX B/22</a> Gastgewerbe (3)<br>📂 <a href="IX%20B/24%20Lotterien%20und%20Wetten/">IX B/24</a> Lotterien und Wetten (4)<br>📂 <a href="IX%20B/25%20Handelspolizei/">IX B/25</a> Handelspolizei (4)<br>📂 <a href="IX%20B/26%20Konsumkredit/">IX B/26</a> Konsumkredit (1)</details> |
