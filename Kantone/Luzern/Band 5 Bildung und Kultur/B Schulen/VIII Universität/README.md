@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [539](539%20Gesetz%20%C3%BCber%20die%20universit%C3%A4re%20Hochschulbildung%20%28Universit%C3%A4tsgesetz%2C%20UniG%29.md) | Gesetz über die universitäre Hochschulbildung | Universitätsgesetz, UniG | 2000-10-01 | 2014-11-30 ([LU 2014-74](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1376/pdf_file)) |
+| [539](539%20Gesetz%20%C3%BCber%20die%20universit%C3%A4re%20Hochschulbildung%20%28Universit%C3%A4tsgesetz%2C%20UniG%29.md) | Gesetz über die universitäre Hochschulbildung | Universitätsgesetz, UniG | 2000-10-01 | 2023-02-01 ([LU 2023-003](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2706/pdf_file)) |
 | [541](541%20Reglement%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern%20%28Fakult%C3%A4tsreglement%20TF%29.md) | Reglement der Theologischen Fakultät der Universität Luzern | Fakultätsreglement TF | 2003-01-01 | 2017-08-01 ([LU 2017-075](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2187/pdf_file)) |
 | [542](542%20Reglement%20der%20Kultur-%20und%20Sozialwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%E2%80%A6%20%28Fakult%C3%A4tsreglement%20KSF%29.md) | Reglement der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern | Fakultätsreglement KSF | 2002-11-01 | 2013-10-01 ([LU 2013-80](https://srl.lu.ch/api/de/change_documents/file_dictionaries/21/pdf_file)) |
 | [543](543%20Dekret%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20klinischen%20Unterrichts%20am%20Kantonsspital%20Luzern.md) | Dekret über die Durchführung des klinischen Unterrichts am Kantonsspital Luzern |  | 1973-06-25 | 1973-09-09 |
