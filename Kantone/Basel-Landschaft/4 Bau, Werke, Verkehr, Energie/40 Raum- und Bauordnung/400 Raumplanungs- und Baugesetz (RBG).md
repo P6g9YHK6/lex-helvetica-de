@@ -4,7 +4,7 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2023-01-01"
+version_date: "2023-02-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.01.2023)
+Vom 08.01.1998 (Stand 01.02.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -1182,15 +1182,17 @@ beschliesst:[^preamble-2]
 
 #### § 106 Abstellplätze <a id="art-106"></a>
 
-<sup>1</sup> Die Erstellung, der Umbau und die Zweckänderung von Bauten und Anlagen, für die ein Abstellplatzbedarf für Motorfahrzeuge und Fahrräder besteht, dürfen nur bewilligt werden, wenn eine bestimmte Anzahl Abstellplätze ausgewiesen wird.
+<sup>1</sup> Die Erstellung, der Umbau und die Zweckänderung von Bauten und Anlagen, für die ein Abstellplatzbedarf für Motorfahrzeuge und Fahrräder besteht, dürfen nur bewilligt werden, wenn eine bestimmte Anzahl Abstellplätze (Mindestabstellplatzbedarf) ausgewiesen wird.
 
 <sup>2</sup> Die Abstellplätze können auf dem Grundstück selbst oder in unmittelbarer Nähe liegen.
 
 <sup>3</sup> Die Abstellplätze auf fremdem Boden sind durch Dienstbarkeiten grundbuchlich zu sichern. Diese können nur mit Zustimmung der Baubewilligungsbehörde gelöscht werden.
 
-<sup>4</sup> Der Regierungsrat legt in der Verordnung den Normalabstellplatzbedarf fest und bestimmt, in welchen Fällen die Anzahl der Abstellplätze beschränkt werden kann.
+<sup>4</sup> Der Regierungsrat regelt in der Verordnung, wie der Mindestabstellplatzbedarf ermittelt wird.
 
-<sup>5</sup> Die Bau- und Umweltschutzdirektion legt nach Anhören der Gemeinde Reduktionsfaktoren fest, wobei insbesondere die Qualität der Erschliessung durch den öffentlichen Verkehr berücksichtigt wird.
+<sup>5</sup> Die Gemeinden können in einem Reglement den Abstellplatzbedarf selber regeln. Sie nehmen eine Abstimmung von Siedlung und Verkehr vor. Diese geht dem vom Regierungsrat geregelten Mindestabstellplatzbedarf gemäss Abs. 4 vor.
+
+<sup>6</sup> Der Regierungsrat regelt die Genehmigungsvoraussetzungen für Reglemente gemäss Abs. 5.
 
 #### § 107 Ersatzabgabe <a id="art-107"></a>
 
@@ -1683,5 +1685,5 @@ GS 33.0289
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17202)
-- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/17203)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17218)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/17219)
