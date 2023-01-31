@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-A.21.1"
-version_date: "2022-07-01"
+version_date: "2023-02-01"
 type: "Anderes"
 adopted: "1991-01-24"
 in_force_since: "2002-05-30"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 01.07.2022)
+Vom 24.01.1991 (Stand 01.02.2023)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -1461,11 +1461,11 @@ Vom 24.01.1991 (Stand 01.07.2022)
 
 ##### Art. 209 Baufonds <a id="art-209"></a>
 
-<sup>1</sup> Die Evangelisch-Reformierte Landeskirche unterhält einen Fonds zum Zweck der Mitfinanzierung von Bauvorhaben der Kirchgemeinden und der Landeskirche.
+<sup>1</sup> Die Evangelisch-Reformierte Landeskirche unterhält einen Fonds zum Zweck der Mitfinanzierung von Bauvorhaben der Kirchgemeinden.
 
-<sup>2</sup> Dieser Fonds wird gespiesen durch Beiträge gemäss Artikel 204 Buchstabe b.
+<sup>2</sup> Dieser Fonds wird gespiesen durch Steuerbeiträge der Kirchgemeinden gemäss Artikel 204 Buchstabe b.
 
-<sup>3</sup> Die Bedingungen für Zahlungen aus dem Fonds sind in einer Verordnung festgelegt.
+<sup>3</sup> Die Synode regelt die Bedingungen für Leistungen aus dem Fonds und das Gesuchverfahren in einer Verordnung.
 
 ### 2.2. Organe der Evangelisch-Reformierten Landeskirche
 
