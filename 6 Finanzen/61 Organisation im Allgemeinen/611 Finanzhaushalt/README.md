@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [611.0](611.0%20Bundesgesetz%20%C3%BCber%20den%20eidgen%C3%B6ssischen%20Finanzhaushalt%20%28Finanzhaushaltgesetz%2C%20FHG%29.md) | Bundesgesetz vom 7. Oktober 2005 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG) | FHG | 2006-05-01 | 2022-01-01 ([AS 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
+| [611.0](611.0%20Bundesgesetz%20%C3%BCber%20den%20eidgen%C3%B6ssischen%20Finanzhaushalt%20%28Finanzhaushaltgesetz%2C%20FHG%29.md) | Bundesgesetz vom 7. Oktober 2005 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG) | FHG | 2006-05-01 | 2023-02-01 ([AS 2023 29](https://fedlex.data.admin.ch/eli/oc/2023/29)) |
 | [611.01](611.01%20Finanzhaushaltverordnung%20%28FHV%29.md) | Finanzhaushaltverordnung vom 5. April 2006 (FHV) | FHV | 2006-05-01 | 2022-01-01 ([AS 2021 807](https://fedlex.data.admin.ch/eli/oc/2021/807)) |
 | [611.010](611.010%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Verbesserung%20des%20Bundeshaushaltes.md) | Bundesgesetz vom 4. Oktober 1974 über Massnahmen zur Verbesserung des Bundeshaushaltes |  | 1975-01-01 | 2018-01-01 ([AS 2017 5205](https://fedlex.data.admin.ch/eli/oc/2017/573)) |
 | [611.015.3](611.015.3%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Sparkasse%20Bundespersonal%20%28SKB-Verordnung%29.md) | Verordnung des EFD vom 18. Dezember 2015 über die Sparkasse Bundespersonal (SKB-Verordnung) |  | 2016-04-01 | 2016-04-01 ([AS 2016 27](https://fedlex.data.admin.ch/eli/oc/2016/4)) |
