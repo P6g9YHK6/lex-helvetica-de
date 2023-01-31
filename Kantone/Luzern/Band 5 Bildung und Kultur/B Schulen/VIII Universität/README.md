@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 76](https://img.shields.io/badge/Erlasse-76-A3261F)
+![Erlasse: 77](https://img.shields.io/badge/Erlasse-77-A3261F)
 
 ## Erlasse
 
@@ -76,6 +76,7 @@
 | [545f](545f%20Reglement%20zum%20Weiterbildungsangebot%20%C2%ABCertificate%20of%20Advanced%20Studies%20%28CAS%29%20in%20Growth%E2%80%A6%20%28IMA%29.md) | Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Growth and Transformation» des Instituts für Marketing and Analytics der Universität Luzern (IMA) |  | 2021-01-01 | 2021-01-01 ([LU 2024-079](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2899/pdf_file)) |
 | [545g](545g%20Reglement%20zum%20Weiterbildungsangebot%20%C2%ABCertificate%20of%20Advanced%20Studies%20%28CAS%29%20in%20Ecosystem%E2%80%A6%20%28IMA%29.md) | Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Ecosystem Management» des Instituts für Marketing and Analytics der Universität Luzern (IMA) |  | 2021-04-01 | 2021-04-01 ([LU 2024-080](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2900/pdf_file)) |
 | [545h](545h%20Reglement%20zum%20Weiterbildungsangebot%20%C2%ABCertificate%20of%20Advanced%20Studies%20%28CAS%29%20in%20Innovation%E2%80%A6%20%28IMA%29.md) | Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Innovation Implementation» des Instituts für Marketing and Analytics der Universität Luzern (IMA) |  | 2021-04-01 | 2021-04-01 ([LU 2024-081](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2901/pdf_file)) |
+| [545i](545i%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%C2%ABCertificate%E2%80%A6%20%28CAS%20Behavioral%20and%20Neuroscience%20for%20Business%29.md) | Reglement über den Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Behavioral and Neuroscience for Business an der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern» | CAS Behavioral and Neuroscience for Business | 2023-02-01 | 2023-02-01 |
 | [545j](545j%20Reglement%20zum%20Weiterbildungsangebot%E2%80%A6%20%28CAS%20Artificial%20Intelligence%20Management%20for%20Business%20Value%29.md) | Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Artificial Intelligence Management for Business Value der Universität Luzern» | CAS Artificial Intelligence Management for Business Value | 2023-02-01 | 2023-02-01 ([LU 2023-014](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2717/pdf_file)) |
 | [546a](546a%20Reglement%20%C3%BCber%20das%20Weiterbildungsangebot%20CAS%20in%20%C2%ABSpezialisierter%20Palliative%20Care%C2%BB%20der%20Universit%C3%A4t%E2%80%A6.md) | Reglement über das Weiterbildungsangebot CAS in «Spezialisierter Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals |  | 2019-01-01 | 2022-02-01 ([LU 2022-007](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2624/pdf_file)) |
 | [546b](546b%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20die%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20in%20Gesundheitswissenschaften%E2%80%A6.md) | Studien- und Prüfungsordnung für die Bachelor- und Masterstudiengänge in Gesundheitswissenschaften an der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern |  | 2019-08-01 | 2019-08-01 ([LU 2019-032](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2375/pdf_file)) |
