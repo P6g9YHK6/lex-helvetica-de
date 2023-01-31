@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [162.711.1](162.711.1%20Organisationsreglement%20der%20Staatsanwaltschaft%20%28OrR%20StAw%29.md) | Organisationsreglement der Staatsanwaltschaft | OrR StAw | 2011-01-01 | 2018-04-01 ([BE 18-018](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3151/pdf_file)) |
+| [162.711.1](162.711.1%20Organisationsreglement%20der%20Staatsanwaltschaft%20%28OrR%20StAw%29.md) | Organisationsreglement der Staatsanwaltschaft | OrR StAw | 2011-01-01 | 2023-02-01 ([BE 23-001](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4329/pdf_file)) |
 | [162.711.2](162.711.2%20Informationsreglement%20der%20Staatsanwaltschaft%20%28IR%20StAw%29.md) | Informationsreglement der Staatsanwaltschaft | IR StAw | 2011-01-01 | 2011-01-01 |
 | [162.711.3](162.711.3%20Archivreglement%20der%20Staatsanwaltschaft%20%28ArchR%20StAw%29.md) | Archivreglement der Staatsanwaltschaft | ArchR StAw | 2011-01-01 | 2011-01-01 |
