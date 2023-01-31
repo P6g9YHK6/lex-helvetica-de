@@ -2,8 +2,8 @@
 sr: "861"
 title: "Bundesgesetz vom 4. Oktober 2002 über Finanzhilfen für familienergänzende Kinderbetreuung (KBFHG)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20190201/de"
-version_date: "2019-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20230201/de"
+version_date: "2023-02-01"
 type: "Bundesgesetz"
 adopted: "2002-10-04"
 in_force_since: "2003-02-01"
@@ -12,15 +12,15 @@ source_format: "xml"
 
 # Bundesgesetz über Finanzhilfen für familienergänzende Kinderbetreuung
 
-(KBFHG)**[^preface-1]**
+(KBFHG)[^preface-1]
 
-vom 4. Oktober 2002 (Stand am 1. Februar 2019)
+vom 4. Oktober 2002 (Stand am 1. Februar 2023)
 
 [^preface-1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 116 Absatz 1 der Bundesverfassung[^preamble-1], nach Einsicht in den Bericht der Kommission für soziale Sicherheit und Gesundheit des Nationalrates vom 22. Februar 2002[^preamble-2] *** ***und in die Stellungnahme des Bundesrates vom 27. März 2002[^preamble-3],
+gestützt auf Artikel 116 Absatz 1 der Bundesverfassung[^preamble-1], nach Einsicht in den Bericht der Kommission für soziale Sicherheit und Gesundheit des Nationalrates vom 22. Februar 2002[^preamble-2]*** ***und in die Stellungnahme des Bundesrates vom 27. März 2002[^preamble-3],
 
 beschliesst:
 
@@ -28,7 +28,7 @@ beschliesst:
 [^preamble-2]: [BBl **2002** 4219](https://fedlex.data.admin.ch/eli/fga/2002/624)
 [^preamble-3]: [BBl **2002** 4262](https://fedlex.data.admin.ch/eli/fga/2002/627)
 
-## 1. Abschnitt:**[^1_abschnitt_zweck_und_massnahmen-1]** Zweck und Massnahmen
+## 1. Abschnitt:[^1_abschnitt_zweck_und_massnahmen-1] Zweck und Massnahmen
 
 [^1_abschnitt_zweck_und_massnahmen-1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
@@ -42,7 +42,7 @@ beschliesst:
 - b. die Erhöhung von kantonalen und kommunalen Subventionen für die familienergänzende Kinderbetreuung, wenn dadurch die Drittbetreuungskosten der Eltern reduziert werden können;
 - c. Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebotes auf die Bedürfnisse der Eltern.
 
-## 2. Abschnitt: Finanzhilfen für die Schaffung von familienergänzenden Betreuungsplätzen für Kinder und für Projekte mit Innovationscharakter**[^2_abschnitt_finanzhilfen_für_die_schaffu-1]**
+## 2. Abschnitt: Finanzhilfen für die Schaffung von familienergänzenden Betreuungsplätzen für Kinder und für Projekte mit Innovationscharakter[^2_abschnitt_finanzhilfen_für_die_schaffu-1]
 
 [^2_abschnitt_finanzhilfen_für_die_schaffu-1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
@@ -85,7 +85,7 @@ beschliesst:
 [^art_3-2]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 ([AS **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [BBl **2010** 1627](https://fedlex.data.admin.ch/eli/fga/2010/288)).
 [^art_3-3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-## 2*a*. Abschnitt:**[^2a_abschnitt_finanzhilfen_für_die_erhöhu-1]** Finanzhilfen für die Erhöhung von Subventionen und für Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebots auf die Bedürfnisse der Eltern
+## 2*a*. Abschnitt:[^2a_abschnitt_finanzhilfen_für_die_erhöhu-1] Finanzhilfen für die Erhöhung von Subventionen und für Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebots auf die Bedürfnisse der Eltern
 
 [^2a_abschnitt_finanzhilfen_für_die_erhöhu-1]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
@@ -109,7 +109,7 @@ beschliesst:
 
 <sup>3</sup> Die Projekte müssen den kantonalen Qualitätsanforderungen genügen.
 
-## 2*b*. Abschnitt: Verfügbare Mittel, Bemessung und Dauer der Finanzhilfen**[^2b_abschnitt_verfügbare_mittel_bemessung-1]**
+## 2*b*. Abschnitt: Verfügbare Mittel, Bemessung und Dauer der Finanzhilfen[^2b_abschnitt_verfügbare_mittel_bemessung-1]
 
 [^2b_abschnitt_verfügbare_mittel_bemessung-1]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
@@ -145,7 +145,7 @@ beschliesst:
 [^art_5-2]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 [^art_5-3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-## 3. Abschnitt: Verfahren**[^3_abschnitt_verfahren-1]**
+## 3. Abschnitt: Verfahren[^3_abschnitt_verfahren-1]
 
 [^3_abschnitt_verfahren-1]: Fassung gemäss Anhang Ziff. 121 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
@@ -201,9 +201,12 @@ Das BSV gewährt Finanzhilfen nach dem 2. Abschnitt (Art. 2 und 3) längstens bi
 
 ### Art. 9*b*[^art_9b-1] Verlängerung der Frist nach Artikel 9*a* <a id="art-9b"></a>
 
-Die Frist nach Artikel 9*a* wird bis zum 31. Januar 2023 verlängert.
+<sup>1</sup> Die Frist nach Artikel 9*a* wird bis zum 31. Januar 2023 verlängert.
+
+<sup>2</sup> Die Frist nach Artikel 9*a* wird bis zum 31. Dezember 2024 verlängert.[^art_9b-2]
 
 [^art_9b-1]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Febr. 2019 ([AS **2019** 349](https://fedlex.data.admin.ch/eli/oc/2019/58); [BBl **2018** 3335](https://fedlex.data.admin.ch/eli/fga/2018/1271)[3361](https://fedlex.data.admin.ch/eli/fga/2018/1274)).
+[^art_9b-2]: Eingefügt ducrh Ziff. I des BG 30. Sept. 2022, in Kraft seit 1. Febr. 2023 ([AS **2023** 35](https://fedlex.data.admin.ch/eli/oc/2023/35); [BBl **2022** 1056](https://fedlex.data.admin.ch/eli/fga/2022/1056), [1254](https://fedlex.data.admin.ch/eli/fga/2022/1254)).
 
 ### Art. 10 Referendum, Geltungsdauer und Inkrafttreten <a id="art-10"></a>
 
@@ -219,9 +222,12 @@ Die Frist nach Artikel 9*a* wird bis zum 31. Januar 2023 verlängert.
 
 <sup>6</sup> Die Geltungsdauer des Gesetzes wird ab Inkrafttreten der Änderung vom 16. Juni 2017 um fünf Jahre verlängert.[^art_10-3]
 
-Datum des Inkrafttretens: 1. Febr. 2003[^art_10-4]
+<sup>7</sup> Die Geltungsdauer des Gesetzes wird bis zum 31. Dezember 2024 verlängert.[^art_10-4]
+
+Datum des Inkrafttretens: 1. Febr. 2003[^art_10-5]
 
 [^art_10-1]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 ([AS **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [BBl **2010** 1627](https://fedlex.data.admin.ch/eli/fga/2010/288)).
 [^art_10-2]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit1. Febr. 2015 ([AS **2015** 513](https://fedlex.data.admin.ch/eli/oc/2015/70); [BBl **2014** 6619](https://fedlex.data.admin.ch/eli/fga/2014/1496)[6643](https://fedlex.data.admin.ch/eli/fga/2014/1499)).
 [^art_10-3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
-[^art_10-4]: BRB vom 9. Dez. 2002
+[^art_10-4]: Eingefügt ducrh Ziff. I des BG 30. Sept. 2022, in Kraft seit 1. Febr. 2023 ([AS **2023** 35](https://fedlex.data.admin.ch/eli/oc/2023/35); [BBl **2022** 1056](https://fedlex.data.admin.ch/eli/fga/2022/1056), [1254](https://fedlex.data.admin.ch/eli/fga/2022/1254)).
+[^art_10-5]: BRB vom 9. Dez. 2002
