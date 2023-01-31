@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [415.451](415.451%20Organisationsreglement%20der%20Philosophischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28OrgR%20PhF%29.md) | Organisationsreglement der Philosophischen Fakultät der Universität Zürich | OrgR PhF | 2002-07-03 | 2014-01-01 |
 | [415.452](415.452%20Verordnung%20%C3%BCber%20die%20Promotion%20an%20der%20Philosophischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28PromVO%20PhF%29.md) | Verordnung über die Promotion an der Philosophischen Fakultät der Universität Zürich | PromVO PhF | 2019-01-01 | 2019-01-01 |
-| [415.453](415.453%20Promotionsverordnung%20der%20Philosophischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Promotionsverordnung der Philosophischen Fakultät der Universität Zürich |  | 2001-10-01 | 2009-08-01 |
 | [415.454](415.454%20Pr%C3%BCfungsordnung%20%C3%BCber%20das%20Lizenziat%20der%20Philosophischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Prüfungsordnung über das Lizenziat der Philosophischen Fakultät der Universität Zürich |  | 2005-06-01 | 2005-06-01 |
 | [415.454.1](415.454.1%20Pr%C3%BCfungsordnung%20%C3%BCber%20die%20Zwischenpr%C3%BCfung%20f%C3%BCr%20Studierende%20an%20der%20Philosophischen%20Fakult%C3%A4t%E2%80%A6.md) | Prüfungsordnung über die Zwischenprüfung für Studierende an der Philosophischen Fakultät der Universität Zürich |  | 2005-01-01 | 2005-01-01 |
 | [415.454.12](415.454.12%20Reglement%20%C3%BCber%20die%20Zwischenpr%C3%BCfung%20f%C3%BCr%20Studierende%20mit%20Hauptfach%20Publizistikwissenschaft%E2%80%A6.md) | Reglement über die Zwischenprüfung für Studierende mit Hauptfach Publizistikwissenschaft an der Universität Zürich |  | 1999-10-01 | 1999-10-01 |
