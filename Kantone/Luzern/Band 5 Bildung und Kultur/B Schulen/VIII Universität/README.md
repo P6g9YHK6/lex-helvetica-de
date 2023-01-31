@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 74](https://img.shields.io/badge/Erlasse-74-A3261F)
+![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [539k](539k%20Reglement%20%C3%BCber%20die%20wissenschaftliche%20Integrit%C3%A4t%20in%20der%20Forschung%E2%80%A6%20%28Integrit%C3%A4tsreglement%20UniLU%29.md) | Reglement über die wissenschaftliche Integrität in der Forschung und die gute wissenschaftliche Praxis an der Universität Luzern | Integritätsreglement UniLU | 2016-01-01 | 2016-01-01 ([LU 2015-102](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2013/pdf_file)) |
 | [539l](539l%20Verordnung%20%C3%BCber%20die%20Offenlegung%20von%20Drittmitteln%20der%20Universit%C3%A4t%20Luzern.md) | Verordnung über die Offenlegung von Drittmitteln der Universität Luzern |  | 2018-01-01 | 2018-01-01 ([LU 2017-114](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2227/pdf_file)) |
 | [539m](539m%20Organisationsreglement%20f%C3%BCr%20die%20Weiterbildungsakademie%20der%20Universit%C3%A4t%20Luzern.md) | Organisationsreglement für die Weiterbildungsakademie der Universität Luzern |  | 2022-06-30 | 2022-06-30 ([LU 2022-044](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2661/pdf_file)) |
+| [539n](539n%20Reglement%20zum%20Schutz%20vor%20sexueller%20Bel%C3%A4stigung%20an%20der%20Universit%C3%A4t%20Luzern%20%28RSB%20UniLU%29.md) | Reglement zum Schutz vor sexueller Belästigung an der Universität Luzern | RSB UniLU | 2023-02-01 | 2023-02-01 ([LU 2023-012](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2715/pdf_file)) |
 | [540a](540a%20Reglement%20der%20Fakult%C3%A4t%20III%20f%C3%BCr%20Rechtswissenschaft%20der%20Universit%C3%A4t%20Luzern%20%28Fakult%C3%A4tsreglement%29.md) | Reglement der Fakultät III für Rechtswissenschaft der Universität Luzern | Fakultätsreglement | 2006-01-01 | 2007-08-01 ([LU 2007-4](https://srl.lu.ch/api/de/change_documents/file_dictionaries/779/pdf_file)) |
 | [540b](540b%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Rechtswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Rechtswissenschaftlichen Fakultät der Universität Luzern |  | 2006-10-01 | 2017-08-01 ([LU 2016-48](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2086/pdf_file)) |
 | [540c](540c%20Reglement%20%C3%BCber%20den%20Zertifikatsstudiengang%20%C2%ABHaftpflicht-%20und%20Versicherungsrecht%C2%BB%20an%20der%20Universit%C3%A4t%E2%80%A6.md) | Reglement über den Zertifikatsstudiengang «Haftpflicht- und Versicherungsrecht» an der Universität Luzern |  | 2008-04-15 | 2013-01-01 |
