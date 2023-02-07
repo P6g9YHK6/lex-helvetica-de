@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -38,7 +38,6 @@
 | [916.443.110](916.443.110%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zum%20Schutz%20der%20Hausgefl%C3%BCgelpopulation%20vor%20der%20Avi%C3%A4ren%20Influenza%E2%80%A6.md) | Verordnung des BLV vom 9. April 2021 über Massnahmen zum Schutz der Hausgeflügelpopulation vor der Aviären Influenza und zur Verhinderung der Weiterverbreitung der Aviären Influenza |  | 2021-04-10 | 2021-04-19 ([AS 2021 203](https://fedlex.data.admin.ch/eli/oc/2021/203)) |
 | [916.443.111](916.443.111%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%E2%80%A6%20%28EDAV-EU-EDI%29.md) | Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU-EDI) | EDAV-EU-EDI | 2016-01-01 | 2021-04-21 ([AS 2021 206](https://fedlex.data.admin.ch/eli/oc/2021/206)) |
 | [916.443.112](916.443.112%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Dermatitis%20nodularis%E2%80%A6%20%282017%29.md) | Verordnung des BLV vom 10. April 2017 über Massnahmen zur Verhinderung der Einschleppung der Dermatitis nodularis (Lumpy skin disease) aus bestimmten Mitgliedstaaten der Europäischen Union |  | 2017-04-12 | 2019-04-03 ([AS 2019 1083](https://fedlex.data.admin.ch/eli/oc/2019/206)) |
-| [916.443.113](916.443.113%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Chronisch%20auszehrenden%E2%80%A6.md) | Verordnung des BLV vom 4. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Chronisch auszehrenden Krankheit (Chronic wasting disease) aus Norwegen, Schweden und Finnland |  | 2016-11-05 | 2017-12-02 ([AS 2017 6519](https://fedlex.data.admin.ch/eli/oc/2017/717)) |
 | [916.443.114](916.443.114%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Afrikanischen%20Schweinepest%E2%80%A6.md) | Verordnung des BLV vom 8. August 2017 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus Rumänien |  | 2017-08-10 | 2017-08-10 ([AS 2017 3971](https://fedlex.data.admin.ch/eli/oc/2017/471)) |
 | [916.443.116](916.443.116%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Avi%C3%A4ren%20Influenza%20%282021-804%29.md) | Verordnung des BLV vom 3. Dezember 2021 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza |  | 2021-12-04 | 2022-03-16 ([AS 2022 170](https://fedlex.data.admin.ch/eli/oc/2022/170)) |
 | [916.443.116](916.443.116%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Avi%C3%A4ren%20Influenza%20%282022%29.md) | Verordnung des BLV vom 24. November 2022 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza |  | 2022-11-25 | 2023-02-07 ([AS 2023 48](https://fedlex.data.admin.ch/eli/oc/2023/48)) |
