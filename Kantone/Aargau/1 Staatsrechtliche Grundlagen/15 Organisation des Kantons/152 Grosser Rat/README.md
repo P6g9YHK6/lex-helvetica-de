@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [152.020](152.020%20Vereinbarung%20%C3%BCber%20die%20Interparlamentarische%20Konferenz%20der%20Nordwestschweiz.md) | Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz |  | 2023-02-25 | 2023-02-25 ([AG 2023/04-02](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1690/pdf_file)) |
 | [152.100](152.100%20Gesetz%20%C3%BCber%20die%20Wahl%20des%20Grossen%20Rates%20%28Grossratswahlgesetz%29.md) | Gesetz über die Wahl des Grossen Rates | Grossratswahlgesetz | 2004-11-01 | 2012-05-01 |
 | [152.111](152.111%20Verordnung%20zum%20Grossratswahlgesetz.md) | Verordnung zum Grossratswahlgesetz |  | 2004-11-01 | 2015-09-01 |
 | [152.200](152.200%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Grossen%20Rates%20und%20%C3%BCber%20den%20Verkehr%E2%80%A6%20%28Gesch%C3%A4ftsverkehrsgesetz%2C%20GVG%29.md) | Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung | Geschäftsverkehrsgesetz, GVG | 2006-06-01 | 2023-01-01 ([AG 2022/18-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1659/pdf_file)) |
