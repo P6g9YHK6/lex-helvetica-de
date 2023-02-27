@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2022-11-25"
+version_date: "2023-02-28"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 25.11.2022)
+vom 04.07.2017 (Stand 28.02.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -50,6 +50,8 @@ beschliesst:
 | Roggliswil | 15. Februar 2022 | 20. September 2022 |
 | Dagmersellen | 17. Februar 2022 | 18. Oktober 2022 |
 | Schenkon | 26. September 2021 | 25. November 2022 |
+| Vitznau | 13. Februar 2022 | 28. Februar 2023 |
+| Pfaffnau | 5. Juli 2022 | 28. Februar 2023 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
