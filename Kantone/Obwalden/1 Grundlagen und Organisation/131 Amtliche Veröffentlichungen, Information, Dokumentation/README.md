@@ -2,15 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [131.1](131.1%20Gesetz%20%C3%BCber%20die%20Gesetzessammlung%20und%20das%20Amtsblatt%20%28Publikationsgesetz%2C%20kPublG%29.md) | Gesetz über die Gesetzessammlung und das Amtsblatt | Publikationsgesetz, kPublG | 2005-03-01 | 2020-01-01 ([OW OGS 2019, 031 - ABl 2019, 978](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4274/pdf_file)) |
+| [131.1](131.1%20Gesetz%20%C3%BCber%20die%20Gesetzessammlung%20und%20das%20Amtsblatt%20%28Publikationsgesetz%2C%20kPublG%29.md) | Gesetz über die Gesetzessammlung und das Amtsblatt | Publikationsgesetz, kPublG | 2005-03-01 | 2023-03-01 ([OW OGS 2022, 029 - ABl 2022, 1757](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4452/pdf_file)) |
 | [131.112](131.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Anzeigebedingungen%20f%C3%BCr%20das%20Amtsblatt.md) | Ausführungsbestimmungen über die Gebühren und Anzeigebedingungen für das Amtsblatt |  | 2005-01-01 | 2009-01-01 |
 | [131.21](131.21%20Verordnung%20%C3%BCber%20das%20Staatsarchiv.md) | Verordnung über das Staatsarchiv |  | 2005-07-01 | 2005-07-01 ([OW OGS 2005, 029 - ABl 2005, 553](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/775/pdf_file)) |
+| [131.3](131.3%20Gesetz%20%C3%BCber%20das%20%C3%96ffentlichkeitsprinzip%20%28%C3%96ffentlichkeitsgesetz%2C%20OeG%29.md) | Gesetz über das Öffentlichkeitsprinzip | Öffentlichkeitsgesetz, OeG | 2023-03-01 | 2023-03-01 ([OW OGS 2022, 029 - ABl 2022, 1757](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4452/pdf_file)) |
 | [131.314](131.314%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%E2%80%A6%20%28Informationsrichtlinien%29.md) | Ausführungsbestimmungen über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 1992-02-01 | 1992-02-01 ([OW OGS 1993, 002 - LB XXII, 005](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1502/pdf_file)) |
 | [131.4](131.4%20Gesetz%20%C3%BCber%20die%20Harmonisierung%20der%20amtlichen%20Register.md) | Gesetz über die Harmonisierung der amtlichen Register | kantonales Registerharmonisierungsgesetz, kRHG | 2009-01-15 | 2009-01-15 ([OW OGS 2008, 109 - ABl 2008, 2083](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1137/pdf_file)) |
 | [131.5](131.5%20Geoinformationsgesetz%20%28kGeoIG%29.md) | Geoinformationsgesetz | kGeoIG | 2011-09-01 | 2011-09-01 ([OW OGS 2011, 036 - ABl 2011, 1174](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/75/pdf_file)) |
