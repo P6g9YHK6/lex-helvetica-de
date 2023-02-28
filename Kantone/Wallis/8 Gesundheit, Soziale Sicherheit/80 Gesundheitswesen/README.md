@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -31,3 +31,4 @@
 | [805.110](805.110%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20fakturierbaren%20Kosten%20und%20der%20Restbeitr%C3%A4ge%20der%20%C3%B6ffentlichen%20Hand%E2%80%A6.md) | Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime, die Wartebetten in den Spitälern und die Hospize für Palliative Care |  | 2018-01-01 | 2023-01-01 ([VS RO/AGS 2022-108](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1953/pdf_file)) |
 | [805.120](805.120%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20fakturierbaren%20Kosten%20und%20der%20Restbeitr%C3%A4ge%20der%20%C3%B6ffentlichen%20Hand%E2%80%A6.md) | Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen |  | 2019-01-01 | 2023-01-01 ([VS RO/AGS 2022-109](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1955/pdf_file)) |
 | [805.130](805.130%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20fakturierbaren%20Kosten%20und%20der%20Restbeitr%C3%A4ge%20der%20%C3%B6ffentlichen%20Hand%E2%80%A6.md) | Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen der Pflege und Hilfe zu Hause und die selbstständigen Pflegefachfrauen |  | 2019-01-01 | 2023-01-01 ([VS RO/AGS 2022-110](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1957/pdf_file)) |
+| [805.2](805.2%20Gesetz%20%C3%BCber%20die%20Palliative%20Care%20und%20die%20Rahmenbedingungen%20f%C3%BCr%20Beihilfe%20zum%20Suizid%E2%80%A6%20%28GPCBSIE%29.md) | Gesetz über die Palliative Care und die Rahmenbedingungen für Beihilfe zum Suizid in Institutionen und Einrichtungen | GPCBSIE | 2023-03-01 | 2023-03-01 ([VS RO/AGS 2023-017](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2017/pdf_file)) |
