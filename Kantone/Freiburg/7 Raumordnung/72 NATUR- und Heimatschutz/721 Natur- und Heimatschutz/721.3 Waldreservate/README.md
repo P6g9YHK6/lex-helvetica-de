@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -28,3 +28,4 @@
 | [721.3.29](721.3.29%20Verordnung%20%C3%BCber%20das%20Sonderwaldreservat%20Joux%20de%20Laisse%20in%20der%20Gemeinde%20Val-de-Charmey.md) | Verordnung über das Sonderwaldreservat Joux de Laisse in der Gemeinde Val-de-Charmey |  | 2021-01-01 | 2021-01-01 ([FR 2021_166](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7093/pdf_file)) |
 | [721.3.30](721.3.30%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Paccot-Caquerette%20in%20der%20Gemeinde%20Ch%C3%A2tel-Saint-Denis.md) | Verordnung über das Waldreservat Paccot-Caquerette in der Gemeinde Châtel-Saint-Denis |  | 2021-01-01 | 2021-01-01 ([FR 2021_165](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7091/pdf_file)) |
 | [721.3.31](721.3.31%20Verordnung%20%C3%BCber%20das%20Sonderwaldreservat%20St.%20Ursenvorschis%20in%20der%20Gemeinde%20Plaffeien.md) | Verordnung über das Sonderwaldreservat St. Ursenvorschis in der Gemeinde Plaffeien |  | 2021-12-01 | 2021-12-01 ([FR 2022_004](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7189/pdf_file)) |
+| [721.3.34](721.3.34%20Verordnung%20%C3%BCber%20das%20Sonderwaldreservat%20Les%20Gr%C3%A8ves%20de%20la%20Corbi%C3%A8re%20in%20der%20Gemeinde%20Estavayer.md) | Verordnung über das Sonderwaldreservat Les Grèves de la Corbière in der Gemeinde Estavayer |  | 2023-03-01 | 2023-03-01 ([FR 2023_091](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9215/pdf_file)) |
