@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [105](105%20Kantonsgebiet/) | Kantonsgebiet | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="105%20Kantonsgebiet/105.2%20Berner%20Jura/">105.2</a> Berner Jura (1)<br>📂 <a href="105%20Kantonsgebiet/105.3%20Amtsbezirke/">105.3</a> Amtsbezirke (1)<br>📂 <a href="105%20Kantonsgebiet/105.4%20Gemeinden/">105.4</a> Gemeinden (5)</details> |
 | [107](107%20Information%20der%20Bev%C3%B6lkerung/) | Information der Bevölkerung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="107%20Information%20der%20Bev%C3%B6lkerung/107.1%20Gesetz%20%C3%BCber%20die%20Information%20der%20Bev%C3%B6lkerung%20%28Informationsgesetz%3B%20IG%29.md">107.1</a> Gesetz über die Information der Bevölkerung<br>📄 <a href="107%20Information%20der%20Bev%C3%B6lkerung/107.111%20Verordnung%20%C3%BCber%20die%20Information%20der%20Bev%C3%B6lkerung%20%28Informationsverordnung%3B%20IV%29.md">107.111</a> Verordnung über die Information der Bevölkerung</details> |
 | [108](108%20Archivierung/) | Archivierung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="108%20Archivierung/108.1%20Gesetz%20%C3%BCber%20die%20Archivierung%20%28ArchG%29.md">108.1</a> Gesetz über die Archivierung<br>📄 <a href="108%20Archivierung/108.111%20Verordnung%20%C3%BCber%20die%20Archivierung%20%28ArchV%29.md">108.111</a> Verordnung über die Archivierung</details> |
-| [109](109%20Digitale%20Verwaltung/) | Digitale Verwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="109%20Digitale%20Verwaltung/109.1%20Gesetz%20%C3%BCber%20die%20digitale%20Verwaltung%20%28DVG%29.md">109.1</a> Gesetz über die digitale Verwaltung</details> |
+| [109](109%20Digitale%20Verwaltung/) | Digitale Verwaltung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="109%20Digitale%20Verwaltung/109.1%20Gesetz%20%C3%BCber%20die%20digitale%20Verwaltung%20%28DVG%29.md">109.1</a> Gesetz über die digitale Verwaltung<br>📄 <a href="109%20Digitale%20Verwaltung/109.111%20Verordnung%20%C3%BCber%20die%20digitale%20Verwaltung%20%28DVV%29.md">109.111</a> Verordnung über die digitale Verwaltung</details> |
