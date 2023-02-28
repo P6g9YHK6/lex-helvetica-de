@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [495.010](495.010%20Vereinbarung%20%C3%BCber%20die%20interkantonale%20Zusammenarbeit%E2%80%A6%20%28Interkantonale%20Kulturlastenvereinbarung%29.md) | Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen | Interkantonale Kulturlastenvereinbarung | 2010-01-01 | 2019-01-01 ([AG 2024/10-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1809/pdf_file)) |
 | [495.200](495.200%20Kulturgesetz%20%28KG%29.md) | Kulturgesetz | KG | 2010-01-01 | 2013-08-01 ([AG 2009 Seiten 288-306](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/822/pdf_file)) |
 | [495.211](495.211%20Verordnung%20zum%20Kulturgesetz%20%28VKG%29.md) | Verordnung zum Kulturgesetz | VKG | 2010-01-01 | 2021-09-01 ([AG 2021/12-20](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1560/pdf_file)) |
+| [495.222](495.222%20Gesch%C3%A4ftsreglement%20des%20Aargauer%20Kuratoriums.md) | Geschäftsreglement des Aargauer Kuratoriums |  | 2023-03-01 | 2023-03-01 |
 | [495.223](495.223%20Aargauer%20Kunsthaus%20Benutzungs-%20und%20Geb%C3%BChrenreglement.md) | Aargauer Kunsthaus Benutzungs- und Gebührenreglement |  | 2009-10-23 | 2010-01-01 ([AG 2025/08-17](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1914/pdf_file)) |
 | [495.226](495.226%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Aargauer%20Kantonsbibliothek.md) | Benutzungs- und Gebührenreglement Aargauer Kantonsbibliothek |  | 2017-01-01 | 2017-01-01 |
 | [495.233](495.233%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Schloss%20Wildegg.md) | Museum Aargau Benutzungs- und Gebührenreglement Schloss Wildegg |  | 2013-07-01 | 2015-01-01 ([AG 2014/6-02](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/767/pdf_file)) |
