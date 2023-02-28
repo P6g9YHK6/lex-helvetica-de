@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [324.1](324.1%20Gesetz%20betreffend%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Ordnungsbussen%20im%20Strassenverkehr%E2%80%A6.md) | Gesetz betreffend die Einführung des Bundesgesetzes vom 24. Juni 1970 über Ordnungsbussen im Strassenverkehr und die Erhebung von anderen Ordnungsbussen |  | 2003-01-01 | 2003-01-01 |
-| [324.111](324.111%20Kantonale%20Ordnungsbussenverordnung%20%28KOBV%29.md) | Kantonale Ordnungsbussenverordnung | KOBV | 2006-08-01 | 2020-01-01 ([BE 19-074](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3475/pdf_file)) |
+| [324.111](324.111%20Kantonale%20Ordnungsbussenverordnung%20%28KOBV%29.md) | Kantonale Ordnungsbussenverordnung | KOBV | 2006-08-01 | 2023-03-01 ([BE 22-091](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4279/pdf_file)) |
