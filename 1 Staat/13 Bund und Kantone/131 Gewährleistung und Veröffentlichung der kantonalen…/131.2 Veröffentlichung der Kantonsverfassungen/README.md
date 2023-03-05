@@ -20,7 +20,7 @@
 | [131.219](131.219%20Verfassung%20des%20Kantons%20Freiburg.md) | Verfassung des Kantons Freiburg, vom 16. Mai 2004 |  | 2005-01-01 | 2019-03-22 |
 | [131.221](131.221%20Verfassung%20des%20Kantons%20Solothurn.md) | Verfassung des Kantons Solothurn, vom 8. Juni 1986 |  | 1988-01-01 | 2016-03-03 |
 | [131.222.1](131.222.1%20Verfassung%20des%20Kantons%20Basel-Stadt.md) | Verfassung des Kantons Basel-Stadt, vom 23. März 2005 |  | 2006-07-13 | 2023-01-19 |
-| [131.222.2](131.222.2%20Verfassung%20des%20Kantons%20Basel-Landschaft.md) | Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984 |  | 1987-01-01 | 2019-09-16 |
+| [131.222.2](131.222.2%20Verfassung%20des%20Kantons%20Basel-Landschaft.md) | Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984 |  | 1987-01-01 | 2023-03-06 |
 | [131.223](131.223%20Verfassung%20des%20Kantons%20Schaffhausen.md) | Verfassung des Kantons Schaffhausen, vom 17. Juni 2002 |  | 2003-01-01 | 2021-09-21 |
 | [131.224.1](131.224.1%20Verfassung%20des%20Kantons%20Appenzell%20A.%20Rh.md) | Verfassung des Kantons Appenzell A. Rh., vom 30. April 1995 |  | 1996-05-01 | 2015-03-11 |
 | [131.224.2](131.224.2%20Verfassung%20f%C3%BCr%20den%20Eidgen%C3%B6ssischen%20Stand%20Appenzell%20I.%20Rh.md) | Verfassung für den Eidgenössischen Stand Appenzell I. Rh., vom 24. November 1872 |  | 1873-04-27 | 2022-09-22 |
