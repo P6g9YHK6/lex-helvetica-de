@@ -14,7 +14,7 @@
 | [131.214](131.214%20Verfassung%20des%20Kantons%20Uri.md) | Verfassung des Kantons Uri, vom 28. Oktober 1984 |  | 1985-01-01 | 2021-09-21 |
 | [131.215](131.215%20Verfassung%20des%20Kantons%20Schwyz.md) | Verfassung des Kantons Schwyz, vom 24. November 2010 |  | 2013-01-01 | 2019-03-22 |
 | [131.216.1](131.216.1%20Verfassung%20des%20Kantons%20Obwalden.md) | Verfassung des Kantons Obwalden, vom 19. Mai 1968 |  | 1969-04-27 | 2018-09-17 |
-| [131.216.2](131.216.2%20Verfassung%20des%20Kantons%20Nidwalden.md) | Verfassung des Kantons Nidwalden, vom 10. Oktober 1965 |  | 1965-10-10 | 2011-03-02 |
+| [131.216.2](131.216.2%20Verfassung%20des%20Kantons%20Nidwalden.md) | Verfassung des Kantons Nidwalden, vom 10. Oktober 1965 |  | 1965-10-10 | 2023-03-13 |
 | [131.217](131.217%20Verfassung%20des%20Kantons%20Glarus.md) | Verfassung des Kantons Glarus, vom 1. Mai 1988 |  | 1988-05-01 | 2023-03-06 |
 | [131.218](131.218%20Verfassung%20des%20Kantons%20Zug.md) | Verfassung des Kantons Zug, vom 31. Januar 1894 |  | 1894-07-28 | 2019-03-22 |
 | [131.219](131.219%20Verfassung%20des%20Kantons%20Freiburg.md) | Verfassung des Kantons Freiburg, vom 16. Mai 2004 |  | 2005-01-01 | 2019-03-22 |
