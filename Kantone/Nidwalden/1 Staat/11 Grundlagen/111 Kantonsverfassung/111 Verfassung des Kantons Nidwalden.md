@@ -3,7 +3,7 @@ canton: "NW"
 nr: "111"
 title: "Verfassung des Kantons Nidwalden"
 link: "https://gesetze.nw.ch/app/de/texts_of_law/111"
-version_date: "2010-05-02"
+version_date: "2023-03-13"
 type: "Verfassung"
 adopted: "1965-10-10"
 in_force_since: "2000-09-24"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Nidwalden
 
-vom 10.10.1965 (Stand 02.05.2010)
+vom 10.10.1965 (Stand 13.03.2023)
 
 IM NAMEN GOTTES DES ALLMÄCHTIGEN
 
@@ -158,6 +158,12 @@ in der Absicht, Freiheit und Recht zu schützen, die Wohlfahrt aller zu fördern
 <sup>1</sup> Der Kanton schützt die natürlichen Reichtümer des Landes.
 
 <sup>2</sup> Er fördert insbesondere die Massnahmen zur Reinerhaltung der Gewässer und der Luft, zur Erhaltung und Bewirtschaftung der Waldungen, zum Schutz der Bergwelt sowie die Bestrebungen der Landes- und Ortsplanung.
+
+#### Art. 21a Klimaschutz <a id="art-21a"></a>
+
+<sup>1</sup> Kanton und Gemeinden setzen sich für die Begrenzung des Klimawandels und dessen Auswirkungen ein; sie berücksichtigen dabei die Ziele des Bundes und der für die Schweiz verbindlichen internationalen Abkommen und richten ihre Massnahmen unter anderem darauf aus, die Treibhausgasemissionen bis zur Treibhausgasneutralität zu vermindern.
+
+<sup>2</sup> Sie können die Entwicklung und Anwendung von Technologien, Materialien und Prozessen fördern, die zum Klimaschutz und zur Anpassung an den Klimawandel beitragen.
 
 #### Art. 22 Heimatschutz <a id="art-22"></a>
 
@@ -954,3 +960,4 @@ A 1965, 1083
 | 02.05.2010 | 02.05.2010 | Art. 99 | aufgehoben | A 2009, 2232, A 2010, 826 |
 | 02.05.2010 | 02.05.2010 | Art. 100 | aufgehoben | A 2009, 2232, A 2010, 826 |
 | 02.05.2010 | 02.05.2010 | Art. 106 | totalrevidiert | A 2009, 2232, A 2010, 826 |
+| 12.03.2023 | 13.03.2023 | Art. 21a | eingefügt | 2023-014 |
