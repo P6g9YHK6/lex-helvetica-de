@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [611.104](611.104%20Verordnung%20zum%20Inkasso-%20und%20Eintreibungsverfahren.md) | Verordnung zum Inkasso- und Eintreibungsverfahren |  | 2006-10-01 | 2006-10-01 |
 | [611.105](611.105%20Verordnung%20%C3%BCber%20das%20Finanz-%2C%20Personal-%20und%20Leistungscontrolling.md) | Verordnung über das Finanz-, Personal- und Leistungscontrolling |  | 2005-08-01 | 2010-01-01 |
 | [611.5](611.5%20Rahmenvereinbarung%20f%C3%BCr%20die%20interkantonale%20Zusammenarbeit%20mit%20Lastenausgleich%E2%80%A6%20%28Rahmenvereinbarung%2C%20IRV%29.md) | Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich [1] | Rahmenvereinbarung, IRV | 2007-06-01 | 2007-06-01 |
+| [611.6](611.6%20Dekret%20%C3%BCber%20die%20Obergrenze%20und%20Einlage%20des%20Kompensationsfonds%20f%C3%BCr%20Ertragsschwankungen.md) | Dekret über die Obergrenze und Einlage des Kompensationsfonds für Ertragsschwankungen |  | 2023-03-15 | 2023-03-15 ([VS RO/AGS 2023-046](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2096/pdf_file)) |
 | [612.1](612.1%20Gesetz%20%C3%BCber%20die%20Ausgaben-%20und%20Schuldenbremse.md) | Gesetz über die Ausgaben- und Schuldenbremse |  | 2005-01-01 | 2005-01-01 |
 | [612.3](612.3%20Gesetz%20%C3%BCber%20den%20Fonds%20zur%20Finanzierung%20der%20Investitionen%20und%20der%20Gesch%C3%A4ftsf%C3%BChrung%E2%80%A6%20%28Fonds%20FIGI%29.md) | Gesetz über den Fonds zur Finanzierung der Investitionen und der Geschäftsführung staatlicher Immobilien | Fonds FIGI | 2018-11-01 | 2018-11-01 ([VS 2018-060](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/506/pdf_file)) |
 | [612.5](612.5%20Gesetz%20betreffend%20die%20Finanzierung%20der%20Infrastrukturgrossprojekte%20des%2021.%20Jahrhunderts.md) | Gesetz betreffend die Finanzierung der Infrastrukturgrossprojekte des 21. Jahrhunderts |  | 2011-12-31 | 2012-02-01 |
