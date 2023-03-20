@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.652.1](0.652.1%20%C3%9Cbereinkommen%20%C3%BCber%20die%20gegenseitige%20Amtshilfe%20in%20Steuersachen%2C%20ge%C3%A4ndert%20durch%20sein%20Protokoll%20%281988%29.md) | Übereinkommen vom 25. Januar 1988 über die gegenseitige Amtshilfe in Steuersachen, geändert durch sein Protokoll |  | 2017-01-01 | 2021-02-17 ([AS 2021 105](https://fedlex.data.admin.ch/eli/oc/2021/105)) |
+| [0.652.1](0.652.1%20%C3%9Cbereinkommen%20%C3%BCber%20die%20gegenseitige%20Amtshilfe%20in%20Steuersachen%2C%20ge%C3%A4ndert%20durch%20sein%20Protokoll%20%281988%29.md) | Übereinkommen vom 25. Januar 1988 über die gegenseitige Amtshilfe in Steuersachen, geändert durch sein Protokoll |  | 2017-01-01 | 2023-03-21 ([AS 2023 154](https://fedlex.data.admin.ch/eli/oc/2023/154)) |
