@@ -3,8 +3,8 @@ sr: "531"
 title: "Bundesgesetz vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)"
 short: "LVG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20221001/de"
-version_date: "2022-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20230401/de"
+version_date: "2023-04-01"
 type: "Bundesgesetz"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Landesversorgungsgesetz, LVG)
 
-vom 17. Juni 2016 (Stand am 1. Oktober 2022)
+vom 17. Juni 2016 (Stand am 1. April 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -637,8 +637,8 @@ Der Bundesrat kann folgende Bestimmungen vorübergehend für nicht anwendbar erk
 - 4.[^vorübergehende_nichtanwendbarkeit_von_be-8] Artikel 16 Absatz 1 des Elektrizitätsgesetzes vom 24. Juni 1902[^vorübergehende_nichtanwendbarkeit_von_be-9];
 - 5.[^vorübergehende_nichtanwendbarkeit_von_be-10] die Artikel 7 und 8 des Arbeitsgesetzes vom 13. März 1964[^vorübergehende_nichtanwendbarkeit_von_be-11];
 - 6.[^vorübergehende_nichtanwendbarkeit_von_be-12] Artikel 2 Absatz 1 des Rohrleitungsgesetzes vom 4. Oktober 1963[^vorübergehende_nichtanwendbarkeit_von_be-13];
-- 7.[^vorübergehende_nichtanwendbarkeit_von_be-14] die Artikel 31 Absatz 2 sowie 33 des Gewässerschutzgesetzes vom 24. Januar 1991[^vorübergehende_nichtanwendbarkeit_von_be-15];
-- 8.[^vorübergehende_nichtanwendbarkeit_von_be-16] Artikel 9 Absatz 1 Buchstaben a und b des Bundesgesetzes vom 21. Juni 1991[^vorübergehende_nichtanwendbarkeit_von_be-17] über die Fischerei.
+- 7.[^vorübergehende_nichtanwendbarkeit_von_be-14] …
+- 8.[^vorübergehende_nichtanwendbarkeit_von_be-15] …
 
 [^vorübergehende_nichtanwendbarkeit_von_be-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
 [^vorübergehende_nichtanwendbarkeit_von_be-2]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 ([AS **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
@@ -653,10 +653,8 @@ Der Bundesrat kann folgende Bestimmungen vorübergehend für nicht anwendbar erk
 [^vorübergehende_nichtanwendbarkeit_von_be-11]: [SR **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
 [^vorübergehende_nichtanwendbarkeit_von_be-12]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 ([AS **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
 [^vorübergehende_nichtanwendbarkeit_von_be-13]: [SR **746.1**](https://fedlex.data.admin.ch/eli/cc/1964/99_95_95)
-[^vorübergehende_nichtanwendbarkeit_von_be-14]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022, in Kraft vom 1. Okt. 2022 bis zum 30. April 2023 ([AS **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)).
-[^vorübergehende_nichtanwendbarkeit_von_be-15]: [SR **814.20**](https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860)
-[^vorübergehende_nichtanwendbarkeit_von_be-16]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022, in Kraft vom 1. Okt. 2022 bis zum 30. April 2023 ([AS **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)).
-[^vorübergehende_nichtanwendbarkeit_von_be-17]: [SR **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
+[^vorübergehende_nichtanwendbarkeit_von_be-14]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022 ([AS **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)). Aufgehoben durch Ziff. I der V vom 17. März 2023, mit Wirkung seit 1. April 2023 ([AS **2023** 151](https://fedlex.data.admin.ch/eli/oc/2023/151)).
+[^vorübergehende_nichtanwendbarkeit_von_be-15]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022 ([AS **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)). Aufgehoben durch Ziff. I der V vom 17. März 2023, mit Wirkung seit 1. April 2023 ([AS **2023** 151](https://fedlex.data.admin.ch/eli/oc/2023/151)).
 
 ## Anhang 2
 
