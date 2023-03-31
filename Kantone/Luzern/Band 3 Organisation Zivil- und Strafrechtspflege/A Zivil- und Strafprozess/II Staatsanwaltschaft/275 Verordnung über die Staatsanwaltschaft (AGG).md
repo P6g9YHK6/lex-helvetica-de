@@ -4,7 +4,7 @@ nr: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 short: "AGG"
 link: "https://srl.lu.ch/app/de/texts_of_law/275"
-version_date: "2021-01-01"
+version_date: "2023-04-01"
 type: "Verordnung"
 adopted: "2010-12-14"
 in_force_since: "2008-08-01"
@@ -13,11 +13,11 @@ source_format: "lexwork"
 
 # Verordnung über die Staatsanwaltschaft
 
-vom 14.12.2010 (Stand 01.01.2021)
+vom 14.12.2010 (Stand 01.04.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4 des Justizgesetzes vom 10. Mai 2010[^preamble-1], auf Artikel 367 Absatz 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^preamble-2], auf Artikel 14 Absatz 2 der Verordnung über das Strafregister (Vostra-Verordnung) vom 29. September 2006[^preamble-3], auf Artikel 22 der Verordnung über die Bearbeitung biometrischer erkennungsdienstlicher Daten vom 6. Dezember 2013[^preamble-4] und auf Artikel 12 der DNA-Profil-Verordnung vom 3. Dezember 2004[^preamble-5],
+gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4 des Justizgesetzes vom 10. Mai 2010[^preamble-1], auf Artikel 367 Absatz 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^preamble-2], auf Artikel 22 der Verordnung über die Bearbeitung biometrischer erkennungsdienstlicher Daten vom 6. Dezember 2013[^preamble-3] und auf Artikel 12 der DNA-Profil-Verordnung vom 3. Dezember 2004[^preamble-4],
 
 auf Antrag des Justiz- und Sicherheitsdepartementes,
 
@@ -25,9 +25,8 @@ beschliesst:
 
 [^preamble-1]: SRL Nr. [260](https://srl.lu.ch/data/260/de)
 [^preamble-2]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
-[^preamble-3]: SR [331](https://db.clex.ch/link/Bund/331/de)
-[^preamble-4]: SR [361.3](https://db.clex.ch/link/Bund/361.3/de)
-[^preamble-5]: SR [363.1](https://db.clex.ch/link/Bund/363.1/de)
+[^preamble-3]: SR [361.3](https://db.clex.ch/link/Bund/361.3/de)
+[^preamble-4]: SR [363.1](https://db.clex.ch/link/Bund/363.1/de)
 
 ## 1 Gliederung und Leitung
 
@@ -138,13 +137,13 @@ beschliesst:
 
 ### § 12 Strafregisterdaten <a id="art-12"></a>
 
-<sup>1</sup> Die Berechtigung von Behörden zur Eintragung, zur Abfrage und zur Entfernung von Daten aus dem automatisierten Strafregister sowie zum Einholen von Registerauszügen richtet sich nach der eidgenössischen Verordnung über das Strafregister (Vostra-Verordnung) vom 29. September 2006[^art_12-1].
+<sup>1</sup> Die Berechtigung von Behörden zur Eintragung, zur Abfrage und zur Entfernung von Daten aus dem automatisierten Strafregister sowie zum Einholen von Registerauszügen richtet sich nach dem Bundesgesetz über das Strafregister-Informationssystem VOSTRA (Strafregistergesetz) vom 17. Juni 2016[^art_12-1].
 
 <sup>2</sup> Die Staatsanwaltschaft ist die kantonale Koordinationsstelle und steht hierin unter der Aufsicht des Justiz- und Sicherheitsdepartementes.
 
-<sup>3</sup> Die kantonale Koordinationsstelle erfüllt die Aufgaben nach Artikel 14 der Vostra-Verordnung für alle kantonalen Behörden und unterstützt die am Strafregister angeschlossenen kantonalen Behörden bei der Handhabung des Registers.
+<sup>3</sup> Die kantonale Koordinationsstelle erfüllt die Aufgaben nach Artikel 4 des Strafregistergesetzes für alle kantonalen Behörden und unterstützt die am Strafregister angeschlossenen kantonalen Behörden bei der Handhabung des Registers.
 
-[^art_12-1]: SR [331](https://db.clex.ch/link/Bund/331/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_12-1]: SR [330](https://db.clex.ch/link/Bund/330/de)
 
 ### § 12a Biometrische erkennungsdienstliche Daten und DNA-Profile <a id="art-12a"></a>
 
