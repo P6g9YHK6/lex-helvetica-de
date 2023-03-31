@@ -3,7 +3,7 @@ canton: "BL"
 nr: "640"
 title: "Bildungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/640"
-version_date: "2021-08-01"
+version_date: "2023-04-01"
 type: "Gesetz"
 adopted: "2002-06-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.08.2021)
+Vom 06.06.2002 (Stand 01.04.2023)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -374,7 +374,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Die Verordnung legt den Beitrag fest, den die Wohngemeinde an die Gemeinde, in der das Kind tagsüber regelmässig betreut wird, zu bezahlen hat.
 
-[^art_23-1]: GS 2016.076, [SGS 852](https://bl.clex.ch/data/852/de/art2)
+[^art_23-1]: [SGS 852](https://bl.clex.ch/data/852/de/art2)
 
 ### 2.2 Primarschule
 
@@ -402,7 +402,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Die Verordnung legt den Beitrag fest, den die Wohngemeinde an die Gemeinde, in der das Kind tagsüber regelmässig betreut wird, zu bezahlen hat.
 
-[^art_26-1]: GS 2016.076, [SGS 852](https://bl.clex.ch/data/852/de/art2)
+[^art_26-1]: [SGS 852](https://bl.clex.ch/data/852/de/art2)
 
 ### 2.3 Sekundarschule
 
@@ -430,9 +430,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 #### § 29 Schulkreise <a id="art-29"></a>
 
-<sup>1</sup> Der Landrat legt die Schulkreise und innerhalb dieser die Schulstandorte der Sekundarschule fest[^art_29-1].
+<sup>1</sup> Der Landrat legt die Schulkreise und innerhalb dieser die Schulstandorte der Sekundarschule fest.[^art_29-1]
 
-[^art_29-1]: GS 37.174, [SGS 642.1](https://bl.clex.ch/data/642.1/de)
+[^art_29-1]: [SGS 642.1](https://bl.clex.ch/data/642.1/de)
 
 #### § 30 Schulort <a id="art-30"></a>
 
@@ -872,7 +872,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Der Anschluss der Schulen in kantonaler Trägerschaft an die SAL erfolgt auf der Grundlage von Weisungen der Bildungs-, Kultur- und Sportdirektion gegenüber den Schulen.
 
-[^art_59a-1]: GS 32.1008, [SGS 150](https://bl.clex.ch/data/150/de/art10b)
+[^art_59a-1]: [SGS 150](https://bl.clex.ch/data/150/de/art10b)
 
 #### § 59b Aufgabe <a id="art-59b"></a>
 
@@ -894,7 +894,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>2</sup> Unter Einhaltung der Vorgaben des Informations- und Datenschutzgesetzes[^art_59c-2] sowie der Fachweisungen und der jeweiligen Zugriffsberechtigungen können von der bearbeitenden Stelle abrufbare Daten zur Erfüllung des Berufsauftrags auch ausserhalb der SAL auf Medien abgespeichert werden, die durch entsprechende kantonale Benutzungsreglemente freigegeben sind.
 
 [^art_59c-1]: [SR 831.10](https://db.clex.ch/link/Bund/831.10/de)
-[^art_59c-2]: GS 37.1165, [SGS 162](https://bl.clex.ch/data/162/de)
+[^art_59c-2]: [SGS 162](https://bl.clex.ch/data/162/de)
 
 #### § 59d Bearbeitung <a id="art-59d"></a>
 
@@ -908,13 +908,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - d. das Amt für Volksschulen;
 - e. die Dienststelle Gymnasien;
 - f. das Amt für Berufsbildung und Berufsberatung;
-- g. das Statistische Amt.
+- g. das Amt für Daten und Statistik.
 
 <sup>3</sup> Schülerinnen und Schüler haben Zugriff auf die in der SAL vorhandenen eigenen Daten. Erziehungsberechtigten steht der Zugang zur SAL nur über den Account ihrer Kinder zur Verfügung.
 
 <sup>4</sup> Der Regierungsrat legt in der Verordnung die Abfrageberechtigung im Einzelnen fest.
 
-[^art_59d-1]: GS 37.1165, [SGS 162](https://bl.clex.ch/data/162/de/art9)
+[^art_59d-1]: [SGS 162](https://bl.clex.ch/data/162/de/art9)
 
 ### 3.2 Qualitätssicherung
 
@@ -1278,7 +1278,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - d. Er legt die Schulkreise und die Schulstandorte der Sekundarschule fest.[^art_89-1]
 - e. Er legt die Schulorte der vom Kanton geführten Schulen der Sekundarstufe II fest.
 
-[^art_89-1]: GS 37.0174, [SGS 642.1](https://bl.clex.ch/data/642.1/de)
+[^art_89-1]: [SGS 642.1](https://bl.clex.ch/data/642.1/de)
 
 ## 5 Disziplinar- und Beschwerdewesen
 
@@ -1367,7 +1367,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>4</sup> Das Nähere regelt die Verordnung.
 
-[^art_98-1]: GS 36.0854, [SGS 681.22](https://bl.clex.ch/data/681.22/de)
+[^art_98-1]: [SGS 681.22](https://bl.clex.ch/data/681.22/de)
 
 #### § 99 Beiträge an Sonderschulbauten <a id="art-99"></a>
 
@@ -1455,21 +1455,21 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Das Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 1997[^art_103-1] wird wie folgt geändert: ...[^art_103-2]
 
-[^art_103-1]: GS 32.1008, [SGS 150](https://bl.clex.ch/data/150/de)
+[^art_103-1]: [SGS 150](https://bl.clex.ch/data/150/de)
 [^art_103-2]: GS 34.666
 
 #### § 104 Änderung des Verwaltungsverfahrensgesetzes <a id="art-104"></a>
 
 <sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^art_104-1] wird wie folgt geändert: ...[^art_104-2]
 
-[^art_104-1]: GS 29.677, [SGS 175](https://bl.clex.ch/data/175/de)
+[^art_104-1]: [SGS 175](https://bl.clex.ch/data/175/de)
 [^art_104-2]: GS 34.666
 
 #### § 105 Änderung des Gemeindegesetzes <a id="art-105"></a>
 
 <sup>1</sup> Das Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) vom 28. Mai 1970[^art_105-1] wird wie folgt geändert: ...[^art_105-2]
 
-[^art_105-1]: GS 24.293, [SGS 180](https://bl.clex.ch/data/180/de)
+[^art_105-1]: [SGS 180](https://bl.clex.ch/data/180/de)
 [^art_105-2]: GS 34.666
 
 ### 7.2 Aufhebung bisherigen Rechts
@@ -1483,10 +1483,10 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - c. Gesetz über die Beteiligung an der Universität Basel vom 19. Januar 1976[^art_106-3];
 - d. Dekret zum Schulgesetz vom 3. Dezember 1979[^art_106-4].
 
-[^art_106-1]: GS 27.169, SGS 640
-[^art_106-2]: GS 29.124, SGS 681
-[^art_106-3]: GS 26.112, SGS 664
-[^art_106-4]: GS 27.245, SGS 640.1
+[^art_106-1]: GS 27.169
+[^art_106-2]: GS 29.124
+[^art_106-3]: GS 26.112
+[^art_106-4]: GS 27.245
 
 ### 7.3 Übergangsbestimmungen
 
@@ -1540,13 +1540,17 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Die bisherigen Schulpflegen und Aufsichtskommissionen werden mit Inkrafttreten des Bildungsgesetzes zu Schulräten.
 
-<sup>2</sup> Die Amtsperiode der Schulpflegen, welche am 31. Dezember 2003 ablaufen würde, und die Amtsperiode der Aufsichtskommissionen, welche am 31. März 2004 auslaufen würde, werden bis zum 31. Juli 2004 verlängert. Die nächste Amtsperiode der Schulräte beginnt am 1. August 2004.
+<sup>2</sup> Die nächste 4-jährige Amtsperiode der Schulräte der kantonalen Schulen und der kommunalen Schulen beginnt am 1. August 2024. Sofern sich die Einwohnergemeinde für ein Führungsmodell ohne Schulrat entscheidet, endet die Amtsperiode der Schulräte mit Inkrafttreten des neuen Führungsmodells.
 
 <sup>3</sup> Die bisherigen Sekundarschulpflegen sind nach Inkrafttreten des Bildungsgesetzes als Schulräte für die aus den bisherigen Real- und Sekundarschulen neu gebildeten Sekundarschulen zuständig.
 
 <sup>4</sup> Die gemäss Schulgesetz vom 26. April 1979[^art_111-1] ausschliesslich für Realschulen zuständigen Schulpflegen werden mit Inkrafttreten des Bildungsgesetzes aufgelöst.
 
 [^art_111-1]: GS 27.169
+
+##### § 111b Schulführung der kommunalen Schulen gemäss Änderung des Bildungsgesetzes vom 15. September 2022 [LRV 2021/568] <a id="art-111b"></a>
+
+<sup>1</sup> Die Einwohnergemeinden müssen den Entscheid der Gemeindeversammlung über das künftige Führungsmodell der Primarstufe gemäss § 185b Gemeindegesetz bis spätestens am 31. Juli 2025 mit den gegebenenfalls notwendigen Erlassanpassungen umsetzen.
 
 ##### § 112 Bildungsrat <a id="art-112"></a>
 
@@ -1662,7 +1666,7 @@ Fundstelle: GS 34.0637
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10027)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/18673)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1948,3 +1952,6 @@ Fundstelle: GS 34.0637
 | 11.06.2020 | 01.08.2021 | § 74 Abs. 3 | geändert | GS 2021.057 |
 | 11.06.2020 | 01.08.2021 | § 109a | eingefügt | GS 2021.057 |
 | 11.06.2020 | 01.08.2021 | Anhang 1 | Inhalt geändert | GS 2021.057 |
+| 15.09.2022 | 01.04.2023 | § 111 Abs. 2 | geändert | GS 2023.018 |
+| 15.09.2022 | 01.04.2023 | § 111b | eingefügt | GS 2023.018 |
+| 15.09.2022 | 01.04.2023 | Anhang 1 | Inhalt geändert | GS 2023.018 |
