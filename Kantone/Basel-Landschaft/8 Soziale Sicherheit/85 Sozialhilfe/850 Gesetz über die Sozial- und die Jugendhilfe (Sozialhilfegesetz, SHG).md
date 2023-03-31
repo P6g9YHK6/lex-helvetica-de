@@ -4,7 +4,7 @@ nr: "850"
 title: "Gesetz über die Sozial- und die Jugendhilfe"
 short: "Sozialhilfegesetz, SHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/850"
-version_date: "2023-01-01"
+version_date: "2023-04-01"
 type: "Gesetz"
 adopted: "2001-06-21"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sozialhilfegesetz, SHG)
 
-Vom 21.06.2001 (Stand 01.01.2023)
+Vom 21.06.2001 (Stand 01.04.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -126,6 +126,51 @@ beschliesst:
 
 [^art_6-1]: [SGS 850.11](https://bl.clex.ch/data/850.11/de/art10)
 
+#### § 6<sup>bis</sup> Zuschüsse <a id="art-6bis"></a>
+
+<sup>1</sup> Zum Zweck der Anreizsetzung erhalten unterstützte Personen folgende pauschale Zuschüsse:
+
+- a. Einkommensfreibetrag für Erwerbstätige;
+- b. Motivationszuschuss;
+- c. Beschäftigungszuschuss;
+- d. Gefälligkeitszuwendungen.
+
+<sup>2</sup> Einkommensfreibetrag für Erwerbstätige
+
+Eine unterstützte Person erhält einen abgestuften Einkommensfreibetrag, sofern sie einer Erwerbstätigkeit nachgeht.
+
+<sup>3</sup> Motivationszuschuss
+
+Eine unterstützte Person erhält den Motivationszuschuss, wenn sie:
+
+- a. ein Förderungsprogramm, einen Sprachförderungskurs oder einen Grundkompetenzkurs besucht und während weniger als 2 Jahren ununterbrochen Sozialhilfe bezogen hat. Nach Ablauf der 2 Jahre kann die Gemeinde während 1 Jahr weiterhin Motivationszuschüsse gewähren.
+- b. eine Berufsbildung absolviert.
+
+<sup>4</sup> Beschäftigungszuschuss
+
+Besucht eine unterstützte Person ein Beschäftigungsprogramm, gewährt ihr die Gemeinde, bei einer ununterbrochenen Bezugsdauer von unter 2 Jahren, einen Beschäftigungszuschuss. Nach Ablauf der 2 Jahre kann die Gemeinde während 1 Jahr weiterhin einen Beschäftigungszuschuss gewähren.
+
+<sup>5</sup> Gefälligkeitszuwendungen
+
+Gefälligkeitszuwendungen von Dritten an unterstützte Personen bei der Teilnahme an einer Integrationsmassnahme gelten als Zuschüsse.
+
+<sup>6</sup> Das Nähere regelt der Regierungsrat.
+
+#### § 6<sup>ter</sup> Langzeitbezug <a id="art-6ter"></a>
+
+<sup>1</sup> Nach einer ununterbrochenen Bezugsdauer von 2 Jahren erhält eine unterstützte Person eine pauschale Minderung des Grundbedarfs. Ausgenommen sind:
+
+- a. Kinder unter 18 Jahren;
+- b. Mütter mit Kindern unter 12 Monaten;
+- c. Personen ab 55 Jahren, die während mindestens 20 Jahren in der Schweiz erwerbstätig waren und während dieser Zeit keine Sozialhilfe bezogen haben; Erziehung- und Betreuungsgutschriften werden der Erwerbstätigkeit angerechnet;
+- d. erwerbstätige Personen;
+- e. Personen in einer Ausbildung;
+- f. Personen, die ein Förderungsprogramm, einen Sprachförderungskurs, einen Grundkompetenzkurs oder ein Beschäftigungsprogramm besuchen;
+- g. Personen mit einer zu mindestens 70 % ärztlich attestierten Arbeitsunfähigkeit;
+- h. andere Personen in begründeten Fällen.
+
+<sup>2</sup> Das Nähere regelt der Regierungsrat.
+
 #### § 6a Besitz, Unterhalt und Betrieb eines Motorfahrzeugs <a id="art-6a"></a>
 
 <sup>1</sup> An die Aufwendungen für den Besitz, Unterhalt und Betrieb eines Motorfahrzeugs werden keine Unterstützungen gewährt, sofern es nicht aus medizinischen oder beruflichen Gründen benötigt wird.
@@ -140,7 +185,7 @@ beschliesst:
 
 <sup>2</sup> Belehnt oder veräussert die bedürftige Person ihr Vermögen nicht im festgelegten Umfang, wird die Unterstützung entsprechend eingeschränkt.
 
-<sup>3</sup> Der Regierungsrat legt freie Einkünfte sowie freie Vermögensbeträge fest.
+<sup>3</sup> Der Regierungsrat legt die freien Vermögensbeträge fest.
 
 #### § 7a Gefestigtes Konkubinat <a id="art-7a"></a>
 
@@ -712,7 +757,7 @@ Fundstelle: GS 34.0143
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13998)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/14363)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -891,6 +936,9 @@ Fundstelle: GS 34.0143
 | 04.11.2021 | 01.01.2023 | § 6 Abs. 1<sup>bis</sup> | eingefügt | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | § 6 Abs. 2<sup>quater</sup> | eingefügt | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | § 6 Abs. 3 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.04.2023 | § 6<sup>bis</sup> | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.04.2023 | § 6<sup>ter</sup> | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.04.2023 | § 7 Abs. 3 | geändert | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | § 14a Abs. 2 | geändert | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | § 15a | eingefügt | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | § 16 | Titel geändert | GS 2022.079 |
@@ -919,3 +967,4 @@ Fundstelle: GS 34.0143
 | 04.11.2021 | 01.01.2023 | Titel 10 | geändert | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | § 43a | eingefügt | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.079 |
+| 04.11.2021 | 01.04.2023 | Anhang 1 | Inhalt geändert | GS 2022.079 |
