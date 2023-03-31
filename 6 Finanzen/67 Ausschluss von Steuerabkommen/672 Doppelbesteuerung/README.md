@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
+![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,6 @@
 | [672.45](672.45%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Verzinsung%20ausstehender%20Quellensteuerbetr%C3%A4ge.md) | Verordnung des EFD vom 10. Dezember 2012 über die Verzinsung ausstehender Quellensteuerbeträge |  | 2012-12-20 | 2012-12-20 ([AS 2013 45](https://fedlex.data.admin.ch/eli/oc/2013/7)) |
 | [672.911.81](672.911.81%20Verordnung%20zum%20schweizerisch-s%C3%BCdafrikanischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 14. November 2007 zum schweizerisch-südafrikanischen Doppelbesteuerungsabkommen |  | 2009-01-27 | 2022-01-01 ([AS 2021 704](https://fedlex.data.admin.ch/eli/oc/2021/704)) |
 | [672.913.6](672.913.6%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Deutschland auf dem Gebiet der Steuern vom Einkommen und vom Vermögen |  | 2011-12-21 | 2011-12-21 ([AS 2012 823](https://fedlex.data.admin.ch/eli/oc/2012/128)) |
-| [672.913.610](672.913.610%20Verordnung%20zum%20schweizerisch-deutschen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 30. April 2003 zum schweizerisch-deutschen Doppelbesteuerungsabkommen |  | 2003-07-01 | 2023-01-01 ([AS 2022 307](https://fedlex.data.admin.ch/eli/oc/2022/307)) |
 | [672.916.3](672.916.3%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Österreich |  | 2011-03-01 | 2011-03-01 ([AS 2011 821](https://fedlex.data.admin.ch/eli/oc/2011/121)) |
 | [672.916.30](672.916.30%20Bundesbeschluss%20%C3%BCber%20eine%20Erg%C3%A4nzung%20des%20Doppelbesteuerungsabkommens%20mit%20%C3%96sterreich.md) | Bundesbeschluss vom 23. Dezember 2011 über eine Ergänzung des Doppelbesteuerungsabkommens zwischen der Schweiz und Österreich |  | 2012-11-14 | 2012-11-14 ([AS 2012 6939](https://fedlex.data.admin.ch/eli/oc/2012/837)) |
 | [672.923.2](672.923.2%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Kanada |  | 2011-12-16 | 2011-12-16 ([AS 2012 415](https://fedlex.data.admin.ch/eli/oc/2012/46)) |
