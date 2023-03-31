@@ -4,7 +4,7 @@ nr: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 short: "Gemeindegesetz, GemG"
 link: "https://bl.clex.ch/app/de/texts_of_law/180"
-version_date: "2023-01-01"
+version_date: "2023-04-01"
 type: "Gesetz"
 adopted: "1970-05-28"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gemeindegesetz)
 
-Vom 28.05.1970 (Stand 01.01.2023)
+Vom 28.05.1970 (Stand 01.04.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -2264,6 +2264,10 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die Unvereinbarkeitsregelung gemäss § 9 Absatz 1 Satz 1 in der Fassung vom 1. Juni 2017 gilt für Gemeindeangestellte, die am 1. Januar 2016 davon betroffen sind, erst mit Ablauf deren Amtsperiode.
 
+### § 185b Wahl des Führungsmodells der Primarstufe <a id="art-185b"></a>
+
+<sup>1</sup> Die Gemeindeversammlung beschliesst bis zum 31. Dezember 2023 über das jeweilige Führungsmodell der Primarstufe, sofern ihre Schulen nicht als Kreisschule geführt werden.
+
 ### § 186 Aufhebung bisherigen Rechts <a id="art-186"></a>
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere
@@ -2293,4 +2297,4 @@ GS 24.293
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13519)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/15613)
