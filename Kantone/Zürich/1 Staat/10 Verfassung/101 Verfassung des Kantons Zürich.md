@@ -3,7 +3,7 @@ canton: "ZH"
 nr: "101"
 title: "Verfassung des Kantons Zürich"
 link: "https://www.lexfind.ch/fe/de/tol/21736"
-version_date: "2022-11-01"
+version_date: "2023-04-01"
 type: "Verfassung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -1130,7 +1130,7 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>3</sup> Sie können die Entwicklung und Anwendung von Technologien, Materialien und Prozessen fördern, die zum Klimaschutz und zur Anpassung an den Klimawandel beitragen.
 
-[^art_102a-1]: Eingefügt durch Änderung vom 25. Oktober 2021 (OS 77, 457; ABl 2021-04-30). In Kraft seit 1. November 2022.
+[^art_102a-1]: Eingefügt durch Änderung vom 25. Oktober 2021 (OS 77, 457; ABl 2021-04-30). In Kraft seit 1. November 2022. Vom Bund gewährleistet durch Bundesbeschluss vom 6. März 2023 (BBl 2023, 724).
 
 #### Natur- und Heimatschutz
 
@@ -1173,6 +1173,16 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 <sup>2</sup> Er schafft Anreize für die Nutzung einheimischer und erneuerbarer Energie und für den rationellen Energieverbrauch.
 
 <sup>3</sup> Er sorgt für eine sichere und wirtschaftliche Elektrizitätsversorgung.
+
+#### Stoffkreisläufe
+
+##### Art. 106a[^art_106a-1] <a id="art-106a"></a>
+
+<sup>1</sup> Kanton und Gemeinden schaffen günstige Rahmenbedingungen für einen schonenden Umgang mit Rohstoffen, Materialien und Gütern sowie für die Schliessung von Stoffkreisläufen.
+
+<sup>2</sup> Sie treffen Massnahmen zur Vermeidung von Abfällen sowie zur Wiederverwendung und stofflichen Verwertung von Materialien und Gütern.
+
+[^art_106a-1]: Eingefügt durch Änderung vom 31. Januar 2022 (OS 78, 123; ABl 2020-12-24). In Kraft seit 1. April 2023. Vom Bund gewährleistet durch Bundesbeschluss vom 20. September 2023 (BBl 2023, 2331).
 
 #### Wirtschaft und Arbeit
 
@@ -1281,8 +1291,6 @@ Der Kanton sorgt für eine qualitativ hoch stehende Lehre und Forschung an Unive
 ##### Art. 120 <a id="art-120"></a>
 
 Kanton und Gemeinden fördern die Kultur und die Kunst.
-
-#### Sport
 
 ##### Art. 121 <a id="art-121"></a>
 
