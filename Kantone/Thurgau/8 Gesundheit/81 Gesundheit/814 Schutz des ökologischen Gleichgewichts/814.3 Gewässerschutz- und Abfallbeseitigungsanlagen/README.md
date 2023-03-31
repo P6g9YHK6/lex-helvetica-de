@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [814.324](814.324%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Abwasserverband%20Thurau.md) | Interkantonale Vereinbarung über den Abwasserverband Thurau |  | 1970-06-15 | 1970-06-15 |
 | [814.325](814.325%20Vereinbarung%20%C3%BCber%20Bau%20und%20Betrieb%20der%20gemeinsamen%20zentralen%20Abwasserreinigungsanlage%20Niederb%C3%BCren.md) | Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage Niederbüren |  | 1979-05-29 | 1979-05-29 |
 | [814.331](814.331%20Vertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Schaffhausen%20und%20Thurgau%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Vertrag zwischen den Regierungen der Kantone Schaffhausen und Thurgau über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage |  | 1969-08-12 | 1969-11-03 |
-| [814.341](814.341%20Staatsvertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20Z%C3%BCrich%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Munizipalgemeinde Frauenfeld, die Ortsgemeinde Kefikon sowie die politischen Gemeinden Bertschikon, Ellikon an der Thur, Dinhard, Rickenbach und Wiesendangen |  | 1972-11-07 | 1972-11-07 |
 | [814.342](814.342%20Staatsvertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20Z%C3%BCrich%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Ortsgemeinde Oberneunforn sowie die politischen Gemeinden Ossingen und Truttikon |  | 1974-08-27 | 1974-08-27 |
 | [814.343](814.343%20Staatsvertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20Z%C3%BCrich%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Ortsgemeinde Niederneunforn sowie die politische Gemeinde Altikon |  | 1978-08-22 | 1978-08-22 |
 | [814.344](814.344%20Staatsvertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20Z%C3%BCrich%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Abwasserreinigungsanlage durch die Politischen Gemeinden Aadorf, Eschlikon, Bichselsee-Balterswil sowie der Gemeinde Hagenbuch |  | 1999-02-03 | 1999-02-03 |
