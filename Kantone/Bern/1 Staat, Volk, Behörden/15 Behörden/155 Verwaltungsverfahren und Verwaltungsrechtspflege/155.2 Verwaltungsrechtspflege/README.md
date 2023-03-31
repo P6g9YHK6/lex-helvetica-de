@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [155.21](155.21%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRPG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRPG | 2006-07-01 | 2020-11-01 ([BE 20-091](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3691/pdf_file)) |
+| [155.21](155.21%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRPG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRPG | 2006-07-01 | 2023-04-01 ([BE 23-019](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4361/pdf_file)) |
