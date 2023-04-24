@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Erlasse
 
@@ -41,6 +41,7 @@
 | [0.822.726.0](0.822.726.0%20%C3%9Cbereinkommen%20Nr.%20160%20%C3%BCber%20Arbeitsstatistiken%20%281985%29.md) | Übereinkommen Nr. 160 vom 25. Juni 1985 über Arbeitsstatistiken |  | 1988-05-07 | 2018-08-08 ([AS 1988 886](https://fedlex.data.admin.ch/eli/oc/1988/886_886_886)) |
 | [0.822.726.2](0.822.726.2%20%C3%9Cbereinkommen%20Nr.%20162%20%C3%BCber%20Sicherheit%20bei%20der%20Verwendung%20von%20Asbest%20%281986%29.md) | Übereinkommen Nr. 162 vom 24. Juni 1986 über Sicherheit bei der Verwendung von Asbest |  | 1993-06-16 | 2013-01-09 ([AS 1993 1737](https://fedlex.data.admin.ch/eli/oc/1993/1737_1737_1737)) |
 | [0.822.726.8](0.822.726.8%20%C3%9Cbereinkommen%20Nr.%20168%20%C3%BCber%20Besch%C3%A4ftigungsf%C3%B6rderung%20und%20den%20Schutz%20gegen%20Arbeitslosigkeit%20%281988%29.md) | Übereinkommen Nr. 168 vom 21. Juni 1988 über Beschäftigungsförderung und den Schutz gegen Arbeitslosigkeit |  | 1991-10-17 | 2016-04-21 ([AS 1991 1913](https://fedlex.data.admin.ch/eli/oc/1991/1913_1913_1913)) |
+| [0.822.727.0](0.822.727.0%20%C3%9Cbereinkommen%20Nr.%20170%20der%20Internationalen%20Arbeitsorganisation%20%C3%BCber%20Sicherheit%20bei%20der%20Verwendung%E2%80%A6%20%281990%29.md) | Übereinkommen Nr. 170  der Internationalen Arbeitsorganisation vom 6. Juni 1990 über Sicherheit bei der Verwendung chemischer Stoffe bei der Arbeit |  | 2023-04-25 | 2023-04-25 ([AS 2023 434](https://fedlex.data.admin.ch/eli/oc/2023/434)) |
 | [0.822.727.2](0.822.727.2%20%C3%9Cbereinkommen%20Nr.%20172%20%C3%BCber%20die%20Arbeitsbedingungen%20in%20Hotels%2C%20Gastst%C3%A4tten%20und%20%C3%A4hnlichen%20Betrieben%20%281991%29.md) | Übereinkommen Nr. 172 vom 25. Juni 1991 über die Arbeitsbedingungen in Hotels, Gaststätten und ähnlichen Betrieben |  | 1995-02-15 | 2019-06-14 ([AS 1995 4206](https://fedlex.data.admin.ch/eli/oc/1995/4206_4206_4206)) |
 | [0.822.727.3](0.822.727.3%20%C3%9Cbereinkommen%20Nr.%20173%20%C3%BCber%20den%20Schutz%20der%20Forderungen%20der%20Arbeitnehmer%20bei%20Zahlungsunf%C3%A4higkeit%E2%80%A6%20%281992%29.md) | Übereinkommen Nr. 173 vom 25. Juni 1992 über den Schutz der Forderungen der Arbeitnehmer bei Zahlungsunfähigkeit ihres Arbeitgebers |  | 1996-06-16 | 2012-10-24 ([AS 1996 2223](https://fedlex.data.admin.ch/eli/oc/1996/2223_2223_2223)) |
 | [0.822.728.2](0.822.728.2%20%C3%9Cbereinkommen%20Nr.%20182%20%C3%BCber%20das%20Verbot%20und%20unverz%C3%BCgliche%20Massnahmen%20zur%20Beseitigung%E2%80%A6%20%281999%29.md) | Übereinkommen Nr. 182 vom 17. Juni 1999 über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit |  | 2001-06-28 | 2019-10-29 ([AS 2003 926](https://fedlex.data.admin.ch/eli/oc/2003/167)) |
