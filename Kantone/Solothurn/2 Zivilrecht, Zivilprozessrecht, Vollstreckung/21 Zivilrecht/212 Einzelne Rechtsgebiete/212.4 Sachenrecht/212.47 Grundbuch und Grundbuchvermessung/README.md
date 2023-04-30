@@ -15,7 +15,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [212.471.1](212.471.1%20Verordnung%20%C3%BCber%20die%20Anlage%20des%20eidgen%C3%B6ssischen%20Grundbuches.md) | Verordnung über die Anlage des eidgenössischen Grundbuches |  | 1996-01-01 | 2015-02-01 ([SO GS 2014, 49](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1011/pdf_file)) |
-| [212.472](212.472%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20Grundbuches.md) | Verordnung über die Führung des Grundbuches |  | 1996-01-01 | 2016-09-01 ([SO GS 2016, 13](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1124/pdf_file)) |
+| [212.472](212.472%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20Grundbuches.md) | Verordnung über die Führung des Grundbuches |  | 1996-01-01 | 2023-05-01 ([SO GS 2023, 3](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1532/pdf_file)) |
 | [212.473.82](212.473.82%20Verordnung%20%C3%BCber%20die%20Sch%C3%A4tzung%20des%20landwirtschaftlichen%20Ertragswertes.md) | Verordnung über die Schätzung des landwirtschaftlichen Ertragswertes |  | 1996-01-01 | 1996-01-01 |
 | [212.473.91](212.473.91%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Nachf%C3%BChrung%20der%20Vermessungswerke.md) | Gebührentarif für die Nachführung der Vermessungswerke |  | 1975-01-01 | 1975-01-01 |
 | [212.477.1](212.477.1%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VaV-SO%29.md) | Verordnung über die amtliche Vermessung | VaV-SO | 1997-04-01 | 2013-04-01 ([SO GS 2012, 88](https://bgs.so.ch/api/de/change_documents/file_dictionaries/900/pdf_file)) |
