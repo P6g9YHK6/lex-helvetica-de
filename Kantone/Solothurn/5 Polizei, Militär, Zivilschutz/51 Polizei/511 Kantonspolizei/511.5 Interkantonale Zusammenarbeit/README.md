@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,3 +22,4 @@
 | [511.551.11](511.551.11%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Solothurn%20%C3%BCber%20die%20Autobahnpolizei%20auf%20der%20A5%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Bern und Solothurn über die Autobahnpolizei auf der A5 zwischen Biel und Luterbach |  | 2003-01-01 | 2003-01-01 |
 | [511.551.2](511.551.2%20Vereinbarung%20zwischen%20den%20Kantonen%20Aargau%20und%20Solothurn%20%C3%BCber%20die%20Autobahnpolizei%20auf%20der%20N1.md) | Vereinbarung zwischen den Kantonen Aargau und Solothurn über die Autobahnpolizei auf der N1 |  | 1988-01-01 | 2013-02-01 ([SO GS 2012, 76](https://bgs.so.ch/api/de/change_documents/file_dictionaries/897/pdf_file)) |
 | [511.552.1](511.552.1%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Solothurn%20%C3%BCber%20die%20Polizeit%C3%A4tigkeit%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Landschaft und Solothurn über die Polizeitätigkeit auf der Autobahn N2 im Belchentunnel |  | 1986-01-01 | 1986-01-01 |
+| [511.553](511.553%20Interkantonale%20bzw.%20interbeh%C3%B6rdliche%20Vereinbarung%20%C3%BCber%20den%20Datenaustausch%20zum%20Betrieb%20von%20Lage%E2%80%A6.md) | Interkantonale bzw. interbehördliche Vereinbarung über den Datenaustausch zum Betrieb von Lage- und Analysesystemen im Bereich der seriellen Kriminalität |  | 2023-05-01 | 2023-05-01 ([SO GS 2022, 48](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1533/pdf_file)) |
