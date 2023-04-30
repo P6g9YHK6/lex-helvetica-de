@@ -4,7 +4,7 @@ nr: "I D/22/3"
 title: "Verordnung über die politischen Rechte"
 short: "VPR"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-D.22.3"
-version_date: "2018-01-01"
+version_date: "2023-05-01"
 type: "Verordnung"
 adopted: "2017-11-21"
 in_force_since: "2018-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VPR)
 
-Vom 21.11.2017 (Stand 01.01.2018)
+Vom 21.11.2017 (Stand 01.05.2023)
 
 Der Regierungsrat,
 
@@ -184,12 +184,23 @@ erlässt:
 
 ##### Art. 16 Zeitpunkt <a id="art-16"></a>
 
-<sup>1</sup> Für erste Wahlgänge können interessierte Personen ihre Kandidatur bis spätestens am achten Montag vor dem Abstimmungstag melden:
+<sup>1</sup> Für erste Wahlgänge können interessierte Personen ihre Kandidatur bis spätestens am siebten Montag vor dem Abstimmungstag melden:
 
 - a. bei der Staatskanzlei für die Wahl des Regierungsrates, des Nationalrates und der Ständeräte;
 - b. bei der Gemeindekanzlei bei Gemeindewahlen nach Artikel 30 Absatz 1 Buchstaben b–e des Gesetzes über die politischen Rechte[^art_16-1].
 
-<sup>2</sup> Die Mitteilung hat Namen, Vornamen, Geschlecht, Geburtsdatum, Heimatort, Beruf und Wohnort zu enthalten. Das angestrebte Amt ist eindeutig zu bezeichnen.
+<sup>2</sup> Die Mitteilung hat zu enthalten:
+
+- a. amtliche Namen und Vornamen;
+- b. Namen und Vornamen, unter denen die Person politisch oder im Alltag bekannt ist;
+- c. Geschlecht;
+- d. Geburtsdatum;
+- e. Wohnadresse einschliesslich Postleitzahl;
+- f. Heimatorte einschliesslich Kantonszugehörigkeit;
+- g. Zugehörigkeit zu einer Partei bzw. einer politischen Gruppierung;
+- h. Beruf;
+- i. eindeutige Bezeichnung des angestrebten Amtes;
+- j. Zusatz «bisher», wenn die Person das Amt innehat.
 
 <sup>3</sup> Die Kandidatur ist durch Unterschrift zu bestätigen.
 
@@ -514,9 +525,7 @@ erlässt:
 
 ## 6. Schlussbestimmungen
 
-### Art. 46 Anwendung freiwilliges Anmeldeverfahren <a id="art-46"></a>
-
-<sup>1</sup> Die Bestimmungen über das freiwillige Anmeldeverfahren bei Wahlen im Mehrheitswahlverfahren (Art. 16 und 17) kommen nur zur Anwendung, wenn der elektronische Stimmkanal für die entsprechende Wahl zum Einsatz gelangt.
+### Art. 46 … <a id="art-46"></a>
 
 SBE 2017 26
 
@@ -525,3 +534,16 @@ SBE 2017 26
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.11.2017 | 01.01.2018 | Erlass | Erstfassung | SBE 2017 26 |
+| 25.04.2023 | 01.05.2023 | Art. 16 Abs. 1 | geändert | SBE 2023 14 |
+| 25.04.2023 | 01.05.2023 | Art. 16 Abs. 2 | geändert | SBE 2023 14 |
+| 25.04.2023 | 01.05.2023 | Art. 16 Abs. 2, a. | eingefügt | SBE 2023 14 |
+| 25.04.2023 | 01.05.2023 | Art. 16 Abs. 2, b. | eingefügt | SBE 2023 14 |
+| 25.04.2023 | 01.05.2023 | Art. 16 Abs. 2, c. | eingefügt | SBE 2023 14 |
+| 25.04.2023 | 01.05.2023 | Art. 16 Abs. 2, d. | eingefügt | SBE 2023 14 |
+| 25.04.2023 | 01.05.2023 | Art. 16 Abs. 2, e. | eingefügt | SBE 2023 14 |
+| 25.04.2023 | 01.05.2023 | Art. 16 Abs. 2, f. | eingefügt | SBE 2023 14 |
+| 25.04.2023 | 01.05.2023 | Art. 16 Abs. 2, g. | eingefügt | SBE 2023 14 |
+| 25.04.2023 | 01.05.2023 | Art. 16 Abs. 2, h. | eingefügt | SBE 2023 14 |
+| 25.04.2023 | 01.05.2023 | Art. 16 Abs. 2, i. | eingefügt | SBE 2023 14 |
+| 25.04.2023 | 01.05.2023 | Art. 16 Abs. 2, j. | eingefügt | SBE 2023 14 |
+| 25.04.2023 | 01.05.2023 | Art. 46 | aufgehoben | SBE 2023 14 |
