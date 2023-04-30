@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2023-01-01"
+version_date: "2023-05-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2023)
+Vom 21.03.2006 (Stand 01.05.2023)
 
 Der Regierungsrat,
 
@@ -532,13 +532,16 @@ verordnet:
   - 0.2. Anlauf- und Meldestelle (administrativ zugewiesen)
   - 1. …
 - c. Hauptabteilung Steuern
+  - 0.1. Prämienverbilligung
   - 1. Abteilung natürliche Personen
+  - 1.1. Quellensteuer
   - 2. Abteilung juristische Personen
-  - 3. Abteilung Verrechnungssteuer
+  - 2.1. Verrechnungssteuer und Wertschriften
+  - 3. …
   - 4. Abteilung Spezialsteuern
-  - 5. Abteilung Zentrale Dienste
-  - 5.1. Quellensteuer
-  - 5.2. Prämienverbilligung
+  - 5. Abteilung Administration und Entwicklung
+  - 5.1.–5.2. …
+  - 5.3. Projekte
 - d. Hauptabteilung Gesundheit
   - 0.1. Gesundheitspolizei
   - 0.2. Gesundheitsversorgung
@@ -853,3 +856,11 @@ SBE IX/6 318
 | 20.12.2022 | 01.01.2023 | Art. A2-2 Abs. 1, f. | eingefügt | SBE 2022 66 |
 | 03.01.2023 | 01.01.2023 | Art. A2-3 Abs. 1, a., 0.2. | aufgehoben | SBE 2023 01 |
 | 03.01.2023 | 01.01.2023 | Art. A2-3 Abs. 1, c., 0.2. | geändert | SBE 2023 01 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 0.1. | eingefügt | SBE 2023 10 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 1.1. | eingefügt | SBE 2023 10 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 2.1. | eingefügt | SBE 2023 10 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 3. | aufgehoben | SBE 2023 10 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 5. | geändert | SBE 2023 10 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 5.1. | aufgehoben | SBE 2023 10 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 5.2. | aufgehoben | SBE 2023 10 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 5.3. | eingefügt | SBE 2023 10 |
