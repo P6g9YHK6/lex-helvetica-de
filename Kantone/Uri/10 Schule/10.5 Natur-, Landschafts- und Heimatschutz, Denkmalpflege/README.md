@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -24,4 +24,5 @@
 | [10.5120](10.5120%20Reservat%20f%C3%BCr%20alpine%20Flora%20im%20Gebiet%20Waldnacht-Surenen.md) | Reservat für alpine Flora im Gebiet Waldnacht-Surenen |  | 1968-05-30 | 1968-05-30 |
 | [10.5121](10.5121%20Vollzugsbestimmungen%20betreffend%20Pflanzenschutz%20und%20Alpenblumenverkauf.md) | Vollzugsbestimmungen betreffend Pflanzenschutz und Alpenblumenverkauf |  | 1971-05-10 | 2009-07-01 |
 | [10.5122](10.5122%20Reglement%20%C3%BCber%20den%20Schutz%20der%20Gew%C3%A4sser%20im%20Gebiet%20Uri%20Nord%20zwischen%20dem%20Urnersee%20und%20Erstfeld.md) | Reglement über den Schutz der Gewässer im Gebiet Uri Nord zwischen dem Urnersee und Erstfeld |  | 2020-10-15 | 2020-10-15 |
+| [10.5127](10.5127%20Reglement%20%C3%BCber%20den%20Schutz%20der%20Aue%20R%C3%BCti%20am%20Vordersch%C3%A4chen%20in%20der%20Gemeinde%20Untersch%C3%A4chen.md) | Reglement über den Schutz der Aue Rüti am Vorderschächen in der Gemeinde Unterschächen |  | 2023-05-01 | 2023-05-01 |
 | [10.5131](10.5131%20Reglement%20%C3%BCber%20den%20Schutz%20wildwachsender%20Pilze.md) | Reglement über den Schutz wildwachsender Pilze |  | 1995-04-01 | 2007-05-01 |
