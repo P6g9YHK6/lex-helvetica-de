@@ -3,23 +3,23 @@ canton: "LU"
 nr: "546e"
 title: "Studien- und Prüfungsordnung für den Bachelor of Science in Gesundheitswissenschaften der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern"
 link: "https://www.lexfind.ch/fe/de/tol/33565"
-version_date: "2021-08-01"
+version_date: "2023-05-01"
 type: "Anderes"
 in_force_since: "2021-08-01"
 source_format: "pdf"
 ---
 
-# Nr. 546e Studien- und Prüfungsordnung für den Bachelor in Gesundheitswissenschaften des Departements Gesundheitswissenschaften und Medizin der Universität Luzern
+# Nr. 546e Studien- und Prüfungsordnung für den Bachelor of Science in Gesundheitswissenschaften der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern *
 
-## vom 6. Juli 2020 (Stand 1. August 2021)
+## vom 6. Juli 2020 (Stand 1. Mai 2023)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_6_juli_2020_stand_1_august_2021-1], auf Antrag des Senats,
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_6_juli_2020_stand_1_mai_2023-1], auf Antrag des Senats,
 
 beschliesst:
 
-[^vom_6_juli_2020_stand_1_august_2021-1]: SRL Nr. 539 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2020-065 
+[^vom_6_juli_2020_stand_1_mai_2023-1]: SRL Nr. 539 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2020-065 
 
 ## 1 Allgemeines
 
@@ -27,23 +27,25 @@ beschliesst:
 
 2
 
-<sup>5</sup> Einzelheiten können in einer Wegleitung geregelt werden.
+<sup>4</sup> Vorbehalten bleiben Kooperationsvereinbarungen mit anderen Universitäten und Hochschulen und entsprechende gemeinsame Reglemente sowie allgemeine Abkommen.
+
+<sup>5</sup> … *
 
 ### Regelstudiendauer und Studienbeginn
 
 #### § 2 <a id="art-2"></a>
 
-<sup>1</sup> Der Bachelorstudiengang BSc (Bachelor of Science) Gesundheitswissenschaften umfasst 180 ECTS und hat eine Regelstudiendauer von sechs Semestern.
+<sup>1</sup> Der Bachelorstudiengang Bachelor of Science (BSc) Gesundheitswissenschaften umfasst 180 ECTS-Punkte und hat eine Regelstudiendauer von sechs Semestern. *
 
 <sup>2</sup> Ein Teilzeitstudium ist möglich. Die Studiendauer verlängert sich entsprechend.
 
-<sup>3</sup> Der Bachelorstudiengang BSc Gesundheitswissenschaften beginnt jeweils einmal im Jahr zum Herbstsemester. Ein Studienbeginn zum Frühjahrssemester ist in begründeten Fällen möglich.
+<sup>3</sup> Der Bachelorstudiengang BSc Gesundheitswissenschaften beginnt jeweils einmal im Jahr zum Herbstsemester. Ein Studienbeginn zum Frühjahrssemester ist möglich. *
 
 ### Verliehener Grad
 
 #### § 3 <a id="art-3"></a>
 
-<sup>1</sup> Absolventinnen und Absolventen des Bachelorstudiengangs BSc Gesundheitswissenschaften des Departements wird der Grad «Bachelor of Science in Gesundheitswissenschaften der Universität Luzern» (Englisch: BSc in Health Sciences of the University of Lucerne) verliehen.
+<sup>1</sup> Absolventinnen und Absolventen des Bachelorstudiengangs BSc Gesundheitswissenschaften der Fakultät wird der Grad «Bachelor of Science in Gesundheitswissenschaften der Universität Luzern» (Englisch: BSc in Health Sciences of the University of Lucerne) verliehen. *
 
 ### Musterstudienplan, Lehrorganisation und Lehrformen
 
@@ -51,11 +53,11 @@ beschliesst:
 
 #### § 4 <a id="art-4"></a>
 
-<sup>1</sup> Zur Orientierung der Studierenden und zur Erleichterung ihrer Studienplanung stellt das Departement Musterstudienpläne zur Verfügung.
+<sup>1</sup> Zur Orientierung der Studierenden und zur Erleichterung ihrer Studienplanung stellt die Fakultät Musterstudienpläne zur Verfügung. *
 
-<sup>2</sup> Das Departement organisiert das Lehrangebot im Rahmen seiner Kapazitäten so, dass die im Musterstudienplan aufgeführten Lehrveranstaltungen regelmässig und, soweit es sich um Pflichtlehrveranstaltungen handelt, für das Vollzeitstudium kollisionsfrei angeboten werden.
+<sup>2</sup> Die Fakultät organisiert das Lehrangebot im Rahmen seiner Kapazitäten so, dass die im Musterstudienplan aufgeführten Lehrveranstaltungen regelmässig und, soweit es sich um Pflichtlehrveranstaltungen handelt, für das Vollzeitstudium kollisionsfrei angeboten werden. *
 
-<sup>3</sup> Das Departement sorgt dafür, dass a.
+<sup>3</sup> Die Fakultät sorgt dafür, dass * a.
 
 b.
 
@@ -67,33 +69,33 @@ b.
 
 ### §
 
-6 Departementsvorsteherin oder Departementsvorsteher
+6 Dekanin oder Dekan *
 
-<sup>1</sup> Die Departementsvorsteherin oder der Departementsvorsteher ist für den Studienbetrieb verantwortlich und entscheidet im Regelungsbereich dieser Studien- und Prüfungsordnung über alle Angelegenheiten, soweit nicht ein anderes Organ für zuständig erklärt wird.
+<sup>1</sup> Die Dekanin oder der Dekan ist für den Studienbetrieb verantwortlich und entscheidet im Regelungsbereich dieser Studien- und Prüfungsordnung über alle Angelegenheiten, soweit nicht ein anderes Organ für zuständig erklärt wird. *
 
 ### §
 
-7 Departementsversammlung
+7 Fakultätsversammlung *
 
-<sup>1</sup> Die Departementsversammlung erlässt die Wegleitung zu dieser Studien- und Prüfungsordnung.
+<sup>1</sup> Die Fakultätsversammlung erlässt die Wegleitung zu dieser Studien- und Prüfungsordnung. *
 
 ### §
 
 8 Akademische Direktorin oder akademischer Direktor
 
-<sup>1</sup> Die Departementsversammlung setzt eine hauptamtliche Professorin oder einen hauptamtlichen Professor als akademische Direktorin oder als akademischen Direktor ein, welche oder welcher die akademische Leitung des Studiengangs innehat, und umschreibt die Aufgaben und Verantwortlichkeiten.
+<sup>1</sup> Die Fakultätsversammlung setzt eine Professorin oder einen Professor als akademische Direktorin oder als akademischen Direktor ein, welche oder welcher die akademische Leitung des Studiengangs innehat, und umschreibt die Aufgaben und Verantwortlichkeiten. *
 
 ### §
 
 9 Studien- und Prüfungsausschuss
 
-<sup>1</sup> Die Departementsversammlung kann einzelne Aufgaben dem Studien- und Prüfungsausschuss (StuPA) übertragen.
+<sup>1</sup> Die Fakultätsversammlung kann einzelne Aufgaben dem Studien- und Prüfungsausschuss (StuPA) übertragen. *
 
 <sup>2</sup> Dem StuPA obliegt insbesondere die Organisation und Durchführung von Prüfungen und die Entscheidung in Zulassungsfragen.
 
 <sup>3</sup> Er legt die Prüfungsmodalitäten der Aufnahmeprüfung für Personen ohne anerkannte Hochschulzulassung fest.
 
-<sup>4</sup> Der StuPA kann einzelne Aufgaben an die Departementsadministration delegieren.
+<sup>4</sup> Der StuPA kann einzelne Aufgaben an das Studiendekanat delegieren. *
 
 ### § 10 <a id="art-10"></a>
 
@@ -105,9 +107,11 @@ b.
 
 11 Allgemeines
 
-<sup>1</sup> Für die Zulassung zum Bachelorstudiengang BSc Gesundheitswissenschaften gelten die Bedingungen gemäss Universitätsstatut und die darauf gestützten Zulassungsrichtlinien der Universität Luzern.
+<sup>1</sup> Für die Zulassung zum Bachelorstudiengang BSc Gesundheitswissenschaften gelten die Bedingungen gemäss Universitätsstatut[^x-1] und die darauf gestützten Zulassungsrichtlinien der Universität Luzern. *
 
 <sup>2</sup> Zum Bachelorstudiengang BSc Gesundheitswissenschaften wird nicht zugelassen, wer in derselben Studienrichtung an einer anderen Hochschule des In- oder Auslandes wegen ungenügender Leistungen endgültig abgewiesen worden ist.
+
+[^x-1]: SRL Nr. 539c
 
 ## 4 Studienstruktur
 
@@ -117,9 +121,9 @@ b.
 
 <sup>1</sup> Das Bachelorstudium besteht aus fünf Modulen sowie einer Bachelorarbeit.
 
-<sup>2</sup> Aufbau, Module, Lehrveranstaltungen, Credits sowie spezifische Sprach- und Prüfungsanforderungen sind in der Wegleitung geregelt.
+<sup>2</sup> Aufbau, Module, Lehrveranstaltungen, ECTS-Punkte sowie spezifische Sprach- und Prüfungsanforderungen sind in der Wegleitung geregelt. *
 
-<sup>3</sup> Die Wahl weiterer, im Studienplan nicht vorgesehener und für den Abschluss nicht anrechenbarer Lehrveranstaltungen ist zulässig. Diese werden im Diplomzusatz (Diploma Supplement) ausgewiesen.
+<sup>3</sup> Die Wahl weiterer, im Studienplan nicht vorgesehener und für den Abschluss nicht anrechenbarer Lehrveranstaltungen ist zulässig. Diese werden im Leistungsnachweis ausgewiesen. *
 
 ### §
 
@@ -131,83 +135,75 @@ b.
 
 14 Detailregelungen
 
-<sup>1</sup> Das Anmeldeverfahren, die Abläufe und die detaillierten Anforderungen sind in der Wegleitung geregelt.
+<sup>1</sup> Anmeldeverfahren, Abläufe und detaillierte Anforderungen sind in der Wegleitung geregelt. *
 
 ### 5
 
 #### § 15 <a id="art-15"></a>
 
+<sup>2</sup> Wer innerhalb dieser Frist die Bedingungen für den Studienabschluss gemäss § 37 nicht erfüllt hat, kann keinen Abschluss im BSc Gesundheitswissenschaften mehr erwerben.
+
 <sup>3</sup> Ein Gesuch um Studienzeitverlängerung ist möglich, wenn die Maximalstudienzeit überschritten wird. Das Gesuch ist zu begründen und in schriftlicher Form und vor Ablauf des letzten Semesters dieser Frist an den StuPA zu richten.
 
 <sup>4</sup> Die Bewilligung für eine Verlängerung der Studienzeit wird höchstens für zwei Semester erteilt. Danach ist gegebenenfalls ein neues Verlängerungsgesuch für höchstens zwei Semester zu stellen.
 
-## 5 Studienleistungen, Credits und Prüfungen
+## 5 Studienleistungen, ECTS-Punkte und Prüfungen *
 
 ### §
 
-16 Berechnung der Studienleistungen in Credits
+16 Berechnung der Studienleistungen in ECTS-Punkten *
 
-<sup>1</sup> Das Departement berechnet die Studienleistungen in Credits gemäss dem «European Credit Transfer and Accumulation System» (ECTS).
+<sup>1</sup> Die Fakultät berechnet die Studienleistungen in ECTS-Punkten gemäss dem «European Credit Transfer and Accumulation System» (ECTS). *
 
-<sup>2</sup> Der Bachelorstudiengang BSc Gesundheitswissenschaften beruht auf Studienleistungen von durchschnittlich 30 Credits für jedes Semester (bei Vollzeitstudium).
+<sup>2</sup> Der Bachelorstudiengang BSc Gesundheitswissenschaften beruht auf Studienleistungen von durchschnittlich 30 ECTS-Punkten für jedes Semester (bei Vollzeitstudium). *
 
-<sup>3</sup> Einem Credit entspricht ein durchschnittliches studentisches Arbeitspensum von 25 bis 30 Stunden.
+<sup>3</sup> Einem ECTS-Punkt entspricht ein durchschnittliches studentisches Arbeitspensum von 25 bis 30 Stunden. *
 
 ### §
 
-17 Erwerb von Credits
+17 Erwerb von ECTS-Punkten *
 
-<sup>1</sup> Credits werden aufgrund erfolgreich erbrachter Leistungsnachweise erworben, insbesondere durch a. schriftliche oder mündliche Prüfungen, b. schriftliche Arbeiten, c. Bestätigungen einer aktiven Teilnahme in den Lehrveranstaltungen mit oder ohne Leistungskontrolle, d. Nachweise über im Selbststudium erbrachte Studienleistungen, e. weitere von den Dozentinnen oder Dozenten festzulegende Nachweise.
+<sup>1</sup> ECTS-Punkte werden aufgrund erfolgreich erbrachter Leistungsnachweise erworben, insbesondere durch * a. schriftliche oder mündliche Prüfungen, b. schriftliche Arbeiten, c. Bestätigungen einer aktiven Teilnahme in den Lehrveranstaltungen mit oder ohne Leistungskontrolle, d. Nachweise über im Selbststudium erbrachte Studienleistungen, e. weitere von den Dozentinnen oder Dozenten festzulegende Nachweise.
 
 <sup>2</sup> Lehrveranstaltungen umfassen in der Regel folgende Formen: Vorlesungen, Seminare, Übungen und Gruppenprojektarbeiten.
 
-### §
-
-18 Zulassung zu Lehrveranstaltungen
-
-<sup>1</sup> Die Zulassung zu Lehrveranstaltungen kann an den erfolgreichen Abschluss anderer Lehrveranstaltungen oder an zusätzliche Voraussetzungen gekoppelt sein. Details werden im Vorlesungsverzeichnis bekannt gegeben.
-
-### § 19 <a id="art-19"></a>
+### § 18 <a id="art-18"></a>
 
 6
 
-<sup>2</sup> Leistungsnachweise enthalten den Titel der Lehrveranstaltung, die Anzahl der Credits sowie die Wertung. Unbenotete Leistungsnachweise werden mit bestanden oder nicht bestanden gewertet.
+### Leistungsnachweise
+
+#### § 19 <a id="art-19"></a>
+
+<sup>1</sup> Studierende erhalten für alle erbrachten Studienleistungen einen Leistungsnachweis.
+
+<sup>2</sup> Leistungsnachweise enthalten den Titel der Lehrveranstaltung, die Anzahl der ECTS- Punkte sowie die Wertung. Unbenotete Leistungsnachweise werden mit bestanden oder nicht bestanden gewertet.
 
 ### Bewertungen
 
-### hervorragend sehr gut gut befriedigend mangelhaft schlecht schlecht bis sehr schlecht sehr schlecht sehr schlecht bis unbrauchbar unbrauchbar beziehungsweise unlauteres Prüfungsverhalten
+### hervorragend sehr gut gut befriedigend genügend mangelhaft schlecht schlecht bis sehr schlecht sehr schlecht sehr schlecht bis unbrauchbar unbrauchbar beziehungsweise unlauteres Prüfungsverhalten.
 
 #### § 20 <a id="art-20"></a>
 
 <sup>1</sup> Prüfungen und schriftliche Arbeiten werden mit Noten von 6 bis 1 in ganzen oder halben Noten bewertet. Einzelne Pflichtfächer sowie Wahlfächer können ausnahmsweise auch unbenotete, das heisst mit «bestanden» beziehungsweise «nicht bestanden» bewertete Studienleistungen umfassen.
 
-<sup>2</sup> Eine Note unter 4,0 ist eine ungenügende Note.
+<sup>2</sup> Eine Note unter 4 ist eine ungenügende Note. *
 
-<sup>3</sup> Den einzelnen Noten entsprechen die folgenden Wertungen: 6 5,5 5 4,5 3,5 3 2,5 2 1,5 1
-
-### Anrechnung extern erbrachter Leistungsnachweise
-
-#### § 21 <a id="art-21"></a>
-
-<sup>1</sup> Der StuPA entscheidet über die Anrechnung extern erbrachter Studienleistungen.
-
-<sup>2</sup> Die Anrechnung von Studienleistungen setzt Leistungsnachweise der betreffenden Hochschulen und eine inhaltliche Gleichwertigkeit mit dem Studium im BSc Gesundheitswissenschaften voraus.
-
-<sup>3</sup> Die Anrechnung von Studienleistungen im Rahmen von Studierendenmobilität erfolgt mittels Learning Agreement.
-
-<sup>4</sup> Im Bachelorstudium können extern erbrachte Leistungen im Umfang von insgesamt maximal 60 Credits angerechnet werden.
-
-<sup>5</sup> Leistungen, die bereits für einen Studienabschluss angerechnet worden sind, können nicht für einen weiteren Studienabschluss angerechnet werden.
-
-<sup>6</sup> Es sind nur Studienleistungen für einen Abschluss anrechenbar, deren Erwerb zum Zeitpunkt der Anrechnung nicht mehr als acht Jahre zurückliegt.
+<sup>3</sup> Den einzelnen Noten entsprechen die folgenden Wertungen: 6 5,5 5 4,5 4 * 3,5 3 2,5 2 1,5 1 *
 
 ### 7
 
+#### § 21 <a id="art-21"></a>
+
+### Mobilität
+
 #### § 22 <a id="art-22"></a>
 
-<sup>2</sup> Das Departement fördert die Mobilität durch den Abschluss von Vereinbarungen mit Universitäten und Hochschulen des In- und Auslandes.
+<sup>1</sup> Während des Studiums können Studierende maximal zwei Semester an einer anderen universitären Hochschule absolvieren.
 
-<sup>3</sup> Eine Anrechnung der extern erworbenen Credits an den Studiengang ist gemäss § 21 möglich.
+<sup>2</sup> Die Fakultät fördert die Mobilität durch den Abschluss von Vereinbarungen mit Universitäten und Hochschulen des In- und Auslandes. *
+
+<sup>3</sup> Eine Anrechnung der extern erworbenen ECTS-Punkte an den Studiengang ist gemäss § 21 möglich. *
 
 ### Prüfungsmodalitäten
 
@@ -241,6 +237,8 @@ b.
 
 8
 
+<sup>2</sup> Bei ungenügenden schriftlichen Arbeiten erfolgt die Wiederholung in Form einer Überarbeitung, ausgenommen ist die Bachelorarbeit. Die zuständigen Dozentinnen oder Dozenten bestimmen die Frist für die Überarbeitung.
+
 ### Anmeldung zu Studienleistungen und Prüfungen, Rückzug
 
 #### § 27 <a id="art-27"></a>
@@ -265,11 +263,15 @@ b.
 
 #### § 30 <a id="art-30"></a>
 
-<sup>1</sup> Den Studierenden steht das Recht auf Einsicht in die Prüfungsunterlagen zu. Details sind im Merkblatt «Prüfungseinsicht» beschrieben.
-
-### 9
+<sup>1</sup> Den Studierenden steht das Recht auf Einsicht in die Prüfungsunterlagen zu. Details sind in der Wegleitung beschrieben. *
 
 #### § 31 <a id="art-31"></a>
+
+9
+
+<sup>3</sup> Wer ohne bewilligte Studienzeitverlängerung die Maximalstudiendauer gemäss § 15 überschreitet, wird vom Bachelorstudiengang BSc Gesundheitswissenschaften ausgeschlossen.
+
+<sup>4</sup> Wer einen Leistungsnachweis nach dem zweiten Wiederholungsversuch nicht besteht, wird aus dem Studium ausgeschlossen.
 
 <sup>5</sup> Wer vom Bachelorstudiengang BSc Gesundheitswissenschaften ausgeschlossen wird, erhält auf Wunsch eine Bestätigung über die bestandenen Studienleistungen.
 
@@ -279,9 +281,7 @@ b.
 
 <sup>1</sup> Es ist unzulässig, während einer Prüfung a. andere als die zugelassenen Hilfsmittel mitzuführen oder zu verwenden, b. mit anderen Personen Informationen auszutauschen oder sie bei der Abfassung der Prüfung zu unterstützen, c. die Ruhe im Raum absichtlich zu stören, d. weiterzuschreiben, nachdem durch die Prüfungsaufsicht das Ende der Prüfungszeit erklärt hat.
 
-<sup>2</sup> Unkorrektheiten haben das Nichtbestehen der Prüfung und die Vergabe der Note 1 zur Folge. Vorbehalten bleiben Sanktionen der Universität gemäss § 36 des Universitätsstatuts[^x-1].
-
-[^x-1]: SRL Nr. 539c
+<sup>2</sup> Unkorrektheiten haben das Nichtbestehen der Prüfung und die Vergabe der Note 1 zur Folge. Vorbehalten bleiben Sanktionen der Universität nach den Bestimmungen des Universitätsstatuts<sup>3</sup>. *
 
 #### §
 
@@ -293,75 +293,71 @@ b.
 
 <sup>3</sup> Wird die Täuschung erst nach Beendigung des Studiums bekannt, kann der verliehene Grad entzogen werden.
 
-<sup>4</sup> Die Durchsetzung des Plagiatsverbots orientiert sich am Merkblatt «Plagiate. Prävention und Massnahmen» der universitären Lehrkommission vom 5. Juni 2008.
+<sup>4</sup> … *
+
+<sup>3</sup> <sup>SRL Nr.</sup><sup>539c</sup> 10
 
 ## 6 Bachelorarbeit und Studienabschluss
 
-### § 34 <a id="art-34"></a>
+### §
 
-10
+34 Voraussetzungen
+
+<sup>1</sup> Voraussetzung für die Zulassung zur Bachelorarbeit ist die erfolgreiche Absolvierung des ersten Studienjahres (60 ECTS-Punkte) sowie der Erwerb von mindestens 48 ECTS- Punkten im zweiten Studienjahr. *
+
+<sup>2</sup> Die Bachelorarbeit muss eine wissenschaftliche Fragestellung aus dem Gebiet der Gesundheitswissenschaften zum Gegenstand haben.
 
 <sup>3</sup> Die Bachelorarbeit ist innerhalb einer Frist von drei Monaten am Studienzentrum einzureichen.
 
-<sup>4</sup> Der Abgabetermin der Bachelorarbeit wird vom Departement kommuniziert. Details werden im Merkblatt zur Bachelorarbeit geregelt.
+<sup>4</sup> Der Abgabetermin der Bachelorarbeit wird von der Fakultät kommuniziert. Details werden in der Wegleitung geregelt. *
 
-### Leitung, Begutachtung und Betreuung der Bachelorarbeit
+### §
 
-#### § 35 <a id="art-35"></a>
+35 Leitung, Begutachtung und Betreuung der Bachelorarbeit
 
-<sup>1</sup> Das Thema der Bachelorarbeit wird von einer Professorin oder einem Professor oder von einer oder einem Lehrbeauftragten des Departements mit Promotion im Einvernehmen mit der Kandidatin oder dem Kandidaten gestellt. Mit der Ausgabe des Themas übernimmt die jeweilige Professorin resp. der jeweilige Professor oder die resp. der jeweilige Lehrbeauftragte auch die Leitung und Begutachtung der Bachelorarbeit. Zur Betreuung der Bachelorarbeit können Lehrbeauftragte mit einem Masterabschluss einer Universität oder Hochschule vorgesehen werden.
+<sup>1</sup> Das Thema der Bachelorarbeit wird von einer Professorin oder einem Professor oder von einer oder einem Lehrbeauftragten der Fakultät mit Promotion im Einvernehmen mit der Kandidatin oder dem Kandidaten gestellt. Mit der Ausgabe des Themas übernimmt die jeweilige Professorin resp. der jeweilige Professor oder die resp. der jeweilige Lehrbeauftragte auch die Leitung und Begutachtung der Bachelorarbeit. Zur Betreuung der Bachelorarbeit können Lehrbeauftragte mit einem Masterabschluss einer Universität oder Hochschule vorgesehen werden. *
 
-### Bestehen, Nichtbestehen und Wiederholen der Bachelorarbeit
+### §
 
-#### § 36 <a id="art-36"></a>
+36 Bestehen, Nichtbestehen und Wiederholen der Bachelorarbeit
 
-<sup>1</sup> Zum Bestehen der Bachelorarbeit muss mindestens die Note 4,0 erzielt werden. Bestandene Bachelorarbeiten können nicht wiederholt werden.
+<sup>1</sup> Zum Bestehen der Bachelorarbeit muss mindestens die Note 4 erzielt werden. Bestandene Bachelorarbeiten können nicht wiederholt werden. *
 
-<sup>2</sup> Eine als ungenügend beurteilte Bachelorarbeit kann innerhalb einer Frist von vier Wochen nach Notenbekanntgabe überarbeitet und erneut eingereicht werden. Wird auch die überarbeitete Fassung als ungenügend bewertet, gilt die Bachelorarbeit als nicht bestanden.
+<sup>2</sup> Eine als ungenügend beurteilte Bachelorarbeit kann innerhalb einer Frist von vier Wochen nach Notenbekanntgabe überarbeitet und erneut eingereicht werden. Wird auch die überarbeitete Fassung als ungenügend bewertet, gilt die Bachelorarbeit als nicht bestanden.
 
 <sup>3</sup> Nicht bestandene Bachelorarbeiten können mit einem neuen Thema höchstens einmal wiederholt werden. Die Abläufe und Fristen sind in der Wegleitung geregelt.
 
-### Studienabschluss und Zusammensetzung der Gesamtnote
+### 11
 
 #### § 37 <a id="art-37"></a>
 
-<sup>1</sup> Ein Bachelorstudium schliesst ab, wer alle Studienleistungen gemäss gültiger Wegleitung zum Studienaufbau bestanden und mit einer Gesamtnote von mindestens 4,0 abgeschlossen hat.
-
-<sup>2</sup> Die Abschlussnote des Bachelorstudiums wird als nach ECTS-Credits gewichteter Durchschnitt aller benoteten Studienleistungen berechnet. Die Berechnung des Notenschnitts erfolgt exakt, das Ergebnis wird auf zwei Nachkommastellen gerundet.
+<sup>2</sup> Die Abschlussnote des Bachelorstudiums wird als nach ECTS-Punkten gewichteter Durchschnitt aller bestandenen und benoteten Studienleistungen berechnet. Die Berechnung des Notenschnitts erfolgt exakt, das Ergebnis wird auf zwei Nachkommastellen gerundet. *
 
 <sup>3</sup> Sind extern erbrachte Studienleistungen anzurechnen, legt der StuPA die Zusammensetzung der Gesamtnote fest.
 
-### 11
+#### §
 
-#### § 38 <a id="art-38"></a>
+38 Prädikate
 
-d. bei einem Durchschnitt von 4,25-4,74 cum laude e. bei einem Durchschnitt von 4,00-4,24 rite
+<sup>1</sup> Den Noten werden folgende Prädikate zugeordnet: a. bei einem Durchschnitt von 5,75-6,00 summa cum laude b. bei einem Durchschnitt von 5,25-5,74 insigni cum laude c. bei einem Durchschnitt von 4,75-5,24 magna cum laude d. bei einem Durchschnitt von 4,25-4,74 cum laude e. bei einem Durchschnitt von 4,00-4,24 rite
 
 #### §
 
 39 Diplom und Diplomzusatz
 
-<sup>1</sup> Das Diplom bestätigt den erfolgreichen Abschluss des Bachelorstudiengangs BSc Gesundheitswissenschaften. Es enthält die Bezeichnung des Studiengangs, den erworbenen Grad, den Titel der Bachelorarbeit, die Gesamtnote und das verliehene Prädikat.
+<sup>1</sup> Das Diplom bestätigt den erfolgreichen Abschluss des Bachelorstudiengangs BSc Gesundheitswissenschaften. Es enthält die Bezeichnung des Studiengangs, den erworbenen Grad, die Gesamtnote und das verliehene Prädikat. *
 
-<sup>2</sup> Das Diplom wird von der Departementsvorsteherin oder dem Departementsvorsteher unterzeichnet. Die Namen der Diplomierten werden veröffentlicht.
+<sup>2</sup> Das Diplom wird von der Dekanin oder dem Dekan unterzeichnet. Die Namen der Diplomierten werden veröffentlicht. *
 
-<sup>3</sup> Mit dem Diplom erhält die Absolventin oder der Absolvent einen Diplomzusatz (Diploma Supplement) ausgestellt. Dieser enthält detaillierte Angaben zum absolvierten Studium und zu erzielten Einzelbewertungen aller Studienleistungen.
+<sup>3</sup> Mit dem Diplom erhält die Absolventin oder der Absolvent einen Diplomzusatz (Diploma Supplement) und einen Leistungsnachweis ausgestellt. Der Diplomzusatz enthält detaillierte Angaben zum absolvierten Studium, der Leistungsnachweis zu erzielten Einzelbewertungen aller Studienleistungen. *
 
 ## 7 Schlussbestimmungen
 
-### §
+### § 40 * … <a id="art-40"></a>
 
-40 Wegleitung
+### § 41 <a id="art-41"></a>
 
-<sup>1</sup> Die Departementsversammlung formuliert eine Wegleitung.
-
-### §
-
-41 Gebühren
-
-<sup>1</sup> Die Gebühren für Studien, Prüfungen, Diplome, Abschlusszeugnisse und Zertifikate richten sich nach der Schulgeldverordnung[^x-2].
-
-[^x-2]: SRL Nr. 44
+12
 
 ### §
 
@@ -371,17 +367,95 @@ d. bei einem Durchschnitt von 4,25-4,74 cum laude e. bei einem Durchschnitt von 
 
 <sup>2</sup> Studierende können zuhanden des StuPA einen Antrag auf Nachteilsausgleich bezüglich des Studiums und/oder eines Leistungsnachweises stellen.
 
-### § 43 <a id="art-43"></a>
+### §
 
-12
+43 Rechtsmittel
 
-<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage. 13
+<sup>1</sup> Gegen Entscheide in Zusammenhang mit dieser Studien- und Prüfungsordnung kann nach den Bestimmungen des Universitätsgesetzes<sup>5</sup> und des Gesetzes über die Verwaltungsrechtspflege<sup>6</sup> beim Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden.
+
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
+
+<sup>5</sup> <sup>SRL Nr.</sup><sup>539</sup>
+
+<sup>6</sup> <sup>SRL Nr.</sup><sup>40</sup> 13
 
 Änderungstabelle - nach Paragraf
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 06.07.2020 | 01.08.2021 | Erstfassung | G 2020-065 |
+| Erlasstitel | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 1 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 1 Abs. 2 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 1 Abs. 3, a. | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 1 Abs. 3, b. | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 1 Abs. 5 | 05.04.2023 | 01.05.2023 | aufgehoben | G 2023-038 |
+| § 2 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 2 Abs. 3 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 3 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 4 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 4 Abs. 2 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 4 Abs. 3 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 5 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+
+### § 6 <sup>05.04.2023</sup> <sup>01.05.2023</sup> <sup>Titel geändert</sup> <sup>G 2023-038</sup> <a id="art-6"></a>
+
+| § 6 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+|---|---|---|---|---|
+
+### § 7 <sup>05.04.2023</sup> <sup>01.05.2023</sup> <sup>Titel geändert</sup> <sup>G 2023-038</sup> <a id="art-7"></a>
+
+| § 7 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+|---|---|---|---|---|
+| § 8 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 9 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 9 Abs. 4 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+
+### § 10 <sup>05.04.2023</sup> <sup>01.05.2023</sup> <sup>Titel geändert</sup> <sup>G 2023-038</sup> <a id="art-10"></a>
+
+| § 10 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+|---|---|---|---|---|
+| § 11 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 12 Abs. 2 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 12 Abs. 3 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 14 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| Titel 5 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+
+### § 16 <sup>05.04.2023</sup> <sup>01.05.2023</sup> <sup>Titel geändert</sup> <sup>G 2023-038</sup> <a id="art-16"></a>
+
+| § 16 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+|---|---|---|---|---|
+| § 16 Abs. 2 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 16 Abs. 3 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+
+### § 17 <sup>05.04.2023</sup> <sup>01.05.2023</sup> <sup>Titel geändert</sup> <sup>G 2023-038</sup> <a id="art-17"></a>
+
+| § 17 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+|---|---|---|---|---|
+| § 20 Abs. 2 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 20 Abs. 3, 4 | 05.04.2023 | 01.05.2023 | eingefügt | G 2023-038 |
+| § 20 Abs. 3, 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 21 Abs. 4 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 22 Abs. 2 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 22 Abs. 3 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 30 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 31 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 32 Abs. 2 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 33 Abs. 4 | 05.04.2023 | 01.05.2023 | aufgehoben | G 2023-038 |
+| § 34 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 34 Abs. 4 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 35 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 36 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 37 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 37 Abs. 2 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 39 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 39 Abs. 2 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+| § 39 Abs. 3 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+
+### § 40 <sup>05.04.2023</sup> <sup>01.05.2023</sup> <sup>aufgehoben</sup> <sup>G 2023-038</sup> <a id="art-40"></a>
+
+| § 41 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-038 |
+|---|---|---|---|---|
 
 14
 
@@ -390,3 +464,57 @@ d. bei einem Durchschnitt von 4,25-4,74 cum laude e. bei einem Durchschnitt von 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 06.07.2020 | 01.08.2021 | Erlass | Erstfassung | G 2020-065 |
+| 05.04.2023 | 01.05.2023 | Erlasstitel | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 1 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 1 Abs. 2 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 1 Abs. 3, a. | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 1 Abs. 3, b. | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 1 Abs. 5 | aufgehoben | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 2 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 2 Abs. 3 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 3 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 4 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 4 Abs. 2 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 4 Abs. 3 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 5 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 6 | Titel geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 6 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 7 | Titel geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 7 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 8 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 9 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 9 Abs. 4 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 10 | Titel geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 10 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 11 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 12 Abs. 2 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 12 Abs. 3 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 14 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | Titel 5 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 16 | Titel geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 16 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 16 Abs. 2 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 16 Abs. 3 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 17 | Titel geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 17 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 20 Abs. 2 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 20 Abs. 3, 4 | eingefügt | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 20 Abs. 3, 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 21 Abs. 4 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 22 Abs. 2 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 22 Abs. 3 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 30 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 31 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 32 Abs. 2 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 33 Abs. 4 | aufgehoben | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 34 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 34 Abs. 4 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 35 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 36 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 37 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 37 Abs. 2 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 39 Abs. 1 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 39 Abs. 2 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 39 Abs. 3 | geändert | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 40 | aufgehoben | G 2023-038 |
+| 05.04.2023 | 01.05.2023 | § 41 Abs. 1 | geändert | G 2023-038 |
