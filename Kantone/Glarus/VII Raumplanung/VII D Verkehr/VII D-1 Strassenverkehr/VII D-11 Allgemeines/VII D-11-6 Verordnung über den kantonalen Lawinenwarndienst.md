@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII D/11/6"
 title: "Verordnung über den kantonalen Lawinenwarndienst"
 link: "https://www.lexfind.ch/fe/de/tol/7462"
-version_date: "2014-09-01"
+version_date: "2023-05-01"
 type: "Verordnung"
 in_force_since: "2005-03-29"
 source_format: "pdf"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 ## Verordnung über den kantonalen Lawinenwarndienst *
 
-Vom 29. März 2005 (Stand 1. September 2014)
+Vom 29. März 2005 (Stand 1. Mai 2023)
 
 (Erlassen vom Regierungsrat am 29. März 2005)
 
@@ -33,7 +33,7 @@ Vom 29. März 2005 (Stand 1. September 2014)
 - 3. Protokoll: vom Regierungsrat gewählt,
 - 4. Sekretariat: Abteilung Strassenunterhaltsdienst;
 
-b. Lawinenzentrale Schwanden; Beobachtungsposten; c. d. Vollzugsorganisation; Abteilung Strassenunterhaltsdienst.
+b. Lawinenzentrale Schwanden; c. Beobachtungsposten; d. Vollzugsorganisation; Abteilung Strassenunterhaltsdienst.
 
 ## VII D/11/6
 
@@ -57,13 +57,21 @@ b. Lawinenzentrale Schwanden; Beobachtungsposten; c. d. Vollzugsorganisation; Ab
 
 <sup>4</sup> Sofern es besondere Umstände erfordern, kann der Präsident die Lawinendienstkommission zu weiteren Sitzungen einberufen.
 
-### Art. 7 Lawinenzentrale Schwanden <a id="art-7"></a>
+### Art. 6a * <a id="art-6a"></a>
 
-<sup>1</sup> Aufgaben der Lawinenzentrale Schwanden sind: a. Betreuung des ganzen Kantons, exkl. die Strasse Linthal–Urnerboden;
+Entschädigung verwaltungsexterner Kommissionsmitglieder
+
+<sup>1</sup> Die zeitliche Bereitschaft und Grundlagenarbeiten werden jährlich mit einer Pauschale von 1500 Franken entschädigt.
 
 ## VII D/11/6
 
-b. Weisungsgabe an die Beobachtungsposten über die Art und Weise der Datenerfassung; c. Aufnahme allenfalls nötiger Kontakte mit dem Eidgenössischen Institut für Schnee- und Lawinenforschung Weissfluhjoch/Davos; d. Entgegennahme von Meldungen der Beobachtungsposten, Auswertung der Meldungen und Bekanntgabe der Prognosen der Lawinengefahr an die Lawinendienstkommission; e. Protokollierung der Lawinenwarnungen sowie besonderer Vorkommnisse und Abgabe der Tagebücher nach Winterende an die Lawinendienstkommission.
+<sup>2</sup> Einsätze gemäss Aufgebot des Leiters der Lawinenzentrale werden mit 70 Franken pro Stunde entschädigt. Die Einsätze werden in geeigneter Weise rapportiert.
+
+<sup>3</sup> Ganztägige Weiterbildungen werden zeitlich mit maximal 8 Stunden 24 Minuten angerechnet.
+
+### Art. 7 Lawinenzentrale Schwanden <a id="art-7"></a>
+
+<sup>1</sup> Aufgaben der Lawinenzentrale Schwanden sind: a. Betreuung des ganzen Kantons, exkl. die Strasse Linthal–Urnerboden; b. Weisungsgabe an die Beobachtungsposten über die Art und Weise der Datenerfassung; c. Aufnahme allenfalls nötiger Kontakte mit dem Eidgenössischen Institut für Schnee- und Lawinenforschung Weissfluhjoch/Davos; d. Entgegennahme von Meldungen der Beobachtungsposten, Auswertung der Meldungen und Bekanntgabe der Prognosen der Lawinengefahr an die Lawinendienstkommission; e. Protokollierung der Lawinenwarnungen sowie besonderer Vorkommnisse und Abgabe der Tagebücher nach Winterende an die Lawinendienstkommission.
 
 ### Art. 8 Abteilung Strassenunterhaltsdienst und Verkehrspolizei <a id="art-8"></a>
 
@@ -81,13 +89,13 @@ b. Weisungsgabe an die Beobachtungsposten über die Art und Weise der Datenerfas
 
 <sup>3</sup> Sie haben über die Messdaten ein Tagebuch zu führen.
 
+## VII D/11/6
+
 ### Art. 10 Lawinengefahrenstufen <a id="art-10"></a>
 
 <sup>1</sup> Es gelten folgende Lawinengefahrenstufen:
 
 <sup>1.</sup> Stufe 1 = gering, 2. Stufe 2 = mässig, 3. Stufe 3 = erheblich, 4. Stufe 4 = gross, 5. Stufe 5 = sehr gross.
-
-## VII D/11/6
 
 ### Art. 11 Meldung an Dritte <a id="art-11"></a>
 
@@ -112,6 +120,7 @@ b. Weisungsgabe an die Beobachtungsposten über die Art und Weise der Datenerfas
 | 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
 | 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 25 |
 | 22.04.2014 | 01.09.2014 | Art. 13 Abs. 1 | geändert | SBE 2014 25 |
+| 04.04.2023 | 01.05.2023 | Art. 6a | eingefügt | SBE 2023 12 |
 
 ## VII D/11/6
 
@@ -121,4 +130,8 @@ b. Weisungsgabe an die Beobachtungsposten über die Art und Weise der Datenerfas
 |---|---|---|---|---|
 | Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
+
+### Art. 6a <sup>04.04.2023</sup> <sup>01.05.2023</sup> <sup>eingefügt</sup> <sup>SBE 2023 12</sup> <a id="art-6a-2"></a>
+
 | Art. 13 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
+|---|---|---|---|---|
