@@ -4,7 +4,7 @@ nr: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 short: "Energiefondsvollzugsverordnung, VV Enf"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.3.1"
-version_date: "2022-04-01"
+version_date: "2023-05-01"
 type: "Verordnung"
 adopted: "2018-03-06"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Energiefondsvollzugsverordnung, VV Enf)
 
-Vom 06.03.2018 (Stand 01.04.2022)
+Vom 06.03.2018 (Stand 01.05.2023)
 
 Der Regierungsrat,
 
@@ -45,9 +45,15 @@ erlässt:
 
 <sup>4</sup> Die detaillierten Förderbedingungen sind den spezifischen Gesuchsformularen zu entnehmen. Die modulspezifischen Bestimmungen des durch die Konferenz der kantonalen Energiedirektoren am 21. August 2015 verabschiedeten harmonisierten Fördermodells (HFM 2015) sind verbindlich.
 
+<sup>5</sup> Für einzelne Förderbereiche (z.B. Fotovoltaik) kann in begründeten Fällen ein vereinfachtes, einstufiges Verfahren gewählt werden.
+
 ### Art. 4 Anrechenbare Kosten <a id="art-4"></a>
 
 <sup>1</sup> Es werden maximal 50 Prozent der ausgewiesenen Investitionskosten vergütet.
+
+### Art. 4a Finanzkompetenz <a id="art-4a"></a>
+
+<sup>1</sup> Über die Gewährung von Finanzhilfen entscheidet bis 50 000 Franken das zuständige Departement, über höhere Beiträge beschliesst der Regierungsrat.
 
 ### Art. 5 Anhänge <a id="art-5"></a>
 
@@ -60,6 +66,8 @@ erlässt:
 ### Art. 6 Sanierung von Einzelbauteilen <a id="art-6"></a>
 
 <sup>1</sup> Für Teilsanierungen von Altbauten werden pauschale Förderbeiträge pro Quadratmeter sanierter Fläche gewährt.
+
+<sup>2</sup> Für nach dem 1. März 2023 neu eingereichte Gesuche werden die Förderbeiträge zeitlich befristet erhöht. Die Erhöhung gilt für Massnahmen, die bis zum 31. Dezember 2027 vollständig umgesetzt sind.
 
 ### Art. 7 … <a id="art-7"></a>
 
@@ -81,21 +89,23 @@ erlässt:
 
 ### Art. 11 Ersatz von Heizöl-, Erdgas- oder Elektroheizungen <a id="art-11"></a>
 
-<sup>1</sup> Für den Ersatz von Heizöl-, Erdgas- oder Elektroheizungen durch Holzfeuerungen, Luft/Wasser-, Sole/Wasser- oder Wasser/Wasser-Wärmepumpen wird ein Förderbeitrag gewährt.
+<sup>1</sup> Für den Ersatz von dezentralen Elektrospeichern durch Wärmepumpen, Holzfeuerungen oder Anschluss an ein Fernwärmenetz wird ein Förderbeitrag gewährt.
 
-<sup>2</sup> Beim Ersatz von Elektro-Einzelspeicher durch Wärmepumpen, Holzzentralheizungen oder Anschluss an ein Fernwärmenetz wird an den Einbau des hydraulischen Systems ein Förderbeitrag gewährt.
+<sup>2</sup> Beim Ersatz von dezentralen Elektro-Einzelspeichern durch Wärmepumpen, Holzzentralheizungen oder Anschluss an ein Fernwärmenetz wird an den Einbau des Wärmeverteilsystems ein Förderbeitrag gewährt.
 
-### Art. 12 Automatische Holzfeuerungen <a id="art-12"></a>
+<sup>3</sup> Für den Ersatz von Heizöl-, Erdgas- oder zentralen Elektroheizungen im Nicht-Wohnbereich durch Wärmepumpen, Holzfeuerungen oder Anschluss an ein Fernwärmenetz wird ein Förderbeitrag gewährt.
 
-<sup>1</sup> Für automatische Holzfeuerungen ohne Wärmenetz mit über 70 Kilowatt Feuerungswärmeleistung wird ein Förderbeitrag gewährt.
+<sup>4</sup> Für den Ersatz von Heizöl-, Erdgas- oder zentralen Elektroheizungen in Gebäuden mit überwiegender Wohnnutzung durch Wärmepumpen, Holzfeuerungen oder Anschluss an ein Fernwärmenetz wird ein Förderbeitrag gewährt. Der Fördersatz wird ab dem 1. Januar 2028 reduziert. Massgeblich ist der Zeitpunkt der Eingabe des Baugesuchs.
 
-<sup>2</sup> Für automatische Holzfeuerungen mit Wärmenetz mit einer Feuerungswärmeleistung zwischen 70 und 300 Kilowatt wird ein Förderbeitrag gewährt.
-
-<sup>3</sup> Für automatische Holzfeuerungen mit Wärmenetz mit über 300 Kilowatt Feuerungswärmeleistung wird ein Förderbeitrag gemäss Artikel 15 gewährt.
+### Art. 12 … <a id="art-12"></a>
 
 ### Art. 13 Thermische Solarnutzung <a id="art-13"></a>
 
 <sup>1</sup> Für Anlagen zur thermischen Nutzung der Sonnenenergie wird ein Förderbeitrag gewährt.
+
+### Art. 13a Fotovoltaikanlagen <a id="art-13a"></a>
+
+<sup>1</sup> Für Fotovoltaikanlagen mit einem erhöhten Winterstromanteil wird ein Förderbeitrag gewährt (Neigungswinkelbonus).
 
 ### Art. 14 Anschluss an Wärmenetze <a id="art-14"></a>
 
@@ -132,7 +142,7 @@ erlässt:
 
 <sup>4</sup> Ein Förderbeitrag wird gewährt für:
 
-- a. die Impulsberatung Heizungsersatz;
+- a. …
 - b. die Beratung «makeheatsimple».
 
 ### Art. 18 Energieeffizienz Beleuchtung <a id="art-18"></a>
@@ -141,7 +151,7 @@ erlässt:
 
 ### Art. 19 Energieeffizienz Gebäudetechnik <a id="art-19"></a>
 
-<sup>1</sup> Für Massnahmen im Bereich der Gebäudeautomatik (GA) und dem technischen Gebäudemanagement (TGM) nach der SIA-Norm 386.110 (EN 15232) wird ein Beitrag gewährt.
+<sup>1</sup> Für Massnahmen im Bereich der Gebäudeautomatik (GA) und dem technischen Gebäudemanagement (TGM) nach der SIA-Norm 386.110 (EN 15232) in Industrie, Gewerbe, Bürobauten und Verkaufslokalen wird ein Beitrag gewährt.
 
 <sup>2</sup> Der Beitrag wird pro Quadratmeter Energiebezugsfläche in den in der Norm bezeichneten sieben Gewerken festgelegt und gilt pro Gewerk.
 
@@ -149,9 +159,9 @@ SBE 2018 04
 
 ## Anhänge
 
-- [Anhang A1: Anhang_A1](https://gesetze.gl.ch/api/annex_document_dictionaries/348)
-- [Anhang A2: Anhang_A2](https://gesetze.gl.ch/api/annex_document_dictionaries/349)
-- [Anhang A3: Anhang_A3](https://gesetze.gl.ch/api/annex_document_dictionaries/350)
+- [Anhang A1: Anhang_A1](https://gesetze.gl.ch/api/annex_document_dictionaries/409)
+- [Anhang A2: Anhang_A2](https://gesetze.gl.ch/api/annex_document_dictionaries/410)
+- [Anhang A3: Anhang_A3](https://gesetze.gl.ch/api/annex_document_dictionaries/411)
 
 ## Änderungstabelle - Nach Beschluss
 
@@ -171,3 +181,17 @@ SBE 2018 04
 | 18.01.2022 | 01.02.2022 | Anhang A1 | Inhalt geändert | SBE 2022 02 |
 | 18.01.2022 | 01.02.2022 | Anhang A3 | Inhalt geändert | SBE 2022 02 |
 | 22.03.2022 | 01.04.2022 | Anhang A2 | Inhalt geändert | SBE 2022 14 |
+| 04.04.2023 | 01.05.2023 | Art. 3 Abs. 5 | eingefügt | SBE 2023 13 |
+| 04.04.2023 | 01.05.2023 | Art. 4a | eingefügt | SBE 2023 13 |
+| 04.04.2023 | 01.05.2023 | Art. 6 Abs. 2 | eingefügt | SBE 2023 13 |
+| 04.04.2023 | 01.05.2023 | Art. 11 Abs. 1 | geändert | SBE 2023 13 |
+| 04.04.2023 | 01.05.2023 | Art. 11 Abs. 2 | geändert | SBE 2023 13 |
+| 04.04.2023 | 01.05.2023 | Art. 11 Abs. 3 | eingefügt | SBE 2023 13 |
+| 04.04.2023 | 01.05.2023 | Art. 11 Abs. 4 | eingefügt | SBE 2023 13 |
+| 04.04.2023 | 01.05.2023 | Art. 12 | aufgehoben | SBE 2023 13 |
+| 04.04.2023 | 01.05.2023 | Art. 13a | eingefügt | SBE 2023 13 |
+| 04.04.2023 | 01.05.2023 | Art. 17 Abs. 4, a. | aufgehoben | SBE 2023 13 |
+| 04.04.2023 | 01.05.2023 | Art. 19 Abs. 1 | geändert | SBE 2023 13 |
+| 04.04.2023 | 01.05.2023 | Anhang A1 | Inhalt geändert | SBE 2023 13 |
+| 04.04.2023 | 01.05.2023 | Anhang A2 | Inhalt geändert | SBE 2023 13 |
+| 04.04.2023 | 01.05.2023 | Anhang A3 | Inhalt geändert | SBE 2023 13 |
