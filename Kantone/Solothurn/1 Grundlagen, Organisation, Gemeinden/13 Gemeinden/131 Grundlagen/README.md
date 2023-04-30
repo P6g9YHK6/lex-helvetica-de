@@ -15,6 +15,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [131.1](131.1%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 1997-07-01 | 2023-01-01 ([SO GS 2022, 22](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1503/pdf_file)) |
+| [131.1](131.1%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 1997-07-01 | 2023-05-01 ([SO GS 2023, 8](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1531/pdf_file)) |
 | [131.3](131.3%20Verzeichnis%20der%20solothurnischen%20Gemeinden.md) | Verzeichnis der solothurnischen Gemeinden |  | 2003-07-01 | 2022-01-01 ([SO GS 2021, 63](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1476/pdf_file)) |
 | [131.45](131.45%20Verordnung%20%C3%BCber%20das%20Leumundszeugnis.md) | Verordnung über das Leumundszeugnis |  | 1988-01-01 | 1988-01-01 |
