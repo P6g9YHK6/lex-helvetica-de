@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [612.117](612.117%20Verordnung%20%C3%BCber%20die%20Immobilien%20des%20Kantons%20%28ImmoV%29.md) | Verordnung über die Immobilien des Kantons | ImmoV | 2023-05-01 | 2023-05-01 ([AG 2023/04-07](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1695/pdf_file)) |
 | [612.200](612.200%20Gesetz%20%C3%BCber%20die%20Finanzkontrolle%20%28GFK%29.md) | Gesetz über die Finanzkontrolle | GFK | 2005-08-01 | 2018-12-29 |
 | [612.300](612.300%20Gesetz%20%C3%BCber%20die%20wirkungsorientierte%20Steuerung%20von%20Aufgaben%20und%20Finanzen%20%28GAF%29.md) | Gesetz über die wirkungsorientierte Steuerung von Aufgaben und Finanzen | GAF | 2013-08-01 | 2021-01-01 ([AG 2020/15-02](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1471/pdf_file)) |
 | [612.310](612.310%20Dekret%20%C3%BCber%20die%20wirkungsorientierte%20Steuerung%20von%20Aufgaben%20und%20Finanzen%20%28DAF%29.md) | Dekret über die wirkungsorientierte Steuerung von Aufgaben und Finanzen | DAF | 2013-08-01 | 2021-12-30 ([AG 2021/18-23](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1598/pdf_file)) |
