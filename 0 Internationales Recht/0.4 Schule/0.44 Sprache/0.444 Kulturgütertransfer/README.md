@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [0.444.145.41](0.444.145.41%20Vereinbarung%20mit%20der%20Regierung%20der%20Republik%20Italien%20%C3%BCber%20die%20Einfuhr%20und%20die%20R%C3%BCckf%C3%BChrung%E2%80%A6%20%282006%29.md) | Vereinbarung vom 20. Oktober 2006 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Italien über die Einfuhr und die Rückführung von Kulturgut (mit Anhang) |  | 2008-04-27 | 2008-04-27 ([AS 2008 2023](https://fedlex.data.admin.ch/eli/oc/2008/287)) |
 | [0.444.156.31](0.444.156.31%20Vereinbarung%20mit%20der%20Regierung%20der%20Vereinigten%20Mexikanischen%20Staaten%20%C3%BCber%20die%20Einfuhr%E2%80%A6%20%282017%29.md) | Vereinbarung vom 24. August 2017 zwischen dem Schweizerischen Bundesrat und der Regierung der Vereinigten Mexikanischen Staaten über die Einfuhr und Rückführung von Kulturgut (mit Anhängen) |  | 2018-07-25 | 2018-07-25 ([AS 2018 2713](https://fedlex.data.admin.ch/eli/oc/2018/399)) |
 | [0.444.164.11](0.444.164.11%20Vereinbarung%20mit%20der%20Regierung%20der%20Republik%20Peru%20%C3%BCber%20die%20Zusammenarbeit%20zur%20Verh%C3%BCtung%E2%80%A6%20%282016%29.md) | Vereinbarung vom 12. Juli 2016 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Peru über die Zusammenarbeit zur Verhütung des rechtswidrigen Handels mit Kulturgütern (mit Anhängen) |  | 2016-10-19 | 2016-10-19 ([AS 2016 3503](https://fedlex.data.admin.ch/eli/oc/2016/590)) |
+| [0.444.176.31](0.444.176.31%20Vereinbarung%20mit%20der%20Regierung%20der%20Republik%20T%C3%BCrkei%20%C3%BCber%20die%20Verh%C3%BCtung%20der%20rechtswidrigen%20Einfuhr%E2%80%A6%20%282022%29.md) | Vereinbarung vom 15. November 2022 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Türkei über die Verhütung der rechtswidrigen Einfuhr und Durchfuhr sowie über die Rückführung von archäologischem Kulturgut (mit Anhang) |  | 2023-05-04 | 2023-05-04 ([AS 2023 237](https://fedlex.data.admin.ch/eli/oc/2023/237)) |
 | [0.444.2](0.444.2%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Schutz%20des%20Unterwasser-Kulturerbes%20%282001%29.md) | Übereinkommen vom 2. November 2001 über den Schutz des Unterwasser-Kulturerbes |  | 2020-01-25 | 2023-02-15 ([AS 2023 73](https://fedlex.data.admin.ch/eli/oc/2023/73)) |
