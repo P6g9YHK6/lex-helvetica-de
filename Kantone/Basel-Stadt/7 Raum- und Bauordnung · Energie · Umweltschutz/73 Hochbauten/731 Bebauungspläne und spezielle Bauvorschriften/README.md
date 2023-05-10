@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 118](https://img.shields.io/badge/Erlasse-118-A3261F)
+![Erlasse: 119](https://img.shields.io/badge/Erlasse-119-A3261F)
 
 ## Erlasse
 
@@ -78,6 +78,7 @@
 | [731.150.191](731.150.191%20Bebauungsplan%20191%20-%20Basel%20RailCity-Bahnhof%20SBB-Centralbahnstrasse%20%28BP%20191%29.md) | Bebauungsplan 191: Basel RailCity / Bahnhof SBB / Centralbahnstrasse | BP 191 | 2010-07-04 | 2010-07-04 |
 | [731.150.192](731.150.192%20Bebauungsplan%20192%20-%20Basel%20St.%20Alban-Anlage-Sevogelstrasse%20%28Gellert-Garage%2C%20BP%20192%29.md) | Bebauungsplan 192: Basel St. Alban-Anlage / Sevogelstrasse (Gellert-Garage) | BP 192 | 2010-07-25 | 2010-07-25 |
 | [731.150.194](731.150.194%20Bebauungsplan%20194%20-%20Basel%20St.%20Alban-Vorstadt-Dufourstrasse-Burghof-Areal%20%28BP%20194%29.md) | Bebauungsplan 194: Basel St. Alban-Vorstadt / Dufourstrasse / Burghof-Areal | BP 194 | 2011-01-02 | 2011-01-02 |
+| [731.150.195](731.150.195%20Bebauungsplan%20195%20-%20Basel%20Kuppel-Gaswerk-Binningerstrasse%20%28BP%20195%29.md) | Bebauungsplan 195: Basel Kuppel / Gaswerk / Binningerstrasse | BP 195 | 2023-05-11 | 2023-05-11 ([BS RS-BS45-0000000758](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1463/pdf_file)) |
 | [731.150.196](731.150.196%20Bebauungsplan%20196%20-%20Basel%20Heuwaage%20%28BP%20196%29.md) | Bebauungsplan 196: Basel Heuwaage | BP 196 | 2011-04-03 | 2011-04-03 |
 | [731.150.197](731.150.197%20Bebauungsplan%20197%20-%20Basel%20St.%20Jakob-Strasse-Singerstrasse-Zeughausstrasse-Areal%20City%20Gate%20%28BP%20197%29.md) | Bebauungsplan 197: Basel St. Jakob-Strasse / Singerstrasse / Zeughausstrasse / Areal City Gate | BP 197 | 2011-06-26 | 2011-06-26 |
 | [731.150.198](731.150.198%20Bebauungsplan%20198%20-%20Basel%20Altes%E2%80%A6%20%28BP%20198%29.md) | Bebauungsplan 198: Basel Altes Kinderspital-Areal / Alemannengasse / Burgweg / Schaffhauserrheinweg / Römergasse | BP 198 | 2011-07-24 | 2011-07-24 |
