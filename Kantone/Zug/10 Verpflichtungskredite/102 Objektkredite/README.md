@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -26,3 +26,4 @@
 | [1021.016](1021.016%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%20Q%2C%20Umgestaltung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS Q, Umgestaltung Zentrum, Gemeinde Menzingen» |  | 2021-11-06 | 2021-11-06 ([ZG 2021/055](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2878/pdf_file)) |
 | [1021.017](1021.017%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABInstandsetzung%20alte%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «Instandsetzung alte Lorzentobelbrücke, Gemeinden Baar und Menzingen» |  | 2022-02-05 | 2022-02-05 ([ZG 2022/004](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2910/pdf_file)) |
 | [1021.018](1021.018%20Kantonsratsbeschluss%20betreffend%20einen%20Objektkredit%20Kostenbeteiligung%20Erdverkabelung%20auf%20dem%20Trassee%E2%80%A6.md) | Kantonsratsbeschluss betreffend einen Objektkredit Kostenbeteiligung Erdverkabelung auf dem Trassee zwischen den Unterwerken Sins und Langacher |  | 2023-02-03 | 2023-02-03 ([ZG 2023/009](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2986/pdf_file)) |
+| [1021.019](1021.019%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Instandsetzung%20und%20den%20Umbau%20des%20Theilerhauses%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Instandsetzung und den Umbau des Theilerhauses an der Hofstrasse, Zug |  | 2023-05-12 | 2023-05-12 ([ZG 2023/021](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2999/pdf_file)) |
