@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [835.150](835.150%20Verordnung%20betreffend%20Zust%C3%A4ndigkeit%20und%20Organisation%20beim%20Vollzug%20der%20Arbeitslosenversicherung%E2%80%A6.md) | Verordnung betreffend Zuständigkeit und Organisation beim Vollzug der Arbeitslosenversicherung im Kanton Basel-Stadt |  | 2004-07-11 | 2016-02-17 ([BS 2016-017](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/314/pdf_file)) |
 | [835.200](835.200%20Gesetz%20betreffend%20den%20Fonds%20zur%20Bek%C3%A4mpfung%20der%20Arbeitslosigkeit.md) | Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit |  | 2003-12-23 | 2012-12-30 |
-| [835.204](835.204%20Verordnung%20betreffend%20Ausrichtung%20von%20Taggeldern%E2%80%A6%20%28Covid-19-Verordnung%20Kulturschaffende%29.md) | Verordnung betreffend Ausrichtung von Taggeldern zur Existenzsicherung von Kulturschaffenden | Covid-19-Verordnung Kulturschaffende | 2020-11-01 | 2022-02-23 |
 | [835.210](835.210%20Verordnung%20zum%20Gesetz%20betreffend%20den%20Fonds%20zur%20Bek%C3%A4mpfung%20der%20Arbeitslosigkeit.md) | Verordnung zum Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit |  | 1996-01-21 | 2009-01-01 |
 | [835.350](835.350%20Beschluss%20des%20Regierungsrates%20betreffend%20den%20Erlass%20eines%20Kassenreglements%20der%20%C3%96ffentlichen%E2%80%A6.md) | Beschluss des Regierungsrates betreffend den Erlass eines Kassenreglements der Öffentlichen Arbeitslosenkasse Basel-Stadt |  | 1985-01-01 | 2012-03-25 |
 | [835.500](835.500%20Gesetz%20betreffend%20kantonale%20Arbeitslosenhilfe%20%28ALHG%29.md) | Gesetz betreffend kantonale Arbeitslosenhilfe | ALHG | 2005-01-01 | 2005-01-01 |
