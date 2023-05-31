@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [2.2221](2.2221%20Gesetz%20zur%20Besetzung%20von%20Beh%C3%B6rden%20%28GBB%29.md) | Gesetz zur Besetzung von Behörden | GBB | 1995-06-01 | 2019-06-01 |
 | [2.2235](2.2235%20Leistung%20der%20Amtseide.md) | Leistung der Amtseide |  | 1869-05-02 | 1869-05-02 |
-| [2.2251](2.2251%20Nebenamtsverordnung.md) | Nebenamtsverordnung |  | 2004-06-01 | 2011-01-01 |
+| [2.2251](2.2251%20Nebenamtsverordnung.md) | Nebenamtsverordnung |  | 2004-06-01 | 2023-06-01 |
 | [2.2321](2.2321%20Gesetz%20%C3%BCber%20den%20Ausstand%20%28Ausstandsgesetz%2C%20AuG%29.md) | Gesetz über den Ausstand | Ausstandsgesetz, AuG | 1995-06-01 | 2021-01-01 |
 | [2.2345](2.2345%20Verordnung%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRPV%29.md) | Verordnung über die Verwaltungsrechtspflege | VRPV | 2004-07-01 | 2016-03-01 |
 | [2.2347](2.2347%20Reglement%20%C3%BCber%20die%20berufsm%C3%A4ssige%20Vertretung%20in%20Steuer-%20und%20Sozialversicherungssachen%20vor%20Obergericht.md) | Reglement über die berufsmässige Vertretung in Steuer- und Sozialversicherungssachen vor Obergericht |  | 2002-07-01 | 2002-07-01 |
