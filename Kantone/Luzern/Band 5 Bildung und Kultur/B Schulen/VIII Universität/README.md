@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 77](https://img.shields.io/badge/Erlasse-77-A3261F)
+![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
 
 ## Erlasse
 
@@ -54,6 +54,7 @@
 | [541o](541o%20Promotionsordnung%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern%20f%C3%BCr%20ein%20Doktorat%20der%20Philosophie%E2%80%A6.md) | Promotionsordnung der Theologischen Fakultät der Universität Luzern für ein Doktorat der Philosophie (Dr. phil.) in theologischen Studien |  | 2018-08-01 | 2018-08-01 ([LU 2018-047](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2282/pdf_file)) |
 | [541p](541p%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%28Certificate%20of%20Advanced%20Studies%2C%20CAS%29%20%C2%ABKirchliche%E2%80%A6.md) | Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies, CAS) «Kirchliche Jugendarbeit und Gemeindeanimation» an der Theologischen Fakultät der Universität Luzern | CAS Kirchliche Jugendarbeit und Gemeindeanimation | 2021-04-01 | 2023-02-01 ([LU 2023-007](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2710/pdf_file)) |
 | [541q](541q%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%28Certificate%20of%20Advanced%20Studies%2C%20CAS%29%20%C2%ABLebens%E2%80%A6.md) | Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies, CAS) «Lebens- und Glaubensfragen spirituell begleiten» an der Theologischen Fakultät der Universität Luzern | CAS Lebens- und Glaubensfragen spirituell begleiten | 2021-07-01 | 2023-06-01 ([LU 2023-042](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2745/pdf_file)) |
+| [541r](541r%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%28Certificate%20of%20Advanced%20Studies%2C%20CAS%29%20%C2%ABPhilosophy%2C%20Theology%E2%80%A6.md) | Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies, CAS) «Philosophy, Theology and Christianity» der Theologischen Fakultät der Universität Luzern |  | 2023-06-01 | 2023-06-01 ([LU 2023-043](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2746/pdf_file)) |
 | [542a](542a%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20die%20Bachelor-%20und%20Masterstufe%20der%20Kultur%E2%80%A6.md) | Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern |  | 2006-10-01 | 2022-08-01 ([LU 2022-041](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2658/pdf_file)) |
 | [542c](542c%20Promotionsordnung%20der%20Kultur-%20und%20Sozialwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern%E2%80%A6.md) | Promotionsordnung der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne |  | 2005-04-01 | 2020-08-01 ([LU 2020-024](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2444/pdf_file)) |
 | [542d](542d%20Reglement%20%C3%BCber%20das%20Weiterbildungsprogramm%20Interkulturelle%20Kommunikation%20der%20Universit%C3%A4t%20Luzern.md) | Reglement über das Weiterbildungsprogramm Interkulturelle Kommunikation der Universität Luzern |  | 2003-04-09 | 2009-01-01 |
