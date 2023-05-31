@@ -19,4 +19,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [531](531%20Bundesgesetz%20%C3%BCber%20die%20wirtschaftliche%20Landesversorgung%20%28Landesversorgungsgesetz%2C%20LVG%29.md) | Bundesgesetz vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG) | LVG | 2017-06-01 | 2023-05-01 ([AS 2022 545](https://fedlex.data.admin.ch/eli/oc/2022/545)) |
+| [531](531%20Bundesgesetz%20%C3%BCber%20die%20wirtschaftliche%20Landesversorgung%20%28Landesversorgungsgesetz%2C%20LVG%29.md) | Bundesgesetz vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG) | LVG | 2017-06-01 | 2023-06-01 ([AS 2022 528](https://fedlex.data.admin.ch/eli/oc/2022/528)) |
