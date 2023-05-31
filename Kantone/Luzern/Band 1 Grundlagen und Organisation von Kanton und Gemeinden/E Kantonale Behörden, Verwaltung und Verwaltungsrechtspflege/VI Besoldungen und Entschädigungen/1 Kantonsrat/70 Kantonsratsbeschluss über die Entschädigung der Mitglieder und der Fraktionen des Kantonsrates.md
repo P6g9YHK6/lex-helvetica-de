@@ -3,7 +3,7 @@ canton: "LU"
 nr: "70"
 title: "Kantonsratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates"
 link: "https://srl.lu.ch/app/de/texts_of_law/70"
-version_date: "2009-07-01"
+version_date: "2023-06-01"
 type: "Anderes"
 adopted: "2025-09-08"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonsratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates
 
-vom 25.05.2009 (Stand 01.07.2009)
+vom 25.05.2009 (Stand 01.06.2023)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -50,6 +50,10 @@ beschliesst:
 ## § 4 Fraktionsentschädigung <a id="art-4"></a>
 
 <sup>1</sup> Jede Fraktion erhält jährlich einen Grundbeitrag von 15 000 Franken sowie einen Zusatzbeitrag von 1000 Franken pro Mitglied. Ratsmitglieder, die keiner Fraktion angehören, erhalten einen jährlichen Beitrag von 1000 Franken.
+
+## § 4a Betreuungsbeiträge <a id="art-4a"></a>
+
+<sup>1</sup> Den Mitgliedern des Kantonsrates kann auf Antrag entsprechend den Voraussetzungen für die Angestellten des Kantons ein Beitrag an die Kosten der Kinderbetreuung ihrer vorschulpflichtigen Kinder zugesprochen werden. Dabei entspricht das Kantonsratsmandat einem Pensum von 20 Prozent.
 
 ## § 5 Aufhebung eines Erlasses <a id="art-5"></a>
 
