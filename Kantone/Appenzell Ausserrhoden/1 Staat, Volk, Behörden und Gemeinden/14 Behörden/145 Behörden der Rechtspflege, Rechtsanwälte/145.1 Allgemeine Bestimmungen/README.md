@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [145.12](145.12%20Besoldungsverordnung%20f%C3%BCr%20die%20gerichtlichen%20Organe.md) | Besoldungsverordnung für die gerichtlichen Organe |  | 2004-01-01 | 2020-01-01 |
+| [145.12](145.12%20Besoldungsverordnung%20f%C3%BCr%20die%20gerichtlichen%20Organe.md) | Besoldungsverordnung für die gerichtlichen Organe |  | 2004-01-01 | 2023-06-01 |
