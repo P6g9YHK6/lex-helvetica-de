@@ -4,7 +4,7 @@ nr: "50"
 title: "Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden"
 short: "Behördengesetz, BehG"
 link: "https://srl.lu.ch/app/de/texts_of_law/50"
-version_date: "2015-06-01"
+version_date: "2023-06-01"
 type: "Gesetz"
 adopted: "1970-11-17"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Behördengesetz, BehG)
 
-vom 17.11.1970 (Stand 01.06.2015)
+vom 17.11.1970 (Stand 01.06.2023)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -100,6 +100,10 @@ beschliesst:
 
 <sup>3</sup> Über Gegenstände seines Amtsgeheimnisses darf ein Behördenmitglied in Strafuntersuchungen, gerichtlichen Verfahren und Verwaltungsverfahren nur mit Zustimmung seiner Behörde als Zeuge, Partei oder Auskunftsperson aussagen oder Akten herausgeben.
 
+<sup>4</sup> Gegenüber der Aufsichts- und Kontrollkommission des Kantonsrates hat ein Behördenmitglied gemäss § 27c des Gesetzes über die Organisation und Geschäftsführung des Kantonsrates vom 28. Juni 1976[^art_9-1] ohne Zustimmung seiner Behörde Auskunft zu erteilen und Akten herauszugeben.
+
+[^art_9-1]: SRL Nr. [30](https://srl.lu.ch/data/30/de)
+
 ## § 10 … <a id="art-10"></a>
 
 ## § 11 … <a id="art-11"></a>
@@ -181,3 +185,4 @@ G XVII 711
 | 14.05.2012 | 01.06.2013 | § 12 Abs. 1 | geändert | G 2012 189 |
 | 14.05.2012 | 01.06.2013 | § 12 Abs. 2 | geändert | G 2012 189 |
 | 16.03.2015 | 01.06.2015 | § 8 Abs. 4 | eingefügt | G 2015 161 |
+| 20.03.2023 | 01.06.2023 | § 9 Abs. 4 | eingefügt | G 2023-051 |
