@@ -23,7 +23,7 @@
 | [612.7](612.7%20Gesetz%20%C3%BCber%20die%20Finanzierung%20der%203.%20Rhonekorrektion%20%28GFinR3%29.md) | Gesetz über die Finanzierung der 3. Rhonekorrektion | GFinR3 | 2019-05-01 | 2019-05-01 ([VS 2019-037](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/612/pdf_file)) |
 | [613.1](613.1%20Gesetz%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28GIFA%29.md) | Gesetz über den interkommunalen Finanzausgleich | GIFA | 2012-01-01 | 2012-01-01 |
 | [613.100](613.100%20Verordnung%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28VIFA%29.md) | Verordnung über den interkommunalen Finanzausgleich | VIFA | 2005-07-01 | 2012-01-01 |
-| [613.104](613.104%20Beschluss%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%202027.md) | Beschluss über den interkommunalen Finanzausgleich 2027 |  | 2019-06-28 | 2022-06-08 ([VS 2022-044](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1796/pdf_file)) |
+| [613.104](613.104%20Beschluss%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%202027.md) | Beschluss über den interkommunalen Finanzausgleich 2027 |  | 2019-06-28 | 2023-06-07 ([VS RO/AGS 2023-069](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2144/pdf_file)) |
 | [614.100](614.100%20Reglement%20betreffend%20das%20kantonale%20Finanzinspektorat%20%28RKFI%29.md) | Reglement betreffend das kantonale Finanzinspektorat | RKFI | 1995-09-29 | 1995-09-29 |
 | [616.1](616.1%20Subventionsgesetz%20%28SubG%29.md) | Subventionsgesetz | SubG | 1996-05-01 | 2011-01-01 |
 | [616.100](616.100%20Subventionsverordnung.md) | Subventionsverordnung |  | 1996-05-01 | 2015-10-09 |
