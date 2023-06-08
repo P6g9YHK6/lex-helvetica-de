@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [751.315](751.315%20Kantonsratsbeschluss%20betreffend%20Beteiligung%20des%20Kantons%20und%20der%20Gemeinden%20am%20Aktienkapital%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beteiligung des Kantons und der Gemeinden am Aktienkapital der Zugerland Verkehrsbetriebe AG |  | 1990-05-31 | 2011-02-05 ([ZG 31/10](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/712/pdf_file)) |
 | [751.316](751.316%20Kantonsratsbeschluss%20betreffend%20Darlehen%20an%20die%20SBB%20zur%20teilweisen%20Vorfinanzierung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Darlehen an die SBB zur teilweisen Vorfinanzierung der Durchmesserlinie Zürich |  | 2012-02-04 | 2012-02-04 ([ZG 31/106](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/805/pdf_file)) |
 | [751.41](751.41%20Vereinbarung%20zwischen%20den%20Kantonen%20Zug%20und%20Aargau%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20amtlichen%2C%20periodischen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zug und Aargau über die Durchführung von amtlichen, periodischen Nachprüfungen von Fahrzeugen |  | 2016-01-01 | 2016-01-01 ([ZG 2016/011](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2433/pdf_file)) |
+| [751.12-A1](751.12-A1%20Kantonsratsbeschluss%20%C3%BCber%20das%20Strassenbauprogramm%202023%E2%80%932030%20%28Anhang%201%20-%20Kostenkatalog%20Fixbetr%C3%A4ge%E2%80%A6.md) | Kantonsratsbeschluss über das Strassenbauprogramm 2023–2030 (Anhang 1: Kostenkatalog Fixbeträge Umbuchung von Spezialfinanzierung in die Verwaltungsrechnung) |  | 2023-06-09 | 2023-06-09 ([ZG 2023/027](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3004/pdf_file)) |
 | [751.14-A1](751.14-A1%20Gesetz%20%C3%BCber%20Strassen%20und%20Wege%20%28Anhang%201%20-%20Verzeichnis%20der%20Kantonsstrassen%20gem%C3%A4ss%20%C2%A7%205%20GSW%29.md) | Gesetz über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW) | GSW | 2010-02-20 | 2021-06-21 ([ZG 2021/033](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2857/pdf_file)) |
 | [751.14-A2](751.14-A2%20Gesetz%20%C3%BCber%20Strassen%20und%20Wege%20%28Anhang%202%20-%20Verzeichnis%20der%20Radstrecken%20gem%C3%A4ss%20%C2%A7%205%20GSW%29.md) | Gesetz über Strassen und Wege (Anhang 2: Verzeichnis der Radstrecken gemäss § 5 GSW) | GSW | 2012-01-01 | 2012-01-01 ([ZG 29/65](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/307/pdf_file)) |
 | [751.14-A3](751.14-A3%20Gesetz%20%C3%BCber%20Strassen%20und%20Wege%20%28Anhang%203%20-%20Verzeichnis%20der%20Wanderwege%20gem%C3%A4ss%20%C2%A7%205%20GSW%29.md) | Gesetz über Strassen und Wege (Anhang 3: Verzeichnis der Wanderwege gemäss § 5 GSW) | GSW | 2012-01-01 | 2012-01-01 ([ZG 29/65](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/307/pdf_file)) |
