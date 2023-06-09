@@ -11,7 +11,7 @@
 | [490](490%20Energiegesetz%20%28EnG%20BL%29.md) | Energiegesetz | EnG BL | 2004-03-01 | 2020-05-01 ([BL 2020.038](https://bl.clex.ch/api/de/change_documents/file_dictionaries/650/pdf_file)) |
 | [490.1](490.1%20Dekret%20zum%20Energiegesetz.md) | Dekret zum Energiegesetz |  | 2017-07-01 | 2017-07-01 ([BL 2017.012](https://bl.clex.ch/api/de/change_documents/file_dictionaries/342/pdf_file)) |
 | [490.10](490.10%20Energief%C3%B6rderverordnung%20%28EnFV%20BL%29.md) | Energieförderverordnung | EnFV BL | 2002-01-01 | 2022-04-01 ([BL 2022.045](https://bl.clex.ch/api/de/change_documents/file_dictionaries/908/pdf_file)) |
-| [490.11](490.11%20Energieverordnung%20%28EnV%20BL%29.md) | Energieverordnung | EnV BL | 2005-07-01 | 2022-03-01 ([BL 2022.018](https://bl.clex.ch/api/de/change_documents/file_dictionaries/880/pdf_file)) |
+| [490.11](490.11%20Energieverordnung%20%28EnV%20BL%29.md) | Energieverordnung | EnV BL | 2005-07-01 | 2023-06-10 ([BL 2023.040](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1022/pdf_file)) |
 | [490.20](490.20%20Verordnung%20%C3%BCber%20Rohrleitungsanlagen%20mit%20einem%20Betriebsdruck%20bis%205%20bar.md) | Verordnung über Rohrleitungsanlagen mit einem Betriebsdruck bis 5 bar |  | 2005-01-01 | 2005-01-01 |
 | [493](493%20Verleihung%20f%C3%BCr%20die%20Errichtung%20einer%20Wasserkraftanlage%20im%20Rhein%20bei%20Birsfelden%20%5B1%5D.md) | Verleihung für die Errichtung einer Wasserkraftanlage im Rhein bei Birsfelden [1] |  | 1951-01-01 | 1951-01-01 |
 | [493.1](493.1%20Verleihung%20f%C3%BCr%20die%20Erweiterung%20der%20Wassernutzung%20des%20Rheins%20beim%20Kraftwerk%20Birsfelden.md) | Verleihung für die Erweiterung der Wassernutzung des Rheins beim Kraftwerk Birsfelden |  | 1963-05-15 | 1963-05-15 |
