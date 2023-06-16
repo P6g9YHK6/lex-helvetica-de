@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.24](211.24%20Kindes-%20und%20Erwachsenenschutzverordnung%20%28KESV%29.md) | Kindes- und Erwachsenenschutzverordnung | KESV | 2013-01-01 | 2023-04-01 |
+| [211.24](211.24%20Kindes-%20und%20Erwachsenenschutzverordnung%20%28KESV%29.md) | Kindes- und Erwachsenenschutzverordnung | KESV | 2013-01-01 | 2023-06-17 |
