@@ -34,4 +34,4 @@
 | [131.233](131.233%20Verfassung%20von%20Republik%20und%20Kanton%20Neuenburg.md) | Verfassung von Republik und Kanton Neuenburg, vom 24. September 2000 |  | 2002-01-01 | 2022-09-22 |
 | [131.234](131.234%20Verfassung%20der%20Republik%20und%20des%20Kantons%20Genf%20%281847%29.md) | Verfassung der Republik und des Kantons Genf, vom 24. Mai 1847 |  | 1847-05-25 | 2013-09-23 |
 | [131.234](131.234%20Verfassung%20der%20Republik%20und%20des%20Kantons%20Genf%20%28KV-GE%29.md) | Verfassung der Republik und des Kantons Genf, vom 14. Oktober 2012 (KV-GE) | KV-GE | 2013-06-01 | 2023-03-06 |
-| [131.235](131.235%20Verfassung%20der%20Republik%20und%20des%20Kantons%20Jura.md) | Verfassung der Republik und des Kantons Jura, vom 20. März 1977 |  | 1977-03-20 | 2017-06-12 |
+| [131.235](131.235%20Verfassung%20der%20Republik%20und%20des%20Kantons%20Jura.md) | Verfassung der Republik und des Kantons Jura, vom 20. März 1977 |  | 1977-03-20 | 2023-06-18 |
