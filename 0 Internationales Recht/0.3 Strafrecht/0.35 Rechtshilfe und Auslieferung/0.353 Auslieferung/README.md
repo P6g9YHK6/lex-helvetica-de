@@ -14,7 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.353.1](0.353.1%20Europ%C3%A4isches%20Auslieferungs%C3%BCbereinkommen%20%281957%29.md) | Europäisches Auslieferungsübereinkommen vom 13. Dezember 1957 |  | 1967-03-20 | 2016-11-01 ([AS 1967 805](https://fedlex.data.admin.ch/eli/oc/1967/805_845_839)) |
+| [0.353.1](0.353.1%20Europ%C3%A4isches%20Auslieferungs%C3%BCbereinkommen%20%281957%29.md) | Europäisches Auslieferungsübereinkommen vom 13. Dezember 1957 |  | 1967-03-20 | 2023-06-28 ([AS 2023 348](https://fedlex.data.admin.ch/eli/oc/2023/348)) |
 | [0.353.11](0.353.11%20Zusatzprotokoll%20zum%20Europ%C3%A4ischen%20Auslieferungs%C3%BCbereinkommen%20%281975%29.md) | Zusatzprotokoll vom 15. Oktober 1975 zum Europäischen Auslieferungsübereinkommen |  | 1985-06-09 | 2018-01-26 ([AS 1985 712](https://fedlex.data.admin.ch/eli/oc/1985/712_712_712)) |
 | [0.353.12](0.353.12%20Zweites%20Zusatzprotokoll%20zum%20Europ%C3%A4ischen%20Auslieferungs%C3%BCbereinkommen%20%281978%29.md) | Zweites Zusatzprotokoll vom 17. März 1978 zum Europäischen Auslieferungsübereinkommen |  | 1985-06-09 | 2020-09-15 ([AS 1985 712](https://fedlex.data.admin.ch/eli/oc/1985/712_712_712)) |
 | [0.353.13](0.353.13%20Drittes%20Zusatzprotokoll%20zum%20Europ%C3%A4ischen%20Auslieferungs%C3%BCbereinkommen%20%282010%29.md) | Drittes Zusatzprotokoll vom 10. November 2010 zum Europäischen Auslieferungsübereinkommen |  | 2016-11-01 | 2019-05-17 ([AS 2016 3581](https://fedlex.data.admin.ch/eli/oc/2016/605)) |
