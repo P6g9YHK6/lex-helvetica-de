@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [0.423.12](0.423.12%20Vollzugs%C3%BCbereinkommen%20%C3%BCber%20ein%20Programm%20f%C3%BCr%20gemeinsame%20Forschung%20und%20Entwicklung%20im%20Hinblick%20auf%E2%80%A6%20%281976%29.md) | Vollzugsübereinkommen vom 20. Mai 1976 über ein Programm für gemeinsame Forschung und Entwicklung im Hinblick auf den Bau einer intensiven Neutronenquelle (mit Anhang) |  | 1980-02-22 | 1980-02-22 ([AS 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.131](0.423.131%20Satzung%20des%20ERIC%20Europ%C3%A4ische%20Spallationsquelle%20%28ESS%29.md) | Satzung vom 19. August 2015 des ERIC Europäische Spallationsquelle (ESS) (mit Anhängen) |  | 2015-09-01 | 2015-09-01 ([AS 2016 1615](https://fedlex.data.admin.ch/eli/oc/2016/297)) |
 | [0.423.131.1](0.423.131.1%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihre%20Teilnahme%20an%20der%20Europ%C3%A4ischen%20Spallationsneutronenquelle%20%28ESS%29%E2%80%A6%20%28ERIC%29.md) | Erklärung der Schweiz vom 13. Juli 2015 über ihre Teilnahme an der Europäischen Spallationsneutronenquelle (ESS), gegründet als Konsortium für eine Europäische Forschungsinfrastruktur (ERIC) |  | 2015-09-01 | 2015-09-01 ([AS 2016 1615](https://fedlex.data.admin.ch/eli/oc/2016/297)) |
+| [0.423.136.1](0.423.136.1%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20EPOS%20ERIC%20%282023%29.md) | Erklärung der Schweiz vom 11. April 2023 über ihren Beitritt zu EPOS ERIC |  | 2023-06-28 | 2023-06-28 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.14](0.423.14%20Abkommen%20mit%20dem%20Institut%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20%C3%BCber%20die%20wissenschaftliche%E2%80%A6%20%282019%E2%80%932023%29.md) | Abkommen vom 15. Juli 2019 zwischen der Schweizerischen Eidgenossenschaft und dem Institut Max von Laue-Paul Langevin (ILL) über die wissenschaftliche Mitgliedschaft der Schweiz (20192023) |  | 2019-01-01 | 2019-01-01 ([AS 2019 2581](https://fedlex.data.admin.ch/eli/oc/2019/480)) |
 | [0.423.31](0.423.31%20Vollzugs%C3%BCbereinkommen%20%C3%BCber%20ein%20Programm%20f%C3%BCr%20die%20Entwicklung%20und%20Erprobung%20von%20Sonnen-Heiz%E2%80%A6%20%281976%29.md) | Vollzugsübereinkommen vom 20. Dezember 1976 über ein Programm für die Entwicklung und Erprobung von Sonnen-Heiz- und -Kühlsystemen (mit Anhängen) |  | 1980-02-22 | 1980-02-22 ([AS 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.32](0.423.32%20Vollzugs%C3%BCbereinkommen%20%C3%BCber%20die%20Erstellung%20eines%20Projekts%20f%C3%BCr%20kleine%20Sonnenkraftwerke%20%281977%29.md) | Vollzugsübereinkommen vom 6. Oktober 1977 über die Erstellung eines Projekts für kleine Sonnenkraftwerke (mit Anhängen) |  | 1980-02-22 | 1980-02-22 ([AS 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
