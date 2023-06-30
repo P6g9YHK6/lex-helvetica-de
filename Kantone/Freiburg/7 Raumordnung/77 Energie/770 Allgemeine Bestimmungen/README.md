@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [770.1](770.1%20Energiegesetz%20%28EnGe%29.md) | Energiegesetz | EnGe | 2000-10-01 | 2023-06-01 ([FR 2023_015](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8973/pdf_file)) |
-| [770.11](770.11%20Energiereglement%20%28EnR%29.md) | Energiereglement | EnR | 2001-03-01 | 2023-03-01 ([FR 2023_018](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8963/pdf_file)) |
+| [770.11](770.11%20Energiereglement%20%28EnR%29.md) | Energiereglement | EnR | 2001-03-01 | 2023-07-01 ([FR 2023_053](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9087/pdf_file)) |
 | [770.21](770.21%20Verordnung%20%C3%BCber%20den%20Sachplan%20Energie.md) | Verordnung über den Sachplan Energie |  | 2002-03-01 | 2012-01-01 ([FR 2011_135](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3281/pdf_file)) |
 | [770.32](770.32%20Verordnung%20%C3%BCber%20die%20obligatorische%20Kontrolle%20der%20Feuerungsanlagen%20%28KFAV%29.md) | Verordnung über die obligatorische Kontrolle der Feuerungsanlagen | KFAV | 1986-04-01 | 2021-10-08 ([FR 2021_118](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6859/pdf_file)) |
 | [770.4](770.4%20Gesetz%20%C3%BCber%20den%20kantonalen%20Energiefonds.md) | Gesetz über den kantonalen Energiefonds |  | 2011-07-01 | 2011-07-01 ([FR 2011_040](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2681/pdf_file)) |
