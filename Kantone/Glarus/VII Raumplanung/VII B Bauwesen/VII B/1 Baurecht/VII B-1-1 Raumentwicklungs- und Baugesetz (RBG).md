@@ -4,7 +4,7 @@ nr: "VII B/1/1"
 title: "Raumentwicklungs- und Baugesetz"
 short: "RBG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.1"
-version_date: "2018-07-01"
+version_date: "2023-07-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (RBG)
 
-Vom 02.05.2010 (Stand 01.07.2018)
+Vom 02.05.2010 (Stand 01.07.2023)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -718,7 +718,7 @@ Vom 02.05.2010 (Stand 01.07.2018)
 
 <sup>6</sup> Unterirdische Gebäude und Gebäudeteile unterliegen keinen Abstandsvorschriften.
 
-<sup>7</sup> Die Einhaltung der Grenzabstandsvorschriften bzw. das Vorliegen einer nachbarrechtlichen Abmachung ist von der Baubewilligungsbehörde zu prüfen. Diese Abmachung hat in Form einer im Grundbuch eingetragenen Dienstbarkeit vorzuliegen.
+<sup>7</sup> Die Einhaltung der Grenzabstandsvorschriften bzw. das Vorliegen einer nachbarrechtlichen Abmachung ist von der Baubewilligungsbehörde zu prüfen. Diese Abmachung hat in Form einer im Grundbuch eingetragenen Dienstbarkeit bis zur Baufreigabe vorzuliegen.
 
 <sup>8</sup> Inhaltlich unklare nachbarrechtliche Abmachungen sind auf dem zivilrechtlichen Weg zu klären. Die Baubewilligung ist zu erteilen.
 
@@ -1062,8 +1062,4 @@ Vom 02.05.2010 (Stand 01.07.2018)
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. Juli 2011[^footer-1]
-
 SBE XI/5 353
-
-[^footer-1]: B RR vom 7. Juni 2011
