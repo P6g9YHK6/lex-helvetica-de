@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [946.231](946.231%20Bundesgesetz%20%C3%BCber%20die%20Durchsetzung%20von%20internationalen%20Sanktionen%20%28Embargogesetz%2C%20EmbG%29.md) | Bundesgesetz vom 22. März 2002 über die Durchsetzung von internationalen Sanktionen (Embargogesetz, EmbG) | EmbG | 2003-01-01 | 2022-01-01 ([AS 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
+| [946.231](946.231%20Bundesgesetz%20%C3%BCber%20die%20Durchsetzung%20von%20internationalen%20Sanktionen%20%28Embargogesetz%2C%20EmbG%29.md) | Bundesgesetz vom 22. März 2002 über die Durchsetzung von internationalen Sanktionen (Embargogesetz, EmbG) | EmbG | 2003-01-01 | 2023-07-01 ([AS 2023 259](https://fedlex.data.admin.ch/eli/oc/2023/259)) |
 | [946.231.10](946.231.10%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20bestimmten%20Personen%20in%20Zusammenhang%20mit%20dem%20Attentat%20auf%20Rafik%E2%80%A6.md) | Verordnung vom 21. Dezember 2005 über Massnahmen gegenüber bestimmten Personen in Zusammenhang mit dem Attentat auf Rafik Hariri |  | 2006-01-10 | 2023-06-01 ([AS 2023 236](https://fedlex.data.admin.ch/eli/oc/2023/236)) |
 | [946.231.11](946.231.11%20Verordnung%20%C3%BCber%20den%20internationalen%20Handel%20mit%20Rohdiamanten%20%28Diamantenverordnung%29.md) | Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung) |  | 2003-01-01 | 2022-01-19 ([AS 2022 18](https://fedlex.data.admin.ch/eli/oc/2022/18)) |
 | [946.231.116.9](946.231.116.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Belarus.md) | Verordnung vom 16. März 2022 über Massnahmen gegenüber Belarus |  | 2022-03-16 | 2022-11-16 ([AS 2022 679](https://fedlex.data.admin.ch/eli/oc/2022/679)) |
