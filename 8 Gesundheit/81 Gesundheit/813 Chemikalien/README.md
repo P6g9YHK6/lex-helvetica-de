@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [813.1](813.1%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20vor%20gef%C3%A4hrlichen%20Stoffen%20und%20Zubereitungen%20%28Chemikaliengesetz%2C%20ChemG%29.md) | Bundesgesetz vom 15. Dezember 2000 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG) | ChemG | 2005-01-01 | 2017-01-01 ([AS 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
+| [813.1](813.1%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20vor%20gef%C3%A4hrlichen%20Stoffen%20und%20Zubereitungen%20%28Chemikaliengesetz%2C%20ChemG%29.md) | Bundesgesetz vom 15. Dezember 2000 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG) | ChemG | 2005-01-01 | 2023-07-01 ([AS 2023 259](https://fedlex.data.admin.ch/eli/oc/2023/259)) |
 | [813.11](813.11%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20gef%C3%A4hrlichen%20Stoffen%20und%20Zubereitungen%20%28Chemikalienverordnung%2C%20ChemV%29.md) | Verordnung vom 5. Juni 2015 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV) | ChemV | 2015-07-01 | 2023-04-24 ([AS 2023 193](https://fedlex.data.admin.ch/eli/oc/2023/193)) |
 | [813.112.1](813.112.1%20Verordnung%20%C3%BCber%20die%20Gute%20Laborpraxis%20%28GLPV%29.md) | Verordnung vom 18. Mai 2005 über die Gute Laborpraxis (GLPV) | GLPV | 2005-08-01 | 2012-12-01 ([AS 2012 6103](https://fedlex.data.admin.ch/eli/oc/2012/724)) |
 | [813.113.11](813.113.11%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Chemikalien-Ansprechperson.md) | Verordnung des EDI vom 28. Juni 2005 über die Chemikalien-Ansprechperson |  | 2005-08-01 | 2015-07-01 ([AS 2015 1981](https://fedlex.data.admin.ch/eli/oc/2015/367)) |
