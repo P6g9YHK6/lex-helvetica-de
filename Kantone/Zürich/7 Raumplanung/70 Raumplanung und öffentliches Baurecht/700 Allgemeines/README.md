@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [700.1](700.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2006-01-01 | 2022-09-01 |
+| [700.1](700.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2006-01-01 | 2023-07-01 |
 | [700.2](700.2%20Allgemeine%20Bauverordnung%20%28ABV%29.md) | Allgemeine Bauverordnung | ABV | 2004-01-01 | 2021-08-01 |
 | [700.21](700.21%20Besondere%20Bauverordnung%20I%20%28BBV%20I%29.md) | Besondere Bauverordnung I | BBV I | 2005-07-01 | 2022-09-01 |
 | [700.211](700.211%20W%C3%A4rmed%C3%A4mmvorschriften%20%28WDV%29.md) | Wärmedämmvorschriften | WDV | 1997-07-22 | 2022-09-01 |
