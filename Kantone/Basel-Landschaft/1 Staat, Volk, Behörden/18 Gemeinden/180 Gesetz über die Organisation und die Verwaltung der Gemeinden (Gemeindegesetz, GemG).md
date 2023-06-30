@@ -2,9 +2,9 @@
 canton: "BL"
 nr: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
-short: "Gemeindegesetz"
+short: "Gemeindegesetz, GemG"
 link: "https://bl.clex.ch/app/de/texts_of_law/180"
-version_date: "2023-04-01"
+version_date: "2023-07-01"
 type: "Gesetz"
 adopted: "1970-05-28"
 in_force_since: "2006-08-01"
@@ -13,9 +13,9 @@ source_format: "lexwork"
 
 # Gesetz über die Organisation und die Verwaltung der Gemeinden
 
-(Gemeindegesetz)
+(Gemeindegesetz, GemG)
 
-Vom 28.05.1970 (Stand 01.04.2023)
+Vom 28.05.1970 (Stand 01.07.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -92,7 +92,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die Mitglieder des Regierungsrats und des Kantonsgerichts sowie die Gemeindeangestellten dürfen nicht den Gemeindebehörden und den Kontrollorganen angehören. Lehrkräfte an Gemeinde- oder an Kreisschulen dürfen nicht den Behörden und Kontrollorganen der Gemeinde bzw. der beteiligten Gemeinden angehören, ausser die Gemeindeordnung sieht die Vereinbarkeit vor. Vorbehalten sind die besonderen, für die einzelnen Gemeindebehörden geltenden Unvereinbarkeiten und Vereinbarkeiten.
 
-<sup>2</sup> Die Gemeindeangestellten dürfen dem Einwohnerrat sowie den kollegial zusammengesetzten Hilfsorganen (§§ 104 bis 106) angehören. Nebenbeschäftigte Gemeindeangestellte dürfen mit Bewilligung des Regierungsrats dem Gemeinderat angehören.
+<sup>2</sup> Die Gemeindeangestellten dürfen dem Einwohnerrat sowie den kollegial zusammengesetzten Hilfsorganen (§§ 104–106) angehören. Nebenbeschäftigte Gemeindeangestellte dürfen mit Bewilligung des Regierungsrats dem Gemeinderat sowie den übrigen Gemeindebehörden (§§ 91–95) angehören.
 
 <sup>3</sup> Der Regierungsrat bezeichnet die Funktionen in der kantonalen Verwaltung, die mit der Mitgliedschaft in bestimmten Gemeindebehörden und Kontrollorganen unvereinbar sind.
 
@@ -762,17 +762,20 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Ein Beschluss der Gemeindeversammlung wird der Urnenabstimmung unterstellt, wenn dies 10% der Stimmberechtigten verlangen. Bei mehr als 5'000 Stimmberechtigten genügen 500 Unterschriften.
 
-<sup>2</sup> Das Begehren ist innert 30 Tagen seit der Beschlussfassung einzureichen.
+<sup>2</sup> Das Begehren ist innert 30 Tagen seit der Beschlussfassung einzureichen. Für die Berechnung der Frist gilt sinngemäss das Gesetz über die politischen Rechte[^art_49-1].
+
+<sup>2<sup>bis</sup></sup> Die Urnenabstimmung über einen Ablehnungsbeschluss erfolgt über diejenige Fassung des Geschäfts, die in der Schlussabstimmung abgelehnt worden ist.
 
 <sup>3</sup> Vom Referendum sind ausgenommen:
 
 - a. Beschlüsse über Budget, Nachtragskredite zum Budget, Rechnung und Steuerfuss;
 - b. Wahlen;
-- c. Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung[^art_49-1];
-- d. Ablehnungsbeschlüsse;
+- c. Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung[^art_49-2];
+- d. …
 - e. Verfahrensbeschlüsse (Protokollgenehmigung, Behandlungsreihenfolge, Eintreten, Rückweisung, Kenntnisnahme, Erheblicherklärung und dgl.).
 
-[^art_49-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art49)
+[^art_49-1]: [SGS 120](https://bl.clex.ch/data/120/de)
+[^art_49-2]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art49)
 
 ###### § 49a Initiative auf Einführung des Initiativrechts sowie auf Einführung der ausserordentlichen Gemeindeorganisation (Einführungsinitiative) <a id="art-49a"></a>
 
@@ -1364,6 +1367,8 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die Geschäftsprüfungskommission kann in die Akten sämtlicher Organe und Verwaltungszweige Einsicht nehmen, soweit sie diese zur Erfüllung des gesetzlichen Auftrags benötigt. Soweit es zur Wahrung schutzwürdiger privater Interessen, zum Schutz der Persönlichkeit oder aus Rücksicht auf ein hängiges Verfahren unerlässlich ist, können die Organe und Verwaltungsstellen anstelle der Herausgabe von Amtsakten einen besonderen Bericht erstatten.
 
+<sup>1<sup>bis</sup></sup> Die Geschäftsprüfungskommission kann für komplexe Sachverhalte und Fragen aussenstehende Fachpersonen zuziehen.
+
 <sup>2</sup> Die Mitglieder der Organe und der Verwaltungsstellen sind verpflichtet, der Geschäftsprüfungskommission Auskunft zu erteilen.
 
 ###### 3.3.1.6.3 Zusammengelegte Kontrollorgane
@@ -1745,7 +1750,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Die Bürgergemeinde kann eine Geschäftsprüfungskommission wählen. Sie kann auch einen Ausschuss der Bürgerkommission oder die Rechnungsprüfungskommission mit den Aufgaben der Geschäftsprüfungskommission beauftragen.
 
-<sup>3</sup> Die §§ 98 bis 103 gelten sinngemäss.
+<sup>3</sup> Die §§ 98–103a gelten sinngemäss.
 
 ###### § 149 Kollegiale Hilfsorgane <a id="art-149"></a>
 
@@ -2297,7 +2302,7 @@ Fundstelle: GS 24.293
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/15613)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16029)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -2882,3 +2887,11 @@ Fundstelle: GS 24.293
 | 30.06.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.088 |
 | 15.09.2022 | 01.04.2023 | § 185b | eingefügt | GS 2023.018 |
 | 15.09.2022 | 01.04.2023 | Anhang 1 | Inhalt geändert | GS 2023.018 |
+| 09.02.2023 | 01.07.2023 | Erlasstitel | geändert | GS 2023.032 |
+| 09.02.2023 | 01.07.2023 | § 9 Abs. 2 | geändert | GS 2023.032 |
+| 09.02.2023 | 01.07.2023 | § 49 Abs. 2 | geändert | GS 2023.032 |
+| 09.02.2023 | 01.07.2023 | § 49 Abs. 2<sup>bis</sup> | eingefügt | GS 2023.032 |
+| 09.02.2023 | 01.07.2023 | § 49 Abs. 3, Bst. d. | aufgehoben | GS 2023.032 |
+| 09.02.2023 | 01.07.2023 | § 103 Abs. 1<sup>bis</sup> | eingefügt | GS 2023.032 |
+| 09.02.2023 | 01.07.2023 | § 148 Abs. 3 | geändert | GS 2023.032 |
+| 09.02.2023 | 01.07.2023 | Anhang 1 | Inhalt geändert | GS 2023.032 |
