@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.412.41](211.412.41%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland%20%28BewG%29.md) | Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland (BewG) | BewG | 1985-01-01 | 2021-03-01 ([AS 2021 85](https://fedlex.data.admin.ch/eli/oc/2021/85)) |
+| [211.412.41](211.412.41%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland%20%28BewG%29.md) | Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland (BewG) | BewG | 1985-01-01 | 2023-07-01 ([AS 2023 254](https://fedlex.data.admin.ch/eli/oc/2023/254)) |
 | [211.412.411](211.412.411%20Verordnung%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland%20%28BewV%29.md) | Verordnung vom 1. Oktober 1984 über den Erwerb von Grundstücken durch Personen im Ausland (BewV) | BewV | 1985-01-01 | 2022-11-09 ([AS 2022 656](https://fedlex.data.admin.ch/eli/oc/2022/656)) |

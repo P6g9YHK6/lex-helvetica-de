@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [747.11](747.11%20Bundesgesetz%20%C3%BCber%20das%20Schiffsregister.md) | Bundesgesetz vom 28. September 1923 über das Schiffsregister |  | 1924-04-01 | 2011-01-01 ([AS 2010 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)) |
+| [747.11](747.11%20Bundesgesetz%20%C3%BCber%20das%20Schiffsregister.md) | Bundesgesetz vom 28. September 1923 über das Schiffsregister |  | 1924-04-01 | 2023-07-01 ([AS 2023 254](https://fedlex.data.admin.ch/eli/oc/2023/254)) |
 | [747.111](747.111%20Schiffsregisterverordnung.md) | Schiffsregisterverordnung vom 16. Juni 1986 |  | 1986-07-15 | 1992-01-01 ([AS 1991 2542](https://fedlex.data.admin.ch/eli/oc/1991/2542_2542_2542)) |
