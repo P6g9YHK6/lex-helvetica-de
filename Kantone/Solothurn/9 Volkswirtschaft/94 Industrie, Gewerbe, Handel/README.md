@@ -14,7 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [940.11](940.11%20Wirtschafts-%20und%20Arbeitsgesetz%20%28WAG%29.md) | Wirtschafts- und Arbeitsgesetz | WAG | 2016-01-01 | 2021-01-01 |
+| [940.11](940.11%20Wirtschafts-%20und%20Arbeitsgesetz%20%28WAG%29.md) | Wirtschafts- und Arbeitsgesetz | WAG | 2016-01-01 | 2023-07-01 ([SO GS 2022, 24](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1534/pdf_file)) |
 | [940.12](940.12%20Verordnung%20zum%20Wirtschafts-%20und%20Arbeitsgesetz%20%28VWAG%29.md) | Verordnung zum Wirtschafts- und Arbeitsgesetz | VWAG | 2016-01-01 | 2021-03-01 |
 | [940.20](940.20%20Gesetz%20%C3%BCber%20H%C3%A4rtefallmassnahmen%20f%C3%BCr%20Unternehmen%20im%20Zusammenhang%20mit%20Covid-19%20%28Covid-19-H%C3%A4rtefallgesetz%29.md) | Gesetz über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19 | Covid-19-Härtefallgesetz | 2022-01-01 | 2023-02-23 ([SO GS 2022, 45](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1521/pdf_file)) |
 | [941.21](941.21%20Energiegesetz.md) | Energiegesetz |  | 1992-07-01 | 2015-01-01 ([SO GS 2014, 69](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1005/pdf_file)) |
