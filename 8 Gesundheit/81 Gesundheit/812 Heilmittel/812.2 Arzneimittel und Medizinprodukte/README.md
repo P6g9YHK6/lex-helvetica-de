@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [812.21](812.21%20Bundesgesetz%20%C3%BCber%20Arzneimittel%20und%20Medizinprodukte%20%28Heilmittelgesetz%2C%20HMG%29.md) | Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) | HMG | 2002-01-01 | 2022-01-01 ([AS 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
+| [812.21](812.21%20Bundesgesetz%20%C3%BCber%20Arzneimittel%20und%20Medizinprodukte%20%28Heilmittelgesetz%2C%20HMG%29.md) | Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) | HMG | 2002-01-01 | 2023-07-01 ([AS 2023 259](https://fedlex.data.admin.ch/eli/oc/2023/259)) |
 | [812.211](812.211%20Verordnung%20%C3%BCber%20die%20Pharmakop%C3%B6e%20%28Pharmakop%C3%B6everordnung%2C%20PhaV%29.md) | Verordnung vom 17. Oktober 2001 über die Pharmakopöe (Pharmakopöeverordnung, PhaV) | PhaV | 2002-01-01 | 2010-10-01 ([AS 2010 4029](https://fedlex.data.admin.ch/eli/oc/2010/583)) |
 | [812.212.1](812.212.1%20Verordnung%20%C3%BCber%20die%20Bewilligungen%20im%20Arzneimittelbereich%20%28Arzneimittel-Bewilligungsverordnung%3B%20AMBV%29.md) | Verordnung vom 14. November 2018 über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung; AMBV) | AMBV | 2019-01-01 | 2023-01-23 ([AS 2022 698](https://fedlex.data.admin.ch/eli/oc/2022/698)) |
 | [812.212.21](812.212.21%20Verordnung%20%C3%BCber%20die%20Arzneimittel%20%28Arzneimittelverordnung%2C%20VAM%29.md) | Verordnung vom 21. September 2018 über die Arzneimittel (Arzneimittelverordnung, VAM) | VAM | 2019-01-01 | 2023-06-01 ([AS 2023 230](https://fedlex.data.admin.ch/eli/oc/2023/230)) |
