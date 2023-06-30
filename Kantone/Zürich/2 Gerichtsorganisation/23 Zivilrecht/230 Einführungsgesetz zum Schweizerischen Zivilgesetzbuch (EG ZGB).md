@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2022-07-01"
+version_date: "2023-07-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -483,27 +483,7 @@ bei einer zum Betrieb eines Gewerbes oder einer Fabrik dienenden Liegenschaft (F
 
 §§ 145–147.[^n64]
 
-##### § 148. <a id="art-148"></a>
-
-<sup>1</sup> Das Bergwerkregal erstreckt sich auf alle metallischen Erze, auf alle Salzarten und die Salzquellen und auf alle fossilen Brenn- und Leuchtstoffe, wie Schwefel, Stein-, Braun- und Schieferkohle.
-
-<sup>2</sup> Unter das Regal fallen nicht: Steinbrüche, Erden, Salpeter, Heilquellen, Torf.
-
-##### § 149. <a id="art-149"></a>
-
-<sup>1</sup> Werden auf einem Grundstück Stoffe gefunden, auf welche sich das Bergwerkregal erstreckt, so kann der Staat dem Finder die Berggerechtigkeit verleihen.
-
-<sup>2</sup> Die Verleihung erfolgt für einen oder mehrere Stoffe und in einer nach den Umständen zu bemessenden, zeitlich und örtlich bestimmten Ausdehnung, wobei auf Ermöglichung einer rationellen Ausbeutung Rücksicht zu nehmen und das Heimfallsrecht zu regeln ist.
-
-<sup>3</sup> Der Regierungsrat kann eine angemessene Konzessionsgebühr festsetzen, die nach der nutzbaren Förderung und der örtlichen und zeitlichen Ausdehnung der Verleihung zu bemessen ist.
-
-<sup>4</sup> Der Staat kann die Ausbeutung selbst betreiben. In diesem Falle hat der Finder Anspruch auf Entschädigung für seine Bemühungen.
-
-##### § 150. <a id="art-150"></a>
-
-<sup>1</sup> Der Grundeigentümer hat Anspruch auf Ersatz allen Schadens.
-
-<sup>2</sup> Die Festsetzung der Entschädigung erfolgt nach den Grundsätzen des Expropriationsrechts[^n14].
+§§ 148–150.[^n84]
 
 #### C. Inhalt und Beschränkungen des Grundeigentums
 
@@ -545,9 +525,7 @@ Besteht das angrenzende Land aus Waldboden, so dürfen Sträucher und Bäume jed
 
 Die Klage auf Beseitigung von Bäumen und Sträuchern, welche näher an der Grenze stehen, als nach den vorstehenden Bestimmungen gestattet ist, steht nur dem Eigentümer des benachbarten Landes zu; sie verjährt
 
-a. nach fünf Jahren seit der Pflanzung des näher stehenden Baumes oder bei Nachzucht von Wald nach dem Abtrieb des alten Bestandes,
-
-b. bei Umwandlung von Kulturland in Wald, wenn die für die Waldbeurteilung massgebenden Waldbäume und -sträucher 20 Jahre alt sind.
+a. nach fünf Jahren seit der Pflanzung des näher stehenden Baumes oder bei Nachzucht von Wald nach dem Abtrieb des alten Bestandes, b. bei Umwandlung von Kulturland in Wald, wenn die für die Waldbeurteilung massgebenden Waldbäume und -sträucher 20 Jahre alt sind.
 
 ##### § 174. <a id="art-174"></a>
 
@@ -587,7 +565,9 @@ Für das Zuschneiden der Grünhecken und die Reparatur von Grenzmauern darf der 
 
 ##### § 180. <a id="art-180"></a>
 
-Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planungs- und Baugesetz[^n10], das Strassengesetz[^n12], das Wassergesetz[^n13], das Forstgesetz[^n19] und die Bestimmungen zur Förderung der Landwirtschaft[^n18]. § 181.[^n37]
+Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planungs- und Baugesetz[^n10], das Strassengesetz[^n12], das Wassergesetz[^n13], das Forstgesetz[^n19] und die Bestimmungen zur Förderung der Landwirtschaft[^n18].
+
+§ 181.[^n37]
 
 § 182.
 
@@ -619,7 +599,7 @@ Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planun
 
 <sup>3</sup> Das Gemeinwesen hat die Pflicht zur Rückerstattung der Entschädigung im Grundbuch anmerken zu lassen.
 
-<sup>4</sup> Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten[^n15] Anwendung.
+<sup>4</sup> Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32ff. des Gesetzes über die Abtretung von Privatrechten[^n15] Anwendung.
 
 #### D. Inhalt der einzelnen Dienstbarkeiten
 
@@ -671,7 +651,9 @@ Bei solchen Auseinandersetzungen ist der Wert des Eigentums, abgesehen von den d
 
 Von Gesetzes wegen bestehen folgende Pfandrechte:
 
-a. zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung[^n17], b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des genannten Gesetzes,
+a. zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung[^n17],
+
+b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des genannten Gesetzes,
 
 c.[^n42] zugunsten des Staates oder der Gemeinden für Forderungen, die ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz[^n13],
 
@@ -813,9 +795,7 @@ Durch Beschluss des Kantonsrates kann angeordnet werden, dass an Stelle der Bele
 
 ##### § 221.[^n40] <a id="art-221"></a>
 
-Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchämter und die Gebühren richten sich nach dem Notariatsgesetz[^n4].
-
-§ 222.[^n71]
+Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchämter und die Gebühren richten sich nach dem Notariatsgesetz[^n4]. § 222.[^n71]
 
 ### Fünfter Abschnitt: Obligationenrecht
 
@@ -981,7 +961,11 @@ Das Obergericht erlässt durch Verordnung[^n5] nähere Bestimmungen über das Be
 
 ##### § 250. <a id="art-250"></a>
 
-Die Sicherung des Datums einer Privaturkunde erfolgt durch eine vom Beamten auf die Urkunde zu setzende Bescheinigung, wann und durch wen die Urkunde vorgelegt wurde. § 250 a.[^n77]    Wer zur Vornahme von Beglaubigungen ermächtigt ist, darf die Übereinstimmung einer von ihm erstellten elektronischen Abschrift mit dem Originaldokument auf Papier sowie die Echtheit von Unterschriften elektronisch beglaubigen.
+Die Sicherung des Datums einer Privaturkunde erfolgt durch eine vom Beamten auf die Urkunde zu setzende Bescheinigung, wann und durch wen die Urkunde vorgelegt wurde.
+
+##### § 250 a.[^n77] <a id="art-250a"></a>
+
+Wer zur Vornahme von Beglaubigungen ermächtigt ist, darf die Übereinstimmung einer von ihm erstellten elektronischen Abschrift mit dem Originaldokument auf Papier sowie die Echtheit von Unterschriften elektronisch beglaubigen.
 
 ## Dritter Titel: Übergangs- und Schlussbestimmungen
 
@@ -1105,7 +1089,9 @@ b. vom Gesetz betreffend die Einführung des Bundesgesetzes über Schuldbetreibu
 
 c. das Gesetz betreffend die Gewerbe der Pfandleiher, Feilträger und Gelddarleiher vom 21. Mai 1882,
 
-d. § 5 des Gesetzes betreffend die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831, e. die Verordnung betreffend die Rekurs- und Appellationsfristen im Verwaltungsfach vom 29. Juni 1844,
+d. § 5 des Gesetzes betreffend die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831,
+
+e. die Verordnung betreffend die Rekurs- und Appellationsfristen im Verwaltungsfach vom 29. Juni 1844,
 
 f. die Verordnung betreffend die Sicherstellung von Verlassenschaften vom 8. April 1903.
 
@@ -1126,13 +1112,21 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 [^n3]: LS 232.3.
 [^n4]: LS 242.
 [^n5]: LS 242.2.
+
 [^n6]: LS 252.
+
 [^n7]: LS 252.1.
+
 [^n8]: LS 351.
+
 [^n9]: LS 631.1.
+
 [^n10]: LS 700.1.
+
 [^n11]: LS 700.9.
+
 [^n12]: LS 722.1.
+
 [^n13]: LS 724.11.
 
 [^n14]: LS 781.
@@ -1274,3 +1268,5 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 [^n82]: Eingefügt durch G vom 4. Oktober 2021 (OS 76, 663; ABl 2021-01-29). In Kraft seit 1. Januar 2022.
 
 [^n83]: Fassung gemäss G vom 7. Februar 2022 (OS 77, 311; ABl 2020-09-04). In Kraft seit 1. Juli 2022.
+
+[^n84]: Aufgehoben durch Gesetz über die Nutzung des Untergrundes vom 25. Mai 2020 (OS 78, 228; ABl 2016-12-02). In Kraft seit 1. Juli 2023.
