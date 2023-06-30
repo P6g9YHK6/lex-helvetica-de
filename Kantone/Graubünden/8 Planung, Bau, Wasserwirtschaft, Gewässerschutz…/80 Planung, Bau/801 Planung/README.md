@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [801.100](801.100%20Raumplanungsgesetz%20f%C3%BCr%20den%20Kanton%20Graub%C3%BCnden%20%28KRG%29.md) | Raumplanungsgesetz für den Kanton Graubünden | KRG | 2005-11-01 | 2019-04-01 ([GR 2019-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3511/pdf_file)) |
-| [801.110](801.110%20Raumplanungsverordnung%20f%C3%BCr%20den%20Kanton%20Graub%C3%BCnden%20%28KRVO%29.md) | Raumplanungsverordnung für den Kanton Graubünden | KRVO | 2005-11-01 | 2019-04-01 ([GR 2019-002](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3514/pdf_file)) |
+| [801.110](801.110%20Raumplanungsverordnung%20f%C3%BCr%20den%20Kanton%20Graub%C3%BCnden%20%28KRVO%29.md) | Raumplanungsverordnung für den Kanton Graubünden | KRVO | 2005-11-01 | 2023-07-01 ([GR 2023-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37181/pdf_file)) |
 | [801.150](801.150%20Verordnung%20%C3%BCber%20die%20Umnutzung%20landwirtschaftlicher%20Wohnbauten%E2%80%A6%20%28Umnutzungsverordnung%2C%20UVO%29.md) | Verordnung über die Umnutzung landwirtschaftlicher Wohnbauten und schützenswerter Bauten und Anlagen ausserhalb der Bauzonen | Umnutzungsverordnung, UVO | 2000-11-30 | 2000-11-30 |
