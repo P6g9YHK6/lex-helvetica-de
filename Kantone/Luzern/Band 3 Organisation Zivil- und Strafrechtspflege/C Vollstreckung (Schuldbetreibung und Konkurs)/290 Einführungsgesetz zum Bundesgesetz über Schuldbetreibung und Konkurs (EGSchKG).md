@@ -4,7 +4,7 @@ nr: "290"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 short: "EGSchKG"
 link: "https://srl.lu.ch/app/de/texts_of_law/290"
-version_date: "2019-01-01"
+version_date: "2023-07-01"
 type: "Gesetz"
 adopted: "1996-10-22"
 in_force_since: "2002-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EGSchKG)
 
-vom 22.10.1996 (Stand 01.01.2019)
+vom 22.10.1996 (Stand 01.07.2023)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -168,6 +168,15 @@ beschliesst:
 ### § 17a Revision der Rechnungsführung ausserordentlicher und ausseramtlicher Konkursverwaltungen <a id="art-17a"></a>
 
 <sup>1</sup> Werden ausserordentliche oder ausseramtliche Konkursverwaltungen eingesetzt, kann das Kantonsgericht die Revision der Rechnungsführung auf deren Kosten anordnen.
+
+### § 17b Strafanzeige <a id="art-17b"></a>
+
+<sup>1</sup> Die Betreibungs- und Konkursbeamten sowie die für sie tätigen Personen sind zur Strafanzeige bei den Strafverfolgungsbehörden berechtigt, wenn sie bei ihrer Tätigkeit eine strafbare Handlung nach den Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^art_17b-1] feststellen, für welche konkrete Verdachtsmomente vorliegen. Vorbehalten bleiben Anzeigepflichten nach dem Bundesgesetz über Schuldbetreibung und Konkurs.
+
+<sup>2</sup> Für Anzeigen bedarf es keiner Entbindung von der Geheimhaltungspflicht gemäss § 52 des Personalgesetzes vom 26. Juni 2001[^art_17b-2].
+
+[^art_17b-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
+[^art_17b-2]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
 
 ## 3 Sachwalter
 
