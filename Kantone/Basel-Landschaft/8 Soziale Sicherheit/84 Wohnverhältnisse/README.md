@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [844](844%20Mietzinsbeitr%C3%A4ge/) | Mietzinsbeiträge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="844%20Mietzinsbeitr%C3%A4ge/844%20Gesetz%20%C3%BCber%20die%20Ausrichtung%20von%20Mietzinsbeitr%C3%A4gen%20%28Mietzinsbeitragsgesetz%2C%20MBG%29.md">844</a> Gesetz über die Ausrichtung von Mietzinsbeiträgen</details> |
+| [844](844%20Mietzinsbeitr%C3%A4ge/) | Mietzinsbeiträge | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="844%20Mietzinsbeitr%C3%A4ge/844%20Gesetz%20%C3%BCber%20die%20Ausrichtung%20von%20Mietzinsbeitr%C3%A4gen%20%28Mietzinsbeitragsgesetz%2C%20MBG%29.md">844</a> Gesetz über die Ausrichtung von Mietzinsbeiträgen<br>📄 <a href="844%20Mietzinsbeitr%C3%A4ge/844.11%20Verordnung%20zum%20Mietzinsbeitragsgesetz%20%28Vo%20MBG%29.md">844.11</a> Verordnung zum Mietzinsbeitragsgesetz</details> |
 
 ## Erlasse
 
