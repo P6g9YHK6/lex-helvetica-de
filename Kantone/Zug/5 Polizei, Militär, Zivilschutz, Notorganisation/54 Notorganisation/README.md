@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [541.1](541.1%20Gesetz%20betreffend%20den%20Schutz%20der%20Bev%C3%B6lkerung%20%28Bev%C3%B6lkerungsschutzgesetz%3B%20BevSG%29.md) | Gesetz betreffend den Schutz der Bevölkerung | Bevölkerungsschutzgesetz; BevSG | 2000-05-01 | 2020-01-01 ([ZG 2019/088](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2721/pdf_file)) |
-| [542.12](542.12%20Kantonsratsbeschluss%20betreffend%20sofortige%20Hilfeleistungen%20bei%20Katastrophen%20und%20Kriegen.md) | Kantonsratsbeschluss betreffend sofortige Hilfeleistungen bei Katastrophen und Kriegen |  | 2002-07-06 | 2018-01-01 ([ZG 2017/057](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2535/pdf_file)) |
+| [542.12](542.12%20Kantonsratsbeschluss%20betreffend%20sofortige%20Hilfeleistungen%20bei%20Katastrophen%20und%20Kriegen.md) | Kantonsratsbeschluss betreffend sofortige Hilfeleistungen bei Katastrophen und Kriegen |  | 2002-07-06 | 2023-07-01 ([ZG 2023/019](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2997/pdf_file)) |
