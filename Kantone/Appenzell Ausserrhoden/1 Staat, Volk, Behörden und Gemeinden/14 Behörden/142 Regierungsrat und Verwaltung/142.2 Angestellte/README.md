@@ -14,5 +14,5 @@
 | [142.211.2](142.211.2%20Weisungen%20%C3%BCber%20die%20Entsch%C3%A4digung%20von%20Stellvertretungen%20und%20besonderen%20Aufgaben%20an%20kantonalen%20Schulen.md) | Weisungen über die Entschädigung von Stellvertretungen und besonderen Aufgaben an kantonalen Schulen |  | 2009-08-01 | 2010-08-01 |
 | [142.211.3](142.211.3%20Weisungen%20%C3%BCber%20die%20Kriterien%20zur%20individuellen%20Lohnbestimmung%20f%C3%BCr%20Lehrende%20an%20kantonalen%20Schulen.md) | Weisungen über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen |  | 2010-08-01 | 2020-08-01 |
 | [142.211.4](142.211.4%20Weisungen%20%C3%BCber%20das%20Mitarbeitendengespr%C3%A4ch.md) | Weisungen über das Mitarbeitendengespräch |  | 2012-09-14 | 2012-09-14 |
-| [142.212](142.212%20Personalverordnung%20%28PGV%29.md) | Personalverordnung | PGV | 2008-01-01 | 2022-06-01 |
+| [142.212](142.212%20Personalverordnung%20%28PGV%29.md) | Personalverordnung | PGV | 2008-01-01 | 2023-07-01 |
 | [142.22](142.22%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20AR%20%28PKG%29.md) | Gesetz über die Pensionskasse AR | PKG | 2014-01-01 | 2018-06-01 |
