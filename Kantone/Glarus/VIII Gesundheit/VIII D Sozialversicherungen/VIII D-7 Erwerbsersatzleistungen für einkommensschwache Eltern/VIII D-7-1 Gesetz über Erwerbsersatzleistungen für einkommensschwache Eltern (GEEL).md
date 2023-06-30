@@ -4,7 +4,7 @@ nr: "VIII D/7/1"
 title: "Gesetz über Erwerbsersatzleistungen für einkommensschwache Eltern"
 short: "GEEL"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.7.1"
-version_date: "2014-09-01"
+version_date: "2023-07-01"
 type: "Gesetz"
 adopted: "2014-05-04"
 in_force_since: "1991-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GEEL)
 
-Vom 04.05.2014 (Stand 01.09.2014)
+Vom 04.05.2014 (Stand 01.07.2023)
 
 (Erlassen von der Landsgemeinde am 4. Mai 2014)
 
@@ -112,11 +112,9 @@ Vom 04.05.2014 (Stand 01.09.2014)
 
 ### Art. 17 Finanzierung <a id="art-17"></a>
 
-<sup>1</sup> Die Finanzierung der Erwerbsersatzleistungen erfolgt durch den kantonalen Fonds der Arbeitslosenfürsorge sowie dessen Zinsen und, wenn notwendig, durch einen jährlichen paritätischen Arbeitnehmer- und Arbeitgeberbeitrag aller im Kanton Glarus tätigen Arbeitnehmer und Arbeitgeber von gesamthaft mindestens 0,3 Promille und höchstens 2 Promille der AHV-beitragsberechtigten Lohnsumme.
+<sup>1</sup> Die Mittel werden über einen Budgetkredit bereitgestellt.
 
-<sup>2</sup> Als Arbeitgeber gelten alle natürlichen und juristischen Personen, die im Kanton Glarus Wohn- oder Geschäftssitz haben, eine Zweigniederlassung oder Betriebsstätte unterhalten und Löhne an dauernd oder vorübergehend tätige Arbeitnehmer ausrichten.
-
-<sup>3</sup> Die Höhe des Beitrages wird vom Regierungsrat festgesetzt.
+<sup>2–3</sup> …
 
 ## 6. Rechtsschutzbestimmungen
 
