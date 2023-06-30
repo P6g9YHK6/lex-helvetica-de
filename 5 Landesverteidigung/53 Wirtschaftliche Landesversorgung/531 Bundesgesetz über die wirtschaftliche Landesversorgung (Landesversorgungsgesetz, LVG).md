@@ -3,8 +3,8 @@ sr: "531"
 title: "Bundesgesetz vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)"
 short: "LVG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20230601/de"
-version_date: "2023-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20230701/de"
+version_date: "2023-07-01"
 type: "Bundesgesetz"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Landesversorgungsgesetz, LVG)
 
-vom 17. Juni 2016 (Stand am 1. Juni 2023)
+vom 17. Juni 2016 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -82,7 +82,7 @@ In diesem Gesetz bedeuten:
 
 <sup>3</sup> Der Bundesrat sorgt für die Koordination zwischen den Departementen. Die Federführung liegt beim Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF).
 
-<sup>4</sup> Reichen die freiwilligen Massnahmen der Wirtschaft nicht aus, so kann der Bundesrat Unternehmen, die für die wirtschaftliche Landesversorgung von besonderer Bedeutung sind, verpflichten, Vorkehrungen zur Sicherstellung ihrer Produktions-, Verarbeitungs- und Lieferbereitschaft zu treffen, insbesondere technische und administrative Massnahmen vorzubereiten.
+<sup>4</sup> Reichen die freiwilligen Massnahmen der Wirtschaft nicht aus, so kann der Bundesrat Unternehmen, die für die wirtschaftliche Landesversorgung von besonderer <br>Bedeutung sind, verpflichten, Vorkehrungen zur Sicherstellung ihrer Produktions-, Verarbeitungs- und Lieferbereitschaft zu treffen, insbesondere technische und administrative Massnahmen vorzubereiten.
 
 <sup>5</sup> Vorbehalten bleiben Tätigkeiten anderer Behörden zur Gewährleistung der Versorgung mit lebenswichtigen Gütern und Dienstleistungen.
 
@@ -508,13 +508,16 @@ Für Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falsche
 
 <sup>2</sup> Der Hehler wird nach der Strafdrohung der Vortat bestraft, wenn sie milder ist.
 
-### Art. 53 Begünstigung <a id="art-53"></a>
+### Art. 53[^art_53-1] Begünstigung <a id="art-53"></a>
 
-<sup>1</sup> Wer in einem Strafverfahren aufgrund einer Widerhandlung nach den Artikeln <br>49–52 jemanden der Strafverfolgung oder dem Strafvollzug entzieht oder dazu beiträgt, einem Täter oder Teilnehmer die Vorteile einer solchen Widerhandlung zu sichern, wird nach der Strafdrohung bestraft, die auf den Täter anwendbar ist.
+<sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 
-<sup>2</sup> Wer dazu beiträgt, den Vollzug einer Massnahme nach diesem Gesetz oder darauf beruhenden Ausführungsbestimmungen zu verunmöglichen, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
+- a. in einem Strafverfahren aufgrund einer Widerhandlung nach den Artikeln 49–52 jemanden der Strafverfolgung oder dem Strafvollzug entzieht; oder
+- b. dazu beiträgt, den Vollzug einer Massnahme nach diesem Gesetz oder nach dessen Vollzugsvorschriften widerrechtlich zu verunmöglichen.
 
-<sup>3</sup> Steht ein Täter in so nahen Beziehungen zum Begünstigten, dass sein Verhalten entschuldbar ist, so kann das Gericht die Strafe mildern oder von einer Strafe absehen.
+<sup>2</sup> Begünstigt der Täter seine Angehörigen oder jemand anderen, zu dem er in so nahen persönlichen Beziehungen steht, dass sein Verhalten entschuldbar ist, so bleibt er straflos.
+
+[^art_53-1]: Fassung gemäss Ziff. I 19 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 
 ### Art. 54 Verbreitung von Gerüchten <a id="art-54"></a>
 
