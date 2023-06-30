@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2023-01-01"
+version_date: "2023-07-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.01.2023)
+vom 06.04.2004 (Stand 01.07.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,10 +35,9 @@ beschliesst:
 
 <sup>1</sup> Zuständiges Departement gemäss dem Gesetz über die Luzerner Polizei vom 27. Januar 1998[^art_1-1] ist das Justiz- und Sicherheitsdepartement.
 
-<sup>2</sup> Dieses ist auch für Begehren im Rahmen von Unterstützungseinsätzen gemäss den Artikeln 4 ff. des Konkordats über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz (Polizeikonkordat Zentralschweiz) vom 6. November 2009[^art_1-2] zuständig. Bei Dringlichkeit trifft die Luzerner Polizei die unaufschiebbaren Massnahmen.
+<sup>2</sup> Dieses ist auch für Begehren im Rahmen von interkantonalen Unterstützungseinsätzen zuständig. Bei Dringlichkeit trifft die Luzerner Polizei die unaufschiebbaren Massnahmen.
 
 [^art_1-1]: SRL Nr. [350](https://srl.lu.ch/data/350/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_1-2]: SRL Nr. [352](https://srl.lu.ch/data/352/de)
 
 ### § 2 Zusätzliche Aufgaben <a id="art-2"></a>
 
@@ -167,7 +166,7 @@ beschliesst:
 
 ### § 4 Aufnahmebedingungen Polizeikorps <a id="art-4"></a>
 
-<sup>1</sup> In das Korps der Luzerner Polizei kann aufgenommen werden, wer
+<sup>1</sup> In das Korps der Luzerner Polizei kann als Polizist oder Polizistin aufgenommen werden, wer
 
 - a. das Schweizer Bürgerrecht besitzt und
 - b. in der Regel die Interkantonale Polizeischule Hitzkirch mit Erfolg absolviert hat.
@@ -203,8 +202,8 @@ beschliesst:
 - a. …
 - b. Kriminalpolizei,
 - c. Sicherheits- und Verkehrspolizei,
-- d. Technik und Logistik,
-- e. Stab,
+- d. Kommandoabteilung,
+- e. Finanzen und Controlling,
 - f. Human Resources Management,
 - g. Planung und Einsatz,
 - h. Verwaltungspolizei.
@@ -246,10 +245,10 @@ beschliesst:
   - 5. Dagmersellen: Dagmersellen, Altishofen
   - 6. Reiden: Reiden, Wikon
 - g. Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
-  - 1. Willisau: Willisau, Hergiswil, Menznau
+  - 1. Willisau: Willisau, Altbüron, Fischbach, Grossdietwil, Hergiswil, Luthern, Menznau, Ufhusen, Zell
   - 2. Pfaffnau: Pfaffnau, Roggliswil
   - 3. Schötz: Schötz, Alberswil, Egolzwil, Ettiswil, Nebikon, Wauwil
-  - 4. Zell: Zell, Altbüron, Fischbach, Grossdietwil, Luthern, Ufhusen
+  - 4. …
   - 5. Ruswil: Ruswil, Buttisholz, Grosswangen
   - 6. Wolhusen: Wolhusen, Werthenstein
 - h. Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden:
@@ -412,3 +411,9 @@ G 2004 293
 | 06.12.2022 | 01.01.2023 | § 3c | eingefügt | G 2022-081 |
 | 06.12.2022 | 01.01.2023 | § 3d | eingefügt | G 2022-081 |
 | 06.12.2022 | 01.01.2023 | § 3e | eingefügt | G 2022-081 |
+| 25.04.2023 | 01.07.2023 | § 1 Abs. 2 | geändert | G 2023-040 |
+| 25.04.2023 | 01.07.2023 | § 4 Abs. 1 | geändert | G 2023-040 |
+| 25.04.2023 | 01.07.2023 | § 8 Abs. 1, d. | geändert | G 2023-040 |
+| 25.04.2023 | 01.07.2023 | § 8 Abs. 1, e. | geändert | G 2023-040 |
+| 25.04.2023 | 01.07.2023 | § 9 Abs. 1, g., 1. | geändert | G 2023-040 |
+| 25.04.2023 | 01.07.2023 | § 9 Abs. 1, g., 4. | aufgehoben | G 2023-040 |
