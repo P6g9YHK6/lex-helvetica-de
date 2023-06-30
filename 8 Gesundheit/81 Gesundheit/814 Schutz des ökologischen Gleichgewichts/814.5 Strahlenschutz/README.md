@@ -14,7 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.50](814.50%20Strahlenschutzgesetz%20%28StSG%29.md) | Strahlenschutzgesetz vom 22. März 1991 (StSG) | StSG | 1994-10-01 | 2022-01-01 ([AS 2022 43](https://fedlex.data.admin.ch/eli/oc/2022/43)) |
+| [814.50](814.50%20Strahlenschutzgesetz%20%28StSG%29.md) | Strahlenschutzgesetz vom 22. März 1991 (StSG) | StSG | 1994-10-01 | 2023-07-01 ([AS 2023 259](https://fedlex.data.admin.ch/eli/oc/2023/259)) |
 | [814.501](814.501%20Strahlenschutzverordnung%20%28StSV%29.md) | Strahlenschutzverordnung vom 26. April 2017 (StSV) | StSV | 2018-01-01 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [814.501.261](814.501.261%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Aus-%20und%20Fortbildungen%E2%80%A6%20%28Strahlenschutz-Ausbildungsverordnung%29.md) | Verordnung des EDI vom 26. April 2017 über die Aus- und Fortbildungen und die erlaubten Tätigkeiten im Strahlenschutz (Strahlenschutz-Ausbildungsverordnung) |  | 2018-01-01 | 2021-10-01 ([AS 2021 538](https://fedlex.data.admin.ch/eli/oc/2021/538)) |
 | [814.501.43](814.501.43%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Personen-%20und%20Umgebungsdosimetrie%20%28Dosimetrieverordnung%29.md) | Verordnung des EDI vom 26. April 2017 über die Personen- und Umgebungsdosimetrie (Dosimetrieverordnung) |  | 2018-01-01 | 2018-01-01 ([AS 2017 4553](https://fedlex.data.admin.ch/eli/oc/2017/504)) |
