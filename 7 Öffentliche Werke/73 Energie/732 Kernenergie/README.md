@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [732.1](732.1%20Kernenergiegesetz%20%28KEG%29.md) | Kernenergiegesetz vom 21. März 2003 (KEG) | KEG | 2005-01-01 | 2022-01-01 ([AS 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
+| [732.1](732.1%20Kernenergiegesetz%20%28KEG%29.md) | Kernenergiegesetz vom 21. März 2003 (KEG) | KEG | 2005-01-01 | 2023-07-01 ([AS 2023 259](https://fedlex.data.admin.ch/eli/oc/2023/259)) |
 | [732.11](732.11%20Kernenergieverordnung%20%28KEV%29.md) | Kernenergieverordnung vom 10. Dezember 2004 (KEV) | KEV | 2005-02-01 | 2022-01-01 |
 | [732.112.1](732.112.1%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Gef%C3%A4hrdungsannahmen%20und%20Sicherungsmassnahmen%20f%C3%BCr%20Kernanlagen%E2%80%A6.md) | Verordnung des UVEK vom 16. April 2008 über die Gefährdungsannahmen und Sicherungsmassnahmen für Kernanlagen und Kernmaterialien |  | 2008-05-01 | 2008-05-01 ([AS 2008 1813](https://fedlex.data.admin.ch/eli/oc/2008/268)) |
 | [732.112.2](732.112.2%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Gef%C3%A4hrdungsannahmen%20und%20die%20Bewertung%20des%20Schutzes%20gegen%20St%C3%B6rf%C3%A4lle%E2%80%A6.md) | Verordnung des UVEK vom 17. Juni 2009 über die Gefährdungsannahmen und die Bewertung des Schutzes gegen Störfälle in Kernanlagen |  | 2009-08-01 | 2019-02-01 ([AS 2019 187](https://fedlex.data.admin.ch/eli/oc/2019/28)) |
