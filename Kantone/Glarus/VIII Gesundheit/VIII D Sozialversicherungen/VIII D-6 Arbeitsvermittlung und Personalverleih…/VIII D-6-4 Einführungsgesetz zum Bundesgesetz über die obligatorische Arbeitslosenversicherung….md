@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/6/4"
 title: "Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.6.4"
-version_date: "2014-09-01"
+version_date: "2023-07-01"
 type: "Gesetz"
 adopted: "1984-05-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
 
-Vom 06.05.1984 (Stand 01.09.2014)
+Vom 06.05.1984 (Stand 01.07.2023)
 
 Die Landsgemeinde,
 
@@ -85,15 +85,15 @@ beschliesst:
 - a. aus seinen Zinserträgnissen;
 - b. durch allfällige Vermächtnisse und Zuwendungen.
 
+<sup>3</sup> Der Landrat setzt die Einlagen in diesen Fonds über das Budget fest.
+
 ### Art. 9 Verwendung <a id="art-9"></a>
 
 <sup>1</sup> Der Fonds findet Verwendung:
 
 - a. für die Finanzierung von Massnahmen der Krisenbekämpfung und der Verhütung von Arbeitslosigkeit;
 - b. für arbeitsmarktliche Massnahmen, wie die Weiterbildung und Umschulung von Arbeitslosigkeit bedrohter oder arbeitsloser oder ausgesteuerter Versicherter zum Zwecke der Hebung ihrer beruflichen Vermittlungsfähigkeit;
-- c. für die Ausrichtung von Beiträgen gemäss dem Gesetz über Erwerbsersatzleistungen für einkommensschwache Eltern[^art_9-1].
-
-[^art_9-1]: GS [VIII D/7/1](https://gesetze.gl.ch/data/VIII-D.7.1/de)
+- c. …
 
 ### Art. 10 Zuständigkeit <a id="art-10"></a>
 
@@ -169,3 +169,5 @@ SBE II/7 323
 | 07.05.2006 | 07.05.2006 | Art. 12 | totalrevidiert | SBE X/1 78 |
 | 03.05.2009 | 03.05.2009 | Art. 12 Abs. 2 | geändert | SBE XI/3 184 |
 | 04.05.2014 | 01.09.2014 | Art. 3b Abs. 1 | geändert | SBE 2014 40 |
+| 07.05.2023 | 01.07.2023 | Art. 8 Abs. 3 | eingefügt | SBE 2023 19 |
+| 07.05.2023 | 01.07.2023 | Art. 9 Abs. 1, c. | aufgehoben | SBE 2023 19 |
