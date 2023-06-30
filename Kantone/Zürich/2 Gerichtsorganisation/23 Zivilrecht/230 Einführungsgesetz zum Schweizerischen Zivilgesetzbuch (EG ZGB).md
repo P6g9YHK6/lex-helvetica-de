@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2022-07-01"
+version_date: "2023-07-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -136,13 +136,11 @@ Der Bezirksrat ist zuständig für das Begehren um Vollziehung einer vom Schenkg
 
 § 42 a.<sup>61</sup>    [^v_polizei61-1] Die Polizei ist die zuständige Stelle im Sinne von Art. 28 b Abs. 4 ZGB<sup>21</sup>.
 
-<sup>2</sup> Liegt ein Fall von häuslicher Gewalt oder Stalking im Sinne von § 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)[^v_polizei61-2] vor, richtet sich das Verfahren nach diesem Gesetz.<sup>80</sup>
+<sup>2</sup> Liegt ein Fall von häuslicher Gewalt oder Stalking im Sinne von § 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)<sup>8</sup> vor, richtet sich das Verfahren nach diesem Gesetz.<sup>80</sup>
 
-<sup>3</sup> In den übrigen Fällen sind die §§ 3 Abs. 3, 4, 5 und 7 Abs. 1 GSG[^v_polizei61-3] sinngemäss anwendbar.
+<sup>3</sup> In den übrigen Fällen sind die §§ 3 Abs. 3, 4, 5 und 7 Abs. 1 GSG<sup>8</sup> sinngemäss anwendbar.
 
 [^v_polizei61-1]: OS 29, 145 und GS II, 214. Vom Bundesrat genehmigt am 19. Mai 1911.
-[^v_polizei61-2]: LS 351.
-[^v_polizei61-3]: LS 351.
 
 ### VI. Staatsanwaltschaft<sup>62</sup>
 
@@ -248,12 +246,11 @@ Niemand darf bei einer Abstimmung in der Versammlung der Mitglieder mehr als ein
 
 <sup>2</sup> Die Teilrechte der Korporationsmitglieder sind in ein besonderes, beim Grundbuchamt des Sitzes der Korporation zu führendes Verzeichnis aufzunehmen. Sie sind in allen Beziehungen wie Grundstücke zu behandeln; die Übertragung und Verpfändung der Teilrechte erfolgt durch Eintragung in das genannte Verzeichnis.
 
-<sup>3</sup> Die näheren Vorschriften[^art_54-1] erlässt das Obergericht.
+<sup>3</sup> Die näheren Vorschriften<sup>7</sup> erlässt das Obergericht.
 
-<sup>4</sup> Die Gebühren für den Verkehr mit Teilrechten richten sich nach dem Notariatsgesetz[^art_54-2].<sup>40</sup>
+<sup>4</sup> Die Gebühren für den Verkehr mit Teilrechten richten sich nach dem Notariatsgesetz[^art_54-1].<sup>40</sup>
 
-[^art_54-1]: LS 252.1.
-[^art_54-2]: LS 242.
+[^art_54-1]: LS 242.
 
 ##### § 55. <a id="art-55"></a>
 
@@ -503,27 +500,7 @@ bei einer zum Betrieb eines Gewerbes oder einer Fabrik dienenden Liegenschaft (F
 
 §§ 145–147.<sup>64</sup>
 
-##### § 148. <a id="art-148"></a>
-
-<sup>1</sup> Das Bergwerkregal erstreckt sich auf alle metallischen Erze, auf alle Salzarten und die Salzquellen und auf alle fossilen Brenn- und Leuchtstoffe, wie Schwefel, Stein-, Braun- und Schieferkohle.
-
-<sup>2</sup> Unter das Regal fallen nicht: Steinbrüche, Erden, Salpeter, Heilquellen, Torf.
-
-##### § 149. <a id="art-149"></a>
-
-<sup>1</sup> Werden auf einem Grundstück Stoffe gefunden, auf welche sich das Bergwerkregal erstreckt, so kann der Staat dem Finder die Berggerechtigkeit verleihen.
-
-<sup>2</sup> Die Verleihung erfolgt für einen oder mehrere Stoffe und in einer nach den Umständen zu bemessenden, zeitlich und örtlich bestimmten Ausdehnung, wobei auf Ermöglichung einer rationellen Ausbeutung Rücksicht zu nehmen und das Heimfallsrecht zu regeln ist.
-
-<sup>3</sup> Der Regierungsrat kann eine angemessene Konzessionsgebühr festsetzen, die nach der nutzbaren Förderung und der örtlichen und zeitlichen Ausdehnung der Verleihung zu bemessen ist.
-
-<sup>4</sup> Der Staat kann die Ausbeutung selbst betreiben. In diesem Falle hat der Finder Anspruch auf Entschädigung für seine Bemühungen.
-
-##### § 150. <a id="art-150"></a>
-
-<sup>1</sup> Der Grundeigentümer hat Anspruch auf Ersatz allen Schadens.
-
-<sup>2</sup> Die Festsetzung der Entschädigung erfolgt nach den Grundsätzen des Expropriationsrechts<sup>14</sup>.
+§§ 148–150.<sup>84</sup>
 
 #### C. Inhalt und Beschränkungen des Grundeigentums
 
@@ -565,9 +542,7 @@ Besteht das angrenzende Land aus Waldboden, so dürfen Sträucher und Bäume jed
 
 Die Klage auf Beseitigung von Bäumen und Sträuchern, welche näher an der Grenze stehen, als nach den vorstehenden Bestimmungen gestattet ist, steht nur dem Eigentümer des benachbarten Landes zu; sie verjährt
 
-a. nach fünf Jahren seit der Pflanzung des näher stehenden Baumes oder bei Nachzucht von Wald nach dem Abtrieb des alten Bestandes,
-
-b. bei Umwandlung von Kulturland in Wald, wenn die für die Waldbeurteilung massgebenden Waldbäume und -sträucher 20 Jahre alt sind.
+a. nach fünf Jahren seit der Pflanzung des näher stehenden Baumes oder bei Nachzucht von Wald nach dem Abtrieb des alten Bestandes, b. bei Umwandlung von Kulturland in Wald, wenn die für die Waldbeurteilung massgebenden Waldbäume und -sträucher 20 Jahre alt sind.
 
 ##### § 174. <a id="art-174"></a>
 
@@ -607,15 +582,13 @@ Für das Zuschneiden der Grünhecken und die Reparatur von Grenzmauern darf der 
 
 ##### § 180. <a id="art-180"></a>
 
-Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planungs- und Baugesetz[^art_180-1], das Strassengesetz[^art_180-2], das Wassergesetz[^art_180-3], das Forstgesetz<sup>19</sup> und die Bestimmungen zur Förderung der Landwirtschaft<sup>18</sup>. § 181.<sup>37</sup>
+Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planungs- und Baugesetz<sup>10</sup>, das Strassengesetz<sup>12</sup>, das Wassergesetz<sup>13</sup>, das Forstgesetz<sup>19</sup> und die Bestimmungen zur Förderung der Landwirtschaft<sup>18</sup>.
+
+§ 181.<sup>37</sup>
 
 § 182.
 
 § 183.<sup>71</sup>
-
-[^art_180-1]: LS 700.1.
-[^art_180-2]: LS 722.1.
-[^art_180-3]: LS 724.11.
 
 #### VII. Enteignungsähnliche Beschränkungen
 
@@ -643,7 +616,7 @@ Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planun
 
 <sup>3</sup> Das Gemeinwesen hat die Pflicht zur Rückerstattung der Entschädigung im Grundbuch anmerken zu lassen.
 
-<sup>4</sup> Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten<sup>15</sup> Anwendung.
+<sup>4</sup> Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32ff. des Gesetzes über die Abtretung von Privatrechten<sup>15</sup> Anwendung.
 
 #### D. Inhalt der einzelnen Dienstbarkeiten
 
@@ -695,21 +668,17 @@ Bei solchen Auseinandersetzungen ist der Wert des Eigentums, abgesehen von den d
 
 Von Gesetzes wegen bestehen folgende Pfandrechte:
 
-a. zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung<sup>17</sup>), b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des genannten Gesetzes,
+a. zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung<sup>17</sup>),
 
-c.<sup>42</sup> zugunsten des Staates oder der Gemeinden für Forderungen, die ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz[^art_194-1]),
+b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des genannten Gesetzes,
 
-d. e.<sup>47</sup> zugunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz[^art_194-2]),
+c.<sup>42</sup> zugunsten des Staates oder der Gemeinden für Forderungen, die ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz<sup>13</sup>),
 
-f.<sup>42</sup> zugunsten des Staates, der Gemeinden und der Werkträger für Beiträge und Anschlussgebühren für öffentliche Unternehmungen und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz[^art_194-3]) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz[^art_194-4]),
+d. e.<sup>47</sup> zugunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz<sup>9</sup>),
 
-g. zugunsten der öffentlichrechtlichen Genossenschaften und der vertraglich zusammengeschlossenen Grundeigentümer, welche gemeinschaftlich eine Verbesserungsmassnahme im Sinne der §§ 45 bis 140 des Landwirtschaftsgesetzes<sup>18</sup> durchführen oder ein geschaffenes Werk unterhalten oder betreiben, für die Ansprüche gegen die Beteiligten, h.<sup>81</sup> zugunsten des Kantons und der Gemeinden für den Mehrwertausgleich (§§ 9 und 24 Mehrwertausgleichsgesetz[^art_194-5]).
+f.<sup>42</sup> zugunsten des Staates, der Gemeinden und der Werkträger für Beiträge und Anschlussgebühren für öffentliche Unternehmungen und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz<sup>10</sup>) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz<sup>13</sup>),
 
-[^art_194-1]: LS 724.11.
-[^art_194-2]: LS 631.1.
-[^art_194-3]: LS 700.1.
-[^art_194-4]: LS 724.11.
-[^art_194-5]: LS 700.9.
+g. zugunsten der öffentlichrechtlichen Genossenschaften und der vertraglich zusammengeschlossenen Grundeigentümer, welche gemeinschaftlich eine Verbesserungsmassnahme im Sinne der §§ 45 bis 140 des Landwirtschaftsgesetzes<sup>18</sup> durchführen oder ein geschaffenes Werk unterhalten oder betreiben, für die Ansprüche gegen die Beteiligten, h.<sup>81</sup> zugunsten des Kantons und der Gemeinden für den Mehrwertausgleich (§§ 9 und 24 Mehrwertausgleichsgesetz<sup>11</sup>).
 
 ##### § 195.<sup>47</sup> <a id="art-195"></a>
 
@@ -829,9 +798,7 @@ Die Anlage des Grundbuches erfolgt nach politischen Gemeinden. Das Obergericht k
 
 ##### § 218. <a id="art-218"></a>
 
-Die neben den Vorschriften des Bundes für die Grundbuchführung, insbesondere mit Rücksicht auf die bisherigen Einrichtungen und nach Massgabe des Bedürfnisses weiter erforderlichen Vorschriften werden durch eine Verordnung des Obergerichtes[^art_218-1] festgestellt.
-
-[^art_218-1]: LS 252.1.
+Die neben den Vorschriften des Bundes für die Grundbuchführung, insbesondere mit Rücksicht auf die bisherigen Einrichtungen und nach Massgabe des Bedürfnisses weiter erforderlichen Vorschriften werden durch eine Verordnung des Obergerichtes<sup>7</sup> festgestellt.
 
 ##### § 219. <a id="art-219"></a>
 
@@ -841,15 +808,11 @@ Durch Beschluss des Kantonsrates kann angeordnet werden, dass an Stelle der Bele
 
 <sup>1</sup> Schuldbrief und Gült werden durch den Grundbuchverwalter unterzeichnet (Art. 857 ZGB<sup>21</sup>).
 
-<sup>2</sup> Das Obergericht erlässt die näheren Vorschriften über die Art der Ausstellung, Prüfung und Unterzeichnung der Pfandtitel[^art_220-1]. Es kann für die Kontrolle weitere Bestimmungen aufstellen.
-
-[^art_220-1]: LS 252.
+<sup>2</sup> Das Obergericht erlässt die näheren Vorschriften über die Art der Ausstellung, Prüfung und Unterzeichnung der Pfandtitel<sup>6</sup>. Es kann für die Kontrolle weitere Bestimmungen aufstellen.
 
 ##### § 221.<sup>40</sup> <a id="art-221"></a>
 
-Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchämter und die Gebühren richten sich nach dem Notariatsgesetz[^art_221-1].
-
-§ 222.<sup>71</sup>
+Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchämter und die Gebühren richten sich nach dem Notariatsgesetz[^art_221-1]. § 222.<sup>71</sup>
 
 [^art_221-1]: LS 242.
 
@@ -1016,7 +979,9 @@ Das Obergericht erlässt durch Verordnung[^art_245-1] nähere Bestimmungen über
 
 ##### § 250. <a id="art-250"></a>
 
-Die Sicherung des Datums einer Privaturkunde erfolgt durch eine vom Beamten auf die Urkunde zu setzende Bescheinigung, wann und durch wen die Urkunde vorgelegt wurde. § 250 a.<sup>77</sup>    Wer zur Vornahme von Beglaubigungen ermächtigt ist, darf die Übereinstimmung einer von ihm erstellten elektronischen Abschrift mit dem Originaldokument auf Papier sowie die Echtheit von Unterschriften elektronisch beglaubigen.
+Die Sicherung des Datums einer Privaturkunde erfolgt durch eine vom Beamten auf die Urkunde zu setzende Bescheinigung, wann und durch wen die Urkunde vorgelegt wurde.
+
+§ 250 a.<sup>77</sup>    Wer zur Vornahme von Beglaubigungen ermächtigt ist, darf die Übereinstimmung einer von ihm erstellten elektronischen Abschrift mit dem Originaldokument auf Papier sowie die Echtheit von Unterschriften elektronisch beglaubigen.
 
 ## Dritter Titel: Übergangs- und Schlussbestimmungen
 
@@ -1110,9 +1075,7 @@ Ist die Anlegung des Grundbuches für einen Grundbuchkreis vollendet, so wird di
 
 #### § 273. <a id="art-273"></a>
 
-Die nähern Vorschriften über die Einführung des Grundbuches, insbesondere auch über die Eintragung der Flurwege, werden, soweit deren Erlass Sache des Kantons ist, durch eine Verordnung des Obergerichts[^art_273-1] festgestellt.
-
-[^art_273-1]: LS 252.
+Die nähern Vorschriften über die Einführung des Grundbuches, insbesondere auch über die Eintragung der Flurwege, werden, soweit deren Erlass Sache des Kantons ist, durch eine Verordnung des Obergerichts<sup>6</sup> festgestellt.
 
 #### § 274. <a id="art-274"></a>
 
@@ -1142,7 +1105,9 @@ b. vom Gesetz betreffend die Einführung des Bundesgesetzes über Schuldbetreibu
 
 c. das Gesetz betreffend die Gewerbe der Pfandleiher, Feilträger und Gelddarleiher vom 21. Mai 1882,
 
-d. § 5 des Gesetzes betreffend die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831, e. die Verordnung betreffend die Rekurs- und Appellationsfristen im Verwaltungsfach vom 29. Juni 1844,
+d. § 5 des Gesetzes betreffend die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831,
+
+e. die Verordnung betreffend die Rekurs- und Appellationsfristen im Verwaltungsfach vom 29. Juni 1844,
 
 f. die Verordnung betreffend die Sicherstellung von Verlassenschaften vom 8. April 1903.
 
@@ -1157,6 +1122,22 @@ Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch<sup>21<
 (OS 67, 443, 466)
 
 Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die der Sicherstellung des Vermögens einer Ehefrau gestützt auf Art. 205 Abs. 2 ZGB in der Fassung vom 10. Dezember 1907 dienen, fordert die KESB die Ehefrau unter Fristansetzung auf, eine Stelle zu bezeichnen, bei der die Wertpapiere hinterlegt werden können. Unterlässt die Ehefrau die Bezeichnung einer Hinterlegungsstelle, übergibt die KESB die Wertpapiere einer Filiale der Zürcher Kantonalbank zur Aufbewahrung auf Kosten der Ehefrau.
+
+<sup>6</sup> LS 252.
+
+<sup>7</sup> LS 252.1.
+
+<sup>8</sup> LS 351.
+
+<sup>9</sup> LS 631.1.
+
+<sup>10</sup> LS 700.1.
+
+<sup>11</sup> LS 700.9.
+
+<sup>12</sup> LS 722.1.
+
+<sup>13</sup> LS 724.11.
 
 <sup>14</sup> LS 781.
 
@@ -1303,3 +1284,5 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 <sup>82</sup> Eingefügt durch G vom 4. Oktober 2021 (OS 76, 663; ABl 2021-01-29). In Kraft seit 1. Januar 2022.
 
 <sup>83</sup> Fassung gemäss G vom 7. Februar 2022 (OS 77, 311; ABl 2020-09-04). In Kraft seit 1. Juli 2022.
+
+<sup>84</sup> Aufgehoben durch Gesetz über die Nutzung des Untergrundes vom 25. Mai 2020 (OS 78, 228; ABl 2016-12-02). In Kraft seit 1. Juli 2023.
