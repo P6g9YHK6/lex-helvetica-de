@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [212.431](212.431%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland%20%28EG%20BewG%29.md) | Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland | EG BewG | 2000-08-01 | 2000-08-01 |
-| [212.432](212.432%20Verordnung%20%C3%BCber%20die%20Ver%C3%B6ffentlichung%20des%20Erwerbs%20von%20Grundeigentum.md) | Verordnung über die Veröffentlichung des Erwerbs von Grundeigentum |  | 2005-01-01 | 2005-01-01 ([SO GS 99, 294](https://bgs.so.ch/api/de/change_documents/file_dictionaries/288/pdf_file)) |
+| [212.432](212.432%20Verordnung%20%C3%BCber%20die%20Ver%C3%B6ffentlichung%20des%20Erwerbs%20von%20Grundeigentum.md) | Verordnung über die Veröffentlichung des Erwerbs von Grundeigentum |  | 2005-01-01 | 2023-07-01 ([SO GS 2023, 12](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1548/pdf_file)) |
 | [212.435.3](212.435.3%20Verordnung%20%C3%BCber%20das%20Enteignungsverfahren.md) | Verordnung über das Enteignungsverfahren |  | 1977-05-01 | 1977-05-01 |
