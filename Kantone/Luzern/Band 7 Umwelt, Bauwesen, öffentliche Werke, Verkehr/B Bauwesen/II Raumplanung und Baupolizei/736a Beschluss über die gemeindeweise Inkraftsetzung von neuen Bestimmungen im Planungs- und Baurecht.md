@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2023-06-27"
+version_date: "2023-07-04"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 27.06.2023)
+vom 04.07.2017 (Stand 04.07.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -57,6 +57,8 @@ beschliesst:
 | Hergiswil | 22. November 2022 | 6. Juni 2023 |
 | Doppleschwand | 7. November 2022 | 13. Juni 2023 |
 | Grossdietwil | 30. November 2022 | 27. Juni 2023 |
+| Ermensee | 5. September 2022 | 4. Juli 2023 |
+| Sempach | 5. April 2022 | 4. Juli 2023 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
