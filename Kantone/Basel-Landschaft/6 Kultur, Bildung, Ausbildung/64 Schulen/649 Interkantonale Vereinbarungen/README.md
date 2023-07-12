@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,5 @@
 | [649.7](649.7%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen | Diplomanerkennungsvereinbarung | 1995-01-01 | 2014-09-01 |
 | [649.71](649.71%20Geb%C3%BChrenverordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%E2%80%A6%20%28GDK%29.md) | Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) |  | 2009-05-14 | 2009-05-14 |
 | [649.711](649.711%20Anerkennungsreglemente%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29.md) | Anerkennungsreglemente der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) |  | 2010-08-13 | 2012-09-01 |
-| [649.720](649.720%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20der%20Interkantonalen%20Hochschule%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und der Interkantonalen Hochschule für Heilpädagogik Zürich HfH |  | 2009-04-01 | 2012-08-01 |
 | [649.911](649.911%20Vereinbarung%20zwischen%20der%20Erziehungs-%20und%20Kulturdirektion%20des%20Kantons%20Basel-Landschaft%E2%80%A6.md) | Vereinbarung zwischen der Erziehungs- und Kulturdirektion des Kantons Basel-Landschaft und dem Erziehungsdepartement des Kantons Jura über den Besuch des fremdsprachigen zehnten Schuljahres durch Schülerinnen und Schüler aus den Vereinbarungskantonen |  | 2001-08-01 | 2001-08-01 |
 | [649.912](649.912%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Jura%20%C3%BCber%20den%20gemeinsamen%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Jura über den gemeinsamen gymnasialen bilingualen Bildungsgang am Regionalen Gymnasium Laufental-Thierstein in Laufen und am Lycée cantonal in Porrentruy |  | 2017-08-01 | 2017-08-01 ([BL 2017.089](https://bl.clex.ch/api/de/change_documents/file_dictionaries/425/pdf_file)) |
