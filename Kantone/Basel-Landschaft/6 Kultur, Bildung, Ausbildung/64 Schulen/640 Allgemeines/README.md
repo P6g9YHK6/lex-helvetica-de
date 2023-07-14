@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,6 @@
 | [640.211](640.211%20Reglement%20%C3%BCber%20die%20Leistungsbeurteilung%20an%20der%20Volksschule%20des%20Kantons%20Basel-Landschaft.md) | Reglement über die Leistungsbeurteilung an der Volksschule des Kantons Basel-Landschaft |  | 2022-08-01 | 2022-08-01 ([BL 2022.072](https://bl.clex.ch/api/de/change_documents/file_dictionaries/935/pdf_file)) |
 | [640.213](640.213%20Reglement%20%C3%BCber%20die%20Leistungsbeurteilung%20an%20den%20basellandschaftlichen%20Gymnasien.md) | Reglement über die Leistungsbeurteilung an den basellandschaftlichen Gymnasien |  | 2005-08-15 | 2021-03-01 ([BL 2021.018](https://bl.clex.ch/api/de/change_documents/file_dictionaries/761/pdf_file)) |
 | [640.214](640.214%20Reglement%20%C3%BCber%20die%20Notengebung%20an%20den%20berufsbildenden%20Schulen%20des%20Kantons%20Basel-Landschaft.md) | Reglement über die Notengebung an den berufsbildenden Schulen des Kantons Basel-Landschaft |  | 2007-08-01 | 2021-03-01 ([BL 2021.019](https://bl.clex.ch/api/de/change_documents/file_dictionaries/762/pdf_file)) |
-| [640.22](640.22%20Reglement%20%C3%BCber%20Aufnahmen%20und%20%C3%9Cbertritte%20--%20640.221.md) | Reglement über Aufnahmen und Übertritte --> 640.221 |  | 2005-08-15 | 2023-01-01 |
 | [640.221](640.221%20Reglement%20%C3%BCber%20Aufnahmen%20und%20%C3%9Cbertritte.md) | Reglement über Aufnahmen und Übertritte |  | 2014-08-01 | 2023-01-01 ([BL 2023.014](https://bl.clex.ch/api/de/change_documents/file_dictionaries/995/pdf_file)) |
 | [640.31](640.31%20Verordnung%20%C3%BCber%20den%20Erwerb%20und%20die%20Entflechtung%20der%20Eigentumsverh%C3%A4ltnisse%20von%20Schulbauten.md) | Verordnung über den Erwerb und die Entflechtung der Eigentumsverhältnisse von Schulbauten |  | 2011-08-01 | 2011-08-01 |
 | [640.32](640.32%20Verordnung%20%C3%BCber%20die%20Miete%20von%20Schulanlagen.md) | Verordnung über die Miete von Schulanlagen |  | 2011-08-01 | 2011-08-01 |
