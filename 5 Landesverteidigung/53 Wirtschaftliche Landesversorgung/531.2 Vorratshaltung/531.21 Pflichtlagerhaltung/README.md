@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -17,3 +17,4 @@
 | [531.211.31](531.211.31%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Antiinfektiva.md) | Verordnung des WBF vom 7. Oktober 2019 über die Pflichtlagerfreigabe von Antiinfektiva |  | 2019-11-01 | 2023-03-01 ([AS 2023 81](https://fedlex.data.admin.ch/eli/oc/2023/81)) |
 | [531.211.37](531.211.37%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Opioiden.md) | Verordnung des WBF vom 14. Februar 2022 über die Pflichtlagerfreigabe von Opioiden |  | 2022-03-15 | 2022-03-15 ([AS 2022 146](https://fedlex.data.admin.ch/eli/oc/2022/146)) |
 | [531.211.38](531.211.38%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20fl%C3%BCssigen%20Treib-%20und%20Brennstoffen.md) | Verordnung des WBF vom 12. September 2022 über die Pflichtlagerfreigabe von flüssigen Treib- und Brennstoffen |  | 2022-10-03 | 2022-10-03 ([AS 2022 504](https://fedlex.data.admin.ch/eli/oc/2022/504)) |
+| [531.211.39](531.211.39%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Impfstoffen%20der%20Humanmedizin.md) | Verordnung des WBF vom 10. Juli 2023 über die Pflichtlagerfreigabe von Impfstoffen der Humanmedizin |  | 2023-07-15 | 2023-07-15 ([AS 2023 379](https://fedlex.data.admin.ch/eli/oc/2023/379)) |
