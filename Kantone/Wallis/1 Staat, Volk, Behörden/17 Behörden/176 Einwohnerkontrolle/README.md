@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [176.1](176.1%20Gesetz%20%C3%BCber%20die%20Einwohnerkontrolle.md) | Gesetz über die Einwohnerkontrolle |  | 2009-03-01 | 2009-03-01 ([VS RO/AGS 2023-084](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2184/pdf_file)) |
+| [176.1](176.1%20Gesetz%20%C3%BCber%20die%20Einwohnerkontrolle.md) | Gesetz über die Einwohnerkontrolle |  | 2009-03-01 | 2023-07-21 ([VS RO/AGS 2023-084](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2184/pdf_file)) |
