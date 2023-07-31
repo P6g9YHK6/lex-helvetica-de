@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI E/22/4"
 title: "Beschluss über die Schaffung von Schongebieten für Feldhasen"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.22.4"
-version_date: "2014-09-01"
+version_date: "2023-08-01"
 type: "Anderes"
 adopted: "1998-03-31"
 in_force_since: "1998-03-31"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die Schaffung von Schongebieten für Feldhasen
 
-Vom 31.03.1998 (Stand 01.09.2014)
+Vom 31.03.1998 (Stand 01.08.2023)
 
 (Erlassen vom Regierungsrat am 31. März 1998)
 
@@ -70,5 +70,13 @@ Die sechs nachfolgend umschriebenen Gebiete werden mit Wirkung ab 1. Mai 1998 al
 - b. im Nordwesten: Kantonsgrenze von der Linth bis Lediwald;
 - c. im Südwesten: dem Waldrand entlang bis zum Schiessstand Niederurnen;
 - d. im Südosten: vom Schiessstand in Luftlinie zur Linthkolonie und dem Weg entlang zur Fussgängerbrücke über die Linth.
+
+## Ziff. 7 Ämpächli (Elm)
+
+<sup>1</sup> Begrenzungen:
+
+- a. im Talboden: linkes Sernfufer zwischen der Einmündung des Bischofbaches und der Einmündung der Chüebodenrus;
+- b. im Norden: die Chüebodenrus und Grenze des Eidgenössischen Jagdbanngebiets Kärpf (Chüebodenrus–Cuenz–P. 1875–Schabell–Schabellgrat);
+- c. im Westen: der Bischofbach bis zur Grenze des Eidgenössischen Jagdbanngebiets Kärpf.
 
 SBE VII/1 15
