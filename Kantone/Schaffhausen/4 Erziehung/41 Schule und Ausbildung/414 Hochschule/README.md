@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -24,3 +24,4 @@
 | [414.205](414.205%20Verordnung%20des%20Hochschulrates%20%C3%BCber%20die%20Zulassung%20und%20die%20Anmeldung%20zum%20Studium%E2%80%A6%20%28Zulassungsverordnung%29.md) | Verordnung des Hochschulrates über die Zulassung und die Anmeldung zum Studium im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen | Zulassungsverordnung | 2020-08-01 | 2022-09-01 |
 | [414.206](414.206%20Verordnung%20des%20Hochschulrates%20betreffend%20Eignungsabkl%C3%A4rung%E2%80%A6%20%28Pr%C3%BCfungsverordnung%29.md) | Verordnung des Hochschulrates betreffend Eignungsabklärung und Leistungsbeurteilung im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen | Prüfungsverordnung | 2020-08-01 | 2023-02-01 |
 | [414.207](414.207%20Verordnung%20des%20Hochschulrates%20betreffend%20die%20Hochschulleitung%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Verordnung des Hochschulrates betreffend die Hochschulleitung der Pädagogischen Hochschule Schaffhausen |  | 2020-08-01 | 2020-08-01 |
+| [414.208](414.208%20Verordnung%20betreffend%20die%20Zusatzausbildung%20Certificate%20of%20Advanced%E2%80%A6%20%28Verordnung%20CAS%20Schulleitung%29.md) | Verordnung betreffend die Zusatzausbildung Certificate of Advanced Studies in Schulleitung der Pädagogischen Hochschule Schaffhausen | Verordnung CAS Schulleitung | 2023-08-01 | 2023-08-01 ([SH 2025-17](https://rechtsbuch.sh.ch/api/de/change_documents/file_dictionaries/41/pdf_file)) |
