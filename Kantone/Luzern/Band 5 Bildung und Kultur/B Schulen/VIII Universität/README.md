@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 81](https://img.shields.io/badge/Erlasse-81-A3261F)
+![Erlasse: 82](https://img.shields.io/badge/Erlasse-82-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [539g](539g%20Reglement%20%C3%BCber%20die%20wissenschaftlichen%20Assistentinnen%20und%20Assistenten%20an%20der%20Universit%C3%A4t%20Luzern.md) | Reglement über die wissenschaftlichen Assistentinnen und Assistenten an der Universität Luzern |  | 2005-08-01 | 2013-08-01 ([LU 2013-35](https://srl.lu.ch/api/de/change_documents/file_dictionaries/147/pdf_file)) |
 | [539h](539h%20Reglement%20%C3%BCber%20die%20Anstellung%20von%20Assistenzprofessorinnen%20und%20Assistenzprofessoren.md) | Reglement über die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren |  | 2006-06-01 | 2018-08-01 ([LU 2018-030](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2265/pdf_file)) |
 | [539i](539i%20Rahmenreglement%20f%C3%BCr%20die%20Weiterbildung%20an%20der%20Universit%C3%A4t%20Luzern.md) | Rahmenreglement für die Weiterbildung an der Universität Luzern |  | 2007-01-01 | 2022-08-01 ([LU 2022-043](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2660/pdf_file)) |
+| [539j](539j%20Reglement%20betreffend%20die%20Weiterbesch%C3%A4ftigung%20an%20der%20Universit%C3%A4t%20Luzern%20nach%20der%20Erf%C3%BCllung%20des%2065.%E2%80%A6.md) | Reglement betreffend die Weiterbeschäftigung an der Universität Luzern nach der Erfüllung des 65. Altersjahres |  | 2023-08-01 | 2023-08-01 ([LU 2023-064](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2767/pdf_file)) |
 | [539k](539k%20Reglement%20%C3%BCber%20die%20wissenschaftliche%20Integrit%C3%A4t%20in%20der%20Forschung%E2%80%A6%20%28Integrit%C3%A4tsreglement%20UniLU%29.md) | Reglement über die wissenschaftliche Integrität in der Forschung und die gute wissenschaftliche Praxis an der Universität Luzern | Integritätsreglement UniLU | 2016-01-01 | 2016-01-01 ([LU 2015-102](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2013/pdf_file)) |
 | [539l](539l%20Verordnung%20%C3%BCber%20die%20Offenlegung%20von%20Drittmitteln%20der%20Universit%C3%A4t%20Luzern.md) | Verordnung über die Offenlegung von Drittmitteln der Universität Luzern |  | 2018-01-01 | 2018-01-01 ([LU 2017-114](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2227/pdf_file)) |
 | [539m](539m%20Organisationsreglement%20f%C3%BCr%20die%20Weiterbildungsakademie%20der%20Universit%C3%A4t%20Luzern.md) | Organisationsreglement für die Weiterbildungsakademie der Universität Luzern |  | 2022-06-30 | 2022-06-30 ([LU 2022-044](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2661/pdf_file)) |
