@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [321.921.5](321.921.5%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erweiterung%20der%20Notfallstation%20am%20Spital%20Walenstadt.md) | Kantonsratsbeschluss über die Erweiterung der Notfallstation am Spital Walenstadt |  | 2008-06-10 | 2008-06-10 |
 | [321.921.6](321.921.6%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20des%20Eigenkapitals%20der%20Spitalregion%20Rheintal%20Werdenberg%E2%80%A6.md) | Kantonsratsbeschluss über die Erhöhung des Eigenkapitals der Spitalregion Rheintal Werdenberg Sarganserland in Form einer Umwandlung von Kontokorrent-Darlehen |  | 2021-04-01 | 2021-04-01 |
 | [321.951.3](321.951.3%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erneuerung%20und%20Erweiterung%20des%20Spitals%20Grabs.md) | Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Grabs |  | 2014-12-01 | 2014-12-01 ([SG 2015-029](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1525/pdf_file)) |
+| [321.951.4](321.951.4%20Kantonsratsbeschluss%20%C3%BCber%20die%20Darlehensgew%C3%A4hrung%20an%20die%20Spitalregion%20Rheintal%20Werdenberg%E2%80%A6.md) | Kantonsratsbeschluss über die Darlehensgewährung an die Spitalregion Rheintal Werdenberg Sarganserland für verschiedene Bauvorhaben am Standort Grabs |  | 2023-08-01 | 2023-08-01 ([SG 2023-050](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2298/pdf_file)) |
 | [321.961.1](321.961.1%20Kantonsratsbeschluss%20%C3%BCber%20Erneuerung%20und%20Sanierung%20des%20Spitals%20Linth.md) | Kantonsratsbeschluss über Erneuerung und Sanierung des Spitals Linth |  | 2005-04-19 | 2005-04-19 |
 | [321.961.2](321.961.2%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erneuerung%20und%20Erweiterung%20des%20Spitals%20Linth%20%282.%20Etappe%29.md) | Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Linth (2. Etappe) |  | 2014-12-01 | 2014-12-01 ([SG 2015-030](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1526/pdf_file)) |
 | [321.971.2](321.971.2%20Kantonsratsbeschluss%20%C3%BCber%20den%20Umbau%20und%20die%20Erweiterung%20des%20Spitals%20Wil%20%28Notfall%2C%20Labor%20und%20Verwaltung%29.md) | Kantonsratsbeschluss über den Umbau und die Erweiterung des Spitals Wil (Notfall, Labor und Verwaltung) |  | 2015-01-27 | 2015-01-27 |
