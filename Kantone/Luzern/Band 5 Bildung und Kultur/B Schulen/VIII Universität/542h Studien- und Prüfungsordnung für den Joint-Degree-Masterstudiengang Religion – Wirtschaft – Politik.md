@@ -3,7 +3,7 @@ canton: "LU"
 nr: "542h"
 title: "Studien- und Prüfungsordnung für den Joint-Degree-Masterstudiengang Religion – Wirtschaft – Politik"
 link: "https://srl.lu.ch/app/de/texts_of_law/542h"
-version_date: "2009-09-01"
+version_date: "2023-08-01"
 type: "Anderes"
 adopted: "2009-06-24"
 in_force_since: "2008-09-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Studien- und Prüfungsordnung für den Joint-Degree-Masterstudiengang Religion – Wirtschaft – Politik
 
-vom 24.06.2009 (Stand 01.09.2009)
+vom 24.06.2009 (Stand 01.08.2023)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -28,7 +28,7 @@ beschliesst:
 
 ### § 1 Studienangebot und Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Die Fakultät I für Römisch-katholische Theologie sowie die Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern (nachfolgend TF beziehungsweise KSF) bieten zusammen mit der Theologischen Fakultät der Universität Basel und der Theologischen Fakultät der Universität Zürich in Verbindung mit dem Zentrum für Religion, Wirtschaft und Politik (nachfolgend ZRWP) einen Joint-Degree-Masterstudiengang in Religion – Wirtschaft – Politik (nachfolgend MA RWP) an.
+<sup>1</sup> Die Theologische Fakultät sowie die Kultur- und Sozialwissenschaftliche Fakultät der Universität Luzern (nachfolgend TF bzw. KSF) bieten zusammen mit der Theologischen Fakultät der Universität Basel und der Theologischen Fakultät der Universität Zürich in Verbindung mit dem Zentrum für Religion, Wirtschaft und Politik (nachfolgend ZRWP) einen Joint-Degree-Masterstudiengang in Religion – Wirtschaft – Politik (nachfolgend MA RWP) an.
 
 <sup>2</sup> Diese Studienordnung gilt für alle Studierenden, die an der Universität Luzern im MA RWP eingeschrieben sind.
 
@@ -40,13 +40,22 @@ beschliesst:
 
 ### § 3 Studiengangsleitung <a id="art-3"></a>
 
-<sup>1</sup> Die Zusammensetzung, Aufgaben und Kompetenzen der Studiengangsleitung sind in der Kooperationsvereinbarung der Universitäten Basel, Luzern und Zürich über den Joint-Degree-Masterstudiengang (MA RWP) vom 9. April 2009 geregelt.
+<sup>1</sup> Die Zusammensetzung, Aufgaben und Kompetenzen der Studiengangsleitung sind in der Kooperationsvereinbarung der Universitäten Basel, Luzern und Zürich über den Joint-Degree-Masterstudiengang (MA RWP) vom 9. April 2009 geregelt. Demgemäss hat die Studiengangsleitung insbesondere folgende Aufgaben:
+
+- a. strategische Ausrichtung und Weiterentwicklung des Studiengangs,
+- b. Erarbeitung der Grundstruktur des Studiengangs,
+- c. Ausarbeitung und Bereitstellung einer universitätsübergreifenden Wegleitung für den Studiengang. Diese ist den Studienordnungen und dem übrigen Recht der jeweiligen Kooperationspartner untergeordnet,
+- d. Planung und administrative Sicherstellung des Lehrangebots sowie die Zuordnung der Lehrveranstaltungen zu den in der Grundstruktur vorgesehenen Modulen,
+- e. Empfehlungen auf Zulassung oder Abweisung von Zulassungsanträgen sowie Festlegung möglicher Auflagen für Studienbewerberinnen und Studienbewerber zuhanden der Dekanate der Kooperationspartner bzw. der Zulassungsbehörde der beteiligten Universitäten,
+- f. Vorschläge über Kooperationen,
+- g. Marketing,
+- h. Ausarbeitung akademischer Berichte.
 
 <sup>2</sup> Die KSF und die TF entsenden je ein Mitglied in die Studiengangsleitung. Beide haben gemeinsam nur eine Stimme.
 
 ### § 4 Fakultätsversammlung <a id="art-4"></a>
 
-<sup>1</sup> Die Fakultätsversammlungen der KSF und der TF können jeweils sie betreffende Wegleitungen zu dieser Studien- und Prüfungsordnung erlassen.
+<sup>1</sup> Die Fakultätsversammlungen der KSF und der TF können je eine sie betreffende Wegleitung zu dieser Studien- und Prüfungsordnung erlassen.
 
 ## 3 Zulassungs- und Studienvoraussetzungen
 
@@ -54,7 +63,7 @@ beschliesst:
 
 <sup>1</sup> Zum MA RWP wird nur zugelassen, wer mindestens über einen Bachelorabschluss oder einen äquivalenten Abschluss verfügt. Nicht zugelassen wird, wer in einer der in Absatz 2 genannten Studienrichtungen an einer anderen Fakultät des In- oder Auslandes wegen ungenügender Leistungen endgültig abgewiesen worden ist.
 
-<sup>2</sup> Zum Studiengang MA RWP wird zugelassen, wer über ein Bachelordiplom in den Studienrichtungen Religionswissenschaften, Theologie, Volkswirtschaftslehre, Betriebswirtschaftslehre oder Politikwissenschaft bzw. anderer Studiengänge verfügt, die mindestens 60 ECTS in einer der genannten Studienrichtungen umfassen.
+<sup>2</sup> Zum Studiengang MA RWP wird zugelassen, wer über ein Bachelordiplom in den Studienrichtungen Religionswissenschaft, Theologie, Volkswirtschaftslehre, Betriebswirtschaftslehre oder Politikwissenschaft bzw. anderer Studiengänge verfügt, die mindestens 60 Credits in einer der genannten Studienrichtungen umfassen.
 
 <sup>3</sup> Von Inhaberinnen und Inhabern von Bachelordiplomen anderer Studienrichtungen kann vor der Zulassung der Erwerb zusätzlicher Kenntnisse und Fähigkeiten verlangt werden (Zulassung mit Bedingungen).
 
@@ -62,7 +71,7 @@ beschliesst:
 
 ### § 6 Studienbeginn <a id="art-6"></a>
 
-<sup>1</sup> Der Studiengang kann jeweils zum Herbstsemester begonnen werden.
+<sup>1</sup> Der Studiengang kann jeweils zum Herbstsemester oder zum Frühjahrssemester begonnen werden.
 
 ## 4 Studienstruktur
 
@@ -83,10 +92,10 @@ beschliesst:
   - 3. Politik,
 - c. Meisterkurs,
 - d. Vertiefungsmodule:
-  - 1. Wirtschaft und Religion,
-  - 2. Politik und Religion,
-  - 3. Öffentlichkeit und Religion,
-  - 4. Weltgesellschaft, Globalisierung,
+  - 1. Religion und Wirtschaft,
+  - 2. Religion und Politik,
+  - 3. Religion und Öffentlichkeit,
+  - 4. Weltgesellschaft und Globalisierung,
   - 5. Institutionen, Verbände, Religionsgemeinschaften,
 - e. Profilierungsbereich,
 - f. Masterabschluss (Forschungskolloquium, Masterarbeit und mündliche Verteidigung der Masterarbeit) im Umfang von 30 Credits.
@@ -97,7 +106,7 @@ beschliesst:
 
 <sup>2</sup> Wahlpflichtmodule sind die Basismodule (2 von 3) sowie die Vertiefungsmodule (4 von 5).
 
-<sup>3</sup> Der Profilierungsbereich bildet einen Wahlbereich. Er umfasst das Erbringen von vier (4) Credits zur «Erweiterung der Sozialkompetenz».
+<sup>3</sup> Der Profilierungsbereich bildet einen Wahlbereich. Im Profilierungsbereich können bis zu vier (4) Credits für «universitäres Engagement» erbracht werden.
 
 ## 5 Studienleistungen
 
@@ -172,7 +181,7 @@ beschliesst:
 
 <sup>1</sup> Das Diplom bestätigt den erfolgreichen Abschluss des MA RWP. Es enthält die genaue Bezeichnung des Studiengangs sowie den erworbenen Grad und die Gesamtnote.
 
-<sup>2</sup> Das Diplom wird von der Dekanin oder dem Dekan beider Trägerfakultäten unterzeichnet.
+<sup>2</sup> Das Diplom wird von der Dekanin oder dem Dekan beider Trägerfakultäten an der Universität Luzern sowie den beiden Trägerfakultäten an den Universitäten Basel und Zürich unterzeichnet.
 
 <sup>3</sup> Mit dem Diplom erhält die Absolventin oder der Absolvent einen Diplomzusatz ausgestellt. Dieser enthält detaillierte Angaben zum absolvierten Studium, zur Fächerkombination und zu den in den Prüfungen und Arbeiten erzielten Einzelbewertungen.
 
@@ -193,11 +202,9 @@ beschliesst:
 [^art_18-1]: SRL Nr. [539](https://srl.lu.ch/data/539/de)
 [^art_18-2]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
-### § 19 Aufhebung bisherigen Rechts <a id="art-19"></a>
+### § 19 Übergangsbestimmung <a id="art-19"></a>
 
-<sup>1</sup> Diese Studien- und Prüfungsordnung ersetzt die bisherige Studien- und Prüfungsordnung für den Masterstudiengang Religion – Wirtschaft – Politik vom 25. Juni 2008[^art_19-1].
-
-[^art_19-1]: G 2008 306 (SRL Nr. [542h](https://srl.lu.ch/data/542h/de))
+<sup>1</sup> Die Änderungen in §§ 5, 6, 8 und 9 vom 1. August 2023 sind auf alle ab dem Herbstsemester 2023 neu eingeschriebenen Studierenden anwendbar. Die Änderungen in §§ 1, 3, 4 und 16 sind mit deren Inkrafttreten auch auf alle nach bisherigem Recht gemäss dieser Ordnung am MA RWP teilnehmenden Personen anwendbar.
 
 ### § 20 Inkrafttreten <a id="art-20"></a>
 
