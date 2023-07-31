@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 83](https://img.shields.io/badge/Erlasse-83-A3261F)
+![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
 
 ## Erlasse
 
@@ -91,3 +91,4 @@
 | [546e](546e%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20den%20Bachelor%20of%20Science%20in%20Gesundheitswissenschaften%20der%20Fakult%C3%A4t%E2%80%A6.md) | Studien- und Prüfungsordnung für den Bachelor of Science in Gesundheitswissenschaften der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern |  | 2021-08-01 | 2023-05-01 |
 | [546f](546f%20Promotionsordnung%20der%20Fakult%C3%A4t%20f%C3%BCr%20Gesundheitswissenschaften%20und%20Medizin%20der%20Universit%C3%A4t%E2%80%A6%20%28Dr.%20sc.%29.md) | Promotionsordnung der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat in Gesundheitswissenschaften (Dr. sc.) |  | 2020-08-01 | 2023-05-01 ([LU 2023-039](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2742/pdf_file)) |
 | [546g](546g%20Promotionsordnung%20der%20Fakult%C3%A4t%20f%C3%BCr%20Gesundheitswissenschaften%20und%20Medizin%20der%20Universit%C3%A4t%E2%80%A6%20%28Dr.%20med.%29.md) | Promotionsordnung der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat in Humanmedizin (Dr. med.) |  | 2022-02-01 | 2023-02-01 ([LU 2023-008](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2711/pdf_file)) |
+| [546h](546h%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20CAS%20%C2%ABRehabilitation%20Management%20and%20Clinical%20Rehabilitation%C2%BB%E2%80%A6.md) | Reglement über den Zertifikatslehrgang CAS «Rehabilitation Management and Clinical Rehabilitation» der Universität Luzern, des Schweizer Paraplegiker Zentrums und der Schweizerischen Unfallversicherungsanstalt |  | 2023-08-01 | 2023-08-01 ([LU 2023-070](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2773/pdf_file)) |
