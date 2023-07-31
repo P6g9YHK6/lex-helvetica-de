@@ -12,7 +12,7 @@
 | [413.100](413.100%20Allgemeines%20Reglement%20%C3%BCber%20die%20Mittelschulen.md) | Allgemeines Reglement über die Mittelschulen |  | 2003-01-01 | 2012-09-01 |
 | [413.101](413.101%20Verordnung%20%C3%BCber%20die%20Direktionen%20der%20allgemeinen%20Mittelschulen.md) | Verordnung über die Direktionen der allgemeinen Mittelschulen |  | 1974-09-01 | 2012-09-01 |
 | [413.105](413.105%20Reglement%20des%20Kantons%20Wallis%20%C3%BCber%20die%20Fachmaturit%C3%A4t%20im%20Berufsfeld%20P%C3%A4dagogik%20%28RFMP%29.md) | Reglement des Kantons Wallis über die Fachmaturität im Berufsfeld Pädagogik | RFMP | 2011-08-01 | 2013-09-01 |
-| [413.106](413.106%20Reglement%20der%20Handelsmittelschulen%20%28RHMS%29.md) | Reglement der Handelsmittelschulen | RHMS | 1991-08-01 | 2018-09-01 ([VS 2018-059](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/504/pdf_file)) |
+| [413.106](413.106%20Reglement%20der%20Handelsmittelschulen%20%28RHMS%29.md) | Reglement der Handelsmittelschulen | RHMS | 1991-08-01 | 2023-08-01 ([VS RO/AGS 2023-047](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2098/pdf_file)) |
 | [413.107](413.107%20Reglement%20der%20Berufsschule%20Gesundheit%20und%20Soziales.md) | Reglement der Berufsschule Gesundheit und Soziales |  | 2018-09-01 | 2018-09-01 |
 | [413.108](413.108%20Reglement%20%C3%BCber%20die%20Fachmittelschulen.md) | Reglement über die Fachmittelschulen |  | 2002-01-30 | 2021-08-01 ([VS 2021-110](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1534/pdf_file)) |
 | [413.109](413.109%20Reglement%20der%20Schule%20f%C3%BCr%20Berufsvorbereitung%20des%20Kantons%20Wallis.md) | Reglement der Schule für Berufsvorbereitung des Kantons Wallis |  | 2006-08-21 | 2007-09-01 |
