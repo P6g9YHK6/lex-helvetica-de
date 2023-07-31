@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [412.100](412.100%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 2006-08-21 | 2023-01-01 |
 | [412.100.1](412.100.1%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Inkraftsetzung%20des%20Volksschulgesetzes.md) | Beschluss des Regierungsrates über die Inkraftsetzung des Volksschulgesetzes |  | 2006-06-20 | 2006-06-20 |
-| [412.101](412.101%20Volksschulverordnung%20%28VSV%29.md) | Volksschulverordnung | VSV | 2006-08-21 | 2021-01-01 |
+| [412.101](412.101%20Volksschulverordnung%20%28VSV%29.md) | Volksschulverordnung | VSV | 2006-08-21 | 2023-08-01 |
 | [412.101.21](412.101.21%20Reglement%20%C3%BCber%20die%20Zugriffsrechte%20und%20die%20Datensicherheit%20der%20Daten%20der%20schulpsychologischen%20Dienste.md) | Reglement über die Zugriffsrechte und die Datensicherheit der Daten der schulpsychologischen Dienste |  | 2017-01-01 | 2017-01-01 |
 | [412.101.3](412.101.3%20Reglement%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20in%20fremdsprachige%20Schulen.md) | Reglement über die Aufnahme von Schülerinnen und Schülern in fremdsprachige Schulen |  | 2014-08-18 | 2014-08-18 |
 | [412.101.6](412.101.6%20Reglement%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20den%20Privatunterricht.md) | Reglement über die Aufsicht über den Privatunterricht |  | 2009-08-17 | 2009-08-17 |
