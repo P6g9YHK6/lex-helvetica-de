@@ -3,20 +3,20 @@ canton: "LU"
 nr: "415"
 title: "Verordnung über die kommunalen Musikschulen und die ausserschulische musikalische Talentförderung"
 link: "https://srl.lu.ch/app/de/texts_of_law/415"
-version_date: "2020-08-01"
+version_date: "2023-08-01"
 type: "Verordnung"
 adopted: "2010-04-27"
 in_force_since: "2010-08-01"
 source_format: "lexwork"
 ---
 
-# Verordnung über die kommunalen Musikschulen
+# Verordnung über die kommunalen Musikschulen und die ausserschulische musikalische Talentförderung
 
-vom 27.04.2010 (Stand 01.08.2020)
+vom 27.04.2010 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 56 Absatz 5 des Gesetzes über die Volksschulbildung vom 22. März 1999[^preamble-1],
+gestützt auf die §§ 56 Absatz 5 und 58 Absatz 3 des Gesetzes über die Volksschulbildung vom 22. März 1999[^preamble-1],
 
 auf Antrag des Bildungs- und Kulturdepartementes,
 
@@ -24,21 +24,23 @@ beschliesst:
 
 [^preamble-1]: SRL Nr. [400a](https://srl.lu.ch/data/400a/de)
 
-## § 1 Kommunale Organisation <a id="art-1"></a>
+## 1 Kommunale Musikschulen
+
+### § 1 Kommunale Organisation <a id="art-1"></a>
 
 <sup>1</sup> Die zuständige kommunale Behörde bezeichnet ein verantwortliches Gremium für die Belange der Musikschule, erlässt eine Verordnung oder ein Reglement für die Musikschule und legt den Leistungsauftrag fest.
 
 <sup>2</sup> Jede Musikschule wird von einer Musikschulleitung geführt. Die Musikschule gibt sich ein Leitbild.
 
-## § 2 Anerkennung durch den Kanton <a id="art-2"></a>
+### § 2 Anerkennung durch den Kanton <a id="art-2"></a>
 
 <sup>1</sup> Musikschulen, welche die Vorgaben gemäss den §§ 1, 3 und 4 erfüllen und eine sinnvolle Grösse aufweisen, werden von der Dienststelle Volksschulbildung anerkannt. Die Anerkennung ist Voraussetzung für die Beitragsberechtigung.
 
-## § 3 Qualitätssicherung und -entwicklung <a id="art-3"></a>
+### § 3 Qualitätssicherung und -entwicklung <a id="art-3"></a>
 
 <sup>1</sup> Die Dienststelle Volksschulbildung unterstützt die Musikschulleitungen bei der Qualitätssicherung und -entwicklung durch geeignete Instrumente und Weiterbildungskurse. Sie überwacht die Einhaltung der kantonalen Vorgaben.
 
-## § 4 Lehrpersonen <a id="art-4"></a>
+### § 4 Lehrpersonen <a id="art-4"></a>
 
 <sup>1</sup> Lehrpersonen an kommunalen Musikschulen verfügen in der Regel über eine fachgemässe Ausbildung. Ausnahmsweise können Lehrpersonen angestellt werden, welche nicht oder noch nicht über eine fachgemässe Ausbildung verfügen.
 
@@ -46,7 +48,7 @@ beschliesst:
 
 [^art_4-1]: SRL Nr. [75](https://srl.lu.ch/data/75/de)
 
-## § 5 Kantonsbeiträge <a id="art-5"></a>
+### § 5 Kantonsbeiträge <a id="art-5"></a>
 
 <sup>1</sup> Der Kanton leistet den Trägergemeinden an die Betriebskosten der Musikschulen einen gewichteten Kantonsbeitrag von durchschnittlich 975 Franken pro Lernenden oder Lernende und Schuljahr. Bei der Gewichtung werden die Lektionsdauer, die Art des Unterrichts und die Ausbildung der Lehrpersonen berücksichtigt.
 
@@ -56,7 +58,7 @@ beschliesst:
 
 <sup>3</sup> Die Dienststelle Volksschulbildung berechnet die Beiträge und zahlt sie jeweils im ersten Quartal des Kalenderjahres aus.
 
-## § 6 Kantonale Musikschulkommission <a id="art-6"></a>
+### § 6 Kantonale Musikschulkommission <a id="art-6"></a>
 
 <sup>1</sup> Der Regierungsrat wählt eine kantonale Musikschulkommission mit höchstens sieben Mitgliedern. Diese setzt sich aus mindestens je einem Mitglied des Verbandes Luzerner Gemeinden, der Musikschulen und der Lehrpersonen der Musikschulen sowie einer Vertretung der Hochschule Luzern - Musik zusammen.
 
@@ -66,12 +68,40 @@ beschliesst:
 - b. Mitwirkung bei der Erarbeitung des Weiterbildungsangebotes für Musikschullehrpersonen,
 - c. Unterstützung der Dienststelle Volksschulbildung bei der Anerkennung der Musikschulen.
 
-## § 7 Übergangsbestimmung <a id="art-7"></a>
+## 2 Ausserschulische musikalische Talentförderung
 
-<sup>1</sup> Die Gemeinden haben die kantonalen Vorgaben innert zwei Jahren seit Inkrafttreten dieser Verordnung zu erfüllen.
+### § 6a Förderung musikalischer Talente <a id="art-6a"></a>
 
-## § 8 Inkrafttreten <a id="art-8"></a>
+<sup>1</sup> Der Kanton fördert im Rahmen der verfügbaren Mittel Kinder und Jugendliche mit überdurchschnittlichem musikalischem Fähigkeits- und Leistungspotenzial mittels Förderbeiträgen und durch die Unterstützung von entsprechenden Angeboten.
 
-<sup>1</sup> Die Verordnung tritt am 1. August 2010 in Kraft. Sie ist zu veröffentlichen.
+<sup>2</sup> Förderbeiträge können an Kinder und Jugendliche ausgerichtet werden, die
+
+- a. aufgrund ihrer musikalischen Begabung als Talent eingestuft werden,
+- b. mindestens 4 und höchstens 25 Jahre alt sind und
+- c. deren Wohnsitz oder, bei schweizerischen Staatsangehörigen im Ausland, der Sitz des Leistungserbringers im Kanton Luzern liegt.
+
+<sup>3</sup> Die Höhe der Beiträge pro Förderstufe richtet sich nach Artikel 11 Absatz 1 der Verordnung des EDI über das Förderungskonzept zum Programm «Junge Talente Musik» vom 15. Juni 2022[^art_6a-1].
+
+<sup>4</sup> Die Dienststelle Volkschulbildung entscheidet gestützt auf die Empfehlung von Fachexpertinnen und -experten über die Einstufung als musikalisches Talent und die Ausrichtung von Förderbeiträgen. Sie hat weiter folgende Aufgaben:
+
+- a. Erlass einer Weisung über das Verfahren für die Vergabe von Förderbeiträgen und die Unterstützung von Angeboten von Leistungserbringern,
+- b. Bestimmung der Anforderungen an Fachexpertinnen und -experten,
+- c. Durchführung des Verfahrens für die Vergabe von Förderbeiträgen,
+- d. Entscheid über die Unterstützung von Angeboten von Leistungserbringern und Abschluss der Leistungsvereinbarungen,
+- e. Übernahme der Aufgaben der Koordinationsstelle gemäss Artikel 13 der Verordnung des EDI über das Förderungskonzept zum Programm «Junge Talente Musik»[^art_6a-2],
+- f. Erlass weiterer notwendiger Anordnungen und Weisungen.
+
+<sup>5</sup> Die Dienststelle Volksschulbildung kann die Durchführung des Verfahrens gemäss Absatz 4c ganz oder teilweise Dritten übertragen.
+
+[^art_6a-1]: SR [442.133](https://db.clex.ch/link/Bund/442.133/de)
+[^art_6a-2]: SR [442.133](https://db.clex.ch/link/Bund/442.133/de)
+
+### § 7 Übergangsbestimmung <a id="art-7"></a>
+
+<sup>1</sup> …
+
+### § 8 Inkrafttreten <a id="art-8"></a>
+
+<sup>1</sup> …
 
 G 2010 67
