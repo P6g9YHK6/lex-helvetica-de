@@ -3,7 +3,7 @@ canton: "LU"
 nr: "506b"
 title: "Reglement über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen"
 link: "https://srl.lu.ch/app/de/texts_of_law/506b"
-version_date: "2017-03-01"
+version_date: "2023-08-01"
 type: "Reglement"
 adopted: "2004-11-16"
 in_force_since: "2004-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen
 
-vom 16.11.2004 (Stand 01.03.2017)
+vom 16.11.2004 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -76,11 +76,14 @@ beschliesst:
 <sup>1</sup> Voraussetzungen für die Aufnahme in den Passerellen-Lehrgang sind:
 
 - a. ein Berufsmaturitätszeugnis oder ein gesamtschweizerisch anerkanntes Fachmaturitätszeugnis und
-- b. ein Aufnahmegespräch mit der Schulleitung.
+- b. die Teilnahme an einer Informationsveranstaltung.
 
-<sup>2</sup> Die Schulleitung entscheidet gestützt auf die eingereichten Anmeldeunterlagen und das Aufnahmegespräch über die Aufnahme.
+<sup>2</sup> Die Schulleitung entscheidet gestützt auf die eingereichten Anmeldeunterlagen über die Aufnahme.
 
-<sup>3</sup> Bei beschränkter Platzzahl werden Personen mit höherem Notendurchschnitt im Berufsmaturitäts- beziehungsweise im Fachmaturitätszeugnis zuerst berücksichtigt.
+<sup>3</sup> Bei beschränkter Platzzahl sind für die Aufnahme folgende Kriterien massgebend:
+
+- a. Wohnort im Kanton Luzern oder in einem Vereinbarungskanton,
+- b. Reihenfolge des Eingangs der Anmeldungen.
 
 ### § 8 Dauer <a id="art-8"></a>
 
