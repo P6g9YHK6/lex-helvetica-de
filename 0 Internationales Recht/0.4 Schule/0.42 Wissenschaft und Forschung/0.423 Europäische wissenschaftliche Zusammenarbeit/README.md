@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [0.423.134](0.423.134%20Satzung%20des%20DARIAH%20ERIC%20%282014%29.md) | Satzung des DARIAH ERIC vom 12. August 2014 |  | 2023-07-20 | 2023-07-20 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.134.1](0.423.134.1%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20DARIAH%20ERIC%20%282023%29.md) | Erklärung der Schweiz vom 11. April 2023 über ihren Beitritt zu DARIAH ERIC |  | 2023-07-20 | 2023-07-20 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.135](0.423.135%20Satzung%20des%20Europ%C3%A4ischen%20Infrastrukturnetzes%20f%C3%BCr%20klinische%20Forschung%20%28ERIC%20ECRIN%29.md) | Satzung des Europäischen Infrastrukturnetzes für klinische Forschung vom 5. Dezember 2013 (ERIC ECRIN) |  | 2023-08-01 | 2023-08-01 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
+| [0.423.135.1](0.423.135.1%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20ECRIN%20ERIC%20%282023%29.md) | Erklärung der Schweiz vom 11. April 2023 über ihren Beitritt zu ECRIN ERIC |  | 2023-08-01 | 2023-08-01 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.136](0.423.136%20Satzung%20des%20Europ%C3%A4ischen%20Systems%20zur%20Beobachtung%20der%20Festen%20Erde%20%E2%80%93%20Konsortium%20f%C3%BCr%20eine%E2%80%A6%20%28ERIC%20EPOS%29.md) | Satzung des Europäischen Systems zur Beobachtung der Festen Erde – Konsortium für eine europäische Forschungsinfrastruktur vom 23. November 2018 (ERIC EPOS) |  | 2023-06-28 | 2023-06-28 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.136.1](0.423.136.1%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20EPOS%20ERIC%20%282023%29.md) | Erklärung der Schweiz vom 11. April 2023 über ihren Beitritt zu EPOS ERIC |  | 2023-06-28 | 2023-06-28 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.14](0.423.14%20Abkommen%20mit%20dem%20Institut%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20%C3%BCber%20die%20wissenschaftliche%E2%80%A6%20%282019%E2%80%932023%29.md) | Abkommen vom 15. Juli 2019 zwischen der Schweizerischen Eidgenossenschaft und dem Institut Max von Laue-Paul Langevin (ILL) über die wissenschaftliche Mitgliedschaft der Schweiz (20192023) |  | 2019-01-01 | 2019-01-01 ([AS 2019 2581](https://fedlex.data.admin.ch/eli/oc/2019/480)) |
