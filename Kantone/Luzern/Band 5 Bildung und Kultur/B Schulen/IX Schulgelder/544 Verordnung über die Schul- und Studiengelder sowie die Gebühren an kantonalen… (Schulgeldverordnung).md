@@ -4,7 +4,7 @@ nr: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 short: "Schulgeldverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/544"
-version_date: "2022-08-01"
+version_date: "2023-08-01"
 type: "Verordnung"
 adopted: "2015-03-03"
 in_force_since: "2006-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2022)
+vom 03.03.2015 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -248,8 +248,8 @@ beschliesst:
   - 7. andere Prüfungen · Fr. 100.–
 - b. Pädagogische Hochschule Luzern:
   - 1. Aufnahmeprüfung · Fr. 250.– (im Wiederholungsfall: Fr. 125.–)
-  - 2. Bachelor-Abschlussprüfung · Fr. 400.– (im Wiederholungsfall: Fr. 200.–)
-  - 3. Master-Abschlussprüfung, Prüfung Erweiterungsdiplom oder Lehrdiplom Sekundarstufe II · Fr. 200.– (im Wiederholungsfall: Fr. 100.–)
+  - 2. Bachelor-Abschlussprüfung, Master-Abschlussprüfung Sekundarstufe I · Fr. 400.– (im Wiederholungsfall: Fr. 200.–)
+  - 3. übrige Master-Abschlussprüfungen, Prüfung Erweiterungsdiplom, Diplomprüfung Sekundarstufe II - gymnasiale Bildung · Fr. 200.– (im Wiederholungsfall: Fr. 100.–)
 - c. Gymnasien und Maturitätsschule für Erwachsene:
   - 1. Maturitätsprüfung · Fr. 250.–
   - 2. Diplomprüfung · Fr. 250.–
@@ -257,7 +257,7 @@ beschliesst:
   - 4. Ergänzungsprüfung Passerellen-Lehrgang · Fr. 250.–
 - c.<sup>bis</sup> Fachmittelschulen:
   - 1. Fachmittelschulabschlussprüfung · Fr. 250.–
-- d. Berufsfachschulen: Nachholbildung, Modulprüfung ohne Unterrichtsbesuch · Fr. 125.–
+- d. …
 - e. alle übrigen Diplomprüfungen · Fr. 250.–
 
 <sup>2</sup> Im Fall eines Rückzugs der Anmeldung nach Ablauf der Anmeldefrist wird die Gebühr nicht zurückbezahlt.
