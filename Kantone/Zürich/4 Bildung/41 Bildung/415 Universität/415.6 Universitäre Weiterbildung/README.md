@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,6 @@
 | [415.621](415.621%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20Executive%20Master%20in%20Arts%20Administration%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Executive Master in Arts Administration an der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2010-02-01 | 2017-12-01 |
 | [415.622](415.622%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Applied%20History%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Applied History an der Philosophischen Fakultät der Universität Zürich |  | 2010-02-01 | 2016-05-01 |
 | [415.624](415.624%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Spiritualit%C3%A4t%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Spiritualität an der Theologischen Fakultät der Universität Zürich |  | 2010-04-01 | 2010-04-01 |
-| [415.626](415.626%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20MAS%20in%20Real%20Estate%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang MAS in Real Estate an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2010-04-01 | 2017-03-01 |
 | [415.629](415.629%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Parodontologie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Parodontologie an der Medizinischen Fakultät der Universität Zürich |  | 2010-06-01 | 2019-04-01 |
 | [415.633](415.633%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20DAS%20und%20MAS%20in%20Finance%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge DAS und MAS in Finance an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2011-03-01 | 2011-03-01 |
 | [415.634](415.634%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20DAS%20in%20Kognitiv-verhaltenstherapeutischer%20Supervision%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang DAS in Kognitiv-verhaltenstherapeutischer Supervision an der Philosophischen Fakultät der Universität Zürich |  | 2011-06-01 | 2019-01-01 |
