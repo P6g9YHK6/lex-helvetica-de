@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2023-01-01"
+version_date: "2023-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.01.2023)
+vom 24.09.2002 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -1004,8 +1004,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 4)](https://srl.lu.ch/api/annex_document_dictionaries/3978)
-- [Anhang 2: Entlastungen und Berechnung Schulleitungspensen](https://srl.lu.ch/api/annex_document_dictionaries/3979)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 4)](https://srl.lu.ch/api/annex_document_dictionaries/4282)
+- [Anhang 2: Entlastungen und Berechnung Schulleitungspensen](https://srl.lu.ch/api/annex_document_dictionaries/4283)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -1163,6 +1163,7 @@ G 2002 342
 | 12.04.2022 | 01.07.2022 | § 46 Abs. 3 | eingefügt | G 2022-024 |
 | 12.04.2022 | 01.07.2022 | § 46b Abs. 1 | geändert | G 2022-024 |
 | 22.11.2022 | 01.01.2023 | § 44 Abs. 1 | geändert | G 2022-072 |
+| 06.12.2022 | 01.08.2023 | Anhang 1 | Inhalt geändert | G 2022-079 |
 | 13.12.2022 | 01.01.2023 | § 53 Abs. 1 | geändert | G 2022-083 |
 | 13.12.2022 | 01.01.2023 | § 53 Abs. 2 | geändert | G 2022-083 |
 | 13.12.2022 | 01.01.2023 | § 53 Abs. 2<sup>bis</sup> | eingefügt | G 2022-083 |
