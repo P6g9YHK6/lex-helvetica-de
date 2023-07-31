@@ -3,7 +3,7 @@ canton: "LU"
 nr: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 link: "https://srl.lu.ch/app/de/texts_of_law/432"
-version_date: "2022-01-01"
+version_date: "2023-08-01"
 type: "Verordnung"
 adopted: "2006-06-06"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.01.2022)
+vom 06.06.2006 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -209,7 +209,7 @@ beschliesst:
 
 ##### § 21 … <a id="art-21"></a>
 
-### 2.5 Schulische Bildungsangebot
+### 2.5 Schulische Bildungsangebote
 
 #### 2.5.1 Berufsfachschulen
 
@@ -234,13 +234,13 @@ beschliesst:
 | 2 | schwach |
 | 1 | sehr schwach |
 
-<sup>3</sup> Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit folgenden ganzen Noten beurteilt:
+<sup>3</sup> Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden je mit den Prädikaten «übertroffen», «erreicht», «teilweise erreicht» und «nicht erreicht» beurteilt. Im Arbeitsverhalten werden die Kompetenzen «eigenverantwortlich arbeiten», «eigene Fähigkeiten einschätzen» und «Methoden und Arbeitswerkzeuge effektiv einsetzen» beurteilt. Im Verhalten in der Gemeinschaft werden die Kompetenzen «aktiv mit anderen zusammenarbeiten», «konstruktiv mit Kritik umgehen» und «respektvoll mit anderen umgehen» beurteilt.
 
 | Note | Bedeutung |
 |---|---|
-| I | gut |
-| II | mangelhaft |
-| III | ungenügend |
+| I | … |
+| II | … |
+| III | … |
 
 <sup>4</sup> Das Zeugnis wird gestützt auf die Noten und die Rückmeldungen der Fachlehrpersonen durch die Klassenlehrperson ausgestellt.
 
@@ -947,3 +947,7 @@ G 2006 116
 | 23.08.2021 | 01.09.2021 | § 72 Abs. 2 | geändert | G 2021-055 |
 | 09.11.2021 | 01.01.2022 | § 73 Abs. 1 | geändert | G 2021-073 |
 | 09.11.2021 | 01.01.2022 | § 73 Abs. 2 | aufgehoben | G 2021-073 |
+| 13.06.2023 | 01.08.2023 | § 22a Abs. 3 | geändert | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 22a Abs. 3, Tabelle, "I" | aufgehoben | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 22a Abs. 3, Tabelle, "II" | aufgehoben | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 22a Abs. 3, Tabelle, "III" | aufgehoben | G 2023-058 |
