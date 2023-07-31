@@ -4,7 +4,7 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung, VBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2022-08-01"
+version_date: "2023-08-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.08.2022)
+vom 16.12.2008 (Stand 01.08.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -255,7 +255,7 @@ beschliesst:
 <sup>2</sup> Für die Erteilung einer Bewilligung gemäss Absatz 1 wird vorausgesetzt, dass
 
 - a. die Trägerschaft der Privatschule oder die Privatunterricht erteilende Person die für die Ausübung dieser öffentlichen Aufgabe notwendige Vertrauenswürdigkeit besitzt,
-- b. die Privatunterricht erteilende Person oder die an der Privatschule unterrichtenden Lehrpersonen eine gleichwertige pädagogische Ausbildung vorweisen können wie die der öffentlichen Schulen und
+- b. die Privatunterricht erteilende Person über eine stufen- und fachgemässe Ausbildung verfügt oder die an der Privatschule unterrichtenden Lehrpersonen in der Regel über eine stufen- und fachgemässe Ausbildung verfügen und
 - c. der Lehrplan den kantonalen Vorschriften entspricht.
 
 <sup>3</sup> Eine Privatunterricht erteilende Person darf nicht mehr als vier Lernende unterrichten.
@@ -481,6 +481,10 @@ beschliesst:
 ### § 33a Übergangsbestimmung zur Änderung vom 4. Januar 2022 <a id="art-33a"></a>
 
 <sup>1</sup> § 14a dieser Verordnung bleibt für eine Gemeinde so lange in der Fassung vom 1. August 2020 anwendbar, als sie die frühe Sprachförderung nicht eingeführt hat, längstens jedoch bis zum 31. Juli 2024.
+
+### § 33b Übergangsbestimmung zur Änderung vom 9. Mai 2023 <a id="art-33b"></a>
+
+<sup>1</sup> Kinder, die vor Inkrafttreten der Änderung vom 9. Mai 2023 von ihren Eltern privat unterrichtet worden sind, können bis zum Ende der Primarstufe weiterhin nach bisherigem Recht von ihren Eltern privat unterrichtet werden.
 
 ### § 34 Aufhebung eines Erlasses <a id="art-34"></a>
 
