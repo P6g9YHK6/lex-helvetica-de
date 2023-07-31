@@ -4,7 +4,7 @@ nr: "VI E/22/7"
 title: "Verordnung über die Wildruhezonen"
 short: "Wildruhezonenverordnung, WrZV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.22.7"
-version_date: "2021-10-01"
+version_date: "2023-08-01"
 type: "Verordnung"
 adopted: "2016-10-25"
 in_force_since: "2017-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Wildruhezonenverordnung, WrZV)
 
-Vom 25.10.2016 (Stand 01.10.2021)
+Vom 25.10.2016 (Stand 01.08.2023)
 
 Der Regierungsrat,
 
@@ -58,7 +58,7 @@ erlässt:
 | Wildruhezonen | Zeitraum |
 |---|---|
 | 1–9 | 21. Dezember bis 31. März |
-| 10–17 | 21. Dezember bis 30. April |
+| 10–17, 33 | 21. Dezember bis 30. April |
 | 18–27 | 21. Dezember bis 30. Juni |
 | 28, 29 | 1. April bis 30. Juni |
 | 30–32 | 1. September bis 31. Oktober |
@@ -82,7 +82,7 @@ erlässt:
 - a. Leinenpflicht für Hunde, ausgenommen Lawinen- und Rettungshunde, Herdenschutzhunde, Treibhunde, Polizeihunde und Schweisshunde während ihres Arbeitseinsatzes;
 - b. Jagdverbot inklusive Pass- und Fallenjagd;
 - c. Verbot des Betretens mit Hängegleitern, Fallschirmen oder ähnlichen Fluggeräten;
-- d. Verbot des Startens, Landens und Überfliegens mit unbemannten Fluggeräten bis 30 Kilogramm;
+- d. Verbot des Startens, Landens und Überfliegens mit unbemannten Fluggeräten bis 30 Kilogramm, vorbehalten sind polizeiliche Einsätze sowie Einsätze zu Rettungszwecken;
 - e. Verbot von Anlässen und Veranstaltungen;
 - f. Verbot des Suchens von Abwurfstangen.
 
@@ -130,4 +130,4 @@ SBE 2016 31/SBE 2017 09
 
 ## Anhänge
 
-- [Anhang 1: Wildruhezonenpläne VI E/22/7](https://gesetze.gl.ch/api/annex_document_dictionaries/277)
+- [Anhang 1: Wildruhezonenpläne VI E/22/7](https://gesetze.gl.ch/api/annex_document_dictionaries/384)
