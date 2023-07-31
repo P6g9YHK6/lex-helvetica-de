@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,4 @@
 | [516a](516a%20Studienreglement%20%C3%BCber%20die%20Ausbildung%20der%20P%C3%A4dagogischen%20Hochschule%20Luzern%20%28PH-Ausbildungsreglement%29.md) | Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern | PH-Ausbildungsreglement | 2013-08-01 | 2023-08-01 ([LU 2023-049](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2752/pdf_file)) |
 | [516b](516b%20Studienreglement%20%C3%BCber%20die%20Weiterbildung%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6%20%28PH-Weiterbildungsreglement%29.md) | Studienreglement über die Weiterbildung der Pädagogischen Hochschule Luzern | PH-Weiterbildungsreglement | 2013-08-01 | 2021-08-01 ([LU 2021-050](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2575/pdf_file)) |
 | [516c](516c%20Studienreglement%20%C3%BCber%20die%20Ausbildung%20der%20P%C3%A4dagogischen%20Hochschule%20Luzern%E2%80%A6%20%28PH-Berufsbildungsreglement%29.md) | Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern im Bereich der Berufsbildung | PH-Berufsbildungsreglement | 2014-08-01 | 2021-08-01 ([LU 2021-051](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2576/pdf_file)) |
-| [517b](517b%20Studien-%20und%20Pr%C3%BCfungsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Pr%C3%BCfungsreglement%29.md) | Studien- und Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Prüfungsreglement | 2006-08-01 | 2011-01-01 |
 | [518a](518a%20Verordnung%20%C3%BCber%20die%20Offenlegung%20von%20Drittmitteln%20der%20P%C3%A4dagogischen%20Hochschule%20Luzern.md) | Verordnung über die Offenlegung von Drittmitteln der Pädagogischen Hochschule Luzern |  | 2018-01-01 | 2018-01-01 ([LU 2017-113](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2226/pdf_file)) |
