@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.41](414.41%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die Pädagogische Hochschule | PHG | 2003-07-01 | 2020-04-01 |
+| [414.41](414.41%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die Pädagogische Hochschule | PHG | 2003-07-01 | 2023-08-01 |
 | [414.410](414.410%20Hochschulordnung%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Hochschulordnung der Pädagogischen Hochschule Zürich |  | 2008-07-01 | 2021-04-01 |
 | [414.410.1](414.410.1%20Weisung%20zu%20den%20Professorenstellen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zu den Professorenstellen an der Pädagogischen Hochschule Zürich |  | 2011-12-01 | 2019-05-08 |
 | [414.410.2](414.410.2%20Weisung%20zum%20Umgang%20mit%20geistigem%20Eigentum%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zum Umgang mit geistigem Eigentum an der Pädagogischen Hochschule Zürich |  | 2008-06-01 | 2018-04-01 |
@@ -19,7 +19,7 @@
 | [414.412.1](414.412.1%20Reglement%20zum%20Aufnahme-%20und%20Immatrikulationsverfahren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2018-08-01 |
 | [414.412.2](414.412.2%20Reglement%20zum%20ausserschulischen%20Praktikum.md) | Reglement zum ausserschulischen Praktikum |  | 2007-01-01 | 2007-01-01 |
 | [414.414](414.414%20Rahmenordnung%20zu%20den%20Bachelor-%20und%20Masterstudieng%C3%A4ngen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Rahmenordnung zu den Bachelor- und Masterstudiengängen an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2018-09-01 |
-| [414.416.3](414.416.3%20Verordnung%20%C3%BCber%20die%20Berufseinf%C3%BChrung%20der%20Lehrpersonen%20der%20Volksschule%20%28BLVV%29.md) | Verordnung über die Berufseinführung der Lehrpersonen der Volksschule | BLVV | 2002-10-01 | 2012-08-01 |
+| [414.416.3](414.416.3%20Verordnung%20%C3%BCber%20die%20Berufseinf%C3%BChrung%20der%20Lehrpersonen%20der%20Volksschule%20%28BLVV%29.md) | Verordnung über die Berufseinführung der Lehrpersonen der Volksschule | BLVV | 2002-10-01 | 2023-08-01 |
 | [414.417](414.417%20Reglement%20%C3%BCber%20die%20Erweiterungsstudien%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Erweiterungsstudien an der Pädagogischen Hochschule Zürich |  | 2006-10-23 | 2021-03-01 |
 | [414.418](414.418%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
 | [414.419](414.419%20Rahmenordnung%20zu%20den%20Weiterbildungsangeboten%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Rahmenordnung zu den Weiterbildungsangeboten an der Pädagogischen Hochschule Zürich |  | 2009-04-01 | 2019-09-01 |
