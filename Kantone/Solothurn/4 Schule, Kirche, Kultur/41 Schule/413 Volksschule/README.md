@@ -15,6 +15,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.111](413.111%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 1988-04-16 | 2019-09-01 ([SO GS 2018, 34](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1258/pdf_file)) |
+| [413.111](413.111%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 1988-04-16 | 2023-08-01 ([SO GS 2022, 3](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1542/pdf_file)) |
 | [413.121.1](413.121.1%20Vollzugsverordnung%20zum%20Volksschulgesetz%20%28VSV%29.md) | Vollzugsverordnung zum Volksschulgesetz | VSV | 1998-08-01 | 2018-11-01 ([SO GS 2018, 18](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1233/pdf_file)) |
 | [413.121.3](413.121.3%20Gesch%C3%A4ftsreglement%20der%20Konferenz%20der%20Sekundarschule%20P.md) | Geschäftsreglement der Konferenz der Sekundarschule P |  | 2010-10-01 | 2010-10-01 |
