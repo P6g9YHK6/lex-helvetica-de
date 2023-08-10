@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [210.3](210.3%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Beurkundung%20%28Beurkundungsgesetz%2C%20BeurkG%29.md) | Gesetz über die öffentliche Beurkundung | Beurkundungsgesetz, BeurkG | 2002-07-01 | 2017-01-01 ([OW OGS 2016, 035 - ABl 2016, 954](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4061/pdf_file)) |
 | [210.31](210.31%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentliche%20Beurkundung%20%28Beurkundungsverordnung%2C%20BeurkV%29.md) | Verordnung über die öffentliche Beurkundung | Beurkundungsverordnung, BeurkV | 2002-07-01 | 2002-07-01 ([OW OGS 2002, 017 - ABl 2002, 665](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/417/pdf_file)) |
 | [210.32](210.32%20Verordnung%20%C3%BCber%20die%20Beurkundungsgeb%C3%BChren.md) | Verordnung über die Beurkundungsgebühren |  | 2012-04-01 | 2013-01-01 ([OW OGS 2012, 018 - ABl 2012, 483](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1239/pdf_file)) |
+| [210.351](210.351%20Reglement%20%C3%BCber%20die%20Eignungspr%C3%BCfung%20der%20Notarinnen%20und%20Notare.md) | Reglement über die Eignungsprüfung der Notarinnen und Notare |  | 2023-08-11 | 2023-08-11 ([OW OGS 2023, 025 - ABl 2023, 1099](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4485/pdf_file)) |
