@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [0.423.131.1](0.423.131.1%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihre%20Teilnahme%20an%20der%20Europ%C3%A4ischen%20Spallationsneutronenquelle%20%28ESS%29%E2%80%A6%20%28ERIC%29.md) | Erklärung der Schweiz vom 13. Juli 2015 über ihre Teilnahme an der Europäischen Spallationsneutronenquelle (ESS), gegründet als Konsortium für eine Europäische Forschungsinfrastruktur (ERIC) |  | 2015-09-01 | 2015-09-01 ([AS 2016 1615](https://fedlex.data.admin.ch/eli/oc/2016/297)) |
 | [0.423.132](0.423.132%20Satzung%20des%20Konsortiums%20f%C3%BCr%20eine%20Europ%C3%A4ische%20Forschungsinfrastruktur%20im%20Bereich%E2%80%A6%20%28ERIC%20BBMRI%29.md) | Satzung des Konsortiums für eine Europäische Forschungsinfrastruktur im Bereich der Biobanken und Biomolekularen Ressourcen vom 30. November 2013 (ERIC BBMRI) |  | 2023-08-16 | 2023-08-16 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.132.1](0.423.132.1%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20BBMRI%20ERIC%20%282023%29.md) | Erklärung der Schweiz vom 21. April 2023 über ihren Beitritt zu BBMRI ERIC |  | 2023-08-16 | 2023-08-16 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
+| [0.423.133.1](0.423.133.1%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20CESSDA%20ERIC%20%282023%29.md) | Erklärung der Schweiz vom 11. April 2023 über ihren Beitritt zu CESSDA ERIC |  | 2023-08-18 | 2023-08-18 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.134](0.423.134%20Satzung%20des%20DARIAH%20ERIC%20%282014%29.md) | Satzung des DARIAH ERIC vom 12. August 2014 |  | 2023-07-20 | 2023-07-20 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.134.1](0.423.134.1%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20DARIAH%20ERIC%20%282023%29.md) | Erklärung der Schweiz vom 11. April 2023 über ihren Beitritt zu DARIAH ERIC |  | 2023-07-20 | 2023-07-20 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.135](0.423.135%20Satzung%20des%20Europ%C3%A4ischen%20Infrastrukturnetzes%20f%C3%BCr%20klinische%20Forschung%20%28ERIC%20ECRIN%29.md) | Satzung des Europäischen Infrastrukturnetzes für klinische Forschung vom 5. Dezember 2013 (ERIC ECRIN) |  | 2023-08-01 | 2023-08-01 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
