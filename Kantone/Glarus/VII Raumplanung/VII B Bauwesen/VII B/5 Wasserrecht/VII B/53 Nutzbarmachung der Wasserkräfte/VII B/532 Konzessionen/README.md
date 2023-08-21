@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [VII B/532/26](VII%20B-532-26%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20unteren%20M%C3%BChlebachs%20unterhalb%20der%20H%C3%B6he%20809%2C50%20Meter%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkraft des unteren Mühlebachs unterhalb der Höhe 809,50 Meter über Meer bis zum Ausgleichsbecken der SN Energie in Engi-Vorderdorf |  | 2017-02-07 | 2017-02-07 |
 | [VII B/532/27](VII%20B-532-27%20Erneuerung%20der%20Konzession%20sowie%20der%20Nachkonzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%E2%80%A6.md) | Erneuerung der Konzession sowie der Nachkonzession für die Ausnützung der Wasserkraft des Luchsingerbachs ab 1104 Meter über Meer bis zur Einmündung in die Linth |  | 2018-12-03 | 2018-12-03 ([GL SBE 2018 50](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/335/pdf_file)) |
 | [VII B/532/28](VII%20B-532-28%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Brummbachs%20zwischen%20der%20H%C3%B6he%201268%20Meter%20%C3%BCber%20Meer%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkraft des Brummbachs zwischen der Höhe 1268 Meter über Meer und der Höhe 1076 Meter über Meer |  | 2020-12-18 | 2020-12-18 ([GL SBE 2021 02](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/432/pdf_file)) |
+| [VII B/532/29](VII%20B-532-29%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Luchsingerbaches%20vom%20Mittelstafel%20der%20B%C3%A4chialp%20bis%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkraft des Luchsingerbaches vom Mittelstafel der Bächialp bis zum Brunnenberg |  | 2023-08-22 | 2023-08-22 ([GL SBE 2023 31](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/572/pdf_file)) |
 | [VII B/532/4](VII%20B-532-4%20Konzessionserteilung%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Luchsingerbaches.md) | Konzessionserteilung zur Ausnützung der Wasserkraft des Luchsingerbaches |  | 1989-06-28 | 2013-02-06 |
 | [VII B/532/5](VII%20B-532-5%20Erteilung%20einer%20Nachkonzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20des%20Luchsingerbaches%20%286.2.2013%29.md) | Erteilung einer Nachkonzession zur Ausnützung der Wasserkräfte des Luchsingerbaches | 6.2.2013 | 2003-09-24 | 2013-02-06 ([GL 2013 04](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/41/pdf_file)) |
 | [VII B/532/6](VII%20B-532-6%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20F%C3%A4tschbaches%20von%20der%20Kantonsgrenze%20%28Uri%29%20bis%E2%80%A6.md) | Konzession zur Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze (Uri) bis zur Wasserrückgabe in die Linth |  | 1989-06-28 | 2018-01-24 ([GL SBE 2018 03](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/288/pdf_file)) |

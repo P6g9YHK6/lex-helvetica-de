@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VII B](VII%20B/) | Erlasse ohne SR-Nummer | <details><summary>45 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20B/1%20Baurecht/">VII B/1</a> Baurecht (4)<br>📂 <a href="VII%20B/2%20%C3%96ffentliche%20Bauten/">VII B/2</a> Öffentliche Bauten (4)<br>📂 <a href="VII%20B/5%20Wasserrecht/">VII B/5</a> Wasserrecht – Wasserbau – Wasserwirtschaft (35)<br>📂 <a href="VII%20B/6%20Seen/">VII B/6</a> Seen (2)</details> |
+| [VII B](VII%20B/) | Erlasse ohne SR-Nummer | <details><summary>46 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20B/1%20Baurecht/">VII B/1</a> Baurecht (4)<br>📂 <a href="VII%20B/2%20%C3%96ffentliche%20Bauten/">VII B/2</a> Öffentliche Bauten (4)<br>📂 <a href="VII%20B/5%20Wasserrecht/">VII B/5</a> Wasserrecht – Wasserbau – Wasserwirtschaft (36)<br>📂 <a href="VII%20B/6%20Seen/">VII B/6</a> Seen (2)</details> |
