@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [700.110](700.110%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2010-11-26 | 2010-11-26 |
 | [700.120](700.120%20Beschluss%20des%20Kantonsrates%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28IVHB%29.md) | Beschluss des Kantonsrates betreffend den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) |  | 2010-09-10 | 2010-09-10 |
 | [700.200](700.200%20Mehrwertausgleichsgesetz%20%28MAG%29.md) | Mehrwertausgleichsgesetz | MAG | 2019-01-01 | 2019-01-01 |
+| [700.201](700.201%20Mehrwertausgleichsverordnung%20%28MAV%29.md) | Mehrwertausgleichsverordnung | MAV | 2023-09-01 | 2023-09-01 |
 | [700.210](700.210%20Beschluss%20des%20Kantonsrates%20des%20Kantons%20Schaffhausen%20%C3%BCber%20die%20Genehmigung%20des%20kantonalen%20Richtplanes.md) | Beschluss des Kantonsrates des Kantons Schaffhausen über die Genehmigung des kantonalen Richtplanes |  | 2000-10-30 | 2015-10-21 |
 | [700.220](700.220%20Beschluss%20des%20Kantonsrates%20des%20Kantons%20Schaffhausen%20%C3%BCber%20die%20Genehmigung%20des%20kantonalen%20Richtplanes%E2%80%A6.md) | Beschluss des Kantonsrates des Kantons Schaffhausen über die Genehmigung des kantonalen Richtplanes «Anpassung Siedlung inkl. Raumkonzept» |  | 2019-04-10 | 2019-04-10 |
 | [700.230](700.230%20Beschluss%20des%20Kantonsrates%20Schaffhausen%20%C3%BCber%20die%20Genehmigung%20des%20kantonalen%E2%80%A6%20%28Kapitel%20Windenergie%29.md) | Beschluss des Kantonsrates Schaffhausen über die Genehmigung des kantonalen Richtplanes (Kapitel Windenergie) |  | 2019-06-24 | 2019-06-24 |
