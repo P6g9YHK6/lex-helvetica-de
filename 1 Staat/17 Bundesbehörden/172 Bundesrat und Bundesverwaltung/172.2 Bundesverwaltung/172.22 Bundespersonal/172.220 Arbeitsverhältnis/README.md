@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.220.1](172.220.1%20Bundespersonalgesetz%20%28BPG%29.md) | Bundespersonalgesetz vom 24. März 2000 (BPG) | BPG | 2001-01-01 | 2023-01-23 ([AS 2022 600](https://fedlex.data.admin.ch/eli/oc/2022/600)) |
+| [172.220.1](172.220.1%20Bundespersonalgesetz%20%28BPG%29.md) | Bundespersonalgesetz vom 24. März 2000 (BPG) | BPG | 2001-01-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [172.220.11](172.220.11%20Rahmenverordnung%20zum%20Bundespersonalgesetz%20%28Rahmenverordnung%20BPG%29.md) | Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG) |  | 2001-01-01 | 2022-01-01 ([AS 2021 405](https://fedlex.data.admin.ch/eli/oc/2021/405)) |
 | [172.220.111.3](172.220.111.3%20Bundespersonalverordnung%20%28BPV%29.md) | Bundespersonalverordnung vom 3. Juli 2001 (BPV) | BPV | 2002-01-01 | 2023-01-01 ([AS 2022 616](https://fedlex.data.admin.ch/eli/oc/2022/616)) |
 | [172.220.111.31](172.220.111.31%20Verordnung%20des%20EFD%20zur%20Bundespersonalverordnung%20%28VBPV%29.md) | Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV) | VBPV | 2002-01-01 | 2023-01-01 ([AS 2022 618](https://fedlex.data.admin.ch/eli/oc/2022/618)) |
