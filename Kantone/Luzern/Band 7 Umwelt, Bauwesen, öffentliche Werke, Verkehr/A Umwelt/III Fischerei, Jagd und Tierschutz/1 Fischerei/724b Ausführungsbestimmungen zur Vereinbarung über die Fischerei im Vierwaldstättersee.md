@@ -3,7 +3,7 @@ canton: "LU"
 nr: "724b"
 title: "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee"
 link: "https://srl.lu.ch/app/de/texts_of_law/724b"
-version_date: "2017-06-01"
+version_date: "2023-09-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2008-06-04"
 in_force_since: "2009-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee
 
-vom 04.06.2008 (Stand 01.06.2017)
+vom 04.06.2008 (Stand 01.09.2023)
 
 Die Fischereikommission,
 
@@ -113,6 +113,10 @@ erlässt folgende Ausführungsbestimmungen:
 #### § 13 Hilfsgeräte <a id="art-13"></a>
 
 <sup>1</sup> Als Hilfsgerät zur Anlandung von gehakten oder im Netz verfangener Fische darf nur der Feumer (Unterfangnetz) verwendet werden.
+
+<sup>2</sup> Das Mitführen oder Verwenden von Echolotgebern mit Live-Sonar-Technologie, die geeignet sind, Bewegungen der Fische in Echtzeit darzustellen, ist verboten.
+
+<sup>3</sup> Die kantonalen Fischereifachstellen können Ausnahmen vom Mitführ- und/oder Verwendungsverbot, insbesondere für wissenschaftliche Untersuchungen, zulassen.
 
 ### II.b. Fanggeräte und Fangmethoden
 
@@ -352,3 +356,5 @@ RRB Nr. 2039-1979
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 04.06.2008 | 01.01.2009 | Erlass | Erstfassung | RRB Nr. 2039-1979 |
+| 26.06.2023 | 01.09.2023 | § 13 Abs. 2 | eingefügt | G 2023-077 |
+| 26.06.2023 | 01.09.2023 | § 13 Abs. 3 | eingefügt | G 2023-077 |
