@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [611.1](611.1%20Gesetz%20%C3%BCber%20die%20Gesch%C3%A4ftsf%C3%BChrung%20und%20den%20Finanzhaushalt%20des%20Kantons%20und%20deren%20Kontrolle%20%28FHG%29.md) | Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle | FHG | 2005-05-01 | 2021-01-01 ([VS 2020-054](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/870/pdf_file)) |
+| [611.1](611.1%20Gesetz%20%C3%BCber%20die%20Gesch%C3%A4ftsf%C3%BChrung%20und%20den%20Finanzhaushalt%20des%20Kantons%20und%20deren%20Kontrolle%20%28FHG%29.md) | Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle | FHG | 2005-05-01 | 2023-09-01 ([VS RO/AGS 2023-090](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2196/pdf_file)) |
 | [611.100](611.100%20Verordnung%20betreffend%20den%20Finanzhaushalt%20%28FHV%29.md) | Verordnung betreffend den Finanzhaushalt | FHV | 2005-08-01 | 2013-01-01 |
 | [611.101](611.101%20Verordnung%20betreffend%20die%20Delegation%20von%20finanziellen%20Kompetenzen%20des%20Staatsrates%E2%80%A6.md) | Verordnung betreffend die Delegation von finanziellen Kompetenzen des Staatsrates an die Departemente und Dienststellen |  | 2005-08-01 | 2022-01-01 ([VS 2021-140](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1618/pdf_file)) |
 | [611.102](611.102%20Verordnung%20betreffend%20die%20F%C3%BChrung%20des%20Finanzhaushaltes%20der%20Gemeinden%20%28VFFHGem%29.md) | Verordnung betreffend die Führung des Finanzhaushaltes der Gemeinden | VFFHGem | 2004-07-01 | 2021-03-01 ([VS 2021-019](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1084/pdf_file)) |
