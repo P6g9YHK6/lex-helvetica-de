@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [235.13](235.13%20Verordnung%20%C3%BCber%20die%20Datenschutzzertifizierungen%20%28VDSZ%29%20%282007%29.md) | Verordnung vom 28. September 2007 über die Datenschutzzertifizierungen (VDSZ) | VDSZ | 2008-01-01 | 2016-11-01 ([AS 2016 3447](https://fedlex.data.admin.ch/eli/oc/2016/582)) |
+| [235.13](235.13%20Verordnung%20%C3%BCber%20Datenschutzzertifizierungen%20%28VDSZ%29.md) | Verordnung vom 31. August 2022 über Datenschutzzertifizierungen (VDSZ) | VDSZ | 2023-09-01 | 2023-09-01 ([AS 2022 569](https://fedlex.data.admin.ch/eli/oc/2022/569)) |
 | [235.2](235.2%20Bundesgesetz%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20durch%20das%20Eidgen%C3%B6ssische%20Departement%E2%80%A6.md) | Bundesgesetz vom 18. Dezember 2020 über die Bearbeitung von Personendaten durch das Eidgenössische Departement für auswärtige Angelegenheiten |  | 2021-12-01 | 2022-01-01 ([AS 2021 758](https://fedlex.data.admin.ch/eli/oc/2021/758)) |
 | [235.21](235.21%20Verordnung%20%C3%BCber%20das%20Informationssystem%20Ordipro%20%28Ordipro-Verordnung%29.md) | Verordnung vom 22. März 2019 über das Informationssystem Ordipro (Ordipro-Verordnung) |  | 2019-05-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [235.22](235.22%20Verordnung%20%C3%BCber%20das%20Informationssystem%20E-VERA%20%28Verordnung%20E-VERA%2C%20VEVERA%29.md) | Verordnung vom 17. August 2016 über das Informationssystem E-VERA (Verordnung E-VERA, VEVERA) | VEVERA | 2016-09-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
