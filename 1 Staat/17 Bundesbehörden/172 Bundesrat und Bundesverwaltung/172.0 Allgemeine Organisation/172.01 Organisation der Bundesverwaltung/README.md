@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.010](172.010%20Regierungs-%20und%20Verwaltungsorganisationsgesetz%20%28RVOG%29.md) | Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG) | RVOG | 1997-10-01 | 2019-12-02 ([AS 2011 1381](https://fedlex.data.admin.ch/eli/oc/2011/210)) |
+| [172.010](172.010%20Regierungs-%20und%20Verwaltungsorganisationsgesetz%20%28RVOG%29.md) | Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG) | RVOG | 1997-10-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [172.010.1](172.010.1%20Regierungs-%20und%20Verwaltungsorganisationsverordnung%20%28RVOV%29.md) | Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV) | RVOV | 1999-01-01 | 2023-07-01 ([AS 2023 249](https://fedlex.data.admin.ch/eli/oc/2023/249)) |
 | [172.010.14](172.010.14%20Verordnung%20%C3%BCber%20Grunds%C3%A4tze%20und%20Ordnungsfristen%E2%80%A6%20%28Ordnungsfristenverordnung%2C%20OrFV%29.md) | Verordnung vom 25. Mai 2011 über Grundsätze und Ordnungsfristen für Bewilligungsverfahren (Ordnungsfristenverordnung, OrFV) | OrFV | 2011-09-01 | 2011-09-01 ([AS 2011 2909](https://fedlex.data.admin.ch/eli/oc/2011/376)) |
 | [172.010.21](172.010.21%20Verordnung%20%C3%BCber%20das%20Immobilienmanagement%20und%20die%20Logistik%20des%20Bundes%20%28VILB%29.md) | Verordnung vom 5. Dezember 2008 über das Immobilienmanagement und die Logistik des Bundes (VILB) | VILB | 2009-01-01 | 2022-01-01 ([AS 2021 807](https://fedlex.data.admin.ch/eli/oc/2021/807)) |

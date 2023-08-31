@@ -3,8 +3,8 @@ sr: "453"
 title: "Bundesgesetz vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES)"
 short: "BGCITES"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20220301/de"
-version_date: "2022-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20230901/de"
+version_date: "2023-09-01"
 type: "Bundesgesetz"
 adopted: "2012-03-16"
 in_force_since: "2013-10-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (BGCITES)
 
-vom 16. März 2012 (Stand am 1. März 2022)
+vom 16. März 2012 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -276,7 +276,10 @@ Das BLV und die weiteren Kontrollorgane geben einander die Daten weiter, die fü
 
 <sup>1</sup> Das BLV darf Daten, die gestützt auf dieses Gesetz bearbeitet werden, namentlich besonders schützenswerte Personendaten über administrative und strafrechtliche Sanktionen, den Behörden anderer Staaten sowie supranationalen und internationalen Organisationen nur bekannt geben, soweit dies für den Vollzug des CITES notwendig ist.
 
-<sup>2</sup> Die Daten dürfen im Abrufverfahren bekannt gegeben werden, wenn die entsprechende ausländische Gesetzgebung einen angemessenen Schutz der Persönlichkeit der betroffenen Personen gewährleistet. Der Bundesrat bestimmt die Staaten sowie die supranationalen und internationalen Organisationen, die diesen Schutz gewähren.
+<sup>2</sup> Die Daten dürfen im Abrufverfahren bekannt gegeben werden, wenn die entsprechende ausländische Gesetzgebung einen angemessenen Datenschutz nach Artikel 16 des Datenschutzgesetzes vom 25. September 2020[^art_23-1] gewährleistet.[^art_23-2] Der Bundesrat bestimmt die Staaten sowie die supranationalen und internationalen Organisationen, die diesen Schutz gewähren.
+
+[^art_23-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_23-2]: Fassung gemäss Anhang 1 Ziff. II 38 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ## 6. Abschnitt: Rechtsmittel
 
@@ -379,7 +382,7 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 (Art. 29)
 
-### Koordination mit dem Tierseuchengesetz vom 1. Juli 1966**[^koordination_mit_dem_tierseuchengesetz_v-1]** (TSG)
+### Koordination mit dem Tierseuchengesetz vom 1. Juli 1966[^koordination_mit_dem_tierseuchengesetz_v-1] (TSG)
 
 [^koordination_mit_dem_tierseuchengesetz_v-1]: [SR **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
 
