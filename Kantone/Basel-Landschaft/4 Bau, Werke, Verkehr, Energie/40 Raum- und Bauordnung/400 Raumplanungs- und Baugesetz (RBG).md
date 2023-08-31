@@ -4,7 +4,7 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2023-06-01"
+version_date: "2023-09-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.06.2023)
+Vom 08.01.1998 (Stand 01.09.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -664,11 +664,14 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Planungszonen dürfen für die Dauer von 5 Jahren erlassen werden.
 
-<sup>5</sup> Planungszonen sind im Grundbuch anzumerken.[^art_53-1]
+<sup>5</sup> Planungszonen sind:
 
-<sup>6</sup> Sie sind bei Rechtskraft der zu sichernden Planung mit öffentlicher Anzeige aufzuheben und beim Grundbuchamt zur Löschung zu beantragen.
+- a. im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREB) einzutragen;
+- b. mit Rechtskraft der zu sichernden Planung oder nach Ablauf von 5 Jahren aufzuheben und aus dem ÖREB-Kataster wieder zu löschen.
 
-[^art_53-1]: Vom Bund genehmigt am 22. Juni 1998.
+<sup>6</sup> Für Planungszonen gilt der ÖREB-Kataster als amtliches Publikationsorgan.[^art_53-1]
+
+[^art_53-1]: Art. 2 Abs. 3 ÖREBKV ([SR 510.622.4](https://db.clex.ch/link/Bund/510.622.4/de)).
 
 #### § 54 Bausperre <a id="art-54"></a>
 
@@ -1157,7 +1160,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Bei der Erstellung baulicher Anlagen sind die anerkannten Regeln der Baukunde zu beachten.
 
-<sup>2</sup> Insbesondere sind bei Bau- und Abbrucharbeiten die dem Stand der Technik entsprechenden Massnahmen zur Verhütung von Unfällen und zur Bekämpfung von Lärm, Staub und anderen Störungen zu treffen sowie umweltschonende und abfallvermindernde Verfahren anzuwenden.
+<sup>2</sup> Insbesondere sind bei Bau- und Rückbauarbeiten die dem Stand der Technik entsprechenden Massnahmen zur Verhütung von Unfällen und zur Verminderung oder Vermeidung von Immissionen wie Lärm, Staub, Abgasen und Gerüchen zu treffen sowie umweltschonende und abfallvermindernde Verfahren anzuwenden.
 
 #### § 103 Baupolizeivorschriften <a id="art-103"></a>
 
@@ -1365,7 +1368,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Die Rechtsmittelinstanz nimmt eine Überprüfung hinsichtlich Rechtsverletzungen einschliesslich der Überschreitung, Unterschreitung oder des Missbrauchs des Ermessens vor sowie hinsichtlich unrichtiger oder unvollständiger Feststellung des Sachverhalts und Unangemessenheit.
 
-### 6.2 Baubewilligung
+### 6.2 Bau- und Rückbaubewilligung
 
 #### § 120 Bewilligungserfordernis <a id="art-120"></a>
 
@@ -1379,14 +1382,17 @@ beschliesst:[^preamble-2]
 - f. die Errichtung von Campingplätzen und das Aufstellen von Wohnwagen;
 - g. Aussenantennenanlagen.
 
-<sup>2</sup> Eine Bewilligung ist erforderlich für den Abbruch von Bauten und Bauteilen von Liegenschaften in Kernzonen.
+<sup>2</sup> Eine Bewilligung ist erforderlich für:
 
-<sup>3</sup> Der Regierungsrat legt in der Verordnung fest, welche baulichen Massnahmen nach Art, Umfang und Befristung der Aufstellungsdauer von der Baubewilligungspflicht befreit sind.
+- a. den Rückbau von Bauten und Bauteilen von Liegenschaften, wenn diese nicht im Rahmen einer Baubewilligung für einen Neu- oder Umbau erteilt wird;
+- b. Unterhaltsarbeiten an Anlagen gemäss Abs. 4 Bst. a, wenn dabei voraussichtlich mehr als 200 m³ Rückbaumaterial anfallen oder das Rückbaumaterial schadstoffbelastet ist.
 
-<sup>4</sup> Keine Baubewilligung ist erforderlich
+<sup>3</sup> Der Regierungsrat legt in der Verordnung fest, in welchen Fällen eine Rückbaubewilligung nicht erforderlich ist und welche baulichen Massnahmen nach Art, Umfang und Befristung der Aufstellungsdauer von der Baubewilligungspflicht befreit sind.
 
-- a. für öffentliche Leitungen und Tiefbauten, insbesondere Kanalisationen, Wasserleitungen, Energieleitungen, Strassen, Brücken und Wassernutzungsbauten. Vorbehalten bleiben die Aufgrabungs-, beziehungsweise Anschlussbewilligungen der Werkeigentümerin oder des Werkeigentümers sowie die Durchführung gesetzlich vorgeschriebener Auflageverfahren;
-- b. für Lärmschutzanlagen im Zusammenhang mit dem öffentlichen Strassenbau.
+<sup>4</sup> Keine Bewilligung ist erforderlich für:
+
+- a. öffentliche Leitungen und Tiefbauten, insbesondere Kanalisationen, Wasserleitungen, Energieleitungen, Strassen, Brücken und Wassernutzungsbauten; vorbehalten bleiben die Aufgrabungs-, beziehungsweise Anschlussbewilligungen der Werkeigentümerin oder des Werkeigentümers, die Durchführung gesetzlich vorgeschriebener Auflageverfahren sowie § 120 Abs. 2 Bst. b;
+- b. Lärmschutzanlagen im Zusammenhang mit dem öffentlichen Strassenbau.
 
 #### § 121 Vorentscheid <a id="art-121"></a>
 
@@ -1410,7 +1416,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Mit der Erteilung der Baubewilligung, der amtlichen Prüfung von Bauten, Einrichtungen oder Betrieben und mit der Kontrolle der Bauarbeiten übernimmt die Behörde keine Verantwortung für den Baugrund sowie für die Einwirkungen gravitativer Naturgefahren oder für die Schäden, die aus der Anlage oder ihrem Betrieb entstehen. Dagegen trägt das Gemeinwesen die Verantwortung für die von ihm getroffenen Anordnungen nach Massgabe des Gesetzes über die Haftung des Kantons und der Gemeinden (Haftungsgesetz).
 
-### 6.3 Baubewilligungsverfahren
+### 6.3 Bau- und Rückbaubewilligungsverfahren
 
 #### § 124 Gesuche <a id="art-124"></a>
 
@@ -1419,7 +1425,7 @@ beschliesst:[^preamble-2]
 <sup>2</sup> Der Regierungsrat bestimmt in der Verordnung:
 
 - a. von wem das Gesuch und die Unterlagen zu unterschreiben sind;
-- b. welche Unterlagen dem Baugesuch beizulegen sind;
+- b. welche Unterlagen dem Bau- oder Rückbaugesuch beizulegen sind;
 - c. für welche baulichen Massnahmen Bauprofile aufzustellen sind.
 
 <sup>3</sup> Die Baubewilligungsbehörde weist unvollständige Gesuche zur Ergänzung oder Verbesserung zurück. Sie kann bei geringfügigen Mängeln die Ergänzung oder Verbesserung innert angemessener Frist verlangen; auf Gesuche, die nicht fristgemäss ergänzt oder verbessert werden, tritt sie nicht ein.
@@ -1435,6 +1441,8 @@ beschliesst:[^preamble-2]
 #### § 126 Publikation und öffentliche Auflage <a id="art-126"></a>
 
 <sup>1</sup> Gesuche werden im Amtsblatt mit Angabe der Auflagefrist sowie einem Verweis auf die während der Dauer der Auflage im Internet verfügbare Bezugsquelle der Baugesuchsunterlagen veröffentlicht. Gleichzeitig wird das Gesuch in der betreffenden Gemeinde während 10 Tagen öffentlich aufgelegt.
+
+<sup>1<sup>bis</sup></sup> Ausser für Rückbauten in Kernzonen und von geschützten Kulturdenkmälern unterliegen Rückbaugesuche nicht der Publikations- und Auflagepflicht .
 
 <sup>2</sup> Gesuche, denen ein Umweltverträglichkeitsbericht beiliegt, werden während 30 Tagen aufgelegt.
 
@@ -1485,9 +1493,9 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Auflagen, die grundstücksbezogen mit der Baubewilligung verbunden sind, sind auf Anmeldung der Bewilligungsbehörde hin im Grundbuch anzumerken.
 
-#### § 130 Beginn der Bauarbeiten <a id="art-130"></a>
+#### § 130 Beginn der Bau- oder Rückbauarbeiten <a id="art-130"></a>
 
-<sup>1</sup> Mit den Abbruch- oder Bauarbeiten darf erst begonnen werden, wenn die rechtskräftige Baubewilligung oder eine Teilbaubewilligung vorliegt.
+<sup>1</sup> Mit den Bau- oder Rückbauarbeiten darf erst begonnen werden, wenn die rechtskräftige Bewilligung oder eine Teilbewilligung vorliegt.
 
 <sup>2</sup> Ist ein Baugesuch eingereicht, so kann der Beginn der Bauarbeiten für die Baugrube und für einzelne Bauteile auf schriftlichen Antrag schon vor Erteilung der Baubewilligung gestattet werden, wenn nach dem Stand der Prüfung des Baugesuchs gegen die Teilausführung keine Bedenken bestehen (Teilbaubewilligung).
 
@@ -1506,7 +1514,7 @@ beschliesst:[^preamble-2]
 
 #### § 132 Erlöschen <a id="art-132"></a>
 
-<sup>1</sup> Die Baubewilligung erlischt, wenn mit den Bauarbeiten nicht innerhalb 2 Jahre seit Eintritt der Rechtskraft begonnen wurde.
+<sup>1</sup> Eine Bau- oder Rückbaubewilligung erlischt, wenn mit dem Rückbau oder den Bauarbeiten nicht innerhalb von 2 Jahren seit Eintritt der Rechtskraft der Bewilligung begonnen wurde.
 
 <sup>2</sup> Die Frist kann auf schriftliches Gesuch hin aus wichtigen Gründen von der Baubewilligungsbehörde um 1 Jahr verlängert werden.
 
@@ -1518,7 +1526,7 @@ beschliesst:[^preamble-2]
 
 #### § 133 Beschwerderecht <a id="art-133"></a>
 
-<sup>1</sup> Gegen die Abweisung eines Baugesuches, gegen die an eine Baubewilligung geknüpften Nebenbestimmungen, gegen Entscheide über Einsprachen oder gegen andere Verfügungen der Baubewilligungsbehörde können die Betroffenen und die Gemeinden innert 10 Tagen bei der Baurekurskommission schriftlich und begründet Beschwerde erheben.
+<sup>1</sup> Gegen die Abweisung eines Bau- oder Rückbaugesuchs, gegen die an eine Bau- oder Rückbaubewilligung geknüpften Nebenbestimmungen, gegen Entscheide über Einsprachen oder gegen andere Verfügungen der Baubewilligungsbehörde können die Betroffenen und die Gemeinden innert 10 Tagen bei der Baurekurskommission schriftlich und begründet Beschwerde erheben.
 
 <sup>2</sup> …
 
@@ -1548,7 +1556,7 @@ beschliesst:[^preamble-2]
 
 #### § 135 Gebühren <a id="art-135"></a>
 
-<sup>1</sup> Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird eine Gebühr erhoben. Der Regierungsrat erlässt eine Gebührenordnung.
+<sup>1</sup> Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen und Rückbauten wird eine Gebühr erhoben. Der Regierungsrat erlässt eine Gebührenordnung.
 
 <sup>2</sup> Die Gebühr richtet sich nach Art und Umfang des Bauobjektes und den Prüfungskosten. Sie wird auch für Vorabklärungen erhoben. In besonders aufwendigen Verfahren oder bei Verfahren, welche eine Umweltverträglichkeitsprüfung erfordern, kann die Gebühr angemessen erhöht werden.
 
@@ -1568,7 +1576,7 @@ beschliesst:[^preamble-2]
 
 #### § 137 Einstellung der Bauarbeiten und Benützungsverbot <a id="art-137"></a>
 
-<sup>1</sup> Wird mit den Bauarbeiten unberechtigterweise begonnen oder werden Bauten nicht den genehmigten Plänen entsprechend oder entgegen gesetzlichen Vorschriften gebaut oder genutzt, verfügt die Baubewilligungsbehörde die Baueinstellung oder nötigenfalls ein Benutzungsverbot unter Androhung der Ungehorsamsstrafe gemäss Schweizerischem Strafgesetzbuch.
+<sup>1</sup> Wird mit den Bau- oder Rückbauarbeiten unberechtigterweise begonnen oder werden Bauten nicht den genehmigten Plänen entsprechend oder entgegen gesetzlichen Vorschriften gebaut oder genutzt, verfügt die Baubewilligungsbehörde die Baueinstellung oder nötigenfalls ein Benutzungsverbot unter Androhung der Ungehorsamsstrafe gemäss Schweizerischem Strafgesetzbuch.
 
 <sup>2</sup> Baueinstellungen und Benutzungsverbote sind sofort vollstreckbar.
 
@@ -1609,6 +1617,10 @@ beschliesst:[^preamble-2]
 <sup>3</sup> Der Regierungsrat legt die notwendigen Anpassungen in der Verordnung vom 27. Oktober 1998[^art_139a-1] zum Raumplanungs- und Baugesetz fest. Für diejenigen Gemeinden, die ihre Zonenvorschriften noch nicht an die IVHB angepasst haben, gilt weiterhin das bisherige Recht.
 
 [^art_139a-1]: [SGS 400.11](https://bl.clex.ch/data/400.11/de)
+
+#### § 139b Übergangsbestimmung zur Änderung vom 30. März 2023 betreffend Erfassung der Planungszonen im ÖREB-Kataster <a id="art-139b"></a>
+
+<sup>1</sup> Bestehende Planungszonen, die im Grundbuch eingetragen sind, werden im ÖREB-Kataster erfasst.
 
 ### 7.2 Änderung bisherigen Rechts
 
@@ -1721,8 +1733,8 @@ Fundstelle: GS 33.0289
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17238)
-- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/17239)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17468)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/17469)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1820,6 +1832,25 @@ Fundstelle: GS 33.0289
 | 15.12.2021 | 01.06.2023 | § 52d | eingefügt | GS 2023.033 |
 | 15.12.2021 | 01.06.2023 | Anhang 1 | Inhalt geändert | GS 2023.033 |
 | 15.12.2021 | 01.06.2023 | Anhang 2 | Inhalt geändert | GS 2023.033 |
+| 27.01.2022 | 01.09.2023 | § 102 Abs. 2 | geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | Titel 6.2 | geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 120 Abs. 2 | geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 120 Abs. 2, Bst. a. | eingefügt | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 120 Abs. 2, Bst. b. | eingefügt | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 120 Abs. 3 | geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 120 Abs. 4 | geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 120 Abs. 4, Bst. a. | geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 120 Abs. 4, Bst. b. | geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | Titel 6.3 | geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 124 Abs. 2, Bst. b. | geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 126 Abs. 1<sup>bis</sup> | eingefügt | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 130 | Titel geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 130 Abs. 1 | geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 132 Abs. 1 | geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 133 Abs. 1 | geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 135 Abs. 1 | geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | § 137 Abs. 1 | geändert | GS 2023.046 |
+| 27.01.2022 | 01.09.2023 | Anhang 1 | Inhalt geändert | GS 2023.046 |
 | 02.06.2022 | 01.02.2023 | § 106 Abs. 1 | geändert | GS 2023.010 |
 | 02.06.2022 | 01.02.2023 | § 106 Abs. 4 | geändert | GS 2023.010 |
 | 02.06.2022 | 01.02.2023 | § 106 Abs. 5 | geändert | GS 2023.010 |
@@ -1829,3 +1860,9 @@ Fundstelle: GS 33.0289
 | 30.06.2022 | 01.01.2023 | § 126 Abs. 1 | geändert | GS 2022.088 |
 | 30.06.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.088 |
 | 30.06.2022 | 01.01.2023 | Anhang 2 | Inhalt geändert | GS 2022.088 |
+| 30.03.2023 | 01.09.2023 | § 53 Abs. 5 | geändert | GS 2023.057 |
+| 30.03.2023 | 01.09.2023 | § 53 Abs. 5, Bst. a. | eingefügt | GS 2023.057 |
+| 30.03.2023 | 01.09.2023 | § 53 Abs. 5, Bst. b. | eingefügt | GS 2023.057 |
+| 30.03.2023 | 01.09.2023 | § 53 Abs. 6 | geändert | GS 2023.057 |
+| 30.03.2023 | 01.09.2023 | § 139b | eingefügt | GS 2023.057 |
+| 30.03.2023 | 01.09.2023 | Anhang 1 | Inhalt geändert | GS 2023.057 |
