@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [171.10](171.10%20Bundesgesetz%20%C3%BCber%20die%20Bundesversammlung%20%28Parlamentsgesetz%2C%20ParlG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG) | ParlG | 2003-12-01 | 2023-01-01 ([AS 2021 588](https://fedlex.data.admin.ch/eli/oc/2021/588)) |
+| [171.10](171.10%20Bundesgesetz%20%C3%BCber%20die%20Bundesversammlung%20%28Parlamentsgesetz%2C%20ParlG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG) | ParlG | 2003-12-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [171.104.3](171.104.3%20Handlungsgrunds%C3%A4tze%20der%20Gerichtskommission%20zum%20Verfahren%20der%20Kommission%20im%20Hinblick%20auf%20eine%E2%80%A6.md) | Handlungsgrundsätze der Gerichtskommission vom 3. März 2011 zum Verfahren der Kommission im Hinblick auf eine Amtsenthebung oder eine Nichtwiederwahl |  | 2011-03-03 | 2011-03-03 ([AS 2011 5221](https://fedlex.data.admin.ch/eli/oc/2011/751)) |
 | [171.105](171.105%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Redaktionskommission.md) | Verordnung der Bundesversammlung vom 3. Oktober 2003 über die Redaktionskommission |  | 2003-12-01 | 2003-12-01 ([AS 2003 3601](https://fedlex.data.admin.ch/eli/oc/2003/511)) |
 | [171.115](171.115%20Verordnung%20der%20Bundesversammlung%20zum%20Parlamentsgesetz%E2%80%A6%20%28Parlamentsverwaltungsverordnung%2C%20ParlVV%29.md) | Verordnung der Bundesversammlung vom 3. Oktober 2003 zum Parlamentsgesetz und über die Parlamentsverwaltung (Parlamentsverwaltungsverordnung, ParlVV) | ParlVV | 2003-12-01 | 2022-07-01 ([AS 2022 140](https://fedlex.data.admin.ch/eli/oc/2022/140)) |

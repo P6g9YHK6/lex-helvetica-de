@@ -14,4 +14,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [291](291%20Bundesgesetz%20%C3%BCber%20das%20Internationale%20Privatrecht%20%28IPRG%29.md) | Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG) | IPRG | 1989-01-01 | 2022-07-01 ([AS 2021 747](https://fedlex.data.admin.ch/eli/oc/2021/747)) |
+| [291](291%20Bundesgesetz%20%C3%BCber%20das%20Internationale%20Privatrecht%20%28IPRG%29.md) | Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG) | IPRG | 1989-01-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
