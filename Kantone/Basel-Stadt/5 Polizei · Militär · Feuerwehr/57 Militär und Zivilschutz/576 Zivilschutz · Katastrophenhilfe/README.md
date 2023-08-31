@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [576.100](576.100%20Gesetz%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%E2%80%A6%20%28Zivil-%20und%20Kulturg%C3%BCterschutzgesetz%2C%20ZKG%29.md) | Gesetz betreffend Einführung des Bundesgesetzes über den Zivilschutz vom 23. März 1962 | Zivil- und Kulturgüterschutzgesetz, ZKG | 1976-04-22 | 2014-01-26 |
+| [576.100](576.100%20Gesetz%20%C3%BCber%20den%20Zivilschutz%20und%20den%20Kulturg%C3%BCterschutz%20%28Zivil-%20und%20Kulturg%C3%BCterschutzgesetz%2C%20ZKG%29.md) | Gesetz über den Zivilschutz und den Kulturgüterschutz | Zivil- und Kulturgüterschutzgesetz, ZKG | 1976-04-22 | 2023-09-01 ([BS RS-BS40-0000000537](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1396/pdf_file)) |
 | [576.200](576.200%20Gesetz%20betreffend%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20baulichen%20Massnahmen%20im%20Zivilschutz.md) | Gesetz betreffend den Vollzug des Bundesgesetzes über die baulichen Massnahmen im Zivilschutz vom 4. Oktober 1963 |  | 2001-07-01 | 2009-01-01 |
 | [576.400](576.400%20Beschluss%20des%20Regierungsrates%20betreffend%20das%20Instruktionspersonal%20des%20Zivilschutzes%20im%20Kanton%E2%80%A6.md) | Beschluss des Regierungsrates betreffend das Instruktionspersonal des Zivilschutzes im Kanton Basel-Stadt |  | 1969-01-14 | 2009-01-01 |
 | [576.600](576.600%20Verordnung%20%C3%BCber%20den%20%C3%A4rztlichen%20Dienst%20im%20Zivilschutz.md) | Verordnung über den ärztlichen Dienst im Zivilschutz |  | 1992-09-20 | 2012-01-01 |
