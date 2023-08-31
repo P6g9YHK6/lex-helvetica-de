@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [235.171](235.171%20Datensammlung%20des%20Sicherheitsdienstes%20des%20Parlamentsgeb%C3%A4udes/) | Datensammlung des Sicherheitsdienstes des Parlamentsgebäudes | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="235.171%20Datensammlung%20des%20Sicherheitsdienstes%20des%20Parlamentsgeb%C3%A4udes/235.171.1%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20der%20Leiterin%20oder%20des%20Leiters%E2%80%A6.md">235.171.1</a> Verordnung der Bundesversammlung vom 17. Juni 2022 über das Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten</details> |
 
 ## Erlasse
 
