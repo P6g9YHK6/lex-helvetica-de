@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [170.512](170.512%20Bundesgesetz%20%C3%BCber%20die%20Sammlungen%20des%20Bundesrechts%20und%20das%20Bundesblatt%20%28Publikationsgesetz%2C%20PublG%29.md) | Bundesgesetz vom 18. Juni 2004 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsgesetz, PublG) | PublG | 2005-01-01 | 2022-07-01 ([AS 2015 3977](https://fedlex.data.admin.ch/eli/oc/2015/669)) |
+| [170.512](170.512%20Bundesgesetz%20%C3%BCber%20die%20Sammlungen%20des%20Bundesrechts%20und%20das%20Bundesblatt%20%28Publikationsgesetz%2C%20PublG%29.md) | Bundesgesetz vom 18. Juni 2004 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsgesetz, PublG) | PublG | 2005-01-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [170.512.1](170.512.1%20Verordnung%20%C3%BCber%20die%20Sammlungen%20des%20Bundesrechts%20und%20das%20Bundesblatt%20%28Publikationsverordnung%2C%20PublV%29.md) | Verordnung vom 7. Oktober 2015 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsverordnung, PublV) | PublV | 2016-01-01 | 2022-07-01 ([AS 2021 692](https://fedlex.data.admin.ch/eli/oc/2021/692)) |

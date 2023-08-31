@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [742.100](742.100%20Bundesgesetz%20betreffend%20das%20Konzept%20BAHN%202000.md) | Bundesgesetz vom 19. Dezember 1986 betreffend das Konzept BAHN 2000 |  | 1987-12-06 | 2009-09-01 ([AS 2009 4219](https://fedlex.data.admin.ch/eli/oc/2009/513)) |
-| [742.101](742.101%20Eisenbahngesetz%20%28EBG%29.md) | Eisenbahngesetz vom 20. Dezember 1957 (EBG) | EBG | 1958-07-01 | 2022-01-01 ([AS 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
+| [742.101](742.101%20Eisenbahngesetz%20%28EBG%29.md) | Eisenbahngesetz vom 20. Dezember 1957 (EBG) | EBG | 1958-07-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [742.101.21](742.101.21%20Verordnung%20%C3%BCber%20das%20Personal%20der%20Schweizerischen%20Trassenvergabestelle%20%28PVO-TVS%29.md) | Verordnung vom 17. November 2020 über das Personal der Schweizerischen Trassenvergabestelle (PVO-TVS) | PVO-TVS | 2021-01-01 | 2021-01-01 ([AS 2020 6145](https://fedlex.data.admin.ch/eli/oc/2020/1016)) |
 | [742.101.4](742.101.4%20Gesch%C3%A4ftsreglement%20der%20Kommission%20f%C3%BCr%20den%20Eisenbahnverkehr.md) | Geschäftsreglement der Kommission für den Eisenbahnverkehr vom 25. Oktober 2019 |  | 2020-07-01 | 2020-07-01 ([AS 2020 2051](https://fedlex.data.admin.ch/eli/oc/2020/401)) |
 | [742.102](742.102%20Geb%C3%BChrenverordnung%20f%C3%BCr%20den%20%C3%B6ffentlichen%20Verkehr%20%28GebV-%C3%B6V%29.md) | Gebührenverordnung vom 25. November 1998 für den öffentlichen Verkehr (GebV-öV) | GebV-öV | 1999-01-01 | 2020-07-01 ([AS 2020 1915](https://fedlex.data.admin.ch/eli/oc/2020/394)) |
