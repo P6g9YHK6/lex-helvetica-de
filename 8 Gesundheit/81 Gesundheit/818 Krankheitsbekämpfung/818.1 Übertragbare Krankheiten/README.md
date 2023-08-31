@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,3 @@
 | [818.101.27](818.101.27%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20Covid-19-Epidemie%20im%20Bereich%20des%20internationalen%E2%80%A6.md) | Verordnung vom 23. Juni 2021 über Massnahmen zur Bekämpfung der Covid-19-Epidemie im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung internationaler Personenverkehr) |  | 2021-06-26 | 2022-03-21 ([AS 2022 182](https://fedlex.data.admin.ch/eli/oc/2022/182)) |
 | [818.101.32](818.101.32%20Verordnung%20%C3%BCber%20mikrobiologische%20Laboratorien.md) | Verordnung vom 29. April 2015 über mikrobiologische Laboratorien |  | 2016-01-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [818.102](818.102%20Bundesgesetz%20%C3%BCber%20die%20gesetzlichen%20Grundlagen%20f%C3%BCr%20Verordnungen%20des%20Bundesrates%E2%80%A6%20%28Covid-19-Gesetz%29.md) | Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) |  | 2020-09-26 | 2023-01-01 ([AS 2021 153](https://fedlex.data.admin.ch/eli/oc/2021/153)) |
-| [818.102.2](818.102.2%20Verordnung%20%C3%BCber%20Zertifikate%20zum%20Nachweis%20einer%20Covid-19-Impfung%E2%80%A6%20%28Covid-19-Verordnung%20Zertifikate%29.md) | Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate) |  | 2021-06-07 | 2023-05-01 ([AS 2023 177](https://fedlex.data.admin.ch/eli/oc/2023/177)) |
