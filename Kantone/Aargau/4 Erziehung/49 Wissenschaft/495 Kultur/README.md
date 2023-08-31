@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [495.222](495.222%20Gesch%C3%A4ftsreglement%20des%20Aargauer%20Kuratoriums.md) | Geschäftsreglement des Aargauer Kuratoriums |  | 2023-03-01 | 2023-03-01 |
 | [495.223](495.223%20Aargauer%20Kunsthaus%20Benutzungs-%20und%20Geb%C3%BChrenreglement.md) | Aargauer Kunsthaus Benutzungs- und Gebührenreglement |  | 2009-10-23 | 2010-01-01 ([AG 2025/08-17](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1914/pdf_file)) |
 | [495.226](495.226%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Aargauer%20Kantonsbibliothek.md) | Benutzungs- und Gebührenreglement Aargauer Kantonsbibliothek |  | 2017-01-01 | 2017-01-01 |
+| [495.228](495.228%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Aargauer%20Kantonsbibliothek.md) | Benutzungs- und Gebührenreglement Aargauer Kantonsbibliothek |  | 2023-09-01 | 2023-09-01 ([AG 2023/07-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1712/pdf_file)) |
 | [495.233](495.233%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Schloss%20Wildegg.md) | Museum Aargau Benutzungs- und Gebührenreglement Schloss Wildegg |  | 2013-07-01 | 2015-01-01 ([AG 2014/6-02](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/767/pdf_file)) |
 | [495.235](495.235%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Schloss%20Habsburg.md) | Museum Aargau Benutzungs- und Gebührenreglement Schloss Habsburg |  | 2013-07-01 | 2015-01-01 ([AG 2014/6-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/768/pdf_file)) |
 | [495.237](495.237%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Schloss%20Lenzburg.md) | Museum Aargau Benutzungs- und Gebührenreglement Schloss Lenzburg |  | 2013-07-01 | 2015-01-01 ([AG 2014/6-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/769/pdf_file)) |
