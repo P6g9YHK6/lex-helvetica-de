@@ -3,8 +3,8 @@ sr: "272"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230101/de"
-version_date: "2023-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230901/de"
+version_date: "2023-09-01"
 type: "Bundesgesetz"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Zivilprozessordnung, ZPO)
 
-vom 19. Dezember 2008 (Stand am 1. Januar 2023)
+vom 19. Dezember 2008 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -201,9 +201,10 @@ Für die folgenden Klagen und Begehren ist das Gericht am Wohnsitz oder Sitz ein
 - a. Klagen aus Persönlichkeitsverletzung;
 - b. Begehren um Gegendarstellung;
 - c. Klagen auf Namensschutz und auf Anfechtung einer Namensänderung;
-- d. Klagen und Begehren nach Artikel 15 des Bundesgesetzes vom 19. Juni 1992[^art_20-1] über den Datenschutz.
+- d.[^art_20-1] Klagen und Begehren nach dem Datenschutzgesetz vom 25. September 2020[^art_20-2] (DSG).
 
-[^art_20-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_20-1]: Fassung gemäss Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_20-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ###### Art. 21 Todes- und Verschollenerklärung <a id="art-21"></a>
 
@@ -819,7 +820,11 @@ Das Gericht kann von der klagenden Partei einen Vorschuss bis zur Höhe der mutm
 
 - a. im vereinfachten Verfahren mit Ausnahme der vermögensrechtlichen Streitigkeiten nach Artikel 243 Absatz 1;
 - b. im Scheidungsverfahren;
-- c. im summarischen Verfahren mit Ausnahme des Rechtsschutzes in klaren Fällen (Art. 257).
+- c. im summarischen Verfahren mit Ausnahme des Rechtsschutzes in klaren Fällen (Art. 257);
+- d.[^art_99-1] im Verfahren wegen einer Streitigkeit nach dem DSG[^art_99-2].
+
+[^art_99-1]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_99-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 100 Art und Höhe der Sicherheit <a id="art-100"></a>
 
@@ -936,13 +941,16 @@ Der Kostenentscheid ist selbstständig nur mit Beschwerde anfechtbar.
 - c. aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht;
 - d. aus dem Arbeitsverhältnis sowie nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^art_113-3] bis zu einem Streitwert von 30 000 Franken;
 - e. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^art_113-4];
-- f. aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^art_113-5] über die Krankenversicherung.
+- f. aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^art_113-5] über die Krankenversicherung;
+- g.[^art_113-6] nach dem DSG[^art_113-7].
 
 [^art_113-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_113-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
 [^art_113-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
 [^art_113-4]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
 [^art_113-5]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_113-6]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_113-7]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 114 Entscheidverfahren <a id="art-114"></a>
 
@@ -953,7 +961,8 @@ Im Entscheidverfahren werden keine Gerichtskosten gesprochen bei Streitigkeiten:
 - c. aus dem Arbeitsverhältnis sowie nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^art_114-3] bis zu einem Streitwert von 30 000 Franken;
 - d. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^art_114-4];
 - e. aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^art_114-5] über die Krankenversicherung;
-- f.[^art_114-6] wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28*b* ZGB[^art_114-7] oder betreffend die elektronische Überwachung nach Artikel 28*c* ZGB.
+- f.[^art_114-6] wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28*b* ZGB[^art_114-7] oder betreffend die elektronische Überwachung nach Artikel 28*c* ZGB;
+- g.[^art_114-8] nach dem DSG[^art_114-9].
 
 [^art_114-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_114-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
@@ -962,6 +971,8 @@ Im Entscheidverfahren werden keine Gerichtskosten gesprochen bei Streitigkeiten:
 [^art_114-5]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 [^art_114-6]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 [^art_114-7]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_114-8]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_114-9]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 115 Kostentragungspflicht <a id="art-115"></a>
 
@@ -2103,9 +2114,9 @@ Endet das Verfahren aus anderen Gründen ohne Entscheid, so wird es abgeschriebe
 - a. nach dem Gleichstellungsgesetz vom 24. März 1995[^art_243-2];
 - b.[^art_243-3] wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28*b* ZGB[^art_243-4] oder betreffend eine elektronische Überwachung nach Artikel 28*c* ZGB;
 - c. aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht, sofern die Hinterlegung von Miet- und Pachtzinsen, der Schutz vor missbräuchlichen Miet- und Pachtzinsen, der Kündigungsschutz oder die Erstreckung des Miet- oder Pachtverhältnisses betroffen ist;
-- d. zur Durchsetzung des Auskunftsrechts nach dem Bundesgesetz vom 19. Juni 1992[^art_243-5] über den Datenschutz;
-- e. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^art_243-6];
-- f. aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^art_243-7] über die Krankenversicherung.
+- d.[^art_243-5] zur Durchsetzung des Auskunftsrechts nach Artikel 25 DSG[^art_243-6];
+- e. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^art_243-7];
+- f. aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^art_243-8] über die Krankenversicherung.
 
 <sup>3</sup> Es findet keine Anwendung in Streitigkeiten vor der einzigen kantonalen Instanz nach den Artikeln 5 und 8 und vor dem Handelsgericht nach Artikel 6.
 
@@ -2113,9 +2124,10 @@ Endet das Verfahren aus anderen Gründen ohne Entscheid, so wird es abgeschriebe
 [^art_243-2]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_243-3]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 [^art_243-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_243-5]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_243-6]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_243-7]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_243-5]: Fassung gemäss Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_243-6]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_243-7]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
+[^art_243-8]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 
 #### Art. 244 Vereinfachte Klage <a id="art-244"></a>
 
@@ -3792,6 +3804,14 @@ In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses 
 ##### Art. 407*d* <a id="art-407d"></a>
 
 Für Verfahren, die bei Inkrafttreten der Änderung vom 14. Dezember 2018 rechtshängig sind, gilt das neue Recht.
+
+#### 6. Kapitel:[^6_kapitel_übergangsbestimmung_zur_änderu-1] Übergangsbestimmung zur Änderung vom 25. September 2020
+
+[^6_kapitel_übergangsbestimmung_zur_änderu-1]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+
+##### Art. 407*e* <a id="art-407e"></a>
+
+Für Verfahren, die bei Inkrafttreten der Änderung vom 25. September 2020 hängig sind, gilt das neue Recht.
 
 ### 4. Titel: Referendum und Inkrafttreten
 
