@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [419.200](419.200%20Verordnung%20betreffend%20das%20Statut%20des%20Personals%20der%20P%C3%A4dagogischen%20Hochschule%20Wallis%20%28VSP-PH-VS%29.md) | Verordnung betreffend das Statut des Personals der Pädagogischen Hochschule Wallis | VSP-PH-VS | 2021-01-01 | 2022-12-30 ([VS RO/AGS 2023-021](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2032/pdf_file)) |
 | [419.202](419.202%20Verordnung%20betreffend%20die%20Besoldung%20des%20Personals%20der%20P%C3%A4dagogischen%20Hochschule%20Wallis%20%28VBP-PH-VS%29.md) | Verordnung betreffend die Besoldung des Personals der Pädagogischen Hochschule Wallis | VBP-PH-VS | 2021-01-01 | 2022-12-30 ([VS RO/AGS 2023-021](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2032/pdf_file)) |
 | [419.204](419.204%20Verordnung%20%C3%BCber%20die%20Gesch%C3%A4ftsf%C3%BChrung%20und%20Finanzkontrolle%20der%20PH-VS%20%28VGFk-PH-VS%29.md) | Verordnung über die Geschäftsführung und Finanzkontrolle der PH-VS | VGFk-PH-VS | 2021-01-01 | 2022-12-30 ([VS RO/AGS 2023-021](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2032/pdf_file)) |
+| [419.206](419.206%20Reglement%20%C3%BCber%20die%20Zusammensetzung%2C%20die%20Organisation%20und%20die%20Zust%C3%A4ndigkeiten%E2%80%A6%20%28Rstr-PH-VS%29.md) | Reglement über die Zusammensetzung, die Organisation und die Zuständigkeiten des strategischen Rates der PH-VS | Rstr-PH-VS | 2023-09-01 | 2023-09-01 ([VS RO/AGS 2023-064](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2130/pdf_file)) |
