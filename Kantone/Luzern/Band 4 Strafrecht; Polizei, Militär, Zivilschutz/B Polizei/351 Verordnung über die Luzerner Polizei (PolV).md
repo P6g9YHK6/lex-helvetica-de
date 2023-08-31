@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2023-07-01"
+version_date: "2023-09-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.07.2023)
+vom 06.04.2004 (Stand 01.09.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -252,9 +252,9 @@ beschliesst:
   - 5. Ruswil: Ruswil, Buttisholz, Grosswangen
   - 6. Wolhusen: Wolhusen, Werthenstein
 - h. Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden:
-  - 1. Schüpfheim: Schüpfheim
-  - 2. Entlebuch: Entlebuch, Doppleschwand, Hasle, Romoos
-  - 3. Escholzmatt: Escholzmatt-Marbach
+  - 1. Schüpfheim: Schüpfheim, Entlebuch, Escholzmatt-Marbach, Doppleschwand, Hasle, Romoos
+  - 2. …
+  - 3. …
   - 4. Sörenberg: Flühli
 
 ## 4 Dienstgrade
@@ -417,3 +417,6 @@ G 2004 293
 | 25.04.2023 | 01.07.2023 | § 8 Abs. 1, e. | geändert | G 2023-040 |
 | 25.04.2023 | 01.07.2023 | § 9 Abs. 1, g., 1. | geändert | G 2023-040 |
 | 25.04.2023 | 01.07.2023 | § 9 Abs. 1, g., 4. | aufgehoben | G 2023-040 |
+| 25.04.2023 | 01.09.2023 | § 9 Abs. 1, h., 1. | geändert | G 2023-040 |
+| 25.04.2023 | 01.09.2023 | § 9 Abs. 1, h., 2. | aufgehoben | G 2023-040 |
+| 25.04.2023 | 01.09.2023 | § 9 Abs. 1, h., 3. | aufgehoben | G 2023-040 |
