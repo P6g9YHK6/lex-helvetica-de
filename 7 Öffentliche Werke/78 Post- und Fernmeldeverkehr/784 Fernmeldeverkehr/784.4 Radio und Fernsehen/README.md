@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [784.40](784.40%20Bundesgesetz%20%C3%BCber%20Radio%20und%20Fernsehen%20%28RTVG%29.md) | Bundesgesetz vom 24. März 2006 über Radio und Fernsehen (RTVG) | RTVG | 2007-04-01 | 2022-01-01 ([AS 2021 758](https://fedlex.data.admin.ch/eli/oc/2021/758)) |
+| [784.40](784.40%20Bundesgesetz%20%C3%BCber%20Radio%20und%20Fernsehen%20%28RTVG%29.md) | Bundesgesetz vom 24. März 2006 über Radio und Fernsehen (RTVG) | RTVG | 2007-04-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [784.401](784.401%20Radio-%20und%20Fernsehverordnung%20%28RTVV%29.md) | Radio- und Fernsehverordnung vom 9. März 2007 (RTVV) | RTVV | 2007-04-01 | 2023-01-01 ([AS 2022 526](https://fedlex.data.admin.ch/eli/oc/2022/526)) |
 | [784.401.11](784.401.11%20Verordnung%20des%20UVEK%20%C3%BCber%20Radio%20und%20Fernsehen.md) | Verordnung des UVEK vom 5. Oktober 2007 über Radio und Fernsehen |  | 2007-11-01 | 2016-07-01 ([AS 2016 2169](https://fedlex.data.admin.ch/eli/oc/2016/347)) |
 | [784.409](784.409%20Gesch%C3%A4ftsreglement%20der%20Unabh%C3%A4ngigen%20Beschwerdeinstanz%20f%C3%BCr%20Radio%20und%20Fernsehen%20%28Gesch%C3%A4ftsreglement%20UBI%29.md) | Geschäftsreglement vom 1. März 2007 der Unabhängigen Beschwerdeinstanz für Radio und Fernsehen (Geschäftsreglement UBI) |  | 2007-04-01 | 2012-01-01 ([AS 2011 6249](https://fedlex.data.admin.ch/eli/oc/2011/875)) |
