@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [510.1](510.1%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2002-01-01 | 2015-03-01 ([OW OGS 2014, 052 - ABl 2014, 2168](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3946/pdf_file)) |
+| [510.1](510.1%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2002-01-01 | 2023-09-01 ([OW OGS 2023, 021 - ABl 2023, 985](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4480/pdf_file)) |
 | [510.111](510.111%20Ausf%C3%BChrungsbestimmungen%20zum%20Polizeigesetz%20%28AB%20PolG%29.md) | Ausführungsbestimmungen zum Polizeigesetz | AB PolG | 2005-01-01 | 2017-01-01 ([OW OGS 2017, 082 - ABl 2016, 2145](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4108/pdf_file)) |
 | [510.112](510.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Kosten%20f%C3%BCr%20Polizeidienste%20%28AB%20KfP%29.md) | Ausführungsbestimmungen über Kosten für Polizeidienste | AB KfP | 2006-01-01 | 2020-01-01 ([OW OGS 2019, 057 - ABl 2019, 1781](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4300/pdf_file)) |
 | [510.113](510.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20zentrale%20Alarmanlage.md) | Ausführungsbestimmungen über die zentrale Alarmanlage |  | 2013-01-01 | 2013-01-01 ([OW OGS 2012, 082 - ABl 2012, 2202](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3839/pdf_file)) |
