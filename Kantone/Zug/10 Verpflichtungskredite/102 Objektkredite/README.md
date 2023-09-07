@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -29,3 +29,4 @@
 | [1021.019](1021.019%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Instandsetzung%20und%20den%20Umbau%20des%20Theilerhauses%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Instandsetzung und den Umbau des Theilerhauses an der Hofstrasse, Zug |  | 2023-05-12 | 2023-05-12 ([ZG 2023/021](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2999/pdf_file)) |
 | [1021.020](1021.020%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20Soft-Massnahmen%20zur%20F%C3%B6rderung%20des%20Velofahrens.md) | Kantonsratsbeschluss betreffend Objektkredit für Soft-Massnahmen zur Förderung des Velofahrens |  | 2023-05-12 | 2023-05-12 ([ZG 2023/022](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3000/pdf_file)) |
 | [1021.021](1021.021%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Instandsetzung%20und%20einen%20Neubau%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Instandsetzung und einen Neubau an der Hofstrasse 15, Zug |  | 2023-08-18 | 2023-08-18 ([ZG 2023/047](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3026/pdf_file)) |
+| [1021.022](1021.022%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Realisierung%20eines%20Ersatzneubaus%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Realisierung eines Ersatzneubaus der Durchgangsstation, Zugerstrasse 52, Steinhausen |  | 2023-09-08 | 2023-09-08 ([ZG 2023/053](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3032/pdf_file)) |
