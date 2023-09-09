@@ -4,7 +4,7 @@ nr: "164"
 title: "Gesetz über die elektronische Geschäftsabwicklung und Kommunikation"
 short: "E-Government-Gesetz, E-GovG"
 link: "https://bl.clex.ch/app/de/texts_of_law/164"
-version_date: "2022-01-01"
+version_date: "2023-09-10"
 type: "Gesetz"
 adopted: "2020-09-10"
 in_force_since: "2022-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (E-Government-Gesetz, E-GovG)
 
-Vom 10.09.2020 (Stand 01.01.2022)
+Vom 10.09.2020 (Stand 10.09.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -71,6 +71,9 @@ beschliesst:[^preamble-2]
 <sup>1</sup> Die Behörden stellen zur Verfügung:
 
 - a. im Rahmen von Behördengängen ein elektronisches Zahlungsverfahren;
+- b. die elektronische Rechnungsstellung durch sie und an sie.
+
+<sup>2</sup> Der Regierungsrat legt fest, unter welchen Kriterien Rechnungen elektronisch einzureichen sind, und bestimmt die Ausnahmen.
 
 #### § 6 Elektronische Formulare <a id="art-6"></a>
 
@@ -149,4 +152,4 @@ GS 2021.115
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8157)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/20963)
