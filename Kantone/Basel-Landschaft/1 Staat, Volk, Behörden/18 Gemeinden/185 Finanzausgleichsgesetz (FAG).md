@@ -4,7 +4,7 @@ nr: "185"
 title: "Finanzausgleichsgesetz"
 short: "FAG"
 link: "https://bl.clex.ch/app/de/texts_of_law/185"
-version_date: "2023-01-01"
+version_date: "2023-09-12"
 type: "Gesetz"
 adopted: "2009-06-25"
 in_force_since: "2003-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FAG)
 
-Vom 25.06.2009 (Stand 01.01.2023)
+Vom 25.06.2009 (Stand 12.09.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -213,6 +213,12 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der gewichteten Anzahl hochbetagter Einwohner und Einwohnerinnen sowie nach deren wirtschaftlichen Verhältnissen. Der Regierungsrat regelt die Einzelheiten.
 
+### § 15d Leistungen der Einwohnergemeinden, Ausfallentschädigung Kinderbetreuung Covid-19 <a id="art-15d"></a>
+
+<sup>1</sup> Zur anteilmässigen Kompensation der durch Kanton und Bund vorgeleisteten Ausfallentschädigung Kinderbetreuung Covid-19 leisten die Einwohnergemeinden dem Kanton im Jahr 2020 einmalig CHF 1'604'192.–.
+
+<sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
+
 ## 5 Schlussbestimmungen
 
 ### § 16 Änderung des Gesetzes über den öffentlichen Verkehr <a id="art-16"></a>
@@ -284,4 +290,4 @@ GS 36.1176
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/14730)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17884)
