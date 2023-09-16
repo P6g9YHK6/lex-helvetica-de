@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,5 +22,4 @@
 | [0.631.122](0.631.122%20Internationales%20%C3%9Cbereinkommen%20zur%20Harmonisierung%20der%20Warenkontrollen%20an%20den%20Grenzen%20%281982%29.md) | Internationales Übereinkommen vom 21. Oktober 1982 zur Harmonisierung der Warenkontrollen an den Grenzen (mit Anlagen) |  | 1986-04-21 | 2021-05-27 ([AS 2021 726](https://fedlex.data.admin.ch/eli/oc/2021/726)) |
 | [0.631.145.141](0.631.145.141%20Vereinbarung%20%C3%BCber%20die%20Einfuhr%20von%20Gegenst%C3%A4nden%20erzieherischen%2C%20wissenschaftlichen%E2%80%A6%20%281950%29.md) | Vereinbarung vom 22. November 1950 über die Einfuhr von Gegenständen erzieherischen, wissenschaftlichen oder kulturellen Charakters (mit Anhängen und Prot.) |  | 1953-04-07 | 2017-05-30 ([AS 1953 461](https://fedlex.data.admin.ch/eli/oc/1953/461_461_473)) |
 | [0.631.145.149.454](0.631.145.149.454%20Vereinbarung%20mit%20Italien%20betreffend%20die%20Befreiung%20von%20Zollabgaben%20auf%20der%20Einfuhr%E2%80%A6%20%281961%29.md) | Vereinbarung vom 15. Dezember 1961 zwischen der Schweiz und Italien betreffend die Befreiung von Zollabgaben auf der Einfuhr von Lehrmitteln  für Schweizerschulen in Italien und italienische Schulen in der Schweiz |  | 1963-10-19 | 1963-10-19 ([AS 1963 727](https://fedlex.data.admin.ch/eli/oc/1963/727_723_747)) |
-| [0.631.145.272](0.631.145.272%20Zollabkommen%20%C3%BCber%20die%20zur%20Ausbesserung%20von%20EUROP-Wagen%20verwendeten%20Ersatzteile%20%281958%29.md) | Zollabkommen vom 15. Januar 1958 über die zur Ausbesserung von EUROP-Wagen verwendeten Ersatzteile |  | 1961-01-01 | 2021-11-25 ([AS 2021 783](https://fedlex.data.admin.ch/eli/oc/2021/783)) |
 | [0.631.145.273](0.631.145.273%20Zollabkommen%20%C3%BCber%20Betreuungsgut%20f%C3%BCr%20Seeleute%20%281964%29.md) | Zollabkommen vom 1. Dezember 1964 über Betreuungsgut für Seeleute (mit Anlage) |  | 1968-11-22 | 2020-02-26 ([AS 1968 1465](https://fedlex.data.admin.ch/eli/oc/1968/1465_1513_1433)) |
