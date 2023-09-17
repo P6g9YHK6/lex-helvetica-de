@@ -15,7 +15,7 @@
 | [414.24](414.24%20Geb%C3%BChrenreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Gebührenreglement der Pädagogischen Hochschule Thurgau |  | 2003-09-13 | 2023-09-18 |
 | [414.243](414.243%20Disziplinarordnung%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Disziplinarordnung der Pädagogischen Hochschule Thurgau |  | 2010-12-11 | 2010-12-11 |
 | [414.25](414.25%20Reglement%20%C3%BCber%20den%20Studiengang%20Sekundarstufe%20II%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Reglement über den Studiengang Sekundarstufe II der Pädagogischen Hochschule Thurgau |  | 2007-09-21 | 2019-09-16 |
-| [414.26](414.26%20Reglement%20%C3%BCber%20den%20Studiengang%20Sekundarstufe%20I%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Reglement über den Studiengang Sekundarstufe I der Pädagogischen Hochschule Thurgau |  | 2011-03-19 | 2021-09-01 |
+| [414.26](414.26%20Reglement%20%C3%BCber%20den%20Studiengang%20Sekundarstufe%20I%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Reglement über den Studiengang Sekundarstufe I der Pädagogischen Hochschule Thurgau |  | 2011-03-19 | 2023-09-18 |
 | [414.27](414.27%20Personalreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Personalreglement der Pädagogischen Hochschule Thurgau |  | 2004-09-25 | 2023-06-01 |
 | [414.28](414.28%20Gesch%C3%A4ftsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Geschäftsreglement der Pädagogischen Hochschule Thurgau |  | 2004-09-25 | 2023-05-01 |
 | [414.3](414.3%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%20Hochschulbereich%20%28Hochschulkonkordat%29.md) | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich | Hochschulkonkordat | 2015-01-01 | 2017-01-01 |
