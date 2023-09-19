@@ -23,7 +23,7 @@
 | [131.222.2](131.222.2%20Verfassung%20des%20Kantons%20Basel-Landschaft.md) | Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984 |  | 1987-01-01 | 2023-03-06 |
 | [131.223](131.223%20Verfassung%20des%20Kantons%20Schaffhausen.md) | Verfassung des Kantons Schaffhausen, vom 17. Juni 2002 |  | 2003-01-01 | 2021-09-21 |
 | [131.224.1](131.224.1%20Verfassung%20des%20Kantons%20Appenzell%20A.%20Rh.md) | Verfassung des Kantons Appenzell A. Rh., vom 30. April 1995 |  | 1996-05-01 | 2015-03-11 |
-| [131.224.2](131.224.2%20Verfassung%20f%C3%BCr%20den%20Eidgen%C3%B6ssischen%20Stand%20Appenzell%20I.%20Rh.md) | Verfassung für den Eidgenössischen Stand Appenzell I. Rh., vom 24. November 1872 |  | 1873-04-27 | 2022-09-22 |
+| [131.224.2](131.224.2%20Verfassung%20f%C3%BCr%20den%20Eidgen%C3%B6ssischen%20Stand%20Appenzell%20I.%20Rh.md) | Verfassung für den Eidgenössischen Stand Appenzell I. Rh., vom 24. November 1872 |  | 1873-04-27 | 2023-09-20 |
 | [131.225](131.225%20Verfassung%20des%20Kantons%20St.%20Gallen.md) | Verfassung des Kantons St. Gallen, vom 10. Juni 2001 |  | 2003-01-01 | 2010-06-08 |
 | [131.226](131.226%20Verfassung%20des%20Kantons%20Graub%C3%BCnden.md) | Verfassung des Kantons Graubünden, vom 14. September 2003 |  | 2004-01-01 | 2022-03-16 |
 | [131.227](131.227%20Verfassung%20des%20Kantons%20Aargau.md) | Verfassung des Kantons Aargau, vom 25. Juni 1980 |  | 1982-01-01 | 2021-09-21 |
