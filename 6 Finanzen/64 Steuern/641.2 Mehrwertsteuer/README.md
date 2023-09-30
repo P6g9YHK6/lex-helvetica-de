@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [641.203](641.203%20Bundesgesetz%20%C3%BCber%20die%20Anhebung%20der%20Mehrwertsteuers%C3%A4tze%20f%C3%BCr%20die%20AHV.md) | Bundesgesetz vom 20. März 1998 über die Anhebung der Mehrwertsteuersätze für die AHV |  | 1999-01-01 | 2020-01-01 ([AS 2019 2395](https://fedlex.data.admin.ch/eli/oc/2019/447)) |
 | [641.203.2](641.203.2%20Verordnung%20%C3%BCber%20das%20Verfahren%20zur%20%C3%9Cberweisung%20des%20f%C3%BCr%20die%20AHV%20bestimmten%E2%80%A6.md) | Verordnung vom 19. April 1999 über das Verfahren zur Überweisung des für die AHV bestimmten Mehrwertsteuer-Ertragsanteils an den AHV-Ausgleichsfonds |  | 1999-01-01 | 2020-02-01 ([AS 2020 25](https://fedlex.data.admin.ch/eli/oc/2020/9)) |
 | [641.204](641.204%20Verordnung%20des%20EFD%20%C3%BCber%20die%20steuerbefreite%20Einfuhr%20von%20Gegenst%C3%A4nden%20in%20kleinen%20Mengen%E2%80%A6.md) | Verordnung des EFD vom 2. April 2014 über die steuerbefreite Einfuhr von Gegenständen in kleinen Mengen, von unbedeutendem Wert oder mit geringfügigem Steuerbetrag |  | 2014-07-01 | 2014-07-01 ([AS 2014 987](https://fedlex.data.admin.ch/eli/oc/2014/221)) |
+| [641.225.14](641.225.14%20Verordnung%20%C3%BCber%20die%20Befugnis%20zur%20%C3%84nderung%20der%20Anlagen%20der%20schweizerisch-liechtensteinischen%E2%80%A6.md) | Verordnung vom 16. Juni 2023 über die Befugnis zur Änderung der Anlagen der schweizerisch-liechtensteinischen Vereinbarung betreffend die Mehrwertsteuer |  | 2023-10-01 | 2023-10-01 ([AS 2023 354](https://fedlex.data.admin.ch/eli/oc/2023/354)) |
