@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 117](https://img.shields.io/badge/Erlasse-117-A3261F)
+![Erlasse: 118](https://img.shields.io/badge/Erlasse-118-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [0.831.107.1](0.831.107.1%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20%C3%9Cbereinkommens%20%C3%BCber%20die%20Soziale%20Sicherheit%E2%80%A6%20%281987%29.md) | Verwaltungsvereinbarung vom 26. November 1987 zur Durchführung des Übereinkommens vom 30. November 1979 über die Soziale Sicherheit der Rheinschiffer (mit Anhängen) |  | 1987-12-01 | 1987-12-01 ([AS 1991 534](https://fedlex.data.admin.ch/eli/oc/1991/534_534_534)) |
 | [0.831.108](0.831.108%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20den%20sozialen%20Schutz%20der%20Landwirte%20%281974%29.md) | Europäisches Übereinkommen vom 6. Mai 1974 über den sozialen Schutz der Landwirte (mit Anhang) |  | 1977-06-17 | 1989-07-01 ([AS 1975 2240](https://fedlex.data.admin.ch/eli/oc/1975/2240_2239_2239)) |
 | [0.831.109.123.1](0.831.109.123.1%20Abkommen%20mit%20der%20Republik%20Albanien%20%C3%BCber%20soziale%20Sicherheit%20%282022%29.md) | Abkommen vom 18. Februar 2022 zwischen der Schweizerischen Eidgenossenschaft und der Republik Albanien über soziale Sicherheit |  | 2023-10-01 | 2023-10-01 ([AS 2023 553](https://fedlex.data.admin.ch/eli/oc/2023/553)) |
+| [0.831.109.123.11](0.831.109.123.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20Albanien%20%C3%BCber%20Soziale%E2%80%A6%20%282022%29.md) | Verwaltungsvereinbarung vom 18. Februar 2022 zur Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Republik Albanien über Soziale Sicherheit |  | 2023-10-01 | 2023-10-01 ([AS 2023 556](https://fedlex.data.admin.ch/eli/oc/2023/556)) |
 | [0.831.109.136.1](0.831.109.136.1%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 25. Februar 1964 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über Soziale Sicherheit (mit Schlussprotokoll) |  | 1966-05-01 | 1990-04-01 ([AS 1966 601](https://fedlex.data.admin.ch/eli/oc/1966/601_621_617)) |
 | [0.831.109.136.11](0.831.109.136.11%20Zusatzabkommen%20%C3%BCber%20Sozialversicherung%20mit%20der%20Bundesrepublik%20Deutschland%20%281962%29.md) | Zusatzabkommen vom 24. Dezember 1962 über Sozialversicherung zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland |  | 1963-11-17 | 1963-11-17 ([AS 1963 947](https://fedlex.data.admin.ch/eli/oc/1963/947_939_975)) |
 | [0.831.109.136.121](0.831.109.136.121%20Erstes%20Zusatzabkommen%20zum%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20Soziale%20Sicherheit%20%281975%29.md) | Erstes Zusatzabkommen vom 9. September 1975 zum Abkommen vom 25. Februar 1964 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über Soziale Sicherheit |  | 1976-11-01 | 1990-04-01 ([AS 1976 2047](https://fedlex.data.admin.ch/eli/oc/1976/2047_2047_2047)) |
