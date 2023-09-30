@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
@@ -13,3 +13,4 @@
 | [812](812%20Gew%C3%A4sserschutz/) | Gewässerschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="812%20Gew%C3%A4sserschutz/812.1%20Gew%C3%A4ssergesetz%20%28GewG%29.md">812.1</a> Gewässergesetz<br>📄 <a href="812%20Gew%C3%A4sserschutz/812.11%20Gew%C3%A4sserreglement%20%28GewR%29.md">812.11</a> Gewässerreglement</details> |
 | [813](813%20Luftreinhaltung/) | Luftreinhaltung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="813%20Luftreinhaltung/813.11%20Ausf%C3%BChrungsbeschluss%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Luftreinhaltung.md">813.11</a> Ausführungsbeschluss zur Bundesgesetzgebung über die Luftreinhaltung<br>📄 <a href="813%20Luftreinhaltung/813.12%20Verordnung%20%C3%BCber%20den%20Massnahmenplan%20Luftreinhaltung.md">813.12</a> Verordnung über den Massnahmenplan Luftreinhaltung<br>📄 <a href="813%20Luftreinhaltung/813.21%20Wintersmog-Verordnung.md">813.21</a> Wintersmog-Verordnung</details> |
 | [814](814%20L%C3%A4rmschutz/) | Lärmschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="814%20L%C3%A4rmschutz/814.11%20L%C3%A4rmschutz-%20und%20Schallverordnung%20%28LSSV%29.md">814.11</a> Lärmschutz- und Schallverordnung</details> |
+| [815](815%20Klimaschutz/) | Klimaschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="815%20Klimaschutz/815.1%20Klimagesetz%20%28KlimG%29.md">815.1</a> Klimagesetz</details> |
