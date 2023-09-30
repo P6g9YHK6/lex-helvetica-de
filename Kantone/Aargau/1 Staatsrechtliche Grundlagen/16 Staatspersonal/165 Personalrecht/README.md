@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [165.100](165.100%20Gesetz%20%C3%BCber%20die%20Grundz%C3%BCge%20des%20Personalrechts%20%28Personalgesetz%2C%20PersG%29.md) | Gesetz über die Grundzüge des Personalrechts | Personalgesetz, PersG | 2005-08-01 | 2017-01-01 |
-| [165.111](165.111%20Personal-%20und%20Lohnverordnung%20%28PLV%29.md) | Personal- und Lohnverordnung | PLV | 2006-01-01 | 2022-08-01 ([AG 2023/07-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1715/pdf_file)) |
+| [165.111](165.111%20Personal-%20und%20Lohnverordnung%20%28PLV%29.md) | Personal- und Lohnverordnung | PLV | 2006-01-01 | 2023-10-01 |
 | [165.130](165.130%20Dekret%20%C3%BCber%20die%20L%C3%B6hne%20des%20kantonalen%20Personals%20%28Lohndekret%29.md) | Dekret über die Löhne des kantonalen Personals | Lohndekret | 2005-08-01 | 2022-01-01 ([AG 2023/09-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1720/pdf_file)) |
 | [165.133](165.133%20Verordnung%20zum%20Einreihungsplan%20%28VEP%29.md) | Verordnung zum Einreihungsplan | VEP | 2011-09-01 | 2021-07-01 |
 | [165.170](165.170%20Dekret%20%C3%BCber%20Spesen%2C%20Sitzungsgelder%20und%20%C3%BCbrige%20Entsch%C3%A4digungen.md) | Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen |  | 2001-04-01 | 2015-01-01 |
