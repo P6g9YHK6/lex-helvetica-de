@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [641.204](641.204%20Verordnung%20des%20EFD%20%C3%BCber%20die%20steuerbefreite%20Einfuhr%20von%20Gegenst%C3%A4nden%20in%20kleinen%20Mengen%E2%80%A6.md) | Verordnung des EFD vom 2. April 2014 über die steuerbefreite Einfuhr von Gegenständen in kleinen Mengen, von unbedeutendem Wert oder mit geringfügigem Steuerbetrag |  | 2014-07-01 | 2014-07-01 ([AS 2014 987](https://fedlex.data.admin.ch/eli/oc/2014/221)) |
 | [641.207.1](641.207.1%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Verzugs-%20und%20die%20Verg%C3%BCtungszinss%C3%A4tze.md) | Verordnung des EFD vom 11. Dezember 2009 über die Verzugs- und die Vergütungszinssätze |  | 2010-01-01 | 2022-01-01 ([AS 2021 432](https://fedlex.data.admin.ch/eli/oc/2021/432)) |
 | [641.207.2](641.207.2%20Verordnung%20%C3%BCber%20den%20befristeten%20Verzicht%20auf%20Verzugszinsen%20bei%20versp%C3%A4teter%20Zahlung%20von%20Steuern%E2%80%A6.md) | Verordnung vom 20. März 2020 über den befristeten Verzicht auf Verzugszinsen bei verspäteter Zahlung von Steuern, Lenkungsabgaben und Zollabgaben sowie Verzicht auf die Darlehensrückerstattung durch die Schweizerische Gesellschaft für Hotelkredit |  | 2020-03-21 | 2020-06-09 ([AS 2020 2093](https://fedlex.data.admin.ch/eli/oc/2020/411)) |
+| [641.225.14](641.225.14%20Verordnung%20%C3%BCber%20die%20Befugnis%20zur%20%C3%84nderung%20der%20Anlagen%20der%20schweizerisch-liechtensteinischen%E2%80%A6.md) | Verordnung vom 16. Juni 2023 über die Befugnis zur Änderung der Anlagen der schweizerisch-liechtensteinischen Vereinbarung betreffend die Mehrwertsteuer |  | 2023-10-01 | 2023-10-01 ([AS 2023 354](https://fedlex.data.admin.ch/eli/oc/2023/354)) |
