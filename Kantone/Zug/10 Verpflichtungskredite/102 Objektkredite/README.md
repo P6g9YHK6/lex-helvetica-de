@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -31,3 +31,4 @@
 | [1021.021](1021.021%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Instandsetzung%20und%20einen%20Neubau%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Instandsetzung und einen Neubau an der Hofstrasse 15, Zug |  | 2023-08-18 | 2023-08-18 ([ZG 2023/047](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3026/pdf_file)) |
 | [1021.022](1021.022%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Realisierung%20eines%20Ersatzneubaus%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Realisierung eines Ersatzneubaus der Durchgangsstation, Zugerstrasse 52, Steinhausen |  | 2023-09-08 | 2023-09-08 ([ZG 2023/053](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3032/pdf_file)) |
 | [1021.023](1021.023%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%20H%2C%20Riedmatt%E2%80%93Br%C3%BCcke%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS H, Riedmatt–Brücke A14, Gemeinden Zug und Steinhausen» |  | 2023-10-06 | 2023-10-06 ([ZG 2023/055](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3039/pdf_file)) |
+| [1021.024](1021.024%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%20381%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 381, Talacher–Moosrank, Gemeinde Baar» |  | 2023-10-06 | 2023-10-06 ([ZG 2023/056](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3040/pdf_file)) |
