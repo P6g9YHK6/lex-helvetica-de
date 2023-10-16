@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
+![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
 
 ## Erlasse
 
@@ -45,5 +45,6 @@
 | [916.443.117](916.443.117%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Newcastle-Krankheit.md) | Verordnung des BLV vom 16. März 2022 über Massnahmen zur Verhinderung der Weiterverbreitung der Newcastle-Krankheit |  | 2022-03-18 | 2022-03-18 ([AS 2022 177](https://fedlex.data.admin.ch/eli/oc/2022/177)) |
 | [916.443.118](916.443.118%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Schaf-%20und%20Ziegenpocken%E2%80%A6.md) | Verordnung des BLV vom 12. Oktober 2022 über Massnahmen zur Verhinderung der Einschleppung der Schaf- und Ziegenpocken aus Spanien |  | 2022-10-14 | 2022-12-13 ([AS 2022 794](https://fedlex.data.admin.ch/eli/oc/2022/794)) |
 | [916.443.119](916.443.119%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Schaf-%20und%20Ziegen-pocken%E2%80%A6.md) | Verordnung des BLV vom 4. Oktober 2023 über Massnahmen zur Verhinderung der Einschleppung der Schaf- und Ziegen-pocken aus bestimmten Mitgliedstaaten der Europäischen Union |  | 2023-10-06 | 2023-10-06 ([AS 2023 564](https://fedlex.data.admin.ch/eli/oc/2023/564)) |
+| [916.443.120](916.443.120%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20Epizootischen%20H%C3%A4morrhagischen%20Krankheit.md) | Verordnung des BLV vom 16. Oktober 2023 über Massnahmen zur Bekämpfung der Epizootischen Hämorrhagischen Krankheit |  | 2023-10-17 | 2023-10-17 ([AS 2023 586](https://fedlex.data.admin.ch/eli/oc/2023/586)) |
 | [916.443.14](916.443.14%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Heimtieren%20%28EDAV-Ht%29.md) | Verordnung vom 28. November 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren (EDAV-Ht) | EDAV-Ht | 2014-12-29 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [916.472](916.472%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Lebensmittelsicherheit%E2%80%A6%20%28Geb%C3%BChrenverordnung%20BLV%29.md) | Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV) |  | 1986-01-01 | 2023-01-01 ([AS 2022 723](https://fedlex.data.admin.ch/eli/oc/2022/723)) |
