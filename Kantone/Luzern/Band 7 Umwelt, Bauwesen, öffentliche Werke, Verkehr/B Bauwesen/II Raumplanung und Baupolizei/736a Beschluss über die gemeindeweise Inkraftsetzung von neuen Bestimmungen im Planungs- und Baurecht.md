@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2023-09-08"
+version_date: "2023-10-31"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 08.09.2023)
+vom 04.07.2017 (Stand 31.10.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -60,6 +60,7 @@ beschliesst:
 | Ermensee | 5. September 2022 | 4. Juli 2023 |
 | Sempach | 5. April 2022 | 4. Juli 2023 |
 | Ufhusen | 1. Dezember 2022 | 8. September 2023 |
+| Schwarzenberg | 7. Juli 2022 | 31. Oktober 2023 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
@@ -103,3 +104,4 @@ K 2017 1947 | G 2017-084
 | 04.07.2023 | 04.07.2023 | Ziff. 1 Abs. 1, Tabelle, "Ermensee" | eingefügt | G 2023-072 |
 | 04.07.2023 | 04.07.2023 | Ziff. 1 Abs. 1, Tabelle, "Sempach" | eingefügt | G 2023-073 |
 | 08.09.2023 | 08.09.2023 | Ziff. 1 Abs. 1, Tabelle, "Ufhusen" | eingefügt | G 2023-080 |
+| 31.10.2023 | 31.10.2023 | Ziff. 1 Abs. 1, Tabelle, "Schwarzenberg" | eingefügt | G 2023-087 |
