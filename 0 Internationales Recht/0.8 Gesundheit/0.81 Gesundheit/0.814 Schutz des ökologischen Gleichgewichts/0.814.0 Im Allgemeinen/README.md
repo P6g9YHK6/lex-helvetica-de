@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [0.814.012.168.1](0.814.012.168.1%20Durchf%C3%BChrungsabkommen%20mit%20der%20Regierung%20der%20Republik%20Senegal%20zum%20%C3%9Cbereinkommen%20von%20Paris%E2%80%A6%20%282021%29.md) | Durchführungsabkommen vom 6. Juli 2021 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Senegal zum Übereinkommen von Paris, des Rahmenübereinkommens der Vereinten Nationen über Klimaänderungen |  | 2021-09-04 | 2021-09-04 ([AS 2021 526](https://fedlex.data.admin.ch/eli/oc/2021/526)) |
 | [0.814.012.174.5](0.814.012.174.5%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20dem%20K%C3%B6nigreich%20Thailand%20%282022%29.md) | Durchführungsabkommen vom 24. Juni 2022 zum Übereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Thailand |  | 2022-08-23 | 2022-08-23 ([AS 2022 433](https://fedlex.data.admin.ch/eli/oc/2022/433)) |
 | [0.814.012.176.7](0.814.012.176.7%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20der%20Regierung%20der%20Ukraine%20%282022%29.md) | Durchführungsabkommen vom 4. Juli 2022 zum Übereinkommen von Paris zwischen dem Schweizerischen Bundesrat und der Regierung der Ukraine |  | 2022-09-02 | 2022-09-02 ([AS 2022 457](https://fedlex.data.admin.ch/eli/oc/2022/457)) |
+| [0.814.012.177.6](0.814.012.177.6%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20der%20Republik%20%C3%96stlich%20des%20Uruguay%20%282022%29.md) | Durchführungsabkommen vom 12. Dezember 2022 zum Übereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und der Republik Östlich des Uruguay |  | 2023-11-01 | 2023-11-01 ([AS 2023 608](https://fedlex.data.admin.ch/eli/oc/2023/608)) |
 | [0.814.012.177.9](0.814.012.177.9%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20der%20Republik%20Vanuatu%20%282021%29.md) | Durchführungsabkommen vom 11. November 2021 zum Übereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und der Republik Vanuatu |  | 2022-01-10 | 2022-01-10 ([AS 2021 925](https://fedlex.data.admin.ch/eli/oc/2021/925)) |
 | [0.814.02](0.814.02%20Wiener%20%C3%9Cbereinkommen%20zum%20Schutz%20der%20Ozonschicht%20%281985%29.md) | Wiener Übereinkommen vom 22. März 1985 zum Schutz der Ozonschicht (mit Anlagen) |  | 1988-09-22 | 2023-07-06 ([AS 2023 376](https://fedlex.data.admin.ch/eli/oc/2023/376)) |
 | [0.814.021](0.814.021%20Montrealer%20Protokoll%20%C3%BCber%20Stoffe%2C%20die%20zu%20einem%20Abbau%20der%20Ozonschicht%20f%C3%BChren%20%281987%29.md) | Montrealer Protokoll vom 16. September 1987 über Stoffe, die zu einem Abbau der Ozonschicht führen (mit Anlage) |  | 1989-01-01 | 2020-05-27 ([AS 1989 476](https://fedlex.data.admin.ch/eli/oc/1989/476_476_476)) |
