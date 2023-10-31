@@ -24,8 +24,8 @@
 | [813.161.5](813.161.5%20Hausordnung%20f%C3%BCr%20das%20Kantonsspital%20Winterthur.md) | Hausordnung für das Kantonsspital Winterthur |  | 2011-04-01 | 2011-04-01 |
 | [813.162](813.162%20Personalreglement%20des%20Kantonsspitals%20Winterthur%20%28PR-KSW%29.md) | Personalreglement des Kantonsspitals Winterthur | PR-KSW | 2010-09-01 | 2023-08-01 |
 | [813.163](813.163%20Finanzreglement%20des%20Kantonsspitals%20Winterthur%20%28FinReg-KSW%29.md) | Finanzreglement des Kantonsspitals Winterthur | FinReg-KSW | 2010-09-01 | 2010-09-01 |
-| [813.165](813.165%20Taxordnung%20%C3%BCber%20Leistungen%20und%20Geb%C3%BChren%20des%20Kantonsspitals%20Winterthur%20%28Taxordnung%20KSW%29.md) | Taxordnung über Leistungen und Gebühren des Kantonsspitals Winterthur | Taxordnung KSW | 2008-07-01 | 2014-01-01 |
-| [813.165.1](813.165.1%20Vollzugsverordnung%20zur%20Taxordnung%20des%20Kantonsspitals%20Winterthur%20KSW%20%28VVO%20TO%20KSW%29.md) | Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur KSW | VVO TO KSW | 2008-07-01 | 2014-01-01 |
+| [813.165](813.165%20Taxordnung%20%C3%BCber%20Leistungen%20und%20Geb%C3%BChren%20des%20Kantonsspitals%20Winterthur%20%28TO%20KSW%29.md) | Taxordnung über Leistungen und Gebühren des Kantonsspitals Winterthur | TO KSW | 2008-07-01 | 2023-11-01 |
+| [813.165.1](813.165.1%20Vollzugsverordnung%20zur%20Taxordnung%20des%20Kantonsspitals%20Winterthur%20%28VVO%20TO%20KSW%29.md) | Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur | VVO TO KSW | 2008-07-01 | 2023-11-01 |
 | [813.17](813.17%20Gesetz%20%C3%BCber%20die%20Psychiatrische%20Universit%C3%A4tsklinik%20Z%C3%BCrich%20%28PUKG%29.md) | Gesetz über die Psychiatrische Universitätsklinik Zürich | PUKG | 2018-01-01 | 2023-01-01 |
 | [813.171](813.171%20Statut%20der%20Psychiatrischen%20Universit%C3%A4tsklinik%20Z%C3%BCrich%20%28PUK-Statut%29.md) | Statut der Psychiatrischen Universitätsklinik Zürich | PUK-Statut | 2019-01-01 | 2019-01-01 |
 | [813.172](813.172%20Personalreglement%20der%20Psychiatrischen%20Universit%C3%A4tsklinik%20Z%C3%BCrich%20%28PR-PUK%29.md) | Personalreglement der Psychiatrischen Universitätsklinik Zürich | PR-PUK | 2023-01-01 | 2023-10-01 |
