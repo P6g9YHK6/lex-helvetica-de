@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [772.110](772.110%20Verordnung%20zum%20Energiegesetz%20%28Energieverordnung%2C%20EnV%29.md) | Verordnung zum Energiegesetz | Energieverordnung, EnV | 2001-01-01 | 2020-10-01 ([BS RS-BS45-0000000289](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/937/pdf_file)) |
 | [772.140](772.140%20Verordnung%20zur%20Lenkungsabgabe%20und%20zum%20Strompreis-Bonus.md) | Verordnung zur Lenkungsabgabe und zum Strompreis-Bonus |  | 2004-02-22 | 2017-10-01 ([BS 2017-112](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/394/pdf_file)) |
 | [772.150](772.150%20Beschluss%20des%20Regierungsrates%20betreffend%20Erhebung%20einer%20F%C3%B6rderabgabe%20zur%20Finanzierung%20der%20sich%20aus%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Erhebung einer Förderabgabe zur Finanzierung der sich aus dem Energiegesetz ergebenden finanziellen Verpflichtungen |  | 2004-02-22 | 2012-07-01 |
+| [772.180](772.180%20Verordnung%20betreffend%20Entsch%C3%A4digungen%20und%20Beitr%C3%A4ge%20aufgrund%20der%20Einstellung%20der%20Gasversorgung%20%28VEEG%29.md) | Verordnung betreffend Entschädigungen und Beiträge aufgrund der Einstellung der Gasversorgung | VEEG | 2023-11-01 | 2023-11-01 ([BS RS-BS45-0000000811](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1503/pdf_file)) |
 | [772.300](772.300%20Gesetz%20%C3%BCber%20die%20Industriellen%20Werke%20Basel%20%28IWB-Gesetz%29.md) | Gesetz über die Industriellen Werke Basel | IWB-Gesetz | 1999-04-01 | 2023-03-16 ([BS RS-BS40-0000000593](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1426/pdf_file)) |
 | [772.301](772.301%20Verordnung%20zur%20Einf%C3%BChrung%20des%20neuen%20IWB-Gesetzes.md) | Verordnung zur Einführung des neuen IWB-Gesetzes |  | 2010-01-01 | 2010-01-01 |
 | [772.310](772.310%20Verordnung%20betreffend%20Organisation%20der%20Energie-%20und%20Trinkwasserversorgung.md) | Verordnung betreffend Organisation der Energie- und Trinkwasserversorgung |  | 1996-03-21 | 2010-01-01 |
