@@ -3,7 +3,7 @@ canton: "LU"
 nr: "405a"
 title: "Verordnung über die Beurteilung der Lernenden in der Volksschule"
 link: "https://srl.lu.ch/app/de/texts_of_law/405a"
-version_date: "2019-08-01"
+version_date: "2023-11-01"
 type: "Verordnung"
 adopted: "2007-05-15"
 in_force_since: "2007-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Beurteilung der Lernenden in der Volksschule
 
-vom 15.05.2007 (Stand 01.08.2019)
+vom 15.05.2007 (Stand 01.11.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -80,7 +80,7 @@ beschliesst:
 
 ### § 4 Beurteilungsgespräch <a id="art-4"></a>
 
-<sup>1</sup> In jedem Schuljahr findet mindestens ein Beurteilungsgespräch zwischen Klassenlehrperson, Erziehungsberechtigten und der oder dem Lernenden statt. Es wird auf der Grundlage des Fremdbeurteilungsdokumentes geführt.
+<sup>1</sup> In jedem Schuljahr findet mindestens ein Beurteilungsgespräch zwischen Klassenlehrperson, Erziehungsberechtigten und der oder dem Lernenden statt. Zur Gesprächsvorbereitung wird das Fremdbeurteilungsdokument ausgefüllt.
 
 <sup>2</sup> Im Beurteilungsgespräch werden die Lernfortschritte in den fachlichen sowie in den überfachlichen Kompetenzen aufgezeigt und zur weiteren Förderung neue Ziele und allenfalls notwendige Unterstützungsmassnahmen vereinbart.
 
@@ -387,3 +387,4 @@ G 2007 59
 | 23.08.2016 | 01.08.2017 | § 28a | eingefügt | G 2016-34 |
 | 11.06.2019 | 01.08.2019 | § 4 Abs. 3 | geändert | G 2019-021 |
 | 11.06.2019 | 01.08.2019 | § 25 Abs. 1 | aufgehoben | G 2019-021 |
+| 26.09.2023 | 01.11.2023 | § 4 Abs. 1 | geändert | G 2023-083 |
