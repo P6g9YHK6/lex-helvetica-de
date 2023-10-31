@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2021-09-01"
+version_date: "2023-11-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.09.2021)
+vom 06.05.2003 (Stand 01.11.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -176,7 +176,7 @@ beschliesst:
   - 2. Dienststelle Volksschulbildung
   - 3. Dienststelle Gymnasialbildung
   - 4. Dienststelle Berufs- und Weiterbildung
-  - 5. Dienststelle Hochschulbildung und Kultur
+  - 5. Dienststelle Kultur
 - c. Finanzdepartement
   - 1. Departementssekretariat
   - 2. Dienststelle Finanzen
