@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [1.4201](1.4201%20Gesetz%20%C3%BCber%20die%20Harmonisierung%20amtlicher%20Register.md) | Gesetz über die Harmonisierung amtlicher Register | Kantonales Registerharmonisierungsgesetz; KRG | 2009-01-01 | 2009-01-01 |
+| [1.4201](1.4201%20Gesetz%20%C3%BCber%20die%20Harmonisierung%20amtlicher%20Register.md) | Gesetz über die Harmonisierung amtlicher Register | Kantonales Registerharmonisierungsgesetz; KRG | 2009-01-01 | 2023-11-11 |
 | [1.4205](1.4205%20Reglement%20zum%20Kantonalen%20Registerharmonisierungsgesetz%20%28KRGR%29.md) | Reglement zum Kantonalen Registerharmonisierungsgesetz | KRGR | 2011-02-01 | 2020-01-01 |
 | [1.4211](1.4211%20Gesetz%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20der%20Schweizer.md) | Gesetz über Niederlassung und Aufenthalt der Schweizer |  | 1995-06-01 | 2009-01-01 |
 | [1.4215](1.4215%20Reglement%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20der%20Schweizer.md) | Reglement über Niederlassung und Aufenthalt der Schweizer |  | 1986-04-01 | 1986-04-01 |
