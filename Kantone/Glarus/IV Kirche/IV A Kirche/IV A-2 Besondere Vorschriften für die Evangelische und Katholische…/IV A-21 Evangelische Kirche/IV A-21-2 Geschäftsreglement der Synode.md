@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV A/21/2"
 title: "Geschäftsreglement der Synode"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-A.21.2"
-version_date: "2021-06-03"
+version_date: "2023-11-16"
 type: "Reglement"
 adopted: "1995-11-09"
 in_force_since: "1996-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Geschäftsreglement der Synode
 
-Vom 09.11.1995 (Stand 03.06.2021)
+Vom 09.11.1995 (Stand 16.11.2023)
 
 (Beschlossen an der Synode vom 9. November 1995)
 
@@ -77,6 +77,8 @@ Dient einander als gute Verwalter der vielfältigen Gnade Gottes, jedes mit der 
 <sup>3</sup> Das Büro versammelt sich auf Einladung des Präsidenten oder der Präsidentin. Ueber die Verhandlungen wird ein Kurzprotokoll erstellt[^art_7-1].
 
 <sup>4</sup> …
+
+<sup>5</sup> Das Büro der Synode bereitet die Wahlgeschäfte der Synode vor. Es kann den kantonalen Kirchenrat anhören, Fachpersonen beiziehen und Auskünfte von Dritten einholen.
 
 [^art_7-1]: Nachträgliche Publikation, da Beschluss nicht gemeldet wurde
 
@@ -313,3 +315,4 @@ SBE VI/2 160
 | 28.05.2015 | 28.05.2015 | Art. 10 Abs. 1 | geändert | SBE 2024 31 |
 | 28.05.2015 | 28.05.2015 | Art. 10 Abs. 2 | eingefügt | SBE 2024 31 |
 | 03.06.2021 | 03.06.2021 | Art. 6a | eingefügt | SBE 2021 22 |
+| 16.11.2023 | 16.11.2023 | Art. 7 Abs. 5 | eingefügt | SBE 2024 32 |
