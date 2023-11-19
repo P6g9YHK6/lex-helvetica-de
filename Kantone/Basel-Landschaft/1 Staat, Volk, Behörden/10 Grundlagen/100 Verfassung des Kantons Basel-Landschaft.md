@@ -3,7 +3,7 @@ canton: "BL"
 nr: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/100"
-version_date: "2022-08-01"
+version_date: "2023-11-20"
 type: "Verfassung"
 adopted: "1984-05-17"
 in_force_since: "2005-06-06"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.08.2022)
+Vom 17.05.1984 (Stand 20.11.2023)
 
 Das Baselbieter Volk,
 
@@ -1218,7 +1218,8 @@ medizinischen Lehre und ordnet die Ausübung der Heilberufe.
 - f. Kirchensteuern von den juristischen Personen;
 - g. Motorfahrzeugsteuern;
 - h. Abgaben auf Spielautomaten, Spiellokale und Spielbanken;
-- i. Gasttaxen.
+- i. Gasttaxen;
+- j. Abgaben für die Ablagerung von Abfällen auf Deponien.
 
 <sup>2</sup> Die Einführung neuer kantonaler Steuern bedarf einer Verfassungsänderung. Diese ist gleichzeitig mit den gesetzlichen Ausführungsbestimmungen dem Volk vorzulegen.
 
@@ -1424,7 +1425,7 @@ Fundstelle: GS 29.276
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/15837)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19894)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1566,3 +1567,6 @@ Fundstelle: GS 29.276
 | 15.05.2022 | 01.08.2022 | § 89 Abs. 3 | geändert | GS 2022.063 |
 | 15.05.2022 | 01.08.2022 | § 89 Abs. 4 | geändert | GS 2022.063 |
 | 15.05.2022 | 01.08.2022 | Anhang 1 | Inhalt geändert | GS 2022.063 |
+| 19.11.2023 | 20.11.2023 | § 131 Abs. 1, Bst. i. | geändert | GS 2023.111 |
+| 19.11.2023 | 20.11.2023 | § 131 Abs. 1, Bst. j. | eingefügt | GS 2023.111 |
+| 19.11.2023 | 20.11.2023 | Anhang 1 | Inhalt geändert | GS 2023.111 |
