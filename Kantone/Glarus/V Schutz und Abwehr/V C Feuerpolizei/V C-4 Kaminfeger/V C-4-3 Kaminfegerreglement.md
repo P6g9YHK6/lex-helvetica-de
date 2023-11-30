@@ -3,7 +3,7 @@ canton: "GL"
 nr: "V C/4/3"
 title: "Kaminfegerreglement"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-C.4.3"
-version_date: "2014-01-01"
+version_date: "2023-12-01"
 type: "Reglement"
 adopted: "2013-11-05"
 in_force_since: "2014-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kaminfegerreglement
 
-Vom 05.11.2013 (Stand 01.01.2014)
+Vom 05.11.2013 (Stand 01.12.2023)
 
 Der Verwaltungsrat der Glarnersach,
 
@@ -35,21 +35,7 @@ erlässt:
 
 ## 2. Zulassung
 
-### Art. 3 Voraussetzungen <a id="art-3"></a>
-
-<sup>1</sup> Wer wärmetechnische Anlagen für feste, flüssige oder gasförmige Brennstoffe reinigt, bedarf einer Zulassung der Glarnersach.
-
-<sup>2</sup> Die Zulassung wird erteilt, wenn der Gesuchsteller folgende Voraussetzungen erfüllt:
-
-- a. Inhaber des Meisterdiploms des Schweizerischen Kaminfegermeisterverbandes;
-- b. Handlungsfähigkeit;
-- c. Abschluss einer Berufshaftpflichtversicherung über einen Betrag von 5 Millionen Franken;
-- d. Kenntnis der Schweizerischen Brandschutzvorschriften;
-- e. Übernahme der Verpflichtung, im ganzen Kanton auch in abgelegenen Gebieten Kontroll- und Reinigungsarbeiten zu verhältnismässigen Kosten auszuführen;
-- f. Übernahme der Verpflichtung zur Kontrolle von Holzfeuerungsanlagen gemäss den Bestimmungen der Verordnung zum kantonalen Umweltschutzgesetz;
-- g. Annahme der in der Zulassung formulierten Bedingungen.
-
-<sup>3</sup> Gesuchsteller mit Wohnsitz ausserhalb des Kantons Glarus erhalten die Zulassung nur, wenn der Wohnsitzkanton Gegenrecht erteilt.
+### Art. 3 … <a id="art-3"></a>
 
 ### Art. 4 Zulassungsverfahren <a id="art-4"></a>
 
@@ -60,7 +46,7 @@ erlässt:
   - 2. Funktion und Stellung des Gesuchstellers im Betrieb,
   - 3. Aktuelle Anzahl beschäftigter Kaminfeger mit Fähigkeitsausweis und der Kaminfegerlehrlinge,
   - 4. Allfällige Kooperationen mit anderen Betrieben;
-- b. Kopie des Meisterdiploms des Schweizerischen Kaminfegermeisterverbandes;
+- b. Kopie Diploms «Kaminfegermeister HFP» des Bundesamtes für Berufsbildung und Technologie;
 - c. Handelsregisterauszug;
 - d. Kopie der Police der Berufshaftpflichtversicherung;
 - e. Handlungsfähigkeitszeugnis;
@@ -70,25 +56,9 @@ erlässt:
 
 <sup>2</sup> Die Glarnersach prüft die eingereichten Dokumente und erteilt dem Gesuchsteller die Zulassung wenn die Voraussetzungen erfüllt sind und keine anderweitigen Ausschlussgründe vorliegen.
 
-<sup>3</sup> Die Erteilung von Zulassungen wird im Amtsblatt des Kantons Glarus veröffentlicht.
+<sup>3–4</sup> …
 
-<sup>4</sup> Die Glarnersach führt eine öffentliche Liste über die Zulassungsinhaber. Diese ist auch auf der Homepage der Glarnersach einsehbar.
-
-### Art. 5 Umfang und Dauer der Zulassung <a id="art-5"></a>
-
-<sup>1</sup> Die Zulassung ist für das gesamte Kantonsgebiet unbeschränkt gültig, längstens jedoch bis zum Erreichen des gesetzlichen Pensionsalters.
-
-<sup>2</sup> Die Zulassung wird an den Gesuchsteller erteilt und ist nicht übertragbar.
-
-### Art. 6 Entzug der Zulassung <a id="art-6"></a>
-
-<sup>1</sup> Die Zulassung kann entzogen werden, wenn:
-
-- a. gegen Bestimmungen der Zulassung verstossen wird;
-- b. die berufliche Stellung missbräuchlich ausgenützt wird;
-- c. die Voraussetzungen für die Erteilung einer Bewilligung nicht mehr gegeben sind.
-
-<sup>2</sup> Der Entzug der Zulassung ist Amtsblatt des Kantons Glarus zu veröffentlichen.
+### Art. 5–6 … <a id="art-5"></a> <a id="art-6"></a>
 
 ## 3. Pflichten des Kaminfegers
 
@@ -201,8 +171,6 @@ erlässt:
 
 ### Art. 17 <a id="art-17"></a>
 
-<sup>1</sup> Die nach bisherigem Recht zugelassenen Kaminfeger, welche die Voraussetzungen gemäss Artikel 3 Absatz 2 Buchstaben a und f sowie Absatz 3 nicht erfüllen, erhalten eine befristete Zulassung von drei Jahren.
-
 SBE 2013 45
 
 ## Änderungstabelle - Nach Beschluss
@@ -210,3 +178,10 @@ SBE 2013 45
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 05.11.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2013 45 |
+| 30.10.2023 | 01.12.2023 | Art. 3 | aufgehoben | SBE 2023 37 |
+| 30.10.2023 | 01.12.2023 | Art. 4 Abs. 1, b. | geändert | SBE 2023 37 |
+| 30.10.2023 | 01.12.2023 | Art. 4 Abs. 3 | aufgehoben | SBE 2023 37 |
+| 30.10.2023 | 01.12.2023 | Art. 4 Abs. 4 | aufgehoben | SBE 2023 37 |
+| 30.10.2023 | 01.12.2023 | Art. 5 | aufgehoben | SBE 2023 37 |
+| 30.10.2023 | 01.12.2023 | Art. 6 | aufgehoben | SBE 2023 37 |
+| 30.10.2023 | 01.12.2023 | Art. 17 Abs. 1 | aufgehoben | SBE 2023 37 |
