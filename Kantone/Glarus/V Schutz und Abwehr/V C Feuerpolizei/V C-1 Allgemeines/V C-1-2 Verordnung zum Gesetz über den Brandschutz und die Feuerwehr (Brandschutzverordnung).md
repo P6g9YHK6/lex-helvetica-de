@@ -4,7 +4,7 @@ nr: "V C/1/2"
 title: "Verordnung zum Gesetz über den Brandschutz und die Feuerwehr"
 short: "Brandschutzverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-C.1.2"
-version_date: "2020-01-01"
+version_date: "2023-12-01"
 type: "Verordnung"
 adopted: "2013-11-05"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Brandschutzverordnung)
 
-Vom 05.11.2013 (Stand 01.01.2020)
+Vom 05.11.2013 (Stand 01.12.2023)
 
 Der Regierungsrat,
 
@@ -38,7 +38,7 @@ verordnet:
 
 - a. Ausrichtung von Beiträgen zur freiwilligen Verbesserung des vorbeugenden Brandschutzes und Objektschutzes gegen Naturgefahren an Gebäuden sowie Verbesserung von Löschwasserversorgungen;
 - b. Kontrolle und Reinigung von wärmetechnischen Anlagen;
-- c. Voraussetzungen für die Zulassungserteilung an Kaminfeger;
+- c. …
 - d. Organisation, Ausrüstung und Ausbildung der Feuerwehren;
 - e. Verrechnung von Feuerwehreinsätzen.
 
@@ -55,6 +55,41 @@ verordnet:
 ### Art. 4 Funktionsbezeichnungen <a id="art-4"></a>
 
 <sup>1</sup> Die in diesen Ausführungsbestimmungen genannten Funktionen beziehen sich stets auf beide Geschlechter.
+
+## 1a. Zulassung als Kaminfeger
+
+### Art. 4a Voraussetzungen <a id="art-4a"></a>
+
+<sup>1</sup> Wer wärmetechnische Anlagen für feste, flüssige oder gasförmige Brennstoffe reinigt, bedarf einer Zulassung durch die Glarnersach.
+
+<sup>2</sup> Die Zulassung wird erteilt, wenn die gesuchstellende natürliche Person:
+
+- a. handlungsfähig ist;
+- b. über das Diplom «Kaminfegermeister HFP» des Bundesamtes für Berufsbildung und Technologie verfügt;
+- c. die Schweizerischen Brandschutzvorschriften kennt;
+- d. über eine Berufshaftpflichtversicherung im Umfang von mindestens 5 Millionen Franken verfügt;
+- e. auch in den abgelegenen Gebieten des Kantons die Kontroll- und Reinigungsarbeiten gemäss ordentlichem Tarif (ohne Aufgeld) ausführt;
+- f. die Kontrolle von Holzfeuerungsanlagen gemäss den Bestimmungen der Verordnung zum kantonalen Umweltschutzgesetz übernimmt;
+- g. eine Gewähr für eine ordnungsgemässe Berufsausübung bietet.
+
+<sup>3</sup> Die Zulassung lautet auf die gesuchstellende natürliche Person und ist nicht übertragbar. Sie ist für das gesamte Kantonsgebiet unbeschränkt gültig.
+
+<sup>4</sup> Die Erteilung der Zulassung wird im kantonalen Amtsblatt veröffentlicht.
+
+<sup>5</sup> Die Glarnersach führt eine öffentlich einsehbare Liste der im Kanton als Kaminfeger zugelassenen Personen.
+
+### Art. 4b Entzug der Zulassung <a id="art-4b"></a>
+
+<sup>1</sup> Die Zulassung wird durch die Glarnersach entzogen, wenn:
+
+- a. die Zulassungsvoraussetzungen nicht mehr erfüllt sind;
+- b. den Pflichten gemäss diesem Gesetz nicht nachgekommen wird;
+- c. gegen Auflagen verstossen wird;
+- d. die Zulassung zur Kontrolle von Holzfeuerungen entzogen worden ist.
+
+<sup>2</sup> In leichten Fällen sowie bei erstmaligen Versäumnissen kann eine Verwarnung erteilt oder es können Auflagen oder Bedingungen verfügt werden.
+
+<sup>3</sup> Der Entzug der Zulassung wird im kantonalen Amtsblatt veröffentlicht.
 
 ## 2. Schadenverhütung und -bekämpfung
 
@@ -257,3 +292,7 @@ SBE 2013 42
 |---|---|---|---|---|
 | 05.11.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2013 42 |
 | 01.10.2019 | 01.01.2020 | Art. 15 Abs. 2 | aufgehoben | SBE 2019 31 |
+| 14.11.2023 | 01.12.2023 | Art. 2 Abs. 1, c. | aufgehoben | SBE 2023 36 |
+| 14.11.2023 | 01.12.2023 | Titel 1a. | eingefügt | SBE 2023 36 |
+| 14.11.2023 | 01.12.2023 | Art. 4a | eingefügt | SBE 2023 36 |
+| 14.11.2023 | 01.12.2023 | Art. 4b | eingefügt | SBE 2023 36 |
