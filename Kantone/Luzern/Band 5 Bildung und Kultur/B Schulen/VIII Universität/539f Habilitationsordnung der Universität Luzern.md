@@ -3,7 +3,7 @@ canton: "LU"
 nr: "539f"
 title: "Habilitationsordnung der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/539f"
-version_date: "2009-01-01"
+version_date: "2023-12-01"
 type: "Anderes"
 adopted: "2003-06-25"
 in_force_since: "2003-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Habilitationsordnung der Universität Luzern
 
-vom 25.06.2003 (Stand 01.01.2009)
+vom 25.06.2003 (Stand 01.12.2023)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -38,9 +38,9 @@ beschliesst:
 
 ### § 2 Habilitationsarten <a id="art-2"></a>
 
-<sup>1</sup> Die Habilitation erfolgt grundsätzlich zur Erlangung einer bestimmten Lehrbefugnis (Venia Legendi) und führt zum Titel Privatdozentin oder Privatdozent (PD).
+<sup>1</sup> Die Habilitation erfolgt grundsätzlich zur Erlangung einer bestimmten Lehrbefugnis (Venia Legendi) und führt zum Titel Privatdozentin oder Privatdozent (PD) für ein bestimmtes Gebiet.
 
-<sup>2</sup> Die Fakultäten können vorsehen, dass sich die Habilitation lediglich auf die entsprechende wissenschaftliche Qualifikation erstreckt; eine solche Habilitation führt zum Titel der habilitierten Doktorin oder des habilitierten Doktors (Dr. habil.). Die nachfolgenden Bestimmungen gelten für diese Habilitationsart sinngemäss.
+<sup>2</sup> Die Fakultäten können im Einzelfall entscheiden, dass sich die Habilitation lediglich auf die entsprechende wissenschaftliche Qualifikation erstreckt; eine solche Habilitation führt zum Titel der habilitierten Doktorin oder des habilitierten Doktors (Dr. habil.). Die nachfolgenden Bestimmungen gelten für diese Habilitationsart sinngemäss.
 
 ## 2 Voraussetzungen und Anforderungen
 
@@ -97,7 +97,7 @@ beschliesst:
 
 ### § 8 Entscheid der Fakultätsversammlung <a id="art-8"></a>
 
-<sup>1</sup> Die Fakultätsversammlung heisst das Gesuch um Eröffnung des Habilitationsverfahrens gut, falls sie aufgrund der persönlichen Vorstellung und der Unterlagen zur Überzeugung gelangt, dass der Gesuchsteller oder die Gesuchstellerin das persönliche, didaktische und wissenschaftliche Potenzial für eine erfolgreiche Habilitation hat.
+<sup>1</sup> Die Fakultätsversammlung heisst das Gesuch um Eröffnung des Habilitationsverfahrens gut, falls sie zur Überzeugung gelangt, dass die Gesuchstellerin oder der Gesuchsteller das persönliche, didaktische und wissenschaftliche Potenzial für eine erfolgreiche Habilitation hat. In der Regel erfolgt vor dem Zulassungsentscheid eine persönliche Präsentation des Projekts durch die Gesuchstellerin oder den Gesuchsteller in der Fakultätsversammlung oder vor einer Delegation der Fakultät.
 
 <sup>2</sup> Mit der Gutheissung des Zulassungsgesuchs ist das Vorprüfungsverfahren abgeschlossen und das Habilitationsverfahren eröffnet.
 
@@ -115,7 +115,7 @@ beschliesst:
 
 <sup>1</sup> Die Habilitationsschrift beziehungsweise die Aufsätze werden begutachtet.
 
-<sup>2</sup> Als Gutachterinnen oder Gutachter bestimmt die Fakultätsversammlung auf Antrag der Dekanin oder des Dekans in der Regel das Fakultätsmitglied, das die Habilitation betreut, sowie mindestens eine weitere Professorin oder einen weiteren Professor oder ein weiteres habilitiertes Mitglied, ausserdem in der Regel mindestens ein Mitglied einer anderen Fakultät oder Universität. Im Fall fachübergreifender Thematiken kann auch eine Gutachterin oder ein Gutachter aus einer anderen Fakultät hinzugezogen werden.
+<sup>2</sup> Als Erstgutachterin oder Erstgutachter bestimmt die Fakultätsversammlung auf Antrag der Dekanin oder des Dekans in der Regel das Fakultätsmitglied, das die Habilitation betreut. Zusätzlich sind zwei weitere Gutachten von im betreffenden Fachgebiet habilitierten Professorinnen oder Professoren einzuholen, davon mindestens eines von einem Mitglied einer anderen Fakultät oder Universität.
 
 <sup>3</sup> Die Gutachterinnen oder Gutachter erstatten binnen sechs Monaten ihre Gutachten. Diese äussern sich darüber, ob die Habilitationsschrift beziehungsweise die Aufsätze als Habilitationsleistung anzuerkennen sind oder nicht.
 
@@ -151,17 +151,17 @@ beschliesst:
 
 <sup>1</sup> Die habilitierte Person erhält den Titel der Privatdozentin oder des Privatdozenten (PD) sowie die Lehrbefugnis für das umschriebene Gebiet an der Fakultät. In den Fällen von § 2 Absatz 2 erhält die habilitierte Person stattdessen den Titel der habilitierten Doktorin oder des habilitierten Doktors (Dr. habil.).
 
-<sup>2</sup> Die Lehrbefugnis verleiht der habilitierten Person den Anspruch auf die Einräumung eines unbezahlten Lehrauftrags von zwei Jahreswochenstunden.
+<sup>2</sup> Mit der Lehrbefugnis ist keine Lehrverpflichtung verbunden.
 
-<sup>3</sup> Mit der Lehrbefugnis ist grundsätzlich eine Lehrverpflichtung im Umfang einer Jahreswochenstunde verbunden. Bei Vorliegen triftiger Gründe kann die Dekanin oder der Dekan die habilitierte Person für eine bestimmte Dauer von ihrer Lehrverpflichtung entbinden.
+<sup>3</sup> Die Fakultät erteilt der habilitierten Person auf deren Wunsch im Rahmen der ordentlichen Lehrplanung und mit Rücksicht auf die Bedürfnisse der Fakultät nach Möglichkeit einen unbezahlten Lehrauftrag von zwei Jahreswochenstunden.
 
-<sup>4</sup> Die Fakultät integriert die habilitierte Person nach Möglichkeit mit bezahlten Lehraufträgen in den ordentlichen Lehrbetrieb.
+<sup>4</sup> Die habilitierte Person hat keinen Anspruch auf bezahlte Lehraufträge.
 
-## 7 Entzug der Lehrbefugnis
+## 7 Entzug des Titels
 
 ### § 15 <a id="art-15"></a>
 
-<sup>1</sup> Wird die Habilitation durch Plagiate erschlichen, entzieht die Rektorin oder der Rektor der fehlbaren Person auf Antrag der Fakultät die Lehrbefugnis.
+<sup>1</sup> Wird der habilitierten Person ein schweres wissenschaftliches Fehlverhalten im Zusammenhang mit der Habilitation nachgewiesen, entzieht die Rektorin oder der Rektor der fehlbaren Person auf Antrag der Fakultät den Titel.
 
 ## 8 Einsichtsrecht und Rechtsschutz
 
@@ -212,7 +212,7 @@ beschliesst:
 
 ### § 19 Übergangsbestimmung <a id="art-19"></a>
 
-<sup>1</sup> Für habilitierende Personen, die im Zeitpunkt des Inkrafttretens dieser Ordnung seit weniger als zwei Jahren unter der Betreuung eines habilitierten Fakultätsmitglieds stehen, wird das Vorprüfungsverfahren nach den §§ 7 und 8 nachgeholt, sofern nicht schon ein äquivalentes Verfahren durchgeführt worden ist.
+<sup>1</sup> Die Änderungen in §§ 2, 8 und 10 vom 1. Dezember 2023 finden auf alle Habilitationsverfahren Anwendung, in denen die Begutachtung nach § 10 noch nicht eingeleitet worden ist. Die Änderungen in §§ 14 und 15 vom 1. Dezember 2023 sind mit deren Inkrafttreten auch auf alle nach bisherigem Recht gemäss dieser Ordnung habilitierten Personen anwendbar.
 
 ### § 20 Aufhebung bisherigen Rechts <a id="art-20"></a>
 
@@ -235,3 +235,13 @@ G 2003 245
 | 05.12.2007 | 01.01.2008 | § 17a | eingefügt | G 2007 639 |
 | 05.12.2007 | 01.01.2008 | § 17b | eingefügt | G 2007 639 |
 | 29.04.2009 | 01.01.2009 | § 17 Abs. 2 | geändert | G 2009 154 |
+| 19.10.2023 | 01.12.2023 | § 2 Abs. 1 | geändert | G 2023-097 |
+| 19.10.2023 | 01.12.2023 | § 2 Abs. 2 | geändert | G 2023-097 |
+| 19.10.2023 | 01.12.2023 | § 8 Abs. 1 | geändert | G 2023-097 |
+| 19.10.2023 | 01.12.2023 | § 10 Abs. 2 | geändert | G 2023-097 |
+| 19.10.2023 | 01.12.2023 | § 14 Abs. 2 | geändert | G 2023-097 |
+| 19.10.2023 | 01.12.2023 | § 14 Abs. 3 | geändert | G 2023-097 |
+| 19.10.2023 | 01.12.2023 | § 14 Abs. 4 | geändert | G 2023-097 |
+| 19.10.2023 | 01.12.2023 | Titel 7 | geändert | G 2023-097 |
+| 19.10.2023 | 01.12.2023 | § 15 Abs. 1 | geändert | G 2023-097 |
+| 19.10.2023 | 01.12.2023 | § 19 Abs. 1 | geändert | G 2023-097 |
