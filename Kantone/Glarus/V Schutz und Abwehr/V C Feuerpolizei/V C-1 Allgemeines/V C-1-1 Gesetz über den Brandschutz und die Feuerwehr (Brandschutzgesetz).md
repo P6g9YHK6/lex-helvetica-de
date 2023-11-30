@@ -4,7 +4,7 @@ nr: "V C/1/1"
 title: "Gesetz über den Brandschutz und die Feuerwehr"
 short: "Brandschutzgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-C.1.1"
-version_date: "2023-01-01"
+version_date: "2023-12-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Brandschutzgesetz)
 
-Vom 07.05.1995 (Stand 01.01.2023)
+Vom 07.05.1995 (Stand 01.12.2023)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1995)
 
@@ -78,7 +78,7 @@ Vom 07.05.1995 (Stand 01.01.2023)
 - c. Ausbildung der Vollzugsorgane;
 - d. Beratung von Bauherrschaft und Baufachleuten in Belangen der Verhütung von Feuer-, Elementar- und anderen Schadenereignissen sowie die Erteilung von Empfehlungen;
 - e. Information der Öffentlichkeit über die Schadenverhütung.
-- f. Erteilung der Zulassung für die Kaminfeger und deren Beaufsichtigung.
+- f. Erteilung und Entzug der Zulassung für die Kaminfeger und deren Beaufsichtigung.
 
 <sup>2</sup> Besteht bei Trockenheit oder Wasserknappheit bzw. bei Veranstaltungen die Möglichkeit erhöhter Brandgefahr, ordnet die Glarnersach die erforderlichen Massnahmen an; sie kann Verbote aussprechen.
 
@@ -132,8 +132,8 @@ Vom 07.05.1995 (Stand 01.01.2023)
 
 - a. höhere Fachprüfung;
 - b. ausreichende Berufshaftpflichtversicherung;
-- c. Kenntnisse der Brandschutzvorschriften;
-- d. Gegenrecht des betreffenden Kantons bei ausserkantonalen Gesuchstellenden.
+- c. Kenntnisse der Brandschutzvorschriften.
+- d. …
 
 <sup>3</sup> Die Zulassung kann mit Auflagen verbunden werden, insbesondere mit der Pflicht, die Kontroll- und Reinigungsarbeiten im ganzen Kanton, auch in abgelegenen Gebieten, zu verhältnismässigen Kosten auszuführen.
 
@@ -151,14 +151,30 @@ Vom 07.05.1995 (Stand 01.01.2023)
 
 #### Art. 19 Entzug der Zulassung <a id="art-19"></a>
 
-<sup>1</sup> Die Zulassung für die Ausübung der Kaminfegertätigkeit kann entzogen werden, wenn deren Inhaber
+<sup>1</sup> Die Zulassung für die Ausübung der Kaminfegertätigkeit kann von der Glarnersach entzogen werden, wenn deren Inhaber:
 
 - a. gegen Berufspflichten verstösst oder brandschutzrechtliche Bestimmungen verletzt;
 - b. die berufliche Stellung missbräuchlich ausnützt oder Handlungen vornimmt, die mit dem Kaminfegerdienst unvereinbar sind.
 
 <sup>2</sup> …
 
+<sup>3</sup> Der Regierungsrat regelt die erforderlichen Einzelheiten.
+
 #### Art. 20 … <a id="art-20"></a>
+
+### 2.4. Gebühren
+
+#### Art. 20a Grundsatz <a id="art-20a"></a>
+
+<sup>1</sup> Die Glarnersach kann für ihre Verrichtungen, insbesondere die Erteilung der Zulassung an Kaminfeger, die Durchführung von Kontrollen und weitere Dienstleistungen kostendeckende Gebühren erheben.
+
+<sup>2</sup> Die Gebühren sind von derjenigen Person zu tragen, welche die Amtshandlung in eigenem Interesse beantragt oder durch ihr Verhalten veranlasst hat.
+
+#### Art. 20b Höhe <a id="art-20b"></a>
+
+<sup>1</sup> Die Gebühren werden nach Aufwand festgelegt und können bis 5000 Franken betragen.
+
+<sup>2</sup> Der Verwaltungsrat der Glarnersach bestimmt die Ansätze in einem Gebührentarif und regelt die weiteren Einzelheiten der Bemessung.
 
 ## 3. Schadenbekämpfung
 
@@ -612,3 +628,11 @@ SBE VI/1 48
 | 05.05.2013 | 01.01.2014 | Art. 49a | eingefügt | SBE 2013 22 |
 | 04.05.2014 | 01.09.2014 | Art. 45 Abs. 4 | geändert | SBE 2014 41 |
 | 05.09.2021 | 01.01.2023 | Art. 6a | eingefügt | SBE 2022 47 |
+| 01.05.2022 | 01.12.2023 | Art. 9 Abs. 1, f. | geändert | SBE 2023 35 |
+| 01.05.2022 | 01.12.2023 | Art. 17 Abs. 2, c. | geändert | SBE 2023 35 |
+| 01.05.2022 | 01.12.2023 | Art. 17 Abs. 2, d. | aufgehoben | SBE 2023 35 |
+| 01.05.2022 | 01.12.2023 | Art. 19 Abs. 1 | geändert | SBE 2023 35 |
+| 01.05.2022 | 01.12.2023 | Art. 19 Abs. 3 | eingefügt | SBE 2023 35 |
+| 01.05.2022 | 01.12.2023 | Titel 2.4. | eingefügt | SBE 2023 35 |
+| 01.05.2022 | 01.12.2023 | Art. 20a | eingefügt | SBE 2023 35 |
+| 01.05.2022 | 01.12.2023 | Art. 20b | eingefügt | SBE 2023 35 |
