@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2023-11-28"
+version_date: "2023-12-12"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 28.11.2023)
+vom 04.07.2017 (Stand 12.12.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -63,6 +63,7 @@ beschliesst:
 | Schwarzenberg | 7. Juli 2022 | 31. Oktober 2023 |
 | Hildisrieden | 23. Mai 2023 | 28. November 2023 |
 | Schlierbach | 20. Juni 2023 | 28. November 2023 |
+| Schongau | 5. Juni 2023 | 12. Dezember 2023 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
@@ -109,3 +110,4 @@ K 2017 1947 | G 2017-084
 | 31.10.2023 | 31.10.2023 | Ziff. 1 Abs. 1, Tabelle, "Schwarzenberg" | eingefügt | G 2023-087 |
 | 28.11.2023 | 28.11.2023 | Ziff. 1 Abs. 1, Tabelle, "Hildisrieden" | eingefügt | G 2023-093 |
 | 28.11.2023 | 28.11.2023 | Ziff. 1 Abs. 1, Tabelle, "Schlierbach" | eingefügt | G 2023-093 |
+| 12.12.2023 | 12.12.2023 | Ziff. 1 Abs. 1, Tabelle, "Schongau" | eingefügt | G 2023-101 |
