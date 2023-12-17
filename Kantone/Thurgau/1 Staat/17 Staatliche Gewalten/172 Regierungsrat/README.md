@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [172.8](172.8%20Staatskanzlei/) | Staatskanzlei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="172.8%20Staatskanzlei/172.81%20Rechtsdienst/">172.81</a> Rechtsdienst (1)</details> |
 
 ## Erlasse
 
