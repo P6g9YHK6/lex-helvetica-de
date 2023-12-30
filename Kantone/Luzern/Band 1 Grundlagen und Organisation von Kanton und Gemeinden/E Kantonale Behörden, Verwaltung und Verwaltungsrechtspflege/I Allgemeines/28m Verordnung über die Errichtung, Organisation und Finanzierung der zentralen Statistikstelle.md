@@ -3,7 +3,7 @@ canton: "LU"
 nr: "28m"
 title: "Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle"
 link: "https://srl.lu.ch/app/de/texts_of_law/28m"
-version_date: "2019-01-01"
+version_date: "2023-12-31"
 type: "Verordnung"
 adopted: "2007-06-15"
 in_force_since: "2008-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle
 
-vom 15.06.2007 (Stand 01.01.2019)
+vom 15.06.2007 (Stand 31.12.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -152,7 +152,7 @@ beschliesst:
 
 ### § 10 Eigenkapital <a id="art-10"></a>
 
-<sup>1</sup> Ein allfälliger Betriebsgewinn fällt an die Lustat. Diese hat daraus angemessene Reserven zu bilden. Die Eigenkapitalbildung darf die Summe von 10 Prozent der jährlichen Abgeltung und von 10 Prozent der restlichen Erträge nicht überschreiten. Ein Überschuss geht an den Kanton.
+<sup>1</sup> Ein allfälliger Betriebsgewinn fällt an die Lustat. Diese hat daraus angemessene Reserven zu bilden. Die Eigenkapitalbildung darf die Summe von 20 Prozent der jährlichen Abgeltung und von 20 Prozent der restlichen Erträge nicht überschreiten. Ein Überschuss geht an den Kanton.
 
 <sup>2</sup> Betriebsverluste sind vorzutragen.
 
@@ -235,3 +235,4 @@ G 2007 208
 | 27.11.2018 | 01.01.2019 | § 11 Abs. 1 | geändert | G 2018-098 |
 | 27.11.2018 | 01.01.2019 | § 11 Abs. 2 | geändert | G 2018-098 |
 | 27.11.2018 | 01.01.2019 | § 12 Abs. 2 | aufgehoben | G 2018-098 |
+| 19.12.2023 | 31.12.2023 | § 10 Abs. 1 | geändert | G 2023-108 |
