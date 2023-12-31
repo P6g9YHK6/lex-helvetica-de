@@ -3,8 +3,8 @@ sr: "330"
 title: "Bundesgesetz vom 17. Juni 2016 über das Strafregister-Informationssystem VOSTRA (Strafregistergesetz, StReG)"
 short: "StReG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/600/20230901/de"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/600/20240101/de"
+version_date: "2024-01-01"
 type: "Bundesgesetz"
 adopted: "2016-06-17"
 in_force_since: "2023-01-23"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Strafregistergesetz, StReG)
 
-vom 17. Juni 2016 (Stand am 1. September 2023)
+vom 17. Juni 2016 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -711,17 +711,17 @@ Folgende angeschlossene Behörden können durch ein Abrufverfahren in alle im Be
 | - b. der Nachrichtendienst des Bundes (NDB): |  | 1\. für das frühzeitige Erkennen und Verhindern von Bedrohungen der inneren und äusseren Sicherheit nach Art. 6 Abs. 1 des Nachrichtendienstgesetzes vom 25. September 2015[^art_46-12] (NDG), insbesondere für:[^art_46-13] <br> - – die Erhärtung oder Entkräftung eines Anfangsverdachts in Bezug auf mögliche Gefährdungen <br> - – die Verhinderung von Parallelermittlungen <br> - – die Glaubwürdigkeitsprüfung bei Befragungen <br> - – die Überprüfung des Leumunds von Informantinnen und Informanten, <br> 2\. für die Informationsvermittlung an Europol im Sinne von Art. 355*a* StGB, sofern diese Daten im Ausland für die Verhütung von Straftaten benötigt werden, <br> 3\. für die Prüfung von Fernhaltemassnahmen gegenüber Ausländerinnen und Ausländern nach dem AIG sowie für die Vorbereitung von Ausweisungsentscheiden nach Art. 121 Abs. 2 BV, <br> 4.[^art_46-14] für die Beschaffung und Weitergabe von Informationen an ausländische Sicherheitsbehörden im Rahmen von Anfragen nach Art. 12 Abs. 1 Bst. d NDG; Daten, deren Weitergabe nicht im Interesse der betroffenen Person ist, können nur mit deren ausdrücklichen Zustimmung weitergegeben werden; |
 | - c. die Behörden nach Art. 9 NDG, die mit dem NDB zusammenarbeiten:[^art_46-15] |  | für das frühzeitige Erkennen und Verhindern von Bedrohungen der inneren und äusseren Sicherheit nach Art. 6 Abs. 1 NDG, insbesondere für:[^art_46-16] <br> - – die Erhärtung oder Entkräftung eines Anfangsverdachts in Bezug auf mögliche Gefährdungen <br> - – die Verhinderung von Parallelermittlungen <br> - – die Glaubwürdigkeitsprüfung bei Befragungen <br> - – die Überprüfung des Leumunds von Informantinnen und Informanten; |
 | - d. die kantonalen Polizeistellen: |  | 1\. für die Erkennung oder Verhütung von Straftaten, insbesondere für: <br> - – die Erhärtung oder Entkräftung eines Anfangsverdachts in Bezug auf mögliche Gefährdungen <br> - – die Verhinderung von Parallelermittlungen <br> - – die Glaubwürdigkeitsprüfung bei Befragungen <br> - – die Überprüfung des Leumunds von Informantinnen und Informanten, <br> - – den Schutz verdeckter Ermittlerinnen und Ermittler oder verdeckter Fahnderinnen und Fahnder mittels Überprüfung des Gefahrenumfeldes, <br> 2\. für die Interpretation von Daten aus Polizeidatenbanken, <br> 3.[^art_46-17] für die Abklärung des Sicherheitsrisikos im Rahmen der Zuverlässigkeitsüberprüfungen nach Artikel 108*b* des Luftfahrtgesetzes vom 21. Dezember 1948[^art_46-18]; |
-| - e.[^art_46-19] die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Art. 2 Abs. 2 Bst. a BWIS[^art_46-20]: |  | für zivile und militärische Sicherheitsprüfungen nach BWIS; |
-| - f. das Staatssekretariat <br> <br>   für Migration: |  | 1\. für die Durchführung von Einbürgerungsverfahren auf Stufe Bund einschliesslich der Nichtigerklärung von Einbürgerungen, <br> 2\. für Entscheide gemäss AIG, die anhand von Strafdaten getroffen werden müssen, <br> 3\. für Entscheide nach dem Asylgesetz vom 26. Juni 1998[^art_46-21] (AsylG), die anhand von Strafdaten getroffen werden müssen; |
+| - e.[^art_46-19] die Fachstellen für Personensicherheitsprüfungen nach Artikel 31 Absatz 2 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^art_46-20] (ISG):[^art_46-21]: |  | - 1. für die Beurteilung des Risikos im Rahmen von Personensicherheitsprüfungen nach dem ISG, <br> - 2. für Beurteilungen des Gefährdungs-und Missbrauchspotenzials nach dem Militärgesetz vom 3. Februar 1995[^art_46-22], <br> - 3. für weitere Beurteilungen des Risikos im Rahmen der in der Spezialgesetzgebung vorgesehenen Prüfungen; |
+| - f. das Staatssekretariat <br> <br>   für Migration: |  | 1\. für die Durchführung von Einbürgerungsverfahren auf Stufe Bund einschliesslich der Nichtigerklärung von Einbürgerungen, <br> 2\. für Entscheide gemäss AIG, die anhand von Strafdaten getroffen werden müssen, <br> 3\. für Entscheide nach dem Asylgesetz vom 26. Juni 1998[^art_46-23] (AsylG), die anhand von Strafdaten getroffen werden müssen; |
 | - g. die für die Einbürgerung auf Stufe Kanton zuständigen kantonalen Behörden: |  | für die Durchführung von Einbürgerungsverfahren auf Stufe Kanton einschliesslich der Nichtigerklärung von Einbürgerungen; |
 | - h. die kantonalen Migrationsbehörden (Fremdenpolizei): |  | für Entscheide gemäss AIG, die anhand von Strafdaten getroffen werden müssen; |
-| - i. die Gruppe Verteidigung:[^art_46-22] |  | 1\. für die Prüfung einer Nichtrekrutierung, einer Zulassung zur Rekrutierung, eines Ausschlusses aus der Armee, einer Wiederzulassung zur Armee, einer Degradation oder der Eignung für eine Beförderung oder Ernennung nach dem Militärgesetz vom 3. Februar 1995[^art_46-23] (MG), <br> 2\. für die Prüfung von Hinderungsgründen für die Überlassung der persönlichen Waffe nach dem MG; |
+| - i. die Gruppe Verteidigung:[^art_46-24] |  | 1\. für die Prüfung einer Nichtrekrutierung, einer Zulassung zur Rekrutierung, eines Ausschlusses aus der Armee, einer Wiederzulassung zur Armee, einer Degradation oder der Eignung für eine Beförderung oder Ernennung nach dem Militärgesetz vom 3. Februar 1995[^art_46-25] (MG), <br> 2\. für die Prüfung von Hinderungsgründen für die Überlassung der persönlichen Waffe nach dem MG; |
 | - j. die gemäss kantonaler Gesetzgebung für die Sicherheitsprüfung von Polizistinnen, Polizisten sowie Polizeianwärterinnen und -anwärtern zuständigen Polizeikommandos: |  | für die Prüfung der Voraussetzungen für die Rekrutierung, die Ernennung, die Beförderung, die Degradation, den Ausschluss und die Wiederzulassung von Polizistinnen und Polizisten sowie Polizeianwärterinnen und -anwärtern; |
 | - k. die für die Bewilligung von privaten Sicherheitsdienstleistungen zuständige kantonale Stelle: |  | für die Erteilung und den Entzug von Bewilligungen für Personen, die private Sicherheitsdienstleistungen erbringen, sowie für die Marktzulassung von Sicherheitsunternehmen; |
-| - l. die für den Vollzug des Bundesgesetzes vom 27. September 2013[^art_46-24] über die im Ausland erbrachten privaten Sicherheitsdienstleistungen (BPS) zuständige Bundesbehörde: |  | für die Überprüfung von Personen, die für ein Sicherheitsunternehmen nach Art. 2 BPS verantwortlich sind oder die private Sicherheitsdienstleistungen im Ausland erbringen; |
-| - m. das Bundesamt für Statistik: |  | für die Bearbeitung der Daten nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^art_46-25] (BStatG), insbesondere für: <br> - – die Ergänzung der fehlenden Daten zur Person <br> - – die Qualitätssicherung bei Mehrfachlieferungen von Urteilen; |
+| - l. die für den Vollzug des Bundesgesetzes vom 27. September 2013[^art_46-26] über die im Ausland erbrachten privaten Sicherheitsdienstleistungen (BPS) zuständige Bundesbehörde: |  | für die Überprüfung von Personen, die für ein Sicherheitsunternehmen nach Art. 2 BPS verantwortlich sind oder die private Sicherheitsdienstleistungen im Ausland erbringen; |
+| - m. das Bundesamt für Statistik: |  | für die Bearbeitung der Daten nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^art_46-27] (BStatG), insbesondere für: <br> - – die Ergänzung der fehlenden Daten zur Person <br> - – die Qualitätssicherung bei Mehrfachlieferungen von Urteilen; |
 | - n. die für die Meldungen zur Löschung von DNA-Profilen und weiteren erkennungsdienstlichen Daten zuständigen zentralen Stellen der Kantone: |  | für die Abklärung der Voraussetzungen für die Löschung von Profilen nach den Art. 16–19 des DNA-Profil-Gesetzes vom 20. Juni 2003 sowie von erkennungsdienstlichen Daten nach Art. 354 StGB; |
-| - o. die Vollzugsstelle für den Zivildienst: |  | 1\. für den Ausschluss aus dem Zivildienst oder von der Zivildienstleistung nach dem Zivildienstgesetz vom 6. Oktober 1995[^art_46-26] (ZDG), <br> 2\. für die Prüfung des Leumundes für bestimmte Einsätze nach dem ZDG. |
+| - o. die Vollzugsstelle für den Zivildienst: |  | 1\. für den Ausschluss aus dem Zivildienst oder von der Zivildienstleistung nach dem Zivildienstgesetz vom 6. Oktober 1995[^art_46-28] (ZDG), <br> 2\. für die Prüfung des Leumundes für bestimmte Einsätze nach dem ZDG. |
 
 [^art_46-1]: [SR **360**](https://fedlex.data.admin.ch/eli/cc/1995/875_875_875)
 [^art_46-2]: [SR **955.0**](https://fedlex.data.admin.ch/eli/cc/1998/892_892_892)
@@ -741,14 +741,16 @@ Folgende angeschlossene Behörden können durch ein Abrufverfahren in alle im Be
 [^art_46-16]: Fassung gemäss Anhang 2 Ziff. 1, in Kraft seit 23. Jan. 2023 ([AS **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
 [^art_46-17]: Eingefügt durch Ziff. I 12 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 23. Jan. 2023 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 321](https://fedlex.data.admin.ch/eli/oc/2022/321), [681](https://fedlex.data.admin.ch/eli/oc/2022/681); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 [^art_46-18]: [SR **748.0**](https://fedlex.data.admin.ch/eli/cc/1950/471_491_479)
-[^art_46-19]: Fassung gemäss Anhang 2 Ziff. 1, in Kraft seit 23. Jan. 2023 ([AS **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
-[^art_46-20]: [SR **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
-[^art_46-21]: [SR **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
-[^art_46-22]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 23. Jan. 2023 ([AS **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
-[^art_46-23]: [SR **510.10**](https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093)
-[^art_46-24]: [SR **935.41**](https://fedlex.data.admin.ch/eli/cc/2015/450)
-[^art_46-25]: [SR **431.01**](https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080)
-[^art_46-26]: [SR **824.0**](https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445)
+[^art_46-19]: Fassung gemäss Anhang 1 Ziff. 16 des Informationssicherheitsgesetz vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 ([AS **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [BBl **2017** 2953](https://fedlex.data.admin.ch/eli/fga/2017/647)).
+[^art_46-20]: [SR **128**](https://fedlex.data.admin.ch/eli/cc/2022/232)
+[^art_46-21]: [SR **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
+[^art_46-22]: [SR **510.10**](https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093)
+[^art_46-23]: [SR **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
+[^art_46-24]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 23. Jan. 2023 ([AS **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
+[^art_46-25]: [SR **510.10**](https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093)
+[^art_46-26]: [SR **935.41**](https://fedlex.data.admin.ch/eli/cc/2015/450)
+[^art_46-27]: [SR **431.01**](https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080)
+[^art_46-28]: [SR **824.0**](https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445)
 
 #### Art. 47 Online abfragende Behörden mit Zugang zum Behördenauszug 3 <a id="art-47"></a>
 
@@ -816,16 +818,15 @@ Folgende nicht angeschlossene Behörden können auf schriftliches Gesuch hin in 
 | - c. die für die Bewilligung und Aufsicht im Bereich der Pflegekinderaufsicht nach Art. 316 Abs. 2 ZGB zuständigen kantonalen Behörden: |  | für die Leumundsprüfung von Einrichtungen und Betreuungspersonen, die einer Bewilligungspflicht und einer Beaufsichtigung nach Bundesrecht oder kantonalem Recht unterstehen; |
 | - d. die kantonalen Adoptionsbehörden nach Art. 316 Abs. 1<sup>bis</sup> ZGB: |  | für die Prüfung der Adoptionseignung künftiger Adoptiveltern; |
 | - e. die Zentralstelle Internationale Adoptionen des Bundesamtes für Justiz: |  | für die Erhebung und den Austausch von Informationen über künftige Adoptiveltern im Rahmen von internationalen Adoptionsverfahren; |
-| - f.[^art_51-2] die für die Durchführung von Personensicherheitsprüfungen im Sinne von Art. 2 Abs. 2 Bst. a BWIS[^art_51-3] zuständigen kantonalen Behörden: |  | für zivile und militärische Sicherheitsprüfungen nach BWIS; |
+| - f.[^art_51-2] ... |  |  |
 | - g. die Zivilgerichte: |  | für die Beweiserhebung, insbesondere bei der Anordnung und Aufhebung von Kindesschutzmassnahmen; |
-| - h. das Bundesamt für Sport: |  | für die Leumundsprüfung im Hinblick auf die Erteilung, Sistierung oder den Entzug einer Anerkennung als «Jugend und Sport»-Kader nach Art. 10 des Sportförderungsgesetzes vom 17. Juni 2011[^art_51-4]; |
+| - h. das Bundesamt für Sport: |  | für die Leumundsprüfung im Hinblick auf die Erteilung, Sistierung oder den Entzug einer Anerkennung als «Jugend und Sport»-Kader nach Art. 10 des Sportförderungsgesetzes vom 17. Juni 2011[^art_51-3]; |
 | - i. die für die Begnadigung zuständigen Behörden des Bundes und der Kantone: |  | für die Durchführung von Begnadigungsverfahren; |
 | - j. die in Anstalten des Straf- und Massnahmenvollzugs sowie für Untersuchungs- und Sicherheitshaft über personelle Angelegenheiten entscheidende Stelle: |  | für die Sicherheitsprüfung von Vollzugsmitarbeiterinnen und -mitarbeitern und von zum Vollzug beigezogenen Fachpersonen. |
 
 [^art_51-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_51-2]: Fassung gemäss Anhang 2 Ziff. 1, in Kraft seit 23. Jan. 2023 ([AS **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
-[^art_51-3]: [SR **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
-[^art_51-4]: [SR **415.0**](https://fedlex.data.admin.ch/eli/cc/2012/460)
+[^art_51-2]: Aufgehoben durch Anhang 1 Ziff. 16 des Informationssicherheitsgesetz vom 18. Dez. 2020, mit Wirkung seit 1. Jan. 2024 ([AS **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [BBl **2017** 2953](https://fedlex.data.admin.ch/eli/fga/2017/647)).
+[^art_51-3]: [SR **415.0**](https://fedlex.data.admin.ch/eli/cc/2012/460)
 
 #### Art. 52 Zugang für ausländische Behörden <a id="art-52"></a>
 
@@ -942,12 +943,13 @@ Die registerführende Stelle meldet dem Bundesamt für Statistik die für die st
 
 #### Art. 60 Meldungen an die zuständigen Strassenverkehrsbehörden <a id="art-60"></a>
 
-<sup>1</sup> Die registerführende Stelle meldet der zuständigen Strassenverkehrsbehörde des Wohnsitz- oder Urteilskantons die neu in VOSTRA eingetragenen schweizerischen Grundurteile, die ein Fahrverbot im Sinne von Artikel 67*e* StGB[^art_60-1] oder Artikel 50*e* MStG[^art_60-2] enthalten, zur Eintragung in das Fahrberechtigungsregister (FABER).
+<sup>1</sup> Die registerführende Stelle meldet der zuständigen Strassenverkehrsbehörde des Wohnsitz- oder Urteilskantons die neu in VOSTRA eingetragenen schweizerischen Grundurteile, die ein Fahrverbot im Sinne von Artikel 67*e* StGB[^art_60-1] oder Artikel 50*e* MStG[^art_60-2] enthalten, zur Eintragung in das Informationssystem Verkehrszulassung (IVZ)[^art_60-3].
 
 <sup>2</sup> Die Meldung kann über eine elektronische Schnittstelle erfolgen.
 
 [^art_60-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 [^art_60-2]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_60-3]: Die Bezeichnung des Informationssystems wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 ([SR **170.512.1**](https://fedlex.data.admin.ch/eli/cc/2015/670)) auf den 1. Januar 2019 angepasst.
 
 #### Art. 61 Meldungen an die für die Teilung eingezogener Vermögenswerte zuständige Stelle des Bundesamtes für Justiz <a id="art-61"></a>
 
