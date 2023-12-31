@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [210.100](210.100%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Zivilgesetzbuches.md) | Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches |  | 2004-09-01 | 2022-01-01 |
+| [210.100](210.100%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Zivilgesetzbuches.md) | Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches |  | 2004-09-01 | 2024-01-01 |
