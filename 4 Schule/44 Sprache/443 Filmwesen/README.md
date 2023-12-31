@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [443.1](443.1%20Bundesgesetz%20%C3%BCber%20Filmproduktion%20und%20Filmkultur%20%28Filmgesetz%2C%20FiG%29.md) | Bundesgesetz vom 14. Dezember 2001 über Filmproduktion und Filmkultur (Filmgesetz, FiG) | FiG | 2002-08-01 | 2022-01-01 ([AS 2021 654](https://fedlex.data.admin.ch/eli/oc/2021/654)) |
+| [443.1](443.1%20Bundesgesetz%20%C3%BCber%20Filmproduktion%20und%20Filmkultur%20%28Filmgesetz%2C%20FiG%29.md) | Bundesgesetz vom 14. Dezember 2001 über Filmproduktion und Filmkultur (Filmgesetz, FiG) | FiG | 2002-08-01 | 2024-01-01 ([AS 2023 531](https://fedlex.data.admin.ch/eli/oc/2023/531)) |
 | [443.11](443.11%20Filmverordnung%20%28FiV%29.md) | Filmverordnung vom 3. Juli 2002 (FiV) | FiV | 2002-08-01 | 2016-01-01 ([AS 2015 5639](https://fedlex.data.admin.ch/eli/oc/2015/883)) |
 | [443.113](443.113%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Filmf%C3%B6rderung%20%28FiFV%29.md) | Verordnung des EDI vom 21. April 2016 über die Filmförderung (FiFV) | FiFV | 2016-07-01 | 2021-01-29 ([AS 2021 57](https://fedlex.data.admin.ch/eli/oc/2021/57)) |
 | [443.116](443.116%20Verordnung%20des%20EDI%20%C3%BCber%20den%20Schweizer%20Filmpreis.md) | Verordnung des EDI vom 30. September 2004 über den Schweizer Filmpreis |  | 2004-10-01 | 2015-12-01 ([AS 2015 4141](https://fedlex.data.admin.ch/eli/oc/2015/695)) |
