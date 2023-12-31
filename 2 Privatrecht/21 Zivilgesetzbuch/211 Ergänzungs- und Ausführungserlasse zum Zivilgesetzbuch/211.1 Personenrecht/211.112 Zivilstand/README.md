@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.112.2](211.112.2%20Zivilstandsverordnung%20%28ZStV%29.md) | Zivilstandsverordnung vom 28. April 2004 (ZStV) | ZStV | 2004-07-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
+| [211.112.2](211.112.2%20Zivilstandsverordnung%20%28ZStV%29.md) | Zivilstandsverordnung vom 28. April 2004 (ZStV) | ZStV | 2004-07-01 | 2024-01-01 ([AS 2023 746](https://fedlex.data.admin.ch/eli/oc/2023/746)) |
