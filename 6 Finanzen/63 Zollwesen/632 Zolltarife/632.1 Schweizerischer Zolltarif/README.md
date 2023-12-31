@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,5 @@
 | [632.111.722.1](632.111.722.1%20Verordnung%20des%20EFD%20%C3%BCber%20die%20anwendbaren%20beweglichen%20Teilbetr%C3%A4ge%20bei%20der%20Einfuhr%20von%20Erzeugnissen%20aus%E2%80%A6.md) | Verordnung des EFD vom 27. Januar 2005 über die anwendbaren beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten |  | 2005-02-01 | 2023-07-01 ([AS 2023 300](https://fedlex.data.admin.ch/eli/oc/2023/300)) |
 | [632.111.723.1](632.111.723.1%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Ausfuhrbeitragsans%C3%A4tze%20f%C3%BCr%20landwirtschaftliche%20Grundstoffe.md) | Verordnung des EFD vom 9. Januar 2012 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe |  | 2012-01-01 | 2018-12-01 ([AS 2019 231](https://fedlex.data.admin.ch/eli/oc/2019/38)) |
 | [632.113.96](632.113.96%20Verordnung%20%C3%BCber%20die%20vor%C3%BCbergehende%20Zollaussetzung%20f%C3%BCr%20Kunststoffgranulat.md) | Verordnung vom 28. August 1996 über die vorübergehende Zollaussetzung für Kunststoffgranulat |  | 1996-09-15 | 2000-09-15 ([AS 2000 2205](https://fedlex.data.admin.ch/eli/oc/2000/341)) |
-| [632.115.01](632.115.01%20Verordnung%20%C3%BCber%20die%20zollfreie%20Einfuhr%20von%20auf%20Handwebst%C3%BChlen%20hergestellten%20Geweben.md) | Verordnung vom 17. Februar 1982 über die zollfreie Einfuhr von auf Handwebstühlen hergestellten Geweben |  | 1982-03-01 | 2019-07-01 ([AS 1987 2321](https://fedlex.data.admin.ch/eli/oc/1987/2321_2321_2321)) |
-| [632.13](632.13%20Taraverordnung.md) | Taraverordnung vom 4. November 1987 |  | 1988-01-01 | 2022-01-01 ([AS 2021 445](https://fedlex.data.admin.ch/eli/oc/2021/445)) |
+| [632.13](632.13%20Taraverordnung.md) | Taraverordnung vom 4. November 1987 |  | 1988-01-01 | 2024-01-01 ([AS 2023 86](https://fedlex.data.admin.ch/eli/oc/2023/86)) |
 | [632.14](632.14%20Verordnung%20%C3%BCber%20die%20Statistik%20des%20Aussenhandels.md) | Verordnung vom 12. Oktober 2011 über die Statistik des Aussenhandels |  | 2012-01-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
