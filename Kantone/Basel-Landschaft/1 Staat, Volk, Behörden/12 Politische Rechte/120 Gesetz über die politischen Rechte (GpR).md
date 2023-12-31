@@ -4,7 +4,7 @@ nr: "120"
 title: "Gesetz über die politischen Rechte"
 short: "GpR"
 link: "https://bl.clex.ch/app/de/texts_of_law/120"
-version_date: "2023-01-01"
+version_date: "2024-01-01"
 type: "Gesetz"
 adopted: "1981-09-07"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GpR)
 
-Vom 07.09.1981 (Stand 01.01.2023)
+Vom 07.09.1981 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -58,7 +58,7 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> In das kantonale bzw. kommunale Stimmregister sind einzutragen:
 
-- a. alle Schweizer- und Schweizerinnen, die das 18. Altersjahr zurückgelegt haben, in der Gemeinde angemeldet sind und wohnen, sofern sie nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden;
+- a. alle Schweizerinnen und Schweizer, die das 18. Altersjahr zurückgelegt haben, in der Gemeinde angemeldet sind und wohnen, sofern sie nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden;
 - b. Auslandschweizerinnen und Auslandschweizer gemäss Art. 19 des Bundesgesetzes über Schweizer Personen und Institutionen im Ausland (Auslandschweizergesetz, ASG) vom 26. September 2014[^art_3-1].
 
 <sup>5</sup> Das Stimmregister steht allen Stimmberechtigten zur Einsicht offen. Das Erstellen von Kopien ist nicht erlaubt.
@@ -121,6 +121,10 @@ beschliesst:[^preamble-2]
 <sup>3</sup> Der Regierungsrat kann die Ausübung der elektronischen Stimmabgabe örtlich, sachlich und zeitlich eingrenzen.
 
 <sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
+
+### § 7b Ausgestaltung der Wahl- und Abstimmungsunterlagen <a id="art-7b"></a>
+
+<sup>1</sup> Bei der Ausgestaltung der Wahl- und Abstimmungsunterlagen ist auf die Bedürfnisse von Menschen mit Behinderungen Rücksicht zu nehmen.
 
 ## 2 Gemeinsame Bestimmungen für Abstimmungen und Wahlen
 
@@ -612,7 +616,9 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die Stimmberechtigten müssen ihre Namen und Vornamen handschriftlich und leserlich auf die Unterschriftenliste schreiben sowie zusätzlich ihre eigenhändige Unterschrift beifügen.
 
-<sup>2</sup> Sie müssen alle weiteren Angaben machen, die zur Feststellung ihrer Identität nötig sind, wie Geburtsdatum und Adresse.
+<sup>1<sup>bis</sup></sup> Schreibunfähige Stimmberechtigte können die Eintragung ihres Namenszuges durch eine stimmberechtigte Person ihrer Wahl vornehmen lassen. Diese setzt ihre eigene Unterschrift zum Namenszug der schreibunfähigen Person und bewahrt über den Inhalt der empfangenen Anweisungen Stillschweigen.
+
+<sup>2</sup> Die Stimmberechtigten müssen alle weiteren Angaben machen, die zur Feststellung ihrer Identität nötig sind, wie Geburtsdatum und Adresse.
 
 <sup>3</sup> Sie dürfen das gleiche Referendumsbegehren nur einmal unterschreiben.
 
@@ -781,7 +787,7 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Der Regierungsrat trifft geeignete Massnahmen zur Wahrung der Behandlungsfristen.
 
-<sup>5</sup> Im Falle eines Säumnisses legt das Präsidium des Kantonsgerichts (Abteilung Verfassungs- und Verwaltungsrecht) auf Antrag des Initiativkomitees nach Anhören des Regierungsrates und des Landrates den Abstimmungstermin fest.
+<sup>5</sup> Im Falle eines Säumnisses legt das Präsidium des Kantonsgerichts (Abteilung Verfassungs- und Verwaltungsrecht) auf Antrag des Initiativkomitees nach Anhören des Regierungsrats und des Landrats den Abstimmungstermin fest.
 
 ### § 79 Gegenvorschlag <a id="art-79"></a>
 
@@ -806,7 +812,7 @@ beschliesst:[^preamble-2]
 <sup>2</sup> Das Begehren hat folgende Angaben zu enthalten:
 
 - a. die Angabe des Beschlusses, gegen den das Referendum ergriffen wird, bzw. den Wortlaut der Initiative;
-- b. bei Initiativen eine vorbehaltlose Rückzugsklausel; gegebenenfalls die Ermächtigung an den Gemeindrat zum Rückzug der Initiative (§ 81c Abs. 2);
+- b. bei Initiativen eine vorbehaltlose Rückzugsklausel; gegebenenfalls die Ermächtigung an den Gemeinderat zum Rückzug der Initiative (§ 81c Abs. 2);
 - c. die Bezeichnung der federführenden Gemeinde.
 
 ### § 81b Zustandekommen <a id="art-81b"></a>
@@ -873,7 +879,7 @@ beschliesst:[^preamble-2]
 
 ### § 87 Abstimmungen und Wahlen des Bundes <a id="art-87"></a>
 
-<sup>1</sup> Entscheide des Regierungsrates über Beschwerden bei Abstimmungen und Wahlen des Bundes sind unter Vorbehalt der bundesrechtlichen Rechtsmittel endgültig.
+<sup>1</sup> Entscheide des Regierungsrats über Beschwerden bei Abstimmungen und Wahlen des Bundes sind unter Vorbehalt der bundesrechtlichen Rechtsmittel endgültig.
 
 ## 9.2 Beschwerde beim Kantonsgericht
 
@@ -975,7 +981,7 @@ Fundstelle: GS 27.820
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16922)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/21115)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1182,3 +1188,7 @@ Fundstelle: GS 27.820
 | 15.09.2022 | 01.01.2023 | § 83 Abs. 1, Bst. c. | eingefügt | GS 2022.096 |
 | 15.09.2022 | 01.01.2023 | § 92 | aufgehoben | GS 2022.096 |
 | 15.09.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.096 |
+| 26.01.2023 | 01.01.2024 | § 7b | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 56 Abs. 1<sup>bis</sup> | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 56 Abs. 2 | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
