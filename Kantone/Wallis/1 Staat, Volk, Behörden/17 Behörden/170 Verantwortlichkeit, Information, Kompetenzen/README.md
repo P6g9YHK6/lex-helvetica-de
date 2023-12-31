@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [170.5](170.5%20Reglement%20%C3%BCber%20das%20Amtsblatt%20%28RAbl%29.md) | Reglement über das Amtsblatt | RAbl | 2000-01-01 | 2023-03-01 ([VS RO/AGS 2022-081](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1899/pdf_file)) |
 | [170.510](170.510%20Reglement%20%C3%BCber%20die%20Online-Ver%C3%B6ffentlichung%20der%20Sammlungen%20des%20Kantonsrechts.md) | Reglement über die Online-Veröffentlichung der Sammlungen des Kantonsrechts |  | 2018-08-01 | 2018-08-01 ([VS 2018-038](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/458/pdf_file)) |
 | [170.530](170.530%20Beschluss%20%C3%BCber%20die%20kantonalen%20Einsichtnahmestellen%20der%20eidgen%C3%B6ssischen%20Gesetzessammlungen.md) | Beschluss über die kantonalen Einsichtnahmestellen der eidgenössischen Gesetzessammlungen |  | 1988-01-01 | 2007-01-01 |
+| [170.6](170.6%20Gesetz%20%C3%BCber%20die%20Mediation%20in%20Verwaltungsangelegenheiten%20%28MedG%29.md) | Gesetz über die Mediation in Verwaltungsangelegenheiten | MedG | 2024-01-01 | 2024-01-01 ([VS RO/AGS 2023-112](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2244/pdf_file)) |
 | [170.7](170.7%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Gerichtshofs%2C%20der%20%C3%BCber%20die%20Kompetenzkonflikte%E2%80%A6.md) | Gesetz über die Organisation des Gerichtshofs, der über die Kompetenzkonflikte zwischen der Verwaltungs- und der Gerichtsbehörde zu entscheiden hat |  | 1992-01-01 | 1992-01-01 |
