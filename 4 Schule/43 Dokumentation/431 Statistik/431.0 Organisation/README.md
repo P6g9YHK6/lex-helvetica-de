@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [431.01](431.01%20Bundesstatistikgesetz%20%28BStatG%29.md) | Bundesstatistikgesetz vom 9. Oktober 1992 (BStatG) | BStatG | 1993-08-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [431.01](431.01%20Bundesstatistikgesetz%20%28BStatG%29.md) | Bundesstatistikgesetz vom 9. Oktober 1992 (BStatG) | BStatG | 1993-08-01 | 2024-01-01 ([AS 2023 682](https://fedlex.data.admin.ch/eli/oc/2023/682)) |
 | [431.011](431.011%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Bundesstatistik.md) | Verordnung vom 30. Juni 1993 über die Organisation der Bundesstatistik |  | 1993-08-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [431.012.1](431.012.1%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20statistischen%20Erhebungen%20des%20Bundes%20%28Statistikerhebungsverordnung%29.md) | Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung) |  | 1993-08-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [431.012.13](431.012.13%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Verkn%C3%BCpfung%20statistischer%20Daten%20%28Datenverkn%C3%BCpfungsverordnung%29.md) | Verordnung des EDI vom 17. Dezember 2013 über die Verknüpfung statistischer Daten (Datenverknüpfungsverordnung) |  | 2014-01-15 | 2014-01-15 ([AS 2013 5475](https://fedlex.data.admin.ch/eli/oc/2013/872)) |
