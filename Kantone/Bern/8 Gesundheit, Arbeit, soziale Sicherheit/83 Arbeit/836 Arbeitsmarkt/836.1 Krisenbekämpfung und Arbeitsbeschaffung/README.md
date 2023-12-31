@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [836.11](836.11%20Arbeitsmarktgesetz%20%28AMG%29.md) | Arbeitsmarktgesetz | AMG | 2004-01-01 | 2022-02-01 ([BE 21-109](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4045/pdf_file)) |
-| [836.111](836.111%20Arbeitsmarktverordnung%20%28AMV%29.md) | Arbeitsmarktverordnung | AMV | 2004-01-01 | 2022-01-01 ([BE 21-105](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4017/pdf_file)) |
+| [836.111](836.111%20Arbeitsmarktverordnung%20%28AMV%29.md) | Arbeitsmarktverordnung | AMV | 2004-01-01 | 2024-01-01 ([BE 23-076](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4479/pdf_file)) |
