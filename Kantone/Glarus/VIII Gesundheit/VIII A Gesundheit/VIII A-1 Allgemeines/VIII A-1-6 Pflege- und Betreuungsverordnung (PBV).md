@@ -4,7 +4,7 @@ nr: "VIII A/1/6"
 title: "Pflege- und Betreuungsverordnung"
 short: "PBV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.1.6"
-version_date: "2023-01-01"
+version_date: "2024-01-01"
 type: "Verordnung"
 adopted: "2022-11-29"
 in_force_since: "2023-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PBV)
 
-Vom 29.11.2022 (Stand 01.01.2023)
+Vom 29.11.2022 (Stand 01.01.2024)
 
 Der Regierungsrat,
 
@@ -353,9 +353,9 @@ erlässt:
 - a. bei der ambulanten Krankenpflege nach der Art der Leistung gemäss Artikel 7 Absatz 2 KLV;
 - b. bei der Krankenpflege im Pflegeheim linear nach den Pflegebedarfsstufen gemäss Artikel 7a Absatz 3 KLV.
 
-<sup>3</sup> Bei Leistungserbringern ohne Versorgungspflicht, welche die Anforderungen gemäss Artikel 29 Absatz 2 und Artikel 38 erfüllen, entsprechen die Restfinanzierungsbeiträge den ausgewiesenen Kosten, jedoch maximal 85 Prozent der Kosten des gemäss Artikel 29 Absatz 3 gewichteten Mittelwerts der Leistungserbringer mit Versorgungspflicht.
+<sup>3</sup> Bei Leistungserbringern ohne Versorgungspflicht entsprechen die Restfinanzierungsbeiträge 80 Prozent der Kosten des gemäss Artikel 29 Absatz 3 gewichteten Mittelwerts der Leistungserbringer mit Versorgungspflicht.
 
-<sup>4</sup> Bei Leistungserbringern ohne Versorgungspflicht, welche die Anforderungen gemäss Artikel 29 Absatz 2 und Artikel 38 nicht erfüllen, entsprechen die Restfinanzierungsbeiträge 75 Prozent der Kosten des gemäss Artikel 29 Absatz 3 gewichteten Mittelwerts der Leistungserbringer mit Versorgungspflicht.
+<sup>4</sup> …
 
 <sup>5</sup> Das Departement legt für spezialisierte Pflegeleistungen Zuschläge gemäss Artikel 23 Absatz 1a EG KVG fest. Es definiert die Voraussetzungen für die Zuschläge und deren Höhe.
 
@@ -542,3 +542,5 @@ SBE 2022 55
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 29.11.2022 | 01.01.2023 | Erlass | Erstfassung | SBE 2022 55 |
+| 21.11.2023 | 01.01.2024 | Art. 31 Abs. 3 | geändert | SBE 2023 39 |
+| 21.11.2023 | 01.01.2024 | Art. 31 Abs. 4 | aufgehoben | SBE 2023 39 |
