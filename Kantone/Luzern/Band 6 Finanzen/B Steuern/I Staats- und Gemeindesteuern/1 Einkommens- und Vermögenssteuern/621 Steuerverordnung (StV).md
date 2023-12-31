@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2023-01-01"
+version_date: "2024-01-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StV)
 
-vom 12.12.2000 (Stand 01.01.2023)
+vom 12.12.2000 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -172,7 +172,7 @@ beschliesst:
 
 ##### § 14b Kosten für die Drittbetreuung von Kindern <a id="art-14b"></a>
 
-<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 500 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 3000 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 5000 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt.
+<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 550 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 3050 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 5000 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt.
 
 ##### § 15 Geschäftsjahr <a id="art-15"></a>
 
@@ -570,3 +570,4 @@ G 2000 430
 | 02.11.2022 | 01.01.2023 | § 14b Abs. 1 | geändert | G 2022-062 |
 | 02.11.2022 | 01.01.2023 | § 33 Abs. 2 | geändert | G 2022-062 |
 | 02.11.2022 | 01.01.2023 | § 36 | aufgehoben | G 2022-062 |
+| 05.09.2023 | 01.01.2024 | § 14b Abs. 1 | geändert | K 2023 2658 |
