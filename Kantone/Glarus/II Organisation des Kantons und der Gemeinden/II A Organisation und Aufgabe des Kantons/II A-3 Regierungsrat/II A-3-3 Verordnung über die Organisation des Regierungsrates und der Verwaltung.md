@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2023-07-01"
+version_date: "2024-01-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.07.2023)
+Vom 21.03.2006 (Stand 01.01.2024)
 
 Der Regierungsrat,
 
@@ -234,10 +234,10 @@ verordnet:
 
 <sup>4</sup> Ausgabenbelege müssen von mindestens zwei Personen visiert werden. Folgende Visen sind dabei zwingend erforderlich:
 
-- a. bei Beträgen bis 1000 Franken: des Leiters oder der Leiterin der Fachstelle;
-- b. bei Beträgen zwischen 1001 und 5000 Franken: des Leiters oder der Leiterin der Abteilung;
-- c. bei Beträgen zwischen 5001 und 10'000 Franken: des Leiters oder der Leiterin der Hauptabteilung;
-- d. bei Beträgen über 10'000 Franken: des Departementsvorstehers oder der Departementsvorsteherin bzw. des Ratsschreibers oder der Ratsschreiberin.
+- a. bei Beträgen bis 2000 Franken: des Leiters oder der Leiterin der Fachstelle;
+- b. bei Beträgen zwischen 2001 und 10 000 Franken: des Leiters oder der Leiterin der Abteilung;
+- c. bei Beträgen zwischen 10 001 und 50 000 Franken: des Leiters oder der Leiterin der Hauptabteilung;
+- d. bei Beträgen über 50 000 Franken: des Departementsvorstehers oder der Departementsvorsteherin bzw. des Ratsschreibers oder der Ratsschreiberin.
 
 ### Art. 27 Eröffnungen und Veröffentlichungen <a id="art-27"></a>
 
@@ -893,3 +893,7 @@ SBE IX/6 318
 | 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 3.2. | eingefügt | SBE 2023 16 |
 | 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 3.3. | eingefügt | SBE 2023 16 |
 | 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 3.4. | eingefügt | SBE 2023 16 |
+| 31.10.2023 | 01.01.2024 | Art. 26 Abs. 4, a. | geändert | SBE 2023 34 |
+| 31.10.2023 | 01.01.2024 | Art. 26 Abs. 4, b. | geändert | SBE 2023 34 |
+| 31.10.2023 | 01.01.2024 | Art. 26 Abs. 4, c. | geändert | SBE 2023 34 |
+| 31.10.2023 | 01.01.2024 | Art. 26 Abs. 4, d. | geändert | SBE 2023 34 |
