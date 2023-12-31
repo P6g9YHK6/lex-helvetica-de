@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [172.500](172.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Binnenmarkt%20%28BGBM%29.md) | Einführungsgesetz zum Bundesgesetz über den Binnenmarkt (BGBM) |  | 1998-11-01 | 2007-07-01 |
 | [172.600](172.600%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20revidierten%20Interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%E2%80%A6.md) | Gesetz über den Beitritt zur revidierten Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019 |  | 2023-01-01 | 2023-01-01 |
 | [172.610](172.610%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2023-01-01 | 2023-01-01 |
+| [172.700](172.700%20Gesetz%20%C3%BCber%20die%20Informatik%20Schaffhausen%20%28ITSH-Gesetz%2C%20ITSHG%29.md) | Gesetz über die Informatik Schaffhausen | ITSH-Gesetz, ITSHG | 2024-01-01 | 2024-01-01 |
