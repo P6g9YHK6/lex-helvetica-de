@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [420.11](420.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%E2%80%A6%20%28Vo%20EG%20IV%C3%B6B%29.md) | Verordnung zum Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen | Vo EG IVöB | 2005-01-01 | 2024-01-01 ([BL 2023.075](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1057/pdf_file)) |
 | [420.12](420.12%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2003-01-01 | 2003-01-01 |
 | [420.121](420.121%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2021-07-01 | 2021-07-01 ([BL 2023.073](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1055/pdf_file)) |
-| [420.21](420.21%20Verordnung%20%C3%BCber%20die%20Beschaffungsorganisation%20in%20der%20Verwaltung%20des%20Kantons%20Basel-Landschaft.md) | Verordnung über die Beschaffungsorganisation in der Verwaltung des Kantons Basel-Landschaft |  | 2016-07-01 | 2016-07-01 |
 | [421](421%20Rheinhafengesetz.md) | Rheinhafengesetz |  | 2003-01-07 | 2015-01-01 ([BL 2014.067](https://bl.clex.ch/api/de/change_documents/file_dictionaries/71/pdf_file)) |
 | [421.1](421.1%20Staatsvertrag%20%C3%BCber%20die%20Zusammenlegung%20der%20Rheinschifffahrtsdirektion%20Basel%E2%80%A6%20%28Rheinhafen-Vertrag%29.md) | Staatsvertrag über die Zusammenlegung der Rheinschifffahrtsdirektion Basel und der Rheinhäfen des Kantons Basel-Landschaft zu einer Anstalt öffentlichen Rechts mit eigener Rechtspersönlichkeit unter dem Namen «Schweizerische Rheinhäfen» («Ports Rhénans Suisses», «Swiss Rhine Ports») | Rheinhafen-Vertrag | 2008-01-01 | 2008-01-01 |
 | [421.13](421.13%20Hafenordnung%20f%C3%BCr%20die%20Rheinh%C3%A4fen%20beider%20Basel.md) | Hafenordnung für die Rheinhäfen beider Basel |  | 2001-01-01 | 2011-01-01 |
