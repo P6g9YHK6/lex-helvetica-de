@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,4 @@
 | [417.10](417.10%20Gesetz%20%C3%BCber%20den%20Beitrag%20der%20Standortgemeinden%20an%20die%20Bildungs-%20und%20Forschungsinstitutionen%E2%80%A6%20%28GBSG%29.md) | Gesetz über den Beitrag der Standortgemeinden an die Bildungs- und Forschungsinstitutionen der Tertiärstufe | GBSG | 2000-04-01 | 2023-01-01 ([VS 2022-046](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1800/pdf_file)) |
 | [417.100](417.100%20Reglement%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Standortgemeinden%20an%20die%20kantonalen%20Bildungs%E2%80%A6%20%28R-GBSG%29.md) | Reglement über die Beiträge der Standortgemeinden an die kantonalen Bildungs- und Forschungsinstitutionen der Tertiärstufe | R-GBSG | 2015-01-01 | 2023-01-01 ([VS 2022-048](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1802/pdf_file)) |
 | [417.4](417.4%20Weiterbildungsgesetz%20%28WBG%29.md) | Weiterbildungsgesetz | WBG | 2001-07-01 | 2022-04-22 ([VS 2022-057](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1822/pdf_file)) |
-| [417.400](417.400%20Beschluss%20%C3%BCber%20die%20Modalit%C3%A4ten%20der%20Finanzierung%20f%C3%BCr%20den%20Erhalt%20eines%20Titels%20der%20beruflichen%E2%80%A6.md) | Beschluss über die Modalitäten der Finanzierung für den Erhalt eines Titels der beruflichen Grundbildung für Erwachsene |  | 2011-01-01 | 2011-01-01 |
-| [417.401](417.401%20Reglement%20%C3%BCber%20die%20Anerkennung%20und%20die%20Unterst%C3%BCtzung%20der%20Weiterbildung%20Erwachsener.md) | Reglement über die Anerkennung und die Unterstützung der Weiterbildung Erwachsener |  | 2002-10-25 | 2002-10-25 |
 | [417.403](417.403%20Reglement%20%C3%BCber%20die%20institutionelle%20Anerkennung%20von%20informell%20erworbenen%20F%C3%A4higkeiten%20%28RIA%29.md) | Reglement über die institutionelle Anerkennung von informell erworbenen Fähigkeiten | RIA | 2007-01-01 | 2007-01-01 |
-| [417.405](417.405%20Reglement%20%C3%BCber%20Finanzhilfen%20im%20Rahmen%20des%20Verfahrens%20zur%20Validierung%20der%20erworbenen%20Kenntnisse.md) | Reglement über Finanzhilfen im Rahmen des Verfahrens zur Validierung der erworbenen Kenntnisse |  | 2007-01-01 | 2007-01-01 |
