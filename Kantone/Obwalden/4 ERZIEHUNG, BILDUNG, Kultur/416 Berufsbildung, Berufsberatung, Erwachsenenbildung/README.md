@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [416.211](416.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Ausführungsbestimmungen über die Brückenangebote |  | 2005-01-01 | 2020-05-01 ([OW OGS 2020, 010 - ABl 2020, 500](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4311/pdf_file)) |
 | [416.212](416.212%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Berufsmaturit%C3%A4tsschule.md) | Ausführungsbestimmungen über die Berufsmaturitätsschule |  | 2004-10-01 | 2024-01-01 ([OW OGS 2023, 039 - ABl 2023, 1774](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4499/pdf_file)) |
 | [416.213](416.213%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Aufnahme%20in%20Berufsmaturit%C3%A4tsschulen%20und%20Fachmittelschulen.md) | Ausführungsbestimmungen über die Aufnahme in Berufsmaturitätsschulen und Fachmittelschulen |  | 2007-02-01 | 2021-08-01 ([OW OGS 2021, 026 - ABl 2021, 1068](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4389/pdf_file)) |
+| [416.214](416.214%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Aufnahme%20in%20Berufsmaturit%C3%A4tsschulen.md) | Ausführungsbestimmungen über die Aufnahme in Berufsmaturitätsschulen |  | 2024-01-01 | 2024-01-01 ([OW OGS 2023, 040 - ABl 2023, 1776](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4500/pdf_file)) |
 | [416.71](416.71%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%E2%80%A6%20%28Berufsschulvereinbarung%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung | Berufsschulvereinbarung | 2002-09-19 | 2007-08-01 ([OW OGS 2007, 023 - ABl 2007, 767](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/956/pdf_file)) |
 | [416.72](416.72%20Vereinbarung%20zwischen%20den%20Kantonen%20Obwalden%20und%20Nidwalden%20%C3%BCber%20den%20Austausch%20von%20Sch%C3%BClern%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans |  | 1971-01-22 | 1971-01-22 ([OW OGS 1971, 103 - LB XII, 290](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3213/pdf_file)) |
 | [416.76](416.76%20Vereinbarung%20mit%20dem%20Schweizerischen%20Roten%20Kreuz%2C%20Sektion%20Unterwalden%2C%20%C3%BCber%20Defizitbeitr%C3%A4ge%20an%20Kurse%E2%80%A6.md) | Vereinbarung mit dem Schweizerischen Roten Kreuz, Sektion Unterwalden, über Defizitbeiträge an Kurse für die Grundpflege |  | 1994-04-21 | 1994-04-21 ([OW OGS 1995, 015 - LB XXIII, 047](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1412/pdf_file)) |
