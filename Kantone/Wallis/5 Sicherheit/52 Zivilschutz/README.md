@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [520.1](520.1%20Gesetz%20%C3%BCber%20den%20Zivilschutz%20%28GZS%29.md) | Gesetz über den Zivilschutz | GZS | 2006-01-01 | 2014-01-01 |
+| [520.1](520.1%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Zivilschutz%20%28AGZSG%29.md) | Ausführungsgesetz zur Bundesgesetzgebung über den Zivilschutz | AGZSG | 2006-01-01 | 2024-01-01 ([VS RO/AGS 2023-132](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2290/pdf_file)) |
 | [520.100](520.100%20Ausf%C3%BChrungsverordnung%20zum%20Gesetz%20%C3%BCber%20den%20Zivilschutz%20%28AZV%29.md) | Ausführungsverordnung zum Gesetz über den Zivilschutz | AZV | 2006-01-01 | 2012-01-01 |
 | [520.101](520.101%20Reglement%20%C3%BCber%20die%20Administration%20w%C3%A4hrend%20des%20Zivilschutzdienstes%20auf%20Stufe%20Gemeinde%20und%20Kanton%20%28RAZSD%29.md) | Reglement über die Administration während des Zivilschutzdienstes auf Stufe Gemeinde und Kanton | RAZSD | 2006-06-09 | 2006-06-09 |
 | [520.110](520.110%20Beschluss%20betreffend%20den%20Betrag%20der%20Ersatz-%20und%20Einkaufsbeitr%C3%A4ge%20f%C3%BCr%20Schutzr%C3%A4ume.md) | Beschluss betreffend den Betrag der Ersatz- und Einkaufsbeiträge für Schutzräume |  | 2007-01-01 | 2012-01-01 |
