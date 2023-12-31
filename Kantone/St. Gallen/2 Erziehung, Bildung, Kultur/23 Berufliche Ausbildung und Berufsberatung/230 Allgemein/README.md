@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [230.1](230.1%20Gesetz%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Gesetz über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 2006-04-01 |
 | [230.3](230.3%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur geänderten Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung) |  | 2006-08-01 | 2015-01-27 ([SG 2017-036](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1723/pdf_file)) |
 | [230.30](230.30%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20ge%C3%A4nderten%20Interkantonalen%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Regierungsbeschluss über den Beitritt zur geänderten Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung) |  | 2006-01-04 | 2015-01-27 ([SG 2017-037](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1724/pdf_file)) |
 | [230.31](230.31%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen | Diplomanerkennungsvereinbarung | 2007-05-11 | 2022-12-01 |
