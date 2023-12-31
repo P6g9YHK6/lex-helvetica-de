@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [954.2](954.2%20Verordnung%20zum%20Konsumkreditgesetz.md) | Verordnung zum Konsumkreditgesetz |  | 2004-07-01 | 2004-07-01 |
+| [954.2](954.2%20Verordnung%20zum%20Konsumkreditgesetz.md) | Verordnung zum Konsumkreditgesetz |  | 2004-07-01 | 2024-01-01 |
 | [954.3](954.3%20Verordnung%20%C3%BCber%20die%20Pfandleiher.md) | Verordnung über die Pfandleiher |  | 2006-05-01 | 2010-07-01 |

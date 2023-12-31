@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [181.10](181.10%20Kirchenordnung%20der%20Evangelisch-reformierten%20Landeskirche%20des%20Kantons%20Z%C3%BCrich.md) | Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich |  | 2010-01-01 | 2023-03-01 |
+| [181.10](181.10%20Kirchenordnung%20der%20Evangelisch-reformierten%20Landeskirche%20des%20Kantons%20Z%C3%BCrich.md) | Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich |  | 2010-01-01 | 2024-01-01 |
 | [181.13](181.13%20Finanzverordnung%20der%20Evangelisch-reformierten%20Landeskirche%20des%20Kantons%20Z%C3%BCrich%20%28Finanzreglement%29.md) | Finanzverordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich | Finanzreglement | 1991-01-01 | 2018-01-01 |
 | [181.131](181.131%20Vollzugsverordnung%20zur%20Finanzverordnung.md) | Vollzugsverordnung zur Finanzverordnung |  | 2011-01-01 | 2023-04-01 |
 | [181.15](181.15%20Verordnung%20%C3%BCber%20das%20Mitgliederregister%20%28MRVO%29.md) | Verordnung über das Mitgliederregister | MRVO | 2020-01-01 | 2020-11-01 |
