@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [832.1](832.1%20Gesetz%20%C3%BCber%20die%20Krankenversicherung%20%28TG%20KVG%29.md) | Gesetz über die Krankenversicherung | TG KVG | 2005-01-01 | 2020-01-01 |
+| [832.1](832.1%20Krankenversicherungsgesetz%20%28TG%20KVG%29.md) | Krankenversicherungsgesetz | TG KVG | 2005-01-01 | 2024-01-01 |
 | [832.10](832.10%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Krankenversicherung%20%28TG%20KVV%29.md) | Verordnung zum Gesetz über die Krankenversicherung | TG KVV | 2006-01-01 | 2023-01-01 |
 | [832.12](832.12%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%E2%80%A6%20%28TG%20VEZL%29.md) | Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung | TG VEZL | 2005-07-04 | 2023-07-01 |
 | [832.20](832.20%20Verordnung%20des%20Regierungsrates%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Verordnung des Regierungsrates zum Bundesgesetz vom 20. März 1981 über die Unfallversicherung |  | 1997-11-18 | 1997-11-18 |
