@@ -4,7 +4,7 @@ nr: "600"
 title: "Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/600"
-version_date: "2023-09-01"
+version_date: "2024-01-01"
 type: "Gesetz"
 adopted: "2010-09-13"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FLG)
 
-vom 13.09.2010 (Stand 01.09.2023)
+vom 13.09.2010 (Stand 01.01.2024)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -178,7 +178,7 @@ beschliesst:
 - a. einen politischen Leistungsauftrag und
 - b. je einen Voranschlagskredit in der Erfolgsrechnung und in der Investitionsrechnung.
 
-<sup>2</sup> DieVoranschlagskredite der Erfolgsrechnung werden als Saldo des Aufwandes und des Ertrags festgesetzt (Globalbudget). Aufwand und Ertrag werden separat ausgewiesen.
+<sup>2</sup> Die Voranschlagskredite der Erfolgsrechnung werden als Saldo des Aufwandes und des Ertrags festgesetzt (Globalbudget). Aufwand und Ertrag werden separat ausgewiesen.
 
 <sup>3</sup> Die Voranschlagskredite der Investitionsrechnung werden als Saldo der Investitionsausgaben und der Investitionseinnahmen festgesetzt (Globalbudget). Die Investitionsausgaben und die Investitionseinnahmen werden separat ausgewiesen.
 
@@ -544,7 +544,8 @@ Genehmigung zu unterbreiten.
 - c. die Luzerner Kantonsspital Gruppe,
 - d. die Luzerner Psychiatrie AG,
 - e. den Verkehrsverbund Luzern,
-- f. die Pädagogische Hochschule Luzern.
+- f. die Pädagogische Hochschule Luzern,
+- g. die Immobilien Campus Luzern-Horw AG.
 
 <sup>2</sup> Auf die Konsolidierung einer Organisation kann verzichtet werden, wenn durch deren Besonderheiten die Transparenz, Übersichtlichkeit oder Aussagekraft der konsolidierten Rechnung beeinträchtigt würde.
 
