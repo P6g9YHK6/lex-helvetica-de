@@ -4,7 +4,7 @@ nr: "892a"
 title: "Sozialhilfeverordnung"
 short: "SHV"
 link: "https://srl.lu.ch/app/de/texts_of_law/892a"
-version_date: "2023-02-01"
+version_date: "2024-01-01"
 type: "Verordnung"
 adopted: "2015-11-24"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (SHV)
 
-vom 24.11.2015 (Stand 01.02.2023)
+vom 24.11.2015 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -273,6 +273,14 @@ beschliesst:
 ### 4.1 Inkassohilfe
 
 #### § 27 … <a id="art-27"></a>
+
+#### § 27a Inkassohilfe in grenzüberschreitenden Fällen <a id="art-27a"></a>
+
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft kann die Inkassohilfe in grenzüberschreitenden Fällen an einen kommunalen Sozialdienst, einen Gemeindeverband oder Dritten übertragen. Sie schliesst dazu eine Leistungsvereinbarung ab.
+
+<sup>2</sup> Die Fachstelle für grenzüberschreitende Fälle muss die fachlichen Anforderungen an die Leistungserbringung gemäss § 2a Absatz 3 erfüllen und über Fachkenntnisse auf dem Gebiet der internationalen Geltendmachung von Unterhaltsansprüchen verfügen.
+
+<sup>3</sup> Stichtag für die Berechnung des Anteils der einzelnen Gemeinden an den Kosten der Inkassohilfe in grenzüberschreitenden Fällen gemäss § 43a Absatz 3 des Sozialhilfegesetzes ist der 1. Januar des Jahres, in dem die die Inkassohilfe erbracht wird.
 
 #### § 27b Kostenbeteiligung berechtigte Person <a id="art-27b"></a>
 
