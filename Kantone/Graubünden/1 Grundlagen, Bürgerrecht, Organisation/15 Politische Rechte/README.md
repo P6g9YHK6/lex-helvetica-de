@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [150.100](150.100%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20im%20Kanton%20Graub%C3%BCnden%20%28GPR%29.md) | Gesetz über die politischen Rechte im Kanton Graubünden | GPR | 2006-01-01 | 2022-06-01 ([GR 2022-015](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37001/pdf_file)) |
+| [150.100](150.100%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20im%20Kanton%20Graub%C3%BCnden%20%28GPR%29.md) | Gesetz über die politischen Rechte im Kanton Graubünden | GPR | 2006-01-01 | 2024-01-01 ([GR 2023-025](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37193/pdf_file)) |
 | [150.200](150.200%20Verordnung%20%C3%BCber%20die%20politischen%20Rechte%20im%20Kanton%20Graub%C3%BCnden%20%28VPR%29.md) | Verordnung über die politischen Rechte im Kanton Graubünden | VPR | 2006-01-01 | 2017-01-01 ([GR 2016-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3181/pdf_file)) |
 | [150.300](150.300%20Verordnung%20%C3%BCber%20die%20Nationalratswahlen.md) | Verordnung über die Nationalratswahlen |  | 1994-11-15 | 2015-01-01 ([GR 2014-041](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2968/pdf_file)) |
 | [150.400](150.400%20Gesetz%20%C3%BCber%20die%20Wahl%20des%20Grossen%20Rates%20%28Grossratswahlgesetz%3B%20GRWG%29.md) | Gesetz über die Wahl des Grossen Rates | Grossratswahlgesetz; GRWG | 2021-10-01 | 2021-10-01 ([GR 2021-032](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36893/pdf_file)) |
