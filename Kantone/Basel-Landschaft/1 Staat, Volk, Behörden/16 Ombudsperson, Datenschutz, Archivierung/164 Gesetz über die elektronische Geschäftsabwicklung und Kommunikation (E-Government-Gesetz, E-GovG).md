@@ -4,7 +4,7 @@ nr: "164"
 title: "Gesetz über die elektronische Geschäftsabwicklung und Kommunikation"
 short: "E-Government-Gesetz, E-GovG"
 link: "https://bl.clex.ch/app/de/texts_of_law/164"
-version_date: "2023-09-10"
+version_date: "2024-01-01"
 type: "Gesetz"
 adopted: "2020-09-10"
 in_force_since: "2022-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (E-Government-Gesetz, E-GovG)
 
-Vom 10.09.2020 (Stand 10.09.2023)
+Vom 10.09.2020 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -31,6 +31,10 @@ beschliesst:[^preamble-2]
 ### § 1 Grundsatz <a id="art-1"></a>
 
 <sup>1</sup> Die elektronische Geschäftsabwicklung und Kommunikation zwischen Bevölkerung, Unternehmen und Behörden sorgen für eine effiziente Leistungserbringung der Verwaltung und erleichtern den amtlichen Verkehr.
+
+<sup>2</sup> Sie erfüllen die Anforderungen des Behindertenrechtegesetzes BL[^art_1-1].
+
+[^art_1-1]: [SGS 109](https://bl.clex.ch/data/109/de)
 
 ### § 2 Regelungsbereich <a id="art-2"></a>
 
@@ -152,7 +156,7 @@ Fundstelle: GS 2021.115
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/20963)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/20991)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -162,3 +166,5 @@ Fundstelle: GS 2021.115
 | 10.09.2020 | 10.09.2023 | § 5 Abs. 1, Bst. b. | eingefügt | GS 2023.058 |
 | 10.09.2020 | 10.09.2023 | § 5 Abs. 2 | eingefügt | GS 2023.058 |
 | 10.09.2020 | 10.09.2023 | Anhang 1 | Inhalt geändert | GS 2023.058 |
+| 26.01.2023 | 01.01.2024 | § 1 Abs. 2 | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |

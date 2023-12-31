@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -24,3 +24,4 @@
 | [108](108%20Einf%C3%BChrungsgesetz%20zum%20Gleichstellungsgesetz%20%28EG%20GlG%29.md) | Einführungsgesetz zum Gleichstellungsgesetz | EG GlG | 2002-04-01 | 2011-01-01 |
 | [108.11](108.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Gleichstellungsgesetz%20%28Gleichstellungsverordnung%29.md) | Verordnung zum Einführungsgesetz zum Gleichstellungsgesetz | Gleichstellungsverordnung | 1999-01-01 | 2011-01-01 |
 | [108.31](108.31%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20sexuellen%20Integrit%C3%A4t%20am%20Arbeitsplatz.md) | Verordnung über den Schutz der sexuellen Integrität am Arbeitsplatz |  | 2003-03-01 | 2021-10-01 ([BL 2021.075](https://bl.clex.ch/api/de/change_documents/file_dictionaries/818/pdf_file)) |
+| [109](109%20Gesetz%20%C3%BCber%20die%20Rechte%20von%20Menschen%20mit%20Behinderungen%20%28Behindertenrechtegesetz%20BL%2C%20BRG%20BL%29.md) | Gesetz über die Rechte von Menschen mit Behinderungen | Behindertenrechtegesetz BL, BRG BL | 2024-01-01 | 2024-01-01 ([BL 2023.088](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1070/pdf_file)) |
