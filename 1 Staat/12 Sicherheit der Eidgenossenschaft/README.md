@@ -2,21 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [120](120%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%20%28BWIS%29.md) | Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) | BWIS | 1998-07-01 | 2024-01-01 ([AS 2022 232](https://fedlex.data.admin.ch/eli/oc/2022/232)) |
-| [120.4](120.4%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV%29.md) | Verordnung vom 4. März 2011 über die Personensicherheitsprüfungen (PSPV) | PSPV | 2011-04-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
-| [120.421](120.421%20Verordnung%20der%20Bundeskanzlei%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV-BK%29.md) | Verordnung der Bundeskanzlei vom 30. November 2011 über die Personensicherheitsprüfungen (PSPV-BK) | PSPV-BK | 2012-01-01 | 2021-06-28 ([AS 2022 118](https://fedlex.data.admin.ch/eli/oc/2022/118)) |
-| [120.422](120.422%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV-WBF%29.md) | Verordnung des WBF vom 2. November 2011 über die Personensicherheitsprüfungen (PSPV-WBF) | PSPV-WBF | 2012-01-01 | 2013-06-01 ([AS 2013 1335](https://fedlex.data.admin.ch/eli/oc/2013/311)) |
-| [120.423](120.423%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV-VBS%29.md) | Verordnung des VBS vom 12. März 2012 über die Personensicherheitsprüfungen (PSPV-VBS) | PSPV-VBS | 2012-04-01 | 2012-04-01 ([AS 2012 1161](https://fedlex.data.admin.ch/eli/oc/2012/172)) |
-| [120.424](120.424%20Verordnung%20des%20EDA%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV-EDA%29.md) | Verordnung des EDA vom 14. August 2012 über die Personensicherheitsprüfungen (PSPV-EDA) | PSPV-EDA | 2012-09-01 | 2012-09-01 ([AS 2012 4241](https://fedlex.data.admin.ch/eli/oc/2012/505)) |
-| [120.425](120.425%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV-UVEK%29.md) | Verordnung des UVEK vom 15. Februar 2013 über die Personensicherheitsprüfungen (PSPV-UVEK) | PSPV-UVEK | 2013-04-01 | 2013-04-01 ([AS 2013 765](https://fedlex.data.admin.ch/eli/oc/2013/153)) |
-| [120.426](120.426%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV-EJPD%29.md) | Verordnung des EJPD vom 26. Juni 2013 über die Personensicherheitsprüfungen (PSPV-EJPD) | PSPV-EJPD | 2013-09-01 | 2013-09-01 ([AS 2013 2633](https://fedlex.data.admin.ch/eli/oc/2013/531)) |
-| [120.427](120.427%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV-EDI%29.md) | Verordnung des EDI vom 12. August 2013 über die Personensicherheitsprüfungen (PSPV-EDI) | PSPV-EDI | 2013-09-01 | 2013-09-01 ([AS 2013 2675](https://fedlex.data.admin.ch/eli/oc/2013/545)) |
 | [120.52](120.52%20Verordnung%20%C3%BCber%20verwaltungspolizeiliche%20Massnahmen%20des%20Bundesamtes%20f%C3%BCr%20Polizei%E2%80%A6%20%28VVMH%29.md) | Verordnung vom 4. Dezember 2009 über verwaltungspolizeiliche Massnahmen des Bundesamtes für Polizei und über das Informationssystem HOOGAN (VVMH) | VVMH | 2010-01-01 | 2024-01-01 ([AS 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
 | [120.72](120.72%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Personen%20und%20Geb%C3%A4uden%20in%20Bundesverantwortung%20%28VSB%29.md) | Verordnung vom 24. Juni 2020 über den Schutz von Personen und Gebäuden in Bundesverantwortung (VSB) | VSB | 2021-01-01 | 2021-01-01 ([AS 2020 2929](https://fedlex.data.admin.ch/eli/oc/2020/546)) |
 | [121](121%20Bundesgesetz%20%C3%BCber%20den%20Nachrichtendienst%20%28Nachrichtendienstgesetz%2C%20NDG%29.md) | Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG) | NDG | 2017-09-01 | 2024-01-01 ([AS 2022 232](https://fedlex.data.admin.ch/eli/oc/2022/232)) |
@@ -27,3 +19,4 @@
 | [125](125%20Verordnung%20%C3%BCber%20das%20Tragen%20ausl%C3%A4ndischer%20Uniformen%20in%20der%20Schweiz%20und%20schweizerischer%E2%80%A6.md) | Verordnung vom 4. November 1970 über das Tragen ausländischer Uniformen in der Schweiz und schweizerischer Militäruniformen im Ausland |  | 1971-01-01 | 2001-10-01 ([AS 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
 | [128](128%20Bundesgesetz%20%C3%BCber%20die%20Informationssicherheit%20beim%20Bund%20%28Informationssicherheitsgesetz%2C%20ISG%29.md) | Bundesgesetz über die Informationssicherheit beim Bund (Informationssicherheitsgesetz, ISG) | ISG | 2022-05-01 | 2024-01-01 ([AS 2021 758](https://fedlex.data.admin.ch/eli/oc/2021/758)) |
 | [128.1](128.1%20Verordnung%20%C3%BCber%20die%20Informationssicherheit%E2%80%A6%20%28Informationssicherheitsverordnung%2C%20ISV%29.md) | Verordnung vom 8. November 2023 über die Informationssicherheit in der Bundesverwaltung und der Armee (Informationssicherheitsverordnung, ISV) | ISV | 2024-01-01 | 2024-01-01 ([AS 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
+| [128.31](128.31%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28VPSP%29.md) | Verordnung vom 8. November 2023 über die Personensicherheitsprüfungen (VPSP) | VPSP | 2024-01-01 | 2024-01-01 ([AS 2023 736](https://fedlex.data.admin.ch/eli/oc/2023/736)) |
