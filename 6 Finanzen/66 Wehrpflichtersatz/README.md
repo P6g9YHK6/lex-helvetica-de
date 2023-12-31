@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [661](661%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe%20%28WPEG%29.md) | Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG) | WPEG | 1960-01-01 | 2022-01-01 ([AS 2021 758](https://fedlex.data.admin.ch/eli/oc/2021/758)) |
+| [661](661%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe%20%28WPEG%29.md) | Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG) | WPEG | 1960-01-01 | 2024-01-01 ([AS 2021 673](https://fedlex.data.admin.ch/eli/oc/2021/673)) |
 | [661.1](661.1%20Verordnung%20%C3%BCber%20die%20Wehrpflichtersatzabgabe%20%28WPEV%29.md) | Verordnung vom 30. August 1995 über die Wehrpflichtersatzabgabe (WPEV) | WPEV | 1996-01-01 | 2021-01-01 ([AS 2020 3625](https://fedlex.data.admin.ch/eli/oc/2020/654)) |
