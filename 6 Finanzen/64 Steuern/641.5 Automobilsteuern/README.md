@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [641.51](641.51%20Automobilsteuergesetz%20%28AStG%29.md) | Automobilsteuergesetz vom 21. Juni 1996 (AStG) | AStG | 1997-01-01 | 2023-07-01 ([AS 2023 254](https://fedlex.data.admin.ch/eli/oc/2023/254)) |
-| [641.511](641.511%20Automobilsteuerverordnung%20%28AStV%29.md) | Automobilsteuerverordnung vom 20. November 1996 (AStV) | AStV | 1997-01-01 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
+| [641.511](641.511%20Automobilsteuerverordnung%20%28AStV%29.md) | Automobilsteuerverordnung vom 20. November 1996 (AStV) | AStV | 1997-01-01 | 2024-01-01 ([AS 2023 651](https://fedlex.data.admin.ch/eli/oc/2023/651)) |
