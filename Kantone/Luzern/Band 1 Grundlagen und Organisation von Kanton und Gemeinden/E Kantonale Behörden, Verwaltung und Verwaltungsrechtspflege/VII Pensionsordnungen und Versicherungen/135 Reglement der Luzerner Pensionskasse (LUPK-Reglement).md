@@ -4,7 +4,7 @@ nr: "135"
 title: "Reglement der Luzerner Pensionskasse"
 short: "LUPK-Reglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/135"
-version_date: "2022-07-01"
+version_date: "2024-01-01"
 type: "Reglement"
 adopted: "2013-12-12"
 in_force_since: "2014-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (LUPK-Reglement)
 
-vom 12.12.2013 (Stand 01.07.2022)
+vom 12.12.2013 (Stand 01.01.2024)
 
 ## 1 Allgemeine Bestimmungen
 
@@ -28,7 +28,10 @@ vom 12.12.2013 (Stand 01.07.2022)
   - 1. Kanton Luzern sowie seine rechtsfähigen Anstalten und Körperschaften,
   - 2. Gemeinden des Kantons Luzern mit Bezug auf die Lehrpersonen und Fachpersonen der schulischen Dienste,
   - 3. angeschlossene Arbeitgeber
-- c. angeschlossene Arbeitgeber: natürliche oder juristische Personen, die öffentliche Aufgaben erfüllen und ihr Personal durch einen Anschlussvertrag bei der Kasse versichert haben
+- c. angeschlossene Arbeitgeber: natürliche oder juristische Personen, die
+  - 1. öffentliche Aufgaben erfüllen und
+  - 2. die wirtschaftlich oder finanziell eng mit dem Kanton Luzern verbunden sind (z. B. die Gemeinden des Kantons Luzern) oder sich gestützt auf einer gesetzlichen Grundlage der Kasse anschliessen können und
+  - 3. ihr Personal durch einen Anschlussvertrag bei der Kasse versichert haben
 - d. Personal: Arbeitnehmerinnen und Arbeitnehmer, die zu einem Arbeitgeber in einem öffentlich-rechtlichen oder in einem privatrechtlichen Arbeitsverhältnis stehen
 - e. Versicherte, versicherte Person:
   - 1. aktive Versicherte: versicherungspflichtiges Personal der Arbeitgeber
@@ -66,9 +69,9 @@ vom 12.12.2013 (Stand 01.07.2022)
 
 <sup>2</sup> Die Bestimmungen dieses Reglements gelten auch für die angeschlossenen Arbeitgeber und deren Personal. Für übernommene Anspruchsberechtigte (pensionierte Personen, Hinterlassene) können spezielle Bestimmungen vereinbart werden.
 
-<sup>3</sup> Die Gemeinden des Kantons Luzern haben das Recht, der LUPK ihr Personal, das nicht von Gesetzes wegen bei der LUPK versichert ist, zu den Bedingungen dieses Reglements anzuschliessen. Vorausgesetzt ist eine Einigung über die Bewertung der Vermögenswerte, über den Einkauf in Reserven und freie Mittel sowie über die allfällige Übernahme von pensionierten Versicherten. Kommt keine Einigung zustande, entscheidet ein dreiköpfiges Schiedsgericht. Die anschlusswillige Gemeinde und die LUPK bezeichnen je einen Schiedsrichter oder eine Schiedsrichterin; diese wählen das Präsidium.
+<sup>3</sup> Der Vorstand entscheidet über den Anschluss von Arbeitgebern.
 
-<sup>4</sup> Der Vorstand entscheidet frei über den Anschluss weiterer Arbeitgeber.
+<sup>4</sup> …
 
 ### Art. 3 Zweck <a id="art-3"></a>
 
@@ -100,11 +103,7 @@ vom 12.12.2013 (Stand 01.07.2022)
 
 <sup>4</sup> Bis zum Beginn eines neuen Vorsorgeverhältnisses, längstens aber während eines Monats nach dem Ende der Versicherung, besteht ohne Beitragspflicht noch die Risikoversicherung.
 
-### Art. 5a Weiterversicherung nach Erreichen des Rentenalters <a id="art-5a"></a>
-
-<sup>1</sup> Versicherte, die nach Vollendung des 65. Lebensjahres aus einem ununterbrochenen Arbeitsverhältnis mit dem Arbeitgeber mindestens ein Erwerbseinkommen gemäss Art. 4.1 erzielen, können auf Verlangen ihre Versicherung bis zum Ende des Arbeitsverhältnisses, längstens bis zur Vollendung des 70. Lebensjahres weiterführen. Die Altersgutschriften richten sich nach Art. 23.1.
-
-<sup>2</sup> Wer auf die Weiterversicherung gemäss Art. 5a.1 verzichtet, erhält die Altersleistungen.
+### Art. 5a … <a id="art-5a"></a>
 
 ### Art. 6 Freiwillige Risikoversicherung <a id="art-6"></a>
 
@@ -164,7 +163,7 @@ vom 12.12.2013 (Stand 01.07.2022)
 - a. bei Personen mit festen Pensen auf den Zeitpunkt der Lohnänderung,
 - b. bei Personen mit schwankenden Pensen grundsätzlich auf den Beginn des folgenden Jahres. Eine sofortige Anpassung erfolgt, wenn es wahrscheinlich ist, dass sich der anrechenbare Jahresverdienst für längere Zeit (d.h. für über sechs Monate) und in erheblichem Mass (d.h. über 20%) verändern wird.
 
-<sup>5</sup> Rückwirkende Anpassungen des anrechenbaren Jahresverdienstes für abgeschlossene Kalenderjahre werden nur auf Gesuch der versicherten Person oder des Arbeitgebers vorgenommen.
+<sup>5</sup> Rückwirkende Anpassungen des anrechenbaren Jahresverdienstes für abgeschlossene Kalenderjahre werden nur auf Gesuch der versicherten Person oder des Arbeitgebers und wenn sich dadurch der anrechenbare Jahresverdienst um mindestens 10 Prozent ändert vorgenommen.
 
 <sup>6</sup> Erwerbseinkommen, das nicht bei einem Arbeitgeber im Sinn des Reglements erzielt wird, kann nicht versichert werden.
 
@@ -191,6 +190,8 @@ vom 12.12.2013 (Stand 01.07.2022)
 ### Art. 11 Geltung des eidgenössischen Sozialversicherungsrechts <a id="art-11"></a>
 
 <sup>1</sup> Die zwingenden Bestimmungen des Bundesrechts gehen diesem Reglement vor. Die LUPK weist die BVG-Mindestleistungen, einschliesslich der vom Bundesrat angeordneten Anpassungen der Hinterlassenen- und Invalidenleistungen an die Preisentwicklung, in einer Schattenrechnung aus. Die übrigen bundesrechtlichen Bestimmungen werden angewendet, soweit dieses Reglement keine eigenen Vorschriften enthält.
+
+Die Umwandlungssätze für die Schattenrechnung entsprechen beim Rücktritt im Referenzalter gemäss BVG den Mindestumwandlungssätzen gemäss BVG. Bei einem früheren Altersrücktritt reduzieren sich diese Umwandlungssätze für jeden Monat des Vorbezugs um 0,0125 Prozent bzw. bei einem späteren Bezug erhöhen sie sich für jeden Monat des Aufschubs um 0,0125 Prozent.
 
 ### Art. 12 Entscheide der Organe der AHV/IV <a id="art-12"></a>
 
@@ -241,13 +242,13 @@ vom 12.12.2013 (Stand 01.07.2022)
 
 #### Art. 16 Maximalbetrag zur Verfügung der versicherten Person <a id="art-16"></a>
 
-<sup>1</sup> Versicherte können für die Kapitalabfindung gemäss Art. 15 und für die Finanzierung der AHV-Ersatzrente gemäss Art. 28.4 zusammen höchstens 100 Prozent ihres für die Altersrentenberechnung massgebenden Altersguthabens verwenden.
+<sup>1</sup> Versicherte können für die Kapitalabfindung gemäss Art. 15 höchstens 100 Prozent ihres für die Altersrentenberechnung massgebenden Altersguthabens verwenden. Bei einer teilweisen Kapitalabfindung muss die verbleibende Altersrente mindestens 10 Prozent der minimalen, vollen ungekürzten AHV-Altersrente betragen.
 
 #### Art. 17 Koordination mit anderen Leistungen und Einkünften <a id="art-17"></a>
 
 <sup>1</sup> Die Hinterlassenen- und Invalidenleistungen werden im Rahmen der bundesrechtlichen Vorgaben gekürzt, soweit sie zusammen mit anderen Leistungen gleicher Art und Zweckbestimmung sowie weiteren nach Bundesrecht anrechenbaren Einkünften 90 Prozent des mutmasslich entgangenen Verdienstes übersteigen.
 
-<sup>2</sup> Die Kürzung anderer Leistungen, die bei Erreichen des ordentlichen AHV-Rentenalters vorgenommen wird, sowie die Kürzung oder Verweigerung anderer Leistungen aufgrund von schwerem Selbstverschulden werden nicht ausgeglichen.
+<sup>2</sup> Die Kürzung anderer Leistungen, die bei Erreichen des Referenzalters gemäss AHV vorgenommen wird, sowie die Kürzung oder Verweigerung anderer Leistungen aufgrund von schwerem Selbstverschulden werden nicht ausgeglichen.
 
 <sup>3</sup> In Härtefällen kann auf eine Kürzung ganz oder teilweise verzichtet werden.
 
@@ -317,9 +318,13 @@ vom 12.12.2013 (Stand 01.07.2022)
 <sup>1</sup> Versicherte haben Anspruch auf eine ganze Altersrente
 
 - a. nach Vollendung des 60. Lebensjahres, sofern das Arbeitsverhältnis zum Arbeitgeber beendet oder die obligatorische Versicherungspflicht entfallen ist, oder
-- b. spätestens bei Vollendung des 65. Lebensjahres, bei Weiterführung der Versicherung gemäss Art. 5a.1 spätestens bei Vollendung des 70. Lebensjahres.
+- b. spätestens bei Vollendung des 65. Lebensjahres, beim Aufschub gemäss Art. 25.2<sup>bis</sup> spätestens bei Vollendung des 70. Lebensjahres.
 
 <sup>2</sup> …
+
+<sup>2<sup>bis</sup></sup> Versicherte, die nach Vollendung des 65. Lebensjahres aus einem ununterbrochenen Arbeitsverhältnis mit dem Arbeitgeber mindestens ein Erwerbseinkommen gemäss Art. 4.1 erzielen, können auf Verlangen die Altersleistung bis zum Ende des Arbeitsverhältnisses, längstens bis zur Vollendung des 70. Lebensjahres, beitragsfrei aufschieben. Die versicherte Person hat die Möglichkeit, während des Aufschubs die Altersvorsorge durch Beiträge weiter aufzubauen; in diesem Fall richten sich die Beiträge für die versicherte Person und den Arbeitgeber nach Art. 47.1 und die Altersgutschriften nach Art. 23.1.
+
+<sup>3</sup> Möchte eine versicherte Person im beitragsfreien Aufschub die Altersvorsorge durch Beiträge weiter aufbauen oder möchte eine versicherte Person, die während des Aufschubs die Altersvorsorge durch Beiträge weiter aufbaut, die Altersleistungen beitragsfrei aufschieben, kann sie dies von der LUPK bis spätestens 30. November schriftlich verlangen. Der Wechsel wird mit Wirkung auf den Beginn des nächsten Kalenderjahres vollzogen.
 
 ##### Art. 26 Höhe der Altersrenten <a id="art-26"></a>
 
@@ -340,24 +345,26 @@ vom 12.12.2013 (Stand 01.07.2022)
 
 ##### Art. 27 Teil-Altersrente <a id="art-27"></a>
 
-<sup>1</sup> Versicherte können die Ausrichtung einer Teil-Altersrente verlangen,
+<sup>1</sup> Versicherte können die Altersleistung nach Vollendung des 60. Lebensjahres abgestuft in bis zu drei Schritten beziehen.
 
-- a. wenn sie das 60. Lebensjahr vollendet haben und
-- b. wenn ihr anrechenbarer Jahresverdienst in einem oder mehreren Schritten um mindestens 20 Prozent des Betrages herabgesetzt wurde, der einer vollamtlichen Tätigkeit an der Arbeitsstelle der versicherten Person entspricht; die Referenzwerte sind der aktuelle und der höchste anrechenbare Jahresverdienst der versicherten Person bei oder nach der Vollendung des 60. Lebensjahres.
+- a. …
+- b. …
 
-<sup>2</sup> Das Altersguthaben wird im Verhältnis der Referenzwerte gemäss Art. 27.1b geteilt. Der eine Teil wird mit dem Umwandlungssatz gemäss Art. 26.2 in eine Teil-Altersrente umgewandelt. Der andere Teil ist dem Altersguthaben einer voll erwerbstätigen versicherten Person gleichgestellt.
+<sup>2</sup> Die versicherte Person hat Anspruch auf einen Teilbezug, wenn ihr anrechenbarer Jahresverdienst in einem oder mehreren Schritten um mindestens 20 Prozent herabgesetzt wurde. Die Mindestherabsetzung beim ersten Teilbezug wird gemessen am höchsten anrechenbaren Jahresverdienst der versicherten Person bei oder nach der Vollendung des 60. Lebensjahres. Die Mindestherabsetzung beim zweiten Teilbezug wird gemessen am anrechenbaren Jahresverdienst unmittelbar nach dem ersten Teilbezug.
 
-<sup>3</sup> Der Anspruch entsteht frühestens ab 1. Januar des laufenden Kalenderjahres der Anmeldung.
+<sup>3</sup> Beim ersten Teilbezug wird das Altersguthaben im Verhältnis des aktuellen und des höchsten Jahresverdienstes der versicherten Person bei oder nach der Vollendung des 60. Lebensjahres geteilt. Beim zweiten Teilbezug wird das Altersguthaben im Verhältnis des aktuellen und des anrechenbaren Jahresverdienstes der versicherten Person unmittelbar nach dem ersten Teilbezug geteilt. Der eine Teil wird mit dem Umwandlungssatz gemäss Art. 26.2 in eine Teil-Altersrente umgewandelt. Der andere Teil ist dem Altersguthaben einer voll erwerbstätigen versicherten Person gleichgestellt. Fällt der anrechenbare Jahresverdienst unter die massgebende untere Einkommensgrenze nacht Art. 4.1, muss die ganze Altersleistung bezogen werden.
 
-##### Art. 28 AHV-Ersatzrente bis zum ordentlichen AHV-Rentenalter <a id="art-28"></a>
+<sup>4</sup> Der Anspruch entsteht frühestens ab 1. Januar des laufenden Kalenderjahres der Anmeldung.
 
-<sup>1</sup> Versicherte, die eine Altersrente der LUPK beziehen, haben Anspruch auf eine AHV-Ersatzrente in der Höhe von höchstens 80 Prozent der maximalen, vollen, ungekürzten AHV-Altersrente. Die AHV-Ersatzrente wird auf Gesuch hin ab Beginn der Altersrente ausgerichtet und bleibt bis zum Erreichen des ordentlichen AHV-Rentenalters unverändert.
+##### Art. 28 AHV-Ersatzrente bis zum Referenzalter der AHV <a id="art-28"></a>
+
+<sup>1</sup> Versicherte, die eine Altersrente der LUPK beziehen, haben Anspruch auf eine AHV-Ersatzrente in der Höhe von höchstens 80 Prozent der maximalen, vollen, ungekürzten AHV-Altersrente. Die AHV-Ersatzrente wird auf Gesuch hin ab Beginn der Altersrente ausgerichtet und bleibt bis zum Erlöschen des Anspruchs unverändert.
 
 <sup>2</sup> Versicherte, die eine Teil-Altersrente beziehen, haben Anspruch auf eine ihrer Alters-Rentenberechtigung entsprechende Teil-AHV-Ersatzrente.
 
-<sup>3</sup> Der Anspruch auf AHV-Ersatzrente erlischt mit dem Tod, spätestens mit dem Erreichen des ordentlichen AHV-Rentenalters.
+<sup>3</sup> Der Anspruch auf AHV-Ersatzrente erlischt mit dem Tod, spätestens mit dem Erreichen des Referenzalters der AHV; massgebend ist das bei Beginn der Altersrente geltende Referenzalter der AHV.
 
-<sup>4</sup> Die versicherte Person trägt die Kosten der bezogenen AHV-Ersatzrenten in der Form einer dauernden Kürzung der Alters- und der Hinterlassenenleistungen. Die LUPK zieht den Barwert der bis zum Erreichen des ordentlichen AHV-Rentenalters auszurichtenden AHV-Ersatzrente vom Altersguthaben ab.
+<sup>4</sup> Die versicherte Person trägt die Kosten der bezogenen AHV-Ersatzrenten in der Form einer dauernden Kürzung der Alters- und der Hinterlassenenleistungen. Die LUPK zieht den Barwert der bis zum Erreichen des Referenzalters der AHV auszurichtenden AHV-Ersatzrente vom Altersguthaben ab.
 
 <sup>5</sup> Versicherte dürfen höchstens so viel AHV-Ersatzrente beziehen, dass der Abzug gemäss Art. 28.4 zusammen mit jenem für die Kapitalabfindung gemäss Art. 15.3 den der versicherten Person zur Verfügung stehenden Maximalbetrag gemäss Art. 16 nicht übersteigt.
 
@@ -384,7 +391,7 @@ vom 12.12.2013 (Stand 01.07.2022)
 <sup>3</sup> Die Rente beträgt 70 Prozent
 
 - a. der ganzen Invalidenrente, auf welche die versicherte Person Anspruch gehabt hätte, oder
-- b. der Altersrente oder Invalidenrente der versicherten Person, bei Weiterführung der Versicherung gemäss Art. 5a.1 der Altersrente, auf welche die versicherte Person bei ihrem Tod Anspruch gehabt hätte.
+- b. der Altersrente oder Invalidenrente der versicherten Person, beim Aufschub gemäss Art. 25.2<sup>bis</sup> der Altersrente, auf welche die versicherte Person bei ihrem Tod Anspruch gehabt hätte.
 
 <sup>4</sup> Der Anspruch erlischt mit der Verheiratung oder mit dem Tod der anspruchsberechtigten Person. Diese oder deren Hinterlassene haben der LUPK das Erlöschen des Anspruchs zu melden. Die LUPK kann eigene Abklärungen treffen. Unrechtmässig bezogene Leistungen sind zurückzuerstatten.
 
@@ -422,7 +429,7 @@ vom 12.12.2013 (Stand 01.07.2022)
 <sup>2</sup> Die Waisenrente beträgt 20 Prozent
 
 - a. der ganzen Invalidenrente, auf welche die versicherte Person Anspruch gehabt hätte, oder
-- b. der Altersrente oder Invalidenrente der versicherten Person, bei Weiterführung der Versicherung gemäss Art. 5a.1 der Altersrente, auf welche die versicherte Person bei ihrem Tod Anspruch gehabt hätte.
+- b. der Altersrente oder Invalidenrente der versicherten Person, beim Aufschub gemäss Art. 25.2<sup>bis</sup> der Altersrente, auf welche die versicherte Person bei ihrem Tod Anspruch gehabt hätte.
 
 <sup>3</sup> Der Anspruch erlischt am Monatsende, nachdem die anspruchsberechtigte Person das 18. Lebensjahr vollendet hat. Er bleibt längstens bis zur Vollendung des 25. Lebensjahres bestehen, sofern die anspruchsberechtigte Person in Ausbildung steht oder mindestens zu 70 Prozent invalid ist.
 
@@ -433,7 +440,7 @@ vom 12.12.2013 (Stand 01.07.2022)
 <sup>1</sup> Die LUPK richtet beim Tod von aktiv versicherten Personen und von Personen, die eine Invalidenrente beziehen und das Rentenalter noch nicht erreicht haben, ein Todesfallkapital der in Art. 35.3 definierten Höhe aus, wenn folgende Bedingungen gemeinsam erfüllt sind:
 
 - a. Die verstorbene versicherte Person hinterlässt Anspruchsberechtigte im Sinn von Art. 35.2.
-- b. Begünstigte Personen gemäss Art. 35.2b müssen von der versicherten Person zu Lebzeiten der LUPK schriftlich mitgeteilt werden und die Anspruchsberechtigten gemäss Art. 35.2b und c verlangen die Ausrichtung des Todesfallkapitals innert sechs Monaten seit dem Tod der versicherten Person.
+- b. Begünstigte Personen gemäss Art. 35.2b müssen von der versicherten Person zu Lebzeiten der LUPK schriftlich mitgeteilt werden und die Anspruchsberechtigten gemäss Art. 35.2b, c und d verlangen die Ausrichtung des Todesfallkapitals innert sechs Monaten seit dem Tod der versicherten Person.
 - c. …
 
 <sup>2</sup> Anspruchsberechtigte im Sinn von Art. 35.1a sind:
@@ -448,9 +455,11 @@ vom 12.12.2013 (Stand 01.07.2022)
   - 2. …
   - 3. …
 - c. 3. Prioritätengruppe
-  - 3.1 Kinder, Eltern und Geschwister der verstorbenen versicherten Person.
+  - 3.1 Kinder der verstorbenen versicherten Person.
+- d. 4. Prioritätengruppe
+  - 4.1 Eltern und Geschwister der verstorbenen versicherten Person.
 
-<sup>3</sup> Die Höhe des Todesfallkapitals entspricht einem Prozentsatz des Altersguthabens der verstorbenen versicherten Person. Der Prozentsatz beträgt für die 1. und 2. Prioritätengruppe 100 Prozent und für die 3. Prioritätengruppe 50 Prozent. Das Todesfallkapital wird um den Barwert aller durch den Tod ausgelösten Renten und Abfindungen gekürzt. Im Fall von verstorbenen invaliden Personen wird das Todesfallkapital auf der Basis des Betrages des Altersguthabens bei Beginn des Anspruchs auf die Invalidenrente gemäss Art. 39.2a berechnet.
+<sup>3</sup> Die Höhe des Todesfallkapitals entspricht einem Prozentsatz des Altersguthabens der verstorbenen versicherten Person. Der Prozentsatz beträgt für die 1., 2. und 3. Prioritätengruppe 100 Prozent und für die 4. Prioritätengruppe 50 Prozent. Das Todesfallkapital wird um den Barwert aller durch den Tod ausgelösten Renten und Abfindungen gekürzt. Im Fall von verstorbenen invaliden Personen wird das Todesfallkapital auf der Basis des Betrages des Altersguthabens bei Beginn des Anspruchs auf die Invalidenrente gemäss Art. 39.2a berechnet.
 
 <sup>4</sup> Versicherte können der LUPK schriftlich mitteilen, wie das Todesfallkapital innerhalb einer Prioritätengruppe aufzuteilen ist. Fehlen Anordnungen, wird das Todesfallkapital innerhalb der Prioritätengruppe gleichmässig aufgeteilt.
 
@@ -468,7 +477,7 @@ vom 12.12.2013 (Stand 01.07.2022)
 
 ##### Art. 38 Anspruch auf Invalidenrente <a id="art-38"></a>
 
-<sup>1</sup> Versicherte, welche das ordentliche AHV-Rentenalter nicht vollendet haben, haben Anspruch auf eine Invalidenrente, wenn sie im Sinne der IV zu mindestens 40 Prozent invalid sind. Die Höhe des Anspruchs wird in prozentualen Anteilen an einer ganzen Rente festgelegt.
+<sup>1</sup> Versicherte, welche das Referenzalter der AHV nicht vollendet haben, haben Anspruch auf eine Invalidenrente, wenn sie im Sinne der IV zu mindestens 40 Prozent invalid sind. Die Höhe des Anspruchs wird in prozentualen Anteilen an einer ganzen Rente festgelegt.
 
 - a. Bei einem Invaliditätsgrad im Sinne der IV von 50–69 Prozent entspricht der prozentuale Anteil dem Invaliditätsgrad.
 - b. Bei einem Invaliditätsgrad im Sinne der IV ab 70 Prozent besteht Anspruch auf eine ganze Rente.
@@ -660,6 +669,8 @@ vom 12.12.2013 (Stand 01.07.2022)
 
 <sup>3</sup> Hat die versicherte Person Vorbezüge für Wohneigentum getätigt, dürfen freiwillige Eintrittsleistungen erst erbracht werden, wenn die Vorbezüge zurückbezahlt sind. Ist die Rückzahlung des Vorbezugs gemäss Art. 30d Absatz 3a BVG nicht mehr zulässig, kann die versicherte Person freiwillige Eintrittsleistungen erbringen. Die freiwilligen Eintrittsleistungen dürfen höchstens den um den Vorbezug verminderten Betrag gemäss Art. 51.2 erreichen.
 
+<sup>4</sup> Wurde das Altersguthaben der versicherten Person im Rahmen eines Vorsorgeausgleichs bei Scheidung geteilt, dürfen freiwillige Eintrittsleistungen erst erbracht werden, wenn der Wiedereinkauf nach Scheidung gemäss Art. 22d FZG vollständig erfolgt ist.
+
 ### Art. 52 Dauer der Beitragspflicht <a id="art-52"></a>
 
 <sup>1</sup> Die Beitragspflicht der Versicherten beginnt
@@ -671,7 +682,7 @@ vom 12.12.2013 (Stand 01.07.2022)
 
 - a. die Versicherung endet,
 - b. Versicherte eine ganze Alters- oder eine ganze Invalidenrente beziehen,
-- c. Versicherte das 65. Lebensjahr, bei Weiterführung der Versicherung gemäss Art. 5a.1 längstens das 70. Lebensjahr vollendet haben.
+- c. Versicherte das 65. Lebensjahr, beim Aufschub gemäss Art. 25.2<sup>bis</sup> längstens das 70. Lebensjahr vollendet haben.
 
 ### Art. 53 Kosten der Verwaltung <a id="art-53"></a>
 
@@ -908,6 +919,10 @@ vom 12.12.2013 (Stand 01.07.2022)
 
 <sup>4</sup> Für Versicherte, deren Rentenanspruch auf eine Invalidenrente vor dem 1. Januar 2022 entstanden ist und die per 1. Januar 2022 das 55. Lebensjahr vollendet haben, gilt das bisherige Recht.
 
+### Art. 70e Übergangsbestimmungen zur Änderung von Art. 1.1c des LUPK-Reglements vom 13. Dezember 2023 per 1. Januar 2024 <a id="art-70e"></a>
+
+<sup>1</sup> Die am 31. Dezember 2023 bestehenden angeschlossenen Arbeitgeber dürfen nach dem 31. Dezember 2023 weiterhin der Kasse angeschlossen bleiben, auch wenn sie die Anforderungen nach Art. 1.1c nicht erfüllen.
+
 ### Art. 71 Schlussbestimmungen <a id="art-71"></a>
 
 <sup>1</sup> Dieses Reglement wird vom Vorstand der Luzerner Pensionskasse gestützt auf § 63 Absatz 3b des Personalgesetzes erlassen.
@@ -918,12 +933,12 @@ G 2013 648
 
 ## Anhänge
 
-- [Anhang 1: Versicherungsplan Plus2 und Plus3 (Art. 9)](https://srl.lu.ch/api/annex_document_dictionaries/4491)
-- [Anhang 2: Tabelle für freiwillige Eintrittsleistungen (Art. 51.2a)](https://srl.lu.ch/api/annex_document_dictionaries/4492)
-- [Anhang 3: Weiter geltende Bestimmungen der Verordnung über die Luzerner Pensionskasse (Art. 70)](https://srl.lu.ch/api/annex_document_dictionaries/4493)
-- [Anhang 4: Umwandlungssätze für die Altersrente gemäss Übergangsbestimmung in § 72c Absätze 1 und 2](https://srl.lu.ch/api/annex_document_dictionaries/4494)
-- [Anhang 5: Definition der gelegentlich anfallenden Lohnbestandteile (Art. 8.1)](https://srl.lu.ch/api/annex_document_dictionaries/4495)
-- [Anhang 6: Bestimmungen zum Vorsorgeausgleich bei Scheidung (Art. 45.4)](https://srl.lu.ch/api/annex_document_dictionaries/4496)
+- [Anhang 1: Versicherungsplan Plus2 und Plus3 (Art. 9)](https://srl.lu.ch/api/annex_document_dictionaries/4561)
+- [Anhang 2: Tabelle für freiwillige Eintrittsleistungen (Art. 51.2a)](https://srl.lu.ch/api/annex_document_dictionaries/4562)
+- [Anhang 3: Weiter geltende Bestimmungen der Verordnung über die Luzerner Pensionskasse (Art. 70)](https://srl.lu.ch/api/annex_document_dictionaries/4563)
+- [Anhang 4: Umwandlungssätze für die Altersrente gemäss Übergangsbestimmung in § 72c Absätze 1 und 2](https://srl.lu.ch/api/annex_document_dictionaries/4564)
+- [Anhang 5: Definition der gelegentlich anfallenden Lohnbestandteile (Art. 8.1)](https://srl.lu.ch/api/annex_document_dictionaries/4565)
+- [Anhang 6: Bestimmungen zum Vorsorgeausgleich bei Scheidung (Art. 45.4)](https://srl.lu.ch/api/annex_document_dictionaries/4566)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -1153,3 +1168,39 @@ G 2013 648
 | 22.06.2022 | 01.07.2022 | Art. 59 Abs. 1, a. | geändert | G 2022-045 |
 | 22.06.2022 | 01.07.2022 | Art. 61 Abs. 3 | geändert | G 2022-045 |
 | 06.09.2022 | 01.01.2022 | Anhang 5 | Inhalt geändert | G 2022-057 |
+| 06.09.2023 | 01.01.2024 | Art. 5a | aufgehoben | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 8 Abs. 5 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 11 Abs. 1 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 16 Abs. 1 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 17 Abs. 2 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 23 Abs. 1 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 25 Abs. 1, b. | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 25 Abs. 2<sup>bis</sup> | eingefügt | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 25 Abs. 3 | eingefügt | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 26 Abs. 2 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 27 Abs. 1 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 27 Abs. 1, a. | aufgehoben | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 27 Abs. 1, b. | aufgehoben | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 27 Abs. 2 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 27 Abs. 3 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 27 Abs. 4 | eingefügt | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 28 | Titel geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 28 Abs. 1 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 28 Abs. 3 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 28 Abs. 4 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 31 Abs. 3, b. | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 34 Abs. 2, b. | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 35 Abs. 1, b. | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 35 Abs. 2, c., 3.1 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 35 Abs. 2, d. | eingefügt | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 35 Abs. 3 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 38 Abs. 1 | geändert | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 51 Abs. 4 | eingefügt | G 2023-082 |
+| 06.09.2023 | 01.01.2024 | Art. 52 Abs. 2, c. | geändert | G 2023-082 |
+| 13.12.2023 | 01.01.2024 | Art. 1 Abs. 1, c. | geändert | G 2023-103 |
+| 13.12.2023 | 01.01.2024 | Art. 1 Abs. 1, c., 1. | eingefügt | G 2023-103 |
+| 13.12.2023 | 01.01.2024 | Art. 1 Abs. 1, c., 2. | eingefügt | G 2023-103 |
+| 13.12.2023 | 01.01.2024 | Art. 1 Abs. 1, c., 3. | eingefügt | G 2023-103 |
+| 13.12.2023 | 01.01.2024 | Art. 2 Abs. 3 | geändert | G 2023-103 |
+| 13.12.2023 | 01.01.2024 | Art. 2 Abs. 4 | aufgehoben | G 2023-103 |
+| 13.12.2023 | 01.01.2024 | Art. 70e | eingefügt | G 2023-103 |
