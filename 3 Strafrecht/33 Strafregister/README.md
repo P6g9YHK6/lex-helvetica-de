@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [330](330%20Bundesgesetz%20%C3%BCber%20das%20Strafregister-Informationssystem%20VOSTRA%20%28Strafregistergesetz%2C%20StReG%29.md) | Bundesgesetz vom 17. Juni 2016 über das Strafregister-Informationssystem VOSTRA (Strafregistergesetz, StReG) | StReG | 2023-01-23 | 2024-01-01 ([AS 2022 232](https://fedlex.data.admin.ch/eli/oc/2022/232)) |
-| [331](331%20Verordnung%20%C3%BCber%20das%20Strafregister-Informationssystem%20VOSTRA%20%28Strafregisterverordnung%2C%20StReV%29.md) | Verordnung vom 19. Oktober 2022 über das Strafregister-Informationssystem VOSTRA (Strafregisterverordnung, StReV) | StReV | 2023-01-23 | 2023-01-23 ([AS 2022 698](https://fedlex.data.admin.ch/eli/oc/2022/698)) |
+| [331](331%20Verordnung%20%C3%BCber%20das%20Strafregister-Informationssystem%20VOSTRA%20%28Strafregisterverordnung%2C%20StReV%29.md) | Verordnung vom 19. Oktober 2022 über das Strafregister-Informationssystem VOSTRA (Strafregisterverordnung, StReV) | StReV | 2023-01-23 | 2024-01-01 ([AS 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
