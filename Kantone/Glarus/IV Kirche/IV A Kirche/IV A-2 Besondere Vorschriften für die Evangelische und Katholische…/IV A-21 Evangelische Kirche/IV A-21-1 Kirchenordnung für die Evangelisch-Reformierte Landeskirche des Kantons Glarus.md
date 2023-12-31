@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-A.21.1"
-version_date: "2023-02-01"
+version_date: "2024-01-01"
 type: "Anderes"
 adopted: "1991-01-24"
 in_force_since: "2002-05-30"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 01.02.2023)
+Vom 24.01.1991 (Stand 01.01.2024)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -1166,19 +1166,27 @@ Vom 24.01.1991 (Stand 01.02.2023)
 
 <sup>1</sup> Die Ausbildungsorte von Lernvikaren oder Lernvikarinnen sind vom kantonalen Kirchenrat zu genehmigen. Hinsichtlich Ausbildung und Ausbildungsbeiträgen sind die Regelungen der Konkordatskonferenz massgebend.
 
-##### Art. 173 Besoldung, Sozialversicherung, Abzug für Amtswohnung, Spesen, Anstellungsvertrag <a id="art-173"></a>
+##### Art. 173 Besoldung, Sozialversicherung, Spesen, Anstellungsvertrag <a id="art-173"></a>
 
 <sup>1</sup> Die Synode regelt auf dem Verordnungsweg die Besoldung sowie die Sozialversicherung der Pfarrpersonen.
 
 <sup>2</sup> Der kantonale Kirchenrat regelt:
 
-- a. die Miete für die Amtswohnung in Absprache mit dem Steueramt
+- a. …
 - b. die Spesenentschädigung sowie
-- c. die Anstellungsbedingungen der Pfarrperson. Der kantonale Kirchenrat erstellt einen Musteranstellungsvertrag und ein Pflichtenheft, welche unter Vorbehalt abweichender Vertragsbestimmungen für die Kirchgemeinden verbindlich sind. Der Entwurf des Anstellungsvertrags ist dem kantonalen Kirchenrat zur Stellungnahme zuzustellen.
+- c. die Anstellungsbedingungen der Pfarrpersonen. Der kantonale Kirchenrat erstellt einen Musteranstellungsvertrag und ein Pflichtenheft, welche unter Vorbehalt abweichender Vertragsbestimmungen für die Kirchgemeinden verbindlich sind. Der Entwurf des Anstellungsvertrages ist dem kantonalen Kirchenrat zur Stellungnahme zuzustellen.
 
-<sup>3</sup> …
+<sup>3–4</sup> …
 
-<sup>4</sup> Pfarrpersonen sind verpflichtet, in der von der Gemeinde zur Verfügung gestellten Amtswohnung Wohnsitz zu nehmen.
+##### Art. 173a Wohnsitzpflicht <a id="art-173a"></a>
+
+<sup>1</sup> Pfarrpersonen sind verpflichtet, auf dem Gebiet einer Glarner Kirchgemeinde Wohnsitz zu nehmen.
+
+<sup>2</sup> Der örtliche Kirchenrat kann eine Pfarrperson vertraglich verpflichten, in der Kirchgemeinde Wohnsitz zu nehmen. Dies kann sich auf eine dafür vorgesehene Amtswohnung oder auf eine freigewählte Wohnung beziehen.
+
+<sup>3</sup> Ein vergünstigter Mietzins wird nur für eine von der Kirchgemeinde bestimmte Amtswohnung gewährt.
+
+<sup>4</sup> Der kantonale Kirchenrat regelt die Miete für die Amtswohnung.
 
 ##### Art. 174 Rücktritt <a id="art-174"></a>
 
@@ -1961,3 +1969,8 @@ SBE IV/6 415
 | 10.11.2022 | 01.02.2023 | Art. 209 Abs. 1 | geändert | SBE 2023 15 |
 | 10.11.2022 | 01.02.2023 | Art. 209 Abs. 2 | geändert | SBE 2023 15 |
 | 10.11.2022 | 01.02.2023 | Art. 209 Abs. 3 | geändert | SBE 2023 15 |
+| 16.11.2023 | 01.01.2024 | Art. 173 | Sachüberschrift geänd. | SBE 2024 01 |
+| 16.11.2023 | 01.01.2024 | Art. 173 Abs. 2, a. | aufgehoben | SBE 2024 01 |
+| 16.11.2023 | 01.01.2024 | Art. 173 Abs. 2, c. | geändert | SBE 2024 01 |
+| 16.11.2023 | 01.01.2024 | Art. 173 Abs. 4 | aufgehoben | SBE 2024 01 |
+| 16.11.2023 | 01.01.2024 | Art. 173a | eingefügt | SBE 2024 01 |
