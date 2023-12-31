@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [412.11](412.11%20Schulgesetz.md) | Schulgesetz | SchulG | 2006-01-01 | 2024-01-01 ([ZG 2024/025](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3090/pdf_file)) |
-| [412.111](412.111%20Verordnung%20zum%20Schulgesetz%20%28Schulverordnung%3B%20SchulV%29.md) | Verordnung zum Schulgesetz | Schulverordnung; SchulV | 2005-08-01 | 2021-10-01 ([ZG 2021/047](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2871/pdf_file)) |
+| [412.111](412.111%20Verordnung%20zum%20Schulgesetz%20%28Schulverordnung%3B%20SchulV%29.md) | Verordnung zum Schulgesetz | Schulverordnung; SchulV | 2005-08-01 | 2024-01-01 ([ZG 2024/037](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3104/pdf_file)) |
 | [412.112](412.112%20Reglement%20zum%20Schulgesetz%20%28Schulreglement%3B%20SchulR%29.md) | Reglement zum Schulgesetz | Schulreglement; SchulR | 2002-08-01 | 2022-08-01 ([ZG 2022/041](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2942/pdf_file)) |
 | [412.113](412.113%20Reglement%20%C3%BCber%20die%20Promotion%20an%20den%20%C3%B6ffentlichen%20Schulen%20%28Promotionsreglement%2C%20PromR%29.md) | Reglement über die Promotion an den öffentlichen Schulen | Promotionsreglement, PromR | 2005-08-01 | 2022-08-01 ([ZG 2022/043](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2944/pdf_file)) |
 | [412.114](412.114%20Reglement%20betreffend%20das%20%C3%9Cbertrittsverfahren.md) | Reglement betreffend das Übertrittsverfahren |  | 2003-03-01 | 2022-08-01 ([ZG 2022/044](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2945/pdf_file)) |
