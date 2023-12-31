@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [322.1](322.1%20Milit%C3%A4rstrafprozess%20%28MStP%29.md) | Militärstrafprozess vom 23. März 1979 (MStP) | MStP | 1980-01-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [322.1](322.1%20Milit%C3%A4rstrafprozess%20%28MStP%29.md) | Militärstrafprozess vom 23. März 1979 (MStP) | MStP | 1980-01-01 | 2024-01-01 ([AS 2023 468](https://fedlex.data.admin.ch/eli/oc/2023/468)) |
 | [322.2](322.2%20Verordnung%20%C3%BCber%20die%20Milit%C3%A4rstrafrechtspflege%20%28MStV%29.md) | Verordnung vom 24. Oktober 1979 über die Militärstrafrechtspflege (MStV) | MStV | 1980-01-01 | 2023-01-23 ([AS 2022 698](https://fedlex.data.admin.ch/eli/oc/2022/698)) |
