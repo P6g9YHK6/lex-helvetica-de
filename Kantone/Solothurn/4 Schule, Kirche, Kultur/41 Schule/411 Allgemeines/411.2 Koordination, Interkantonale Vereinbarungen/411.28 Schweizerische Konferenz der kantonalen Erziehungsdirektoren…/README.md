@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [411.281](411.281%20Erlasse%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29.md) | Erlasse der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) | EDK | 2012-08-01 | 2022-06-01 |
+| [411.281](411.281%20Erlasse%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29.md) | Erlasse der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) | EDK | 2012-08-01 | 2024-01-01 |
