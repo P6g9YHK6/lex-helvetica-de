@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [154.221](154.221%20Verordnung%20%C3%BCber%20besondere%20Entsch%C3%A4digungen%20%28Entsch%C3%A4digungsverordnung%29.md) | Verordnung über besondere Entschädigungen | Entschädigungsverordnung | 2011-01-01 | 2024-01-01 ([ZG 2023/067](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3046/pdf_file)) |
 | [154.223](154.223%20Reglement%20%C3%BCber%20die%20Abgabe%20und%20Entsch%C3%A4digung%20von%20Arbeitskleidern%20und%20Sicherheitsausr%C3%BCstung%E2%80%A6.md) | Reglement über die Abgabe und Entschädigung von Arbeitskleidern und Sicherheitsausrüstung in der Direktion des Innern |  | 2011-01-01 | 2023-12-08 ([ZG 2023/073](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3052/pdf_file)) |
 | [154.231](154.231%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlich%20Beauftragten%20im%20Veterin%C3%A4rdienst.md) | Reglement über die Entschädigung der nebenamtlich Beauftragten im Veterinärdienst |  | 2005-01-01 | 2011-01-01 ([ZG 30/196](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/665/pdf_file)) |
+| [154.234](154.234%20Verordnung%20%C3%BCber%20die%20Referenzfunktionen%2C%20den%20Einreihungsplan%E2%80%A6%20%28Lohneinreihungsverordnung%2C%20LEVO%29.md) | Verordnung über die Referenzfunktionen, den Einreihungsplan und die Lohneinreihung | Lohneinreihungsverordnung, LEVO | 2024-01-01 | 2024-01-01 |
 | [154.236](154.236%20Verordnung%20%C3%BCber%20die%20Lohneinreihung%20der%20Lehrpersonen%20der%20Mittel-%20und%20Berufsfachschulen%20sowie%E2%80%A6.md) | Verordnung über die Lohneinreihung der Lehrpersonen der Mittel- und Berufsfachschulen sowie der Brückenangebote |  | 2016-08-01 | 2024-01-01 ([ZG 2023/085](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3065/pdf_file)) |
 | [154.25](154.25%20Gesetz%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Beh%C3%B6rdenmitglieder%20%28Nebenamtsgesetz%29.md) | Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder | Nebenamtsgesetz | 1995-01-01 | 2009-07-11 ([ZG 30/46](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/516/pdf_file)) |
 | [154.26](154.26%20Regierungsratsbeschluss%20%C3%BCber%20die%20Ausrichtung%20einer%20Teuerungszulage%20an%20das%20Staatspersonal.md) | Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal |  | 2006-01-01 | 2024-01-01 ([ZG 2023/068](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3047/pdf_file)) |
