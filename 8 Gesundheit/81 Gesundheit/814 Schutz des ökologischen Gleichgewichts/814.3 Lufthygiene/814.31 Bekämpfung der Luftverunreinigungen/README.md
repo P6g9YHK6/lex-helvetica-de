@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.318.142.1](814.318.142.1%20Luftreinhalte-Verordnung%20%28LRV%29.md) | Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV) | LRV | 1986-03-01 | 2023-01-01 ([AS 2022 777](https://fedlex.data.admin.ch/eli/oc/2022/777)) |
+| [814.318.142.1](814.318.142.1%20Luftreinhalte-Verordnung%20%28LRV%29.md) | Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV) | LRV | 1986-03-01 | 2024-01-01 ([AS 2021 682](https://fedlex.data.admin.ch/eli/oc/2021/682)) |
