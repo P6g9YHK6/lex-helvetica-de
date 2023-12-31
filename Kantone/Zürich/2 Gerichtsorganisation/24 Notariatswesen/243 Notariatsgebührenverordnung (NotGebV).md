@@ -4,7 +4,7 @@ nr: "243"
 title: "Notariatsgebührenverordnung"
 short: "NotGebV"
 link: "https://www.lexfind.ch/fe/de/tol/23069"
-version_date: "2017-01-01"
+version_date: "2024-01-01"
 type: "Verordnung"
 in_force_since: "2003-07-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ source_format: "pdf"
 
 Der Kantonsrat,
 
-nach Einsichtnahme in die Anträge des Regierungsrates vom 2. Juli 2008[^preamble-2], gestützt auf § 36 Abs. 1 des Notariatsgesetzes vom 9. Juni 1985[^preamble-3], und der Kommission für Wirtschaft und Abgaben vom 16. Dezember 2008[^preamble-4],
+nach Einsichtnahme in die Anträge des Regierungsrates vom 2. Juli 2008[^preamble-2], gestützt auf § 36 Abs. 1 des Notariatsgesetzes vom 9. Juni 1985[^preamble-3], und der Kommission für Wirtschaft und Abgaben vom 16. Dezember 2008[^preamble-4],
 
 beschliesst:
 
@@ -94,7 +94,19 @@ Das Notariat setzt den Verkehrswert fest, wenn die Gebühr nach diesem zu berech
 
 <sup>1</sup> Berechnet sich eine Gebühr nach dem Arbeitsaufwand, beträgt der Stundenansatz Fr. 180, soweit nicht im Anhang für einzelne Amtshandlungen andere Ansätze festgelegt sind.
 
-<sup>2</sup> Die Finanzdirektion passt die Stundenansätze der Teuerung an, wenn sich der Landesindex der Konsumentenpreise seit der letzten Anpassung um mindestens 7% erhöht hat. Die Beträge werden auf- oder abgerundet.
+<sup>2</sup> Erfolgt eine Beurkundung auf Veranlassung der Parteien ausserhalb des Amtslokals des Notariats, gilt auch die Reisezeit als Arbeitsaufwand. Der Stundenansatz beträgt Fr. 180.[^art_8-1]
+
+<sup>3</sup> Die Finanzdirektion passt die Stundenansätze der Teuerung an, wenn sich der Landesindex der Konsumentenpreise seit der letzten Anpassung um mindestens 7% erhöht hat. Die Beträge werden auf- oder abgerundet.
+
+[^art_8-1]: Eingefügt durch B vom 27. März 2023 (OS 78, 389; ABl 2022-12-01). In Kraft seit 1. Januar 2024.
+
+## Beurkundungen ausserhalb der Öffnungszeiten
+
+### § 8 a.[^art_8a-1] <a id="art-8a"></a>
+
+Erfolgt eine Beurkundung werktags nach 18.30 Uhr oder an Samstagen, Sonn- und allgemeinen Feiertagen, erhöht sich die Beurkundungsgebühr um Fr. 100.
+
+[^art_8a-1]: Eingefügt durch B vom 27. März 2023 (OS 78, 389; ABl 2022-12-01). In Kraft seit 1. Januar 2024.
 
 ## Grundstücke in mehreren Kreisen
 
@@ -501,7 +513,9 @@ Soll die Gebühr höher angesetzt werden, setzt sie die auftraggebende Behörde 
 
 #### 4.2 Familien- und Partnerschaftsrecht
 
-| 4.2.1 | Ehevertrag, Vermögensvertrag | 200–5000 |
+4.2.1<sup>15</sup> Ehevertrag, Vermögensvertrag
+
+|  |  | 200–4000 |
 |---|---|---|
 | 4.2.2 | Inventar mit Urkunde über die Vermögenswerte der Ehegatten bzw. der eingetragenen Partnerinnen oder Partner | 150–1000 |
 
@@ -509,40 +523,40 @@ Soll die Gebühr höher angesetzt werden, setzt sie die auftraggebende Behörde 
 
 #### 4.3 Erbrecht
 
-| 4.3.1 | Testamentsentwurf, inbegriffen die Beratung | 50–2500 |
-|---|---|---|
-| 4.3.2 | Öffentliche letztwillige Verfügung | 200–5000 |
-| 4.3.3 | Erbvertrag | 300–7500 |
-| 4.3.4 | Deposition einer Verfügung von Todes wegen |
-| 4.3.4.1 Deposition | 150 |
-| 4.3.4.2 Periodische Revision | 10 |
+4.3.1<sup>15</sup> Testamentsentwurf, inbegriffen die Beratung 50–2000
+
+4.3.2<sup>15</sup> Öffentliche letztwillige Verfügung 200–4000
+
+4.3.3<sup>15</sup> Erbvertrag 300–6000
+
+4.3.4 Deposition einer Verfügung von Todes wegen
+
+4.3.4.1 Deposition 150
+
+4.3.4.2 Periodische Revision 10
 
 #### 4.4 Obligationenrecht
 
 | 4.4.1 | Bürgschaft, pro Beurkundungsakt vom verbürgten Höchstbetrag im Rahmen von | 0,5‰ 100–500 |
 |---|---|---|
 | 4.4.2 | Verpfründungsvertrag Grundgebühr –  für Grundstücke zusätzlich die Gebühr nach Ziff. 1.1.1 –  für übriges Vermögen zusätzlich | 300–500 1‰ |
+|  |  | Ansatz/Fr. |
+| 4.4.3 | Gesellschaftsrechtliche Beurkundungen |  |
+| 4.4.3.1<sup>15</sup> | Gründung oder Kapitalerhöhung einer AG oder GmbH vom Kapital oder vom Erhöhungsbetrag –  für Publikumsgesellschaften gemäss | 1‰ |
 
-Ansatz/Fr.
+Art. 727 Abs. 1 Ziff. 1 OR<sup>8</sup> im Rahmen von 500–12 000 –  für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR
 
-4.4.3 Gesellschaftsrechtliche Beurkundungen
+|  | im Rahmen von –  für die übrigen Gesellschaften im Rahmen von | 500–8000 500–4000 |
+|---|---|---|
+| 4.4.3.2<sup>15</sup> | Übrige gesellschaftsrechtliche Urkunden, wie Statutenänderung, Feststellungen usw., vom Kapital –  Publikumsgesellschaften gemäss | 0,2–0,5‰ |
 
-4.4.3.1 Gründung oder Kapitalerhöhung einer AG
+Art. 727 Abs. 1 Ziff. 1 OR im Rahmen von 250–6000 –  für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR
 
-| oder GmbH vom Kapital oder vom Erhöhungsbetrag –  für Publikumsgesellschaften gemäss Art. 727 Abs. 1 Ziff. 1 OR<sup>8</sup> im Rahmen von –  für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR<sup>8</sup> im Rahmen von –  für die übrigen Gesellschaften im Rahmen von | 1‰ 500–15 000 500–10 000 500–5000 |
-|---|---|
-
-4.4.3.2 Übrige gesellschaftsrechtliche Urkunden,
-
-|  | wie Statutenänderung, Feststellungen usw. vom Kapital –  Publikumsgesellschaften gemäss Art. 727 Abs. 1 Ziff. 1 OR<sup>8</sup> im Rahmen von –  für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR<sup>8</sup> im Rahmen von –  für die übrigen Gesellschaften im Rahmen von Für Geschäfte mit geringerer Bedeutung setzt die Finanzdirektion die Höchstbeträge bis auf 40% herab. | 0,2–0,5‰ 250–7500 250–5000 250–2500 |
+|  | im Rahmen von –  für die übrigen Gesellschaften im Rahmen von Für Geschäfte mit geringerer Bedeutung setzt die Finanzdirektion die Höchstbeträge bis auf 40% herab. | 250–4000 250–2000 |
 |---|---|---|
 | 4.4.4 | Wechselprotest |  |
-| 4.4.4.1 Einschreiben des Wechsels | 30 |
-
-4.4.4.2 Vorweisung des Wechsels
-
-| von der Wechselsumme im Rahmen von | 0,5‰ 50–500 |
-|---|---|
+| 4.4.4.1 | Einschreiben des Wechsels | 30 |
+| 4.4.4.2 | Vorweisung des Wechsels von der Wechselsumme im Rahmen von | 0,5‰ 50–500 |
 
 #### 4.5 Beglaubigungen
 
@@ -637,3 +651,5 @@ Werden im Zusammenhang mit Verrichtungen auf Verlangen einer Kundin oder eines K
 <sup>12</sup> Fassung gemäss B vom 20. Oktober 2014 (OS 69, 507; ABl 2013-12-06). In Kraft seit 1. Januar 2015.
 
 <sup>13</sup> Fassung gemäss B vom 6. Juli 2015 (OS 71, 399; ABl 2015-03-06). In Kraft seit 1. Januar 2017 (ABl 2016-07-01).
+
+<sup>15</sup> Fassung gemäss B vom 27. März 2023 (OS 78, 389; ABl 2022-12-01). In Kraft seit 1. Januar 2024.

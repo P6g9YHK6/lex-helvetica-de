@@ -13,8 +13,8 @@
 | [813.111.1](813.111.1%20Verordnung%20der%20Gesundheitsdirektion%20%C3%BCber%20den%20Vollzug%20der%20Taxordnung%20der%20kantonalen%20Spit%C3%A4ler%20%28VVo%20TaxO%29.md) | Verordnung der Gesundheitsdirektion über den Vollzug der Taxordnung der kantonalen Spitäler | VVo TaxO | 2006-01-01 | 2014-03-01 |
 | [813.12](813.12%20Verordnung%20%C3%BCber%20die%20Spitalr%C3%A4te%20%28SRV%29.md) | Verordnung über die Spitalräte | SRV | 2022-01-01 | 2022-01-01 |
 | [813.13](813.13%20Patientinnen-%20und%20Patientengesetz.md) | Patientinnen- und Patientengesetz |  | 2005-01-01 | 2014-01-15 |
-| [813.15](813.15%20Gesetz%20%C3%BCber%20das%20Universit%C3%A4tsspital%20Z%C3%BCrich%20%28USZG%29.md) | Gesetz über das Universitätsspital Zürich | USZG | 2007-01-01 | 2023-01-01 |
-| [813.151](813.151%20Statut%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28USZ-Statut%29.md) | Statut des Universitätsspitals Zürich | USZ-Statut | 2010-04-01 | 2019-05-01 |
+| [813.15](813.15%20Gesetz%20%C3%BCber%20das%20Universit%C3%A4tsspital%20Z%C3%BCrich%20%28USZG%29.md) | Gesetz über das Universitätsspital Zürich | USZG | 2007-01-01 | 2024-01-01 |
+| [813.151](813.151%20Statut%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28USZ-Statut%29.md) | Statut des Universitätsspitals Zürich | USZ-Statut | 2010-04-01 | 2024-01-01 |
 | [813.151.5](813.151.5%20Hausordnung%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28USZ-Hausordnung%29.md) | Hausordnung des Universitätsspitals Zürich | USZ-Hausordnung | 2011-03-01 | 2011-03-01 |
 | [813.152](813.152%20Personalreglement%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28PR-USZ%29.md) | Personalreglement des Universitätsspitals Zürich | PR-USZ | 2009-02-01 | 2023-10-01 |
 | [813.155](813.155%20Taxordnung%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28TO%20USZ%29.md) | Taxordnung des Universitätsspitals Zürich | TO USZ | 2009-07-01 | 2023-03-01 |
