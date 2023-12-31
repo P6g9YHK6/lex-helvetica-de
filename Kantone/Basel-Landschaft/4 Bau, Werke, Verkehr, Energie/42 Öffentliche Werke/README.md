@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [420](420%20Gesetz%20%C3%BCber%20%C3%B6ffentliche%20Beschaffungen%20%28EG%20IV%C3%B6B%29.md) | Gesetz über öffentliche Beschaffungen | EG IVöB | 2000-02-01 | 2015-12-01 ([BL 2015.079](https://bl.clex.ch/api/de/change_documents/file_dictionaries/211/pdf_file)) |
+| [420](420%20Einf%C3%BChrungsgesetz%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28EG%20IV%C3%B6B%29.md) | Einführungsgesetz zur interkantonalen Vereinbarung über das öffentliche Beschaffungswesen | EG IVöB | 2000-02-01 | 2024-01-01 ([BL 2023.074](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1056/pdf_file)) |
 | [420.001](420.001%20Pflichtenheft%20des%20Beirats%20f%C3%BCr%20das%20%C3%B6ffentliche%20Beschaffungswesen.md) | Pflichtenheft des Beirats für das öffentliche Beschaffungswesen |  | 2016-07-01 | 2017-02-01 ([BL 2017.024](https://bl.clex.ch/api/de/change_documents/file_dictionaries/355/pdf_file)) |
 | [420.11](420.11%20Verordnung%20zum%20Beschaffungsgesetz%20%28Beschaffungsverordnung%29.md) | Verordnung zum Beschaffungsgesetz | Beschaffungsverordnung | 2005-01-01 | 2015-12-01 ([BL 2015.076](https://bl.clex.ch/api/de/change_documents/file_dictionaries/219/pdf_file)) |
 | [420.12](420.12%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2003-01-01 | 2003-01-01 |
