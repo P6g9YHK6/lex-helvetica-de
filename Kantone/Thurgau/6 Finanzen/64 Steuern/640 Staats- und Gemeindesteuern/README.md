@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [640.1](640.1%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern%20%28Steuergesetz%3B%20StG%29.md) | Gesetz über die Staats- und Gemeindesteuern | Steuergesetz; StG | 2006-01-01 | 2024-01-01 |
 | [640.11](640.11%20Steuerverordnung%20%28StV%29.md) | Steuerverordnung | StV | 2006-01-01 | 2023-01-01 |
-| [640.12](640.12%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Steuersch%C3%A4tzung%20der%20Grundst%C3%BCcke%20%28Sch%C3%A4tzungsverordnung%3B%20Sch%C3%A4V%29.md) | Verordnung des Regierungsrates über die Steuerschätzung der Grundstücke | Schätzungsverordnung; SchäV | 2005-01-01 | 2020-08-08 |
+| [640.12](640.12%20Grundst%C3%BCcksch%C3%A4tzungsverordnung%20%28Sch%C3%A4V%29.md) | Grundstückschätzungsverordnung | SchäV | 2005-01-01 | 2024-01-01 |
 | [640.13](640.13%20Verordnung%20%C3%BCber%20den%20Ausgleich%20der%20kalten%20Progression%20%28VAKP%29.md) | Verordnung über den Ausgleich der kalten Progression | VAKP | 2023-01-01 | 2023-01-01 |
 | [640.21](640.21%20Berufskostenverordnung.md) | Berufskostenverordnung |  | 2001-01-01 | 2022-01-01 |
 | [640.22](640.22%20Verordnung%20%C3%BCber%20die%20Anrechnung%20ausl%C3%A4ndischer%20Quellensteuern.md) | Verordnung über die Anrechnung ausländischer Quellensteuern |  | 2005-01-01 | 2020-01-01 |
