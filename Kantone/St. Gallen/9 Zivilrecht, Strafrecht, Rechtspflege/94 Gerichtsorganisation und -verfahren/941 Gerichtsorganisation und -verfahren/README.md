@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [941.22](941.22%20Reglement%20%C3%BCber%20die%20Organisation%20und%20den%20Gesch%C3%A4ftsgang%20des%20Verwaltungsgerichtes.md) | Reglement über die Organisation und den Geschäftsgang des Verwaltungsgerichtes |  | 1988-04-27 | 2017-06-01 ([SG 2017-044](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1731/pdf_file)) |
 | [941.223](941.223%20Reglement%20%C3%BCber%20den%20Gesch%C3%A4ftsgang%20der%20Verwaltungsrekurskommission.md) | Reglement über den Geschäftsgang der Verwaltungsrekurskommission |  | 2001-03-01 | 2022-06-01 ([SG 2022-037](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2201/pdf_file)) |
 | [941.30](941.30%20Reglement%20der%20Konferenz%20der%20Gerichte.md) | Reglement der Konferenz der Gerichte |  | 2017-06-01 | 2017-06-01 ([SG 2017-031](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1718/pdf_file)) |
+| [941.91](941.91%20Kantonsratsbeschluss%20%C3%BCber%20die%20Instandsetzung%20und%20Umnutzung%20der%20Sch%C3%BCtzengasse%201%20in%20St.Gallen%E2%80%A6.md) | Kantonsratsbeschluss über die Instandsetzung und Umnutzung der Schützengasse 1 in St.Gallen für das Kreisgericht St.Gallen |  | 2024-01-01 | 2024-01-01 ([SG 2023-076](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2318/pdf_file)) |
