@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2023-08-01"
+version_date: "2024-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.08.2023)
+vom 24.09.2002 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -472,6 +472,8 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Verlängert sich der Anspruch auf Mutterschaftsentschädigung gemäss Artikel 16c des Erwerbsersatzgesetzes vom 25. September 1952[^art_44-1], weil das Neugeborene unmittelbar nach der Geburt ununterbrochen während mindestens zweier Wochen im Spital bleiben muss, verlängert sich der Anspruch auf besoldeten Mutterschaftsurlaub entsprechend.
 
+<sup>1<sup>ter</sup></sup> Hat die Angestellte Anspruch auf zusätzliche Taggelder gemäss Artikel 16c<sup>bis</sup> des Erwerbsersatzgesetzes[^art_44-2], weil der rechtliche andere Elternteil während der sechs Monate nach der Geburt des Kindes gestorben ist, besteht Anspruch auf einen besoldeten Urlaub für die Zeit des Taggeldbezugs. Der Urlaub ist innert sechs Monaten ab dem Tag nach dem Tod wochen- oder tageweise zu beziehen. Der Zeitpunkt des Bezugs ist mit der zuständigen Behörde vorgängig festzulegen. Die Besoldung richtet sich nach dem Beschäftigungsgrad bei der Geburt des Kindes.
+
 <sup>2</sup> Der Anspruch auf Mutterschaftsurlaub und dessen Besoldung endet bei Wiederaufnahme der Arbeit oder mit der rechtsgültigen Beendigung des Arbeitsverhältnisses.
 
 <sup>3</sup> Die Angestellte kann den Arbeitsplatz wegen Beschwerden im Zusammenhang mit der Schwangerschaft nach einer Meldung an die vorgesetzte Person verlassen.
@@ -487,10 +489,11 @@ beschliesst:
 <sup>8</sup> Die Angestellte hat Anspruch auf sechs Monate unbesoldeten Urlaub unmittelbar anschliessend an den besoldeten Mutterschaftsurlaub gemäss Absatz 1. Der Bezug ist spätestens acht Wochen im Voraus anzukündigen. Bei verspäteter Ankündigung kann die zuständige Behörde den Urlaub aus betrieblichen Gründen kürzen oder verweigern.
 
 [^art_44-1]: SR [834.1](https://db.clex.ch/link/Bund/834.1/de)
+[^art_44-2]: SR [834.1](https://db.clex.ch/link/Bund/834.1/de)
 
 ### § 45 Vaterschaftsurlaub <a id="art-45"></a>
 
-<sup>1</sup> Der Angestellte hat bei der Geburt eines eigenen Kindes Anspruch auf einen besoldeten Vaterschaftsurlaub von zehn Arbeitstagen, welcher innert sechs Monaten nach der Geburt tageweise oder am Stück zu beziehen ist.
+<sup>1</sup> Der Angestellte hat bei der Geburt eines eigenen Kindes Anspruch auf einen besoldeten Vaterschaftsurlaub von zehn Arbeitstagen, welcher innert sechs Monaten nach der Geburt tageweise oder am Stück zu beziehen ist. Die Besoldung richtet sich nach dem Beschäftigungsgrad bei der Geburt des Kindes.
 
 <sup>2</sup> Im ersten Lebensjahr des Kindes hat der Angestellte Anspruch auf vier Wochen unbesoldeten Vaterschaftsurlaub.
 
@@ -499,6 +502,14 @@ beschliesst:
 ### § 45a Urlaub der gleichgeschlechtlichen Partnerin und des gleichgeschlechtlichen Partners <a id="art-45a"></a>
 
 <sup>1</sup> Die oder der Angestellte hat Anspruch auf die Urlaube im Sinn von § 45, sofern sie oder er im Zeitpunkt der Geburt des Kindes mit der leiblichen Mutter beziehungsweise dem leiblichen Vater verheiratet ist oder in einer eheähnlichen Lebensgemeinschaft lebt.
+
+### § 45b Urlaub des rechtlichen anderen Elternteils im Falle des Todes der Mutter <a id="art-45b"></a>
+
+<sup>1</sup> Hat die oder der Angestellte Anspruch auf zusätzliche Taggelder gemäss Artikel 16k<sup>bis</sup> des Erwerbsersatzgesetzes[^art_45b-1], weil die Mutter am Tag der Niederkunft oder während der 97 Tage danach gestorben ist, besteht Anspruch auf einen besoldeten Urlaub für die Zeit des Taggeldbezugs. Die Besoldung richtet sich nach dem Beschäftigungsgrad bei Antritt des Urlaubs.
+
+<sup>2</sup> Die Bestimmungen von § 44 Absätze 2, 4 und 5 finden sinngemäss Anwendung.
+
+[^art_45b-1]: SR [834.1](https://db.clex.ch/link/Bund/834.1/de)
 
 ### § 46 Adoptionsurlaub <a id="art-46"></a>
 
@@ -1004,8 +1015,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 4)](https://srl.lu.ch/api/annex_document_dictionaries/4282)
-- [Anhang 2: Entlastungen und Berechnung Schulleitungspensen](https://srl.lu.ch/api/annex_document_dictionaries/4283)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 4)](https://srl.lu.ch/api/annex_document_dictionaries/4649)
+- [Anhang 2: Entlastungen und Berechnung Schulleitungspensen](https://srl.lu.ch/api/annex_document_dictionaries/4650)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -1169,3 +1180,6 @@ G 2002 342
 | 13.12.2022 | 01.01.2023 | § 53 Abs. 2<sup>bis</sup> | eingefügt | G 2022-083 |
 | 13.12.2022 | 01.01.2023 | § 53 Abs. 3 | geändert | G 2022-083 |
 | 13.12.2022 | 01.01.2023 | § 53 Abs. 4 | eingefügt | G 2022-083 |
+| 12.03.2024 | 01.01.2024 | § 44 Abs. 1<sup>ter</sup> | eingefügt | G 2024-006 |
+| 12.03.2024 | 01.01.2024 | § 45 Abs. 1 | geändert | G 2024-006 |
+| 12.03.2024 | 01.01.2024 | § 45b | eingefügt | G 2024-006 |
