@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [431.841](431.841%20Verordnung%20%C3%BCber%20das%20eidgen%C3%B6ssische%20Geb%C3%A4ude-%20und%20Wohnungsregister%20%28VGWR%29.md) | Verordnung vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister (VGWR) | VGWR | 2017-07-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
+| [431.841](431.841%20Verordnung%20%C3%BCber%20das%20eidgen%C3%B6ssische%20Geb%C3%A4ude-%20und%20Wohnungsregister%20%28VGWR%29.md) | Verordnung vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister (VGWR) | VGWR | 2017-07-01 | 2024-01-01 ([AS 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |

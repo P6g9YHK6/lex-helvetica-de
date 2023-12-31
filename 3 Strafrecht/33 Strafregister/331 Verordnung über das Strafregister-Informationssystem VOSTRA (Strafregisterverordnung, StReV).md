@@ -3,8 +3,8 @@ sr: "331"
 title: "Verordnung vom 19. Oktober 2022 über das Strafregister-Informationssystem VOSTRA (Strafregisterverordnung, StReV)"
 short: "StReV"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/698/20230123/de"
-version_date: "2023-01-23"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/698/20240101/de"
+version_date: "2024-01-01"
 type: "Verordnung des Bundesrates"
 adopted: "2022-10-19"
 in_force_since: "2023-01-23"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Strafregisterverordnung, StReV)
 
-vom 19. Oktober 2022 (Stand am 23. Januar 2023)
+vom 19. Oktober 2022 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -158,14 +158,15 @@ Das Recht zur Änderung und Entfernung identifizierender Angaben zur Person ist 
 <sup>1</sup> Für die Gewährleistung der Datensicherheit gelten namentlich:
 
 - a. die Datenschutzverordnung vom 31. August 2022[^art_11-1] (DSV);
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^art_11-2].
+- b.[^art_11-2] die Informationssicherheitsverordnung vom 8. November 2023[^art_11-3].
 
 <sup>2</sup> Die angeschlossenen Behörden treffen in ihrem Bereich angemessene organisatorische und technische Massnahmen zur Gewährleistung der Datensicherheit. Die angeschlossenen kantonalen Behörden sorgen namentlich dafür, dass in ihrem Zuständigkeitsbereich minimale Vorgaben für die Informatiksicherheit (IKT-Grundschutz) umgesetzt sind, welche mit jenen in der Bundesverwaltung gleichwertig sind.
 
 <sup>3</sup> Die registerführende Stelle sorgt dafür, dass die Vorgaben der Datensicherheit eingehalten werden.
 
 [^art_11-1]: [SR **235.11**](https://fedlex.data.admin.ch/eli/cc/2022/568). Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 ([SR **170.512**](https://fedlex.data.admin.ch/eli/cc/2004/745)) auf den 1. Sept. 2023 angepasst.
-[^art_11-2]: [SR **120.73**](https://fedlex.data.admin.ch/eli/cc/2020/416)
+[^art_11-2]: Fassung gemäss Anhang 2 Ziff. II 15 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 ([AS **2023** 735](https://fedlex.data.admin.ch/eli/oc/2023/735)).
+[^art_11-3]: [SR **128.1**](https://fedlex.data.admin.ch/eli/cc/2023/735)
 
 ### Art. 12 Technische Anforderungen (Art. 14 StReG) <a id="art-12"></a>
 
