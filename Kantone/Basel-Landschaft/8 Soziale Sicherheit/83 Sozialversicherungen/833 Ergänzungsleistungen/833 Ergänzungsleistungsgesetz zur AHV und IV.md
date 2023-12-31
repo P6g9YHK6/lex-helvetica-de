@@ -3,7 +3,7 @@ canton: "BL"
 nr: "833"
 title: "Ergänzungsleistungsgesetz zur AHV und IV"
 link: "https://bl.clex.ch/app/de/texts_of_law/833"
-version_date: "2021-01-01"
+version_date: "2024-01-01"
 type: "Gesetz"
 adopted: "1973-02-15"
 in_force_since: "2003-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Ergänzungsleistungsgesetz zur AHV und IV
 
-Vom 15.02.1973 (Stand 01.01.2021)
+Vom 15.02.1973 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -158,6 +158,18 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 
+### § 13a Betreutes Wohnen <a id="art-13a"></a>
+
+<sup>1</sup> Solange in der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung das betreute Wohnen nicht geregelt ist, kann die Gemeinde Beiträge an das betreute Wohnen leisten.
+
+<sup>2</sup> Anspruchsberechtigt sind Beziehende von Ergänzungsleistungen sowie Personen, welche bei einem Eintritt in ein Alters- und Pflegeheim Anspruch auf Ergänzungsleistungen oder Zusatzbeiträge hätten.
+
+<sup>3</sup> Die Gemeinde regelt die Voraussetzungen und den Umfang in einem Reglement. Sie orientiert sich dabei am Altersbetreuungs- und Pflegegesetz vom 16. November 2017[^art_13a-1].
+
+<sup>4</sup> Zuständig für die Prüfung der Anspruchsvoraussetzung und die Vergütung ist die Gemeinde.
+
+[^art_13a-1]: [SGS 941](https://bl.clex.ch/data/941/de)
+
 ## 5 Schlussbestimmungen
 
 ### § 14 … <a id="art-14"></a>
@@ -181,7 +193,7 @@ Fundstelle: GS 25.130
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8864)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/14701)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -235,3 +247,5 @@ Fundstelle: GS 25.130
 | 03.12.2020 | 01.01.2021 | § 7 Abs. 4 | eingefügt | GS 2021.011 |
 | 03.12.2020 | 01.01.2021 | § 13 Abs. 1, Bst. a. | geändert | GS 2021.011 |
 | 03.12.2020 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2021.011 |
+| 01.12.2022 | 01.01.2024 | § 13a | eingefügt | GS 2023.037 |
+| 01.12.2022 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.037 |
