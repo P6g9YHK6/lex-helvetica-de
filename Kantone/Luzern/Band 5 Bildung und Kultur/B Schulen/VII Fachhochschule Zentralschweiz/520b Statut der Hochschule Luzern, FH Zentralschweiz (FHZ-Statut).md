@@ -4,7 +4,7 @@ nr: "520b"
 title: "Statut der Hochschule Luzern, FH Zentralschweiz"
 short: "FHZ-Statut"
 link: "https://srl.lu.ch/app/de/texts_of_law/520b"
-version_date: "2022-12-31"
+version_date: "2024-01-01"
 type: "Anderes"
 adopted: "2021-08-26"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FHZ-Statut)
 
-vom 26.08.2021 (Stand 31.12.2022)
+vom 26.08.2021 (Stand 01.01.2024)
 
 Der Fachhochschulrat,
 
@@ -177,7 +177,7 @@ beschliesst:
 - b. Hochschule Luzern - Wirtschaft,
 - c. Hochschule Luzern - Informatik,
 - d. Hochschule Luzern - Soziale Arbeit,
-- e. Hochschule Luzern - Design und Kunst,
+- e. Hochschule Luzern - Design Film Kunst,
 - f. Hochschule Luzern - Musik.
 
 #### Art. 20 Organisation <a id="art-20"></a>
@@ -361,7 +361,7 @@ beschliesst:
 
 #### Art. 41 Studierendenvertretungen <a id="art-41"></a>
 
-<sup>1</sup> Die Studierendenvertretungen setzen sich für die Anliegen und Interessen der Studierenden in den jeweiligen Departementen Technik und Architektur, Wirtschaft, Informatik, Soziale Arbeit, Design und Kunst und Musik ein.
+<sup>1</sup> Die Studierendenvertretungen setzen sich für die Anliegen und Interessen der Studierenden in den jeweiligen Departementen Technik und Architektur, Wirtschaft, Informatik, Soziale Arbeit, Design Film Kunst und Musik ein.
 
 <sup>2</sup> Pro Departement wird je eine Studierendenvertretung gewählt, die sich aus mindestens drei Vertreterinnen und Vertretern aller Studierenden zusammensetzt. Im Übrigen organisieren sich die Studierendenvertretungen unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern selber.
 
@@ -381,14 +381,16 @@ G 2021-070
 
 ## Anhänge
 
-- [Anhang 1: Kompetenzenregelung der Führungsorgane und ‑personen der Hochschule Luzern](https://srl.lu.ch/api/annex_document_dictionaries/4286)
-- [Anhang 2: Kompetenzenmatrix sowie Formen der Mitwirkung der Angehörigen der HSLU](https://srl.lu.ch/api/annex_document_dictionaries/4287)
+- [Anhang 1: Kompetenzenregelung der Führungsorgane und ‑personen der Hochschule Luzern](https://srl.lu.ch/api/annex_document_dictionaries/4545)
+- [Anhang 2: Kompetenzenmatrix sowie Formen der Mitwirkung der Angehörigen der HSLU](https://srl.lu.ch/api/annex_document_dictionaries/4546)
 
 ## Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 26.08.2021 | 01.09.2021 | Erlass | Erstfassung | G 2021-070 |
+| 13.06.2023 | 01.01.2024 | Art. 19 Abs. 1, e. | geändert | G 2023-074 |
 | 13.06.2023 | 31.12.2022 | Art. 35 Abs. 1, a. | geändert | G 2023-074 |
 | 13.06.2023 | 31.12.2022 | Art. 35 Abs. 1, c. | geändert | G 2023-074 |
 | 13.06.2023 | 31.12.2022 | Art. 35 Abs. 1, d. | eingefügt | G 2023-074 |
+| 13.06.2023 | 01.01.2024 | Art. 41 Abs. 1 | geändert | G 2023-074 |
