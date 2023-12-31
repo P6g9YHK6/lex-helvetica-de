@@ -3,7 +3,7 @@ canton: "LU"
 nr: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 link: "https://srl.lu.ch/app/de/texts_of_law/521"
-version_date: "2023-09-01"
+version_date: "2024-01-01"
 type: "Anderes"
 adopted: "2014-06-13"
 in_force_since: "2005-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz
 
-vom 13.06.2014 (Stand 01.09.2023)
+vom 13.06.2014 (Stand 01.01.2024)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
@@ -544,7 +544,7 @@ beschliesst:
 
 ### Art. A2a-3 Bachelor Digital Ideation
 
-<sup>1</sup> Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung Digital Ideation, Schwerpunkt Design, gelten die Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern − Design und Kunst, Art. A4-2, Bachelor Design.
+<sup>1</sup> Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung Digital Ideation, Schwerpunkt Design, gelten die Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern − Design Film Kunst, Art. A4-2, Bachelor Design.
 
 <sup>2</sup> Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung Digital Ideation, Schwerpunkt Informatik, gelten die Voraussetzungen für die Zulassung zur Bachelor-Ausbildung Informatik.
 
@@ -608,7 +608,7 @@ beschliesst:
 
 <sup>1</sup> Die zu bestehende Eignungsabklärung besteht aus einem Einzelgespräch, einem Gruppenelement und einer schriftlichen Einzelarbeit.
 
-## A4 Anhang 4: Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design und Kunst
+## A4 Anhang 4: Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design Film Kunst
 
 ### Art. A4-1 Bachelor Bildende Kunst, Bachelor Vermittlung von Kunst und Design, Bachelor Film
 
@@ -630,7 +630,7 @@ beschliesst:
 - b. eine eidgenössisch anerkannte oder gleichwertige berufliche Grundausbildung mit Berufsmaturität,
 - c. eine eidgenössisch anerkannte oder gleichwertige, der Studienrichtung verwandte berufliche Grundausbildung mit Berufsmaturität oder
 - d. der Abschluss einer Fachmittelschule mit Fachmaturität,
-- e. sowie in Ergänzung zu a, b und d der Nachweis einer mindestens einjährigen der Studienrichtung verwandten Arbeitspraxis oder der Besuch des einjährigen gestalterischen Vorkurses an der Hochschule Luzern – Design und Kunst oder einer gleichwertigen Vorbildung.
+- e. sowie in Ergänzung zu a, b und d der Nachweis einer mindestens einjährigen der Studienrichtung verwandten Arbeitspraxis oder der Besuch des einjährigen gestalterischen Vorkurses an der Hochschule Luzern – Design Film Kunst oder einer gleichwertigen Vorbildung.
 
 <sup>2</sup> In Ergänzung zu den Voraussetzungen gemäss a–d werden zudem dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache vorausgesetzt.
 
@@ -645,11 +645,11 @@ beschliesst:
 
 ### Art. A4-4 Eignungsabklärung Bachelor
 
-<sup>1</sup> Die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design und Kunst setzt für alle Studienangebote mit Ausnahme der Studienrichtung Design Management International zusätzlich das erfolgreiche Bestehen einer künstlerisch-gestalterischen Eignungsabklärung an der Hochschule Luzern – Design und Kunst voraus.
+<sup>1</sup> Die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design Film Kunst setzt für alle Studienangebote mit Ausnahme der Studienrichtung Design Management International zusätzlich das erfolgreiche Bestehen einer künstlerisch-gestalterischen Eignungsabklärung an der Hochschule Luzern – Design Film Kunst voraus.
 
 <sup>2</sup> In der Studienrichtung Design Management International wird im Rahmen der Eignungsabklärung das Verständnis für Kunst und Design geprüft.
 
-<sup>3</sup> Die Aufnahme in das Studium an der Hochschule Luzern – Design und Kunst wird bei Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden Studienplätze beschränkt.
+<sup>3</sup> Die Aufnahme in das Studium an der Hochschule Luzern – Design Film Kunst wird bei Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden Studienplätze beschränkt.
 
 ### Art. A4-5 Bachelor «sur dossier»
 
@@ -717,3 +717,8 @@ G 2014 299
 | 31.08.2023 | 01.09.2023 | Art. A1-1 Abs. 1, f. | eingefügt | G 2023-084 |
 | 31.08.2023 | 01.09.2023 | Art. A1-1 Abs. 3 | eingefügt | G 2023-084 |
 | 31.08.2023 | 01.09.2023 | Art. A2a-1 | Titel geändert | G 2023-084 |
+| 31.08.2023 | 01.01.2024 | Art. A2a-3 Abs. 1 | geändert | G 2023-084 |
+| 31.08.2023 | 01.01.2024 | Titel A4 | geändert | G 2023-084 |
+| 31.08.2023 | 01.01.2024 | Art. A4-2 Abs. 1, e. | geändert | G 2023-084 |
+| 31.08.2023 | 01.01.2024 | Art. A4-4 Abs. 1 | geändert | G 2023-084 |
+| 31.08.2023 | 01.01.2024 | Art. A4-4 Abs. 3 | geändert | G 2023-084 |
