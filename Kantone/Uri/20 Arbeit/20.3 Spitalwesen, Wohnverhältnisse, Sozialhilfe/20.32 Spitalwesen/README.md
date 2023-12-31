@@ -12,4 +12,4 @@
 | [20.3223](20.3223%20Verordnung%20%C3%BCber%20das%20Kantonsspital%20Uri%20%28KSUV%29.md) | Verordnung über das Kantonsspital Uri | KSUV | 2018-01-01 | 2023-07-01 |
 | [20.3231](20.3231%20Konkordat%20der%20Kantone%20Uri%2C%20Schwyz%20und%20Zug%20betreffs%20die%20psychiatrische%20Versorgung%20%28Psychiatriekonkordat%29.md) | Konkordat der Kantone Uri, Schwyz und Zug betreffs die psychiatrische Versorgung | Psychiatriekonkordat | 1983-01-01 | 2017-07-01 |
 | [20.3235](20.3235%20Spitalliste%20Akutsomatik%20und%20Rehabilitation%20des%20Kantons%20Uri.md) | Spitalliste Akutsomatik und Rehabilitation des Kantons Uri |  | 1998-01-01 | 2023-01-01 |
-| [20.3236](20.3236%20Spitalliste%20Psychiatrie%20des%20Kantons%20Uri.md) | Spitalliste Psychiatrie des Kantons Uri |  | 2023-01-01 | 2023-01-01 |
+| [20.3236](20.3236%20Spitalliste%20Psychiatrie%20des%20Kantons%20Uri.md) | Spitalliste Psychiatrie des Kantons Uri |  | 2023-01-01 | 2024-01-01 |
