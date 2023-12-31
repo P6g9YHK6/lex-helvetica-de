@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [861.4](861.4%20Gesetz%20%C3%BCber%20die%20Sozialhilfe%20im%20Kanton%20Zug%20%28Sozialhilfegesetz%2C%20SHG%29.md) | Gesetz über die Sozialhilfe im Kanton Zug | Sozialhilfegesetz, SHG | 2006-01-01 | 2018-01-01 ([ZG 2017/066](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2545/pdf_file)) |
+| [861.4](861.4%20Gesetz%20%C3%BCber%20die%20Sozialhilfe%20im%20Kanton%20Zug%20%28Sozialhilfegesetz%2C%20SHG%29.md) | Gesetz über die Sozialhilfe im Kanton Zug | Sozialhilfegesetz, SHG | 2006-01-01 | 2024-01-01 ([ZG 2023/070](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3050/pdf_file)) |
 | [861.41](861.41%20Verordnung%20zum%20Sozialhilfegesetz%20%28Sozialhilfeverordnung%29.md) | Verordnung zum Sozialhilfegesetz | Sozialhilfeverordnung | 2005-03-01 | 2016-01-01 ([ZG 2015/066](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2411/pdf_file)) |
 | [861.42](861.42%20Verordnung%20betreffend%20Sozialhilfe%20f%C3%BCr%20Personen%20aus%20dem%20Asylbereich.md) | Verordnung betreffend Sozialhilfe für Personen aus dem Asylbereich |  | 2009-07-01 | 2023-10-06 ([ZG 2023/060](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3038/pdf_file)) |
 | [861.421](861.421%20Minimalstandards%20f%C3%BCr%20die%20Ausgestaltung%20der%20R%C3%A4umlichkeiten%20in%20Asylunterk%C3%BCnften.md) | Minimalstandards für die Ausgestaltung der Räumlichkeiten in Asylunterkünften |  | 2017-10-01 | 2017-10-01 ([ZG 2019/009](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2639/pdf_file)) |
