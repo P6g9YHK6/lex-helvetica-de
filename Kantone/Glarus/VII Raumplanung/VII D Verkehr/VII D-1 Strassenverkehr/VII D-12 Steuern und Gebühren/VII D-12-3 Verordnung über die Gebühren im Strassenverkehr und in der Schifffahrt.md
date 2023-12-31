@@ -4,7 +4,7 @@ nr: "VII D/12/3"
 title: "Verordnung über die Gebühren im Strassenverkehr und in der Schifffahrt"
 short: "Strassen- und Schifffahrtsgebührenverordnung, StrGebV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.12.3"
-version_date: "2021-01-01"
+version_date: "2024-01-01"
 type: "Verordnung"
 adopted: "2015-11-17"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Strassen- und Schifffahrtsgebührenverordnung, StrGebV)
 
-Vom 17.11.2015 (Stand 01.01.2021)
+Vom 17.11.2015 (Stand 01.01.2024)
 
 Der Regierungsrat,
 
@@ -219,6 +219,7 @@ verordnet:
 - e. Schiffsausweis: · 60 Fr.
 - f. Änderung oder Duplikat Schiffsausweis: · 60 Fr.
 - g. Versicherungswechsel Schiffsausweis: · 60 Fr.
+- h. Gesuchsbearbeitung Schiffsführerausweis: · 25 Fr.
 
 ### Art. 18 Führerprüfungen <a id="art-18"></a>
 
@@ -325,3 +326,4 @@ SBE 2015 52
 | 22.12.2020 | 01.01.2021 | Art. 22 Abs. 1, f. | geändert | SBE 2020 48 |
 | 22.12.2020 | 01.01.2021 | Art. 22 Abs. 1, g. | aufgehoben | SBE 2020 48 |
 | 22.12.2020 | 01.01.2021 | Art. 22 Abs. 2 | eingefügt | SBE 2020 48 |
+| 12.12.2023 | 01.01.2024 | Art. 17 Abs. 1, h. | eingefügt | SBE 2023 44 |
