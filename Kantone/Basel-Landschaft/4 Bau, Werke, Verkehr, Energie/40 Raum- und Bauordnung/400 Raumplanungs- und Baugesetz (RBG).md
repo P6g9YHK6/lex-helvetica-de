@@ -4,7 +4,7 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2023-09-01"
+version_date: "2024-01-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.09.2023)
+Vom 08.01.1998 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -1245,17 +1245,19 @@ beschliesst:[^preamble-2]
 
 <sup>5</sup> Die Baubewilligungsbehörde kann auf Antrag der Gemeinde die Sicherstellung der Ersatzabgabe vor der Erteilung der Baubewilligung verlangen.
 
-#### § 108 Behindertengerechte Bauweise <a id="art-108"></a>
+#### § 108 Hindernisfreies Bauen <a id="art-108"></a>
 
-<sup>1</sup> Bauten und Anlagen mit Publikumsverkehr und öffentlichem Zugang sind so zu gestalten, dass ihre Benützung auch Behinderten möglich ist.
+<sup>1</sup> Öffentlich zugängliche Bauten und Anlagen sind so zu gestalten, dass sie auch für Menschen mit Behinderungen zugänglich und benutzbar sind.
 
-<sup>2</sup> In Mehrfamilienhäusern mit mehr als 6 Wohnungen sind die Wohnungen im Erdgeschoss, bei solchen mit Erschliessung durch Lift zum Teil auch in den Obergeschossen, so zu erstellen, dass eine Anpassung an die Bedürfnisse Behinderter möglich ist. Die Zugänge zu den Wohnungen und Nebenräumen sowie Aussenanlagen sind hindernisfrei (rollstuhlgängig) zu gestalten. In schwierigen topographischen Verhältnissen können Ausnahmen gestattet werden.
+<sup>2</sup> Bei Mehrfamilienhäusern mit 6 und mehr Wohnungen sind die Zugänge zum Haus, den Wohnungen und Nebenräumen sowie Aussenanlagen rollstuhlgerecht zu gestalten. Bei schwierigen topographischen Verhältnissen kann die Bewilligungsbehörde Ausnahmen gestatten. Die Wohnungen im Erdgeschoss und solche, die durch einen Lift erschlossen werden, sind so zu gestalten, dass sie an die Bedürfnisse von Menschen mit Behinderungen anpassbar sind.
 
-<sup>3</sup> Für Bauten, die Arbeitsplätze enthalten, gilt Abs. 2 sinngemäss.
+<sup>3</sup> Gebäude mit mehr als 50 Arbeitsplätzen sind so zu gestalten, dass sie auch für Menschen mit Behinderungen zugänglich und benutzbar sind.
 
-<sup>4</sup> Bei Umbauten und bei Nutzungsänderungen kann auf eine behindertengerechte Bauweise verzichtet werden, wenn der Aufwand und die Mehrkosten unverhältnismässig wären oder denkmalpflegerische Gründe dagegen sprechen.
+<sup>4</sup> Die Bewilligungsbehörde kann Ausnahmen bei Umbauten oder bei Nutzungsänderungen gestatten, wenn der Aufwand und die Mehrkosten unverhältnismässig wären oder andere überwiegende öffentliche Interessen dagegensprechen.
 
-<sup>5</sup> Bei Parkplätzen von öffentlichen Gebäuden und Gebäuden mit Publikumsverkehr sind Parkfelder für Rollstuhlbenützerinnen und -benützer in der Nähe der Eingänge vorzusehen und deutlich zu kennzeichnen.
+<sup>5</sup> Parkplätze von öffentlich zugänglichen Bauten und Anlagen, von Mehrfamilienhäusern mit mehr als 6 Wohnungen und Gebäuden mit mehr als 50 Arbeitsplätzen sind mit rollstuhlgerechten Parkfeldern in der Nähe des Eingangs zu versehen. Diese Parkfelder sind deutlich zu kennzeichnen.
+
+<sup>6</sup> Der Regierungsrat bezeichnet in der Verordnung die einschlägigen Definitionen und die massgeblichen Regelwerke.
 
 ## 5. Bestandesgarantie, Ausnahmen von den allgemeinen Bauvorschriften und Bauen ausserhalb der Bauzone
 
@@ -1733,8 +1735,8 @@ Fundstelle: GS 33.0289
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17468)
-- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/17469)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19558)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/19559)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1860,6 +1862,14 @@ Fundstelle: GS 33.0289
 | 30.06.2022 | 01.01.2023 | § 126 Abs. 1 | geändert | GS 2022.088 |
 | 30.06.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.088 |
 | 30.06.2022 | 01.01.2023 | Anhang 2 | Inhalt geändert | GS 2022.088 |
+| 26.01.2023 | 01.01.2024 | § 108 | Titel geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 108 Abs. 1 | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 108 Abs. 2 | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 108 Abs. 3 | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 108 Abs. 4 | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 108 Abs. 5 | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 108 Abs. 6 | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
 | 30.03.2023 | 01.09.2023 | § 53 Abs. 5 | geändert | GS 2023.057 |
 | 30.03.2023 | 01.09.2023 | § 53 Abs. 5, Bst. a. | eingefügt | GS 2023.057 |
 | 30.03.2023 | 01.09.2023 | § 53 Abs. 5, Bst. b. | eingefügt | GS 2023.057 |
