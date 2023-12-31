@@ -4,7 +4,7 @@ nr: "II A/2/3"
 title: "Landratsverordnung"
 short: "LRV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.2.3"
-version_date: "2022-01-01"
+version_date: "2024-01-01"
 type: "Dekret"
 adopted: "1994-04-13"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (LRV)
 
-Vom 13.04.1994 (Stand 01.01.2022)
+Vom 13.04.1994 (Stand 01.01.2024)
 
 Der Landrat des Kantons Glarus,
 
@@ -1328,6 +1328,13 @@ beschliesst:
 
 <sup>1</sup> Die Entschädigung der Ratsmitglieder richtet sich nach der Lohnverordnung.
 
+### Art. 133a Fraktionen <a id="art-133a"></a>
+
+<sup>1</sup> Die Fraktionen erhalten:
+
+- a. einen Grundbeitrag von 500 Franken pro Jahr; und
+- b. einen Beitrag von 50 Franken pro Mitglied und Jahr.
+
 ### Art. 134–137 … <a id="art-134"></a> <a id="art-135"></a> <a id="art-136"></a> <a id="art-137"></a>
 
 ## 10. Schlussbestimmungen
@@ -1337,6 +1344,10 @@ beschliesst:
 <sup>1</sup> Bei Versorgungsstörungen oder schweren Mangellagen im Sinne des Bundesgesetzes über die wirtschaftliche Landesversorgung, bei Katastrophen oder kriegerischen Ereignissen ist der Landrat, soweit und solange es die Zwecke des Notrechtsgesetzes[^art_138-1] erfordern, an die Vorschriften der Artikel 7 (Fristen), 8 (Ort und Termine), 10 Absatz 2 (Traktandenliste), 11 Absatz 1 (Beschlussfähigkeit), 13 Absatz 1 (Öffentlichkeit), 105 (zweite Lesung), 116 Absatz 3 und 119 Absatz 1 Buchstabe f (Mindestzahl bei Wahlen) nicht gebunden.
 
 [^art_138-1]: GS [V H/2](https://gesetze.gl.ch/data/V-H.2/de)
+
+### Art. 138a Übergangsbestimmung zur Änderung vom 22. November 2023 <a id="art-138a"></a>
+
+<sup>1</sup> Der Fraktionsbeitrag nach Artikel 133a wird erstmals für das Amtsjahr 2024/2025 ausgerichtet.
 
 ### Art. 139 … <a id="art-139"></a>
 
@@ -1568,3 +1579,5 @@ SBE V/7 367
 | 04.12.2019 | 01.09.2021 | Art. 127a | eingefügt | SBE 2021 19 |
 | 04.12.2019 | 01.09.2021 | Art. 128 | aufgehoben | SBE 2021 19 |
 | 04.12.2019 | 01.01.2022 | Art. 15a Abs. 3 | geändert | SBE 2021 34 |
+| 22.11.2023 | 01.01.2024 | Art. 133a | eingefügt | SBE 2023 41 |
+| 22.11.2023 | 01.01.2024 | Art. 138a | eingefügt | SBE 2023 41 |
