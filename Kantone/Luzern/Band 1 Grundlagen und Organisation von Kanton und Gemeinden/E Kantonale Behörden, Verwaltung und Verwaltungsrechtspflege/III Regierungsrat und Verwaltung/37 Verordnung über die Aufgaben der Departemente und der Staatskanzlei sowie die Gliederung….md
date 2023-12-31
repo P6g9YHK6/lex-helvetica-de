@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2023-11-01"
+version_date: "2024-01-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.11.2023)
+vom 06.05.2003 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -126,7 +126,7 @@ beschliesst:
 - h. Organisation und Durchführung von Wahlen und Abstimmungen,
 - i. Bürgerrechts- und Zivilstandswesen,
 - j. Zivilsachen,
-- k. Handelsregisterwesen,
+- k. Handelsregisterwesen und Legalisationen,
 - l. Archivwesen,
 - m. Schutz und Sicherheit der Bevölkerung und ihrer Güter sowie Gewährleistung von Ruhe und Ordnung,
 - n. Gewerbepolizei,
@@ -153,7 +153,7 @@ beschliesst:
 - e. Koordination von departementsübergreifenden Geschäften gemäss besonderen Weisungen des Regierungsrates,
 - f. Herausgabe der amtlichen Publikationen,
 - g. Organisation der offiziellen Anlässe des Regierungsrates und des Kantonsrates (Protokolldienst),
-- h. Rechtskraftbescheinigungen und Legalisationen,
+- h. Rechtskraftbescheinigungen,
 - i. zentrale Dienste (Postdienst, Telefonzentrale).
 
 [^art_7-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
@@ -282,3 +282,5 @@ G 2003 127
 | 19.11.2019 | 01.01.2020 | § 7 Abs. 1, b<sup>bis</sup>. | aufgehoben | G 2019-057 |
 | 23.08.2021 | 01.09.2021 | § 8 Abs. 1, f., 1. | geändert | G 2021-055 |
 | 15.11.2022 | 01.11.2023 | § 8 Abs. 1, b., 5. | geändert | G 2022-067 |
+| 14.11.2023 | 01.01.2024 | § 6 Abs. 1, k. | geändert | G 2023-089 |
+| 14.11.2023 | 01.01.2024 | § 7 Abs. 1, h. | geändert | G 2023-089 |
