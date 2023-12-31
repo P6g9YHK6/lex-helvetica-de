@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [0.423.136.1](0.423.136.1%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20EPOS%20ERIC%20%282023%29.md) | Erklärung der Schweiz vom 11. April 2023 über ihren Beitritt zu EPOS ERIC |  | 2023-06-28 | 2023-06-28 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.137](0.423.137%20Satzung%20des%20Konsortiums%20f%C3%BCr%20eine%20Europ%C3%A4ische%20Forschungsinfrastruktur%20f%C3%BCr%20ein%20Integriertes%E2%80%A6%20%28ERIC%20ICOS%29.md) | Satzung des Konsortiums für eine Europäische Forschungsinfrastruktur für ein Integriertes Kohlenstoffbeobachtungssystem vom 20. November 2015 (ERIC ICOS) |  | 2023-08-02 | 2023-08-02 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.137.1](0.423.137.1%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20ICOS%20ERIC%20%282023%29.md) | Erklärung der Schweiz vom 11. April 2023 über ihren Beitritt zu ICOS ERIC |  | 2023-08-02 | 2023-08-02 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
+| [0.423.14](0.423.14%20Abkommen%20mit%20dem%20Institut%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20%C3%BCber%20die%20wissenschaftliche%E2%80%A6%20%282024%29.md) | Abkommen vom 6. Juni 2024 zwischen der Schweizerischen Eidgenossenschaft und dem Institut Max von Laue-Paul Langevin (ILL) über die wissenschaftliche Mitgliedschaft der Schweiz ab 2024 |  | 2024-01-01 | 2024-01-01 ([AS 2024 510](https://fedlex.data.admin.ch/eli/oc/2024/510)) |
 | [0.423.31](0.423.31%20Vollzugs%C3%BCbereinkommen%20%C3%BCber%20ein%20Programm%20f%C3%BCr%20die%20Entwicklung%20und%20Erprobung%20von%20Sonnen-Heiz%E2%80%A6%20%281976%29.md) | Vollzugsübereinkommen vom 20. Dezember 1976 über ein Programm für die Entwicklung und Erprobung von Sonnen-Heiz- und -Kühlsystemen (mit Anhängen) |  | 1980-02-22 | 1980-02-22 ([AS 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.32](0.423.32%20Vollzugs%C3%BCbereinkommen%20%C3%BCber%20die%20Erstellung%20eines%20Projekts%20f%C3%BCr%20kleine%20Sonnenkraftwerke%20%281977%29.md) | Vollzugsübereinkommen vom 6. Oktober 1977 über die Erstellung eines Projekts für kleine Sonnenkraftwerke (mit Anhängen) |  | 1980-02-22 | 1980-02-22 ([AS 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.51](0.423.51%20Vollzugs%C3%BCbereinkommen%20%C3%BCber%20ein%20Programm%20f%C3%BCr%20Forschung%20und%20Entwicklung%20von%20k%C3%BCnstlichen%E2%80%A6%20%28mit%20Anhang%29.md) | Vollzugsübereinkommen vom 6. Oktober 1977 über ein Programm für Forschung und Entwicklung von künstlichen geothermischen Energiesystemen (mit  Anhang) |  | 1980-02-22 | 1980-02-22 ([AS 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
