@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [481.51](481.51%20Vereinbarung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Motorfahrzeugpr%C3%BCfstation%20beider%20Basel.md) | Vereinbarung über die Gebühren der Motorfahrzeugprüfstation beider Basel |  | 2005-01-01 | 2018-01-01 ([BL 2017.071](https://bl.clex.ch/api/de/change_documents/file_dictionaries/405/pdf_file)) |
 | [481.52](481.52%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%2C%20Basel-Landschaft%20und%20Aargau%20%C3%BCber%20die%20Durchf%C3%BChrung%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt, Basel-Landschaft und Aargau über die Durchführung der amtlichen Nachkontrollen von Fahrzeugen |  | 1997-07-01 | 1997-07-01 |
 | [482](482%20Gesetz%20%C3%BCber%20Beitr%C3%A4ge%20an%20Fahrdienste%20f%C3%BCr%20mobilit%C3%A4tseingeschr%C3%A4nkte%20Personen%20%28Fahrdienstgesetz%29.md) | Gesetz über Beiträge an Fahrdienste für mobilitätseingeschränkte Personen | Fahrdienstgesetz | 2024-01-01 | 2024-01-01 ([BL 2023.089](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1071/pdf_file)) |
+| [482.11](482.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Beitr%C3%A4ge%20an%20Fahrdienste%20f%C3%BCr%20mobilit%C3%A4tseingeschr%C3%A4nkte%E2%80%A6%20%28Vo%20Fahrdienstgesetz%29.md) | Verordnung zum Gesetz über Beiträge an Fahrdienste für mobilitätseingeschränkte Personen | Vo Fahrdienstgesetz | 2024-01-01 | 2024-01-01 ([BL 2023.092](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1074/pdf_file)) |
 | [483.1](483.1%20Dekret%20%C3%BCber%20das%20Angebot%20im%20regionalen%20Personenverkehr%20%28Angebotsdekret%29.md) | Dekret über das Angebot im regionalen Personenverkehr | Angebotsdekret | 1998-01-01 | 2020-10-02 ([BL 2020.076](https://bl.clex.ch/api/de/change_documents/file_dictionaries/688/pdf_file)) |
 | [486.1](486.1%20Dekret%20betreffend%20die%20kantonale%20Zust%C3%A4ndigkeitsordnung%20zum%20Eidg.%20Luftfahrtgesetz.md) | Dekret betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtgesetz |  | 1952-11-20 | 2015-01-01 ([BL 2014.048](https://bl.clex.ch/api/de/change_documents/file_dictionaries/52/pdf_file)) |
 | [486.21](486.21%20Vereinbarung%20betreffend%20Zusammenarbeit%20bei%20der%20Wahrung%E2%80%A6%20%28Zusammenarbeits-Vereinbarung%29.md) | Vereinbarung betreffend Zusammenarbeit bei der Wahrung der schweizerischen Interessen auf dem binationalen Flughafen Basel-Mülhausen | Zusammenarbeits-Vereinbarung | 1998-06-11 | 1998-06-11 |
