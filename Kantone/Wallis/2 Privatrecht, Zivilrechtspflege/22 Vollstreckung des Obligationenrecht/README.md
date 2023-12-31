@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [221.602](221.602%20Beschluss%20betreffend%20den%20Erlass%20eines%20Normalarbeitsvertrags%20f%C3%BCr%20hauswirtschaftliche%20Arbeitnehmer.md) | Beschluss betreffend den Erlass eines Normalarbeitsvertrags für hauswirtschaftliche Arbeitnehmer |  | 2021-05-01 | 2023-01-01 ([VS RO/AGS 2023-031](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2062/pdf_file)) |
 | [221.604](221.604%20Beschluss%20%C3%BCber%20den%20Erlass%20eines%20Normalarbeitsvertrags%20f%C3%BCr%20das%20Personal%20von%20Seilbahnen%2C%20Sesselliften%E2%80%A6.md) | Beschluss über den Erlass eines Normalarbeitsvertrags für das Personal von Seilbahnen, Sesselliften, Skiliften und ähnlichen Betrieben |  | 2022-09-15 | 2023-01-01 ([VS RO/AGS 2022-084](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1905/pdf_file)) |
 | [221.605](221.605%20Beschluss%20%C3%BCber%20den%20Erlass%20eines%20Normalarbeitsvertrags%20mit%20zwingenden%20Mindestl%C3%B6hnen%20f%C3%BCr%20das%20Personal%E2%80%A6.md) | Beschluss über den Erlass eines Normalarbeitsvertrags mit zwingenden Mindestlöhnen für das Personal von Seilbahnen, Sesselliften, Skiliften und ähnlichen Betrieben |  | 2023-01-01 | 2023-06-01 ([VS RO/AGS 2022-083](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1903/pdf_file)) |
+| [221.606](221.606%20Beschluss%20%C3%BCber%20den%20Erlass%20eines%20Normalarbeitsvertrags%20f%C3%BCr%20das%20Personal%20der%20Ingenieur-%2C%20Architektur%E2%80%A6.md) | Beschluss über den Erlass eines Normalarbeitsvertrags für das Personal der Ingenieur-, Architektur- und anderen Planungsbüros des Kantons Wallis |  | 2024-01-01 | 2024-01-01 ([VS RO/AGS 2023-128](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2278/pdf_file)) |
