@@ -3,7 +3,7 @@ canton: "BL"
 nr: "640"
 title: "Bildungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/640"
-version_date: "2023-10-01"
+version_date: "2024-01-01"
 type: "Gesetz"
 adopted: "2002-06-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.10.2023)
+Vom 06.06.2002 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -146,7 +146,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - d. die berufliche Grundbildung in Berufsfachschulen, Lehrbetrieben und Überbetrieblichen Kursen;
 - e. die Fachmittelschule;
 - f. das Gymnasium;
-- g. die Spezielle Förderung bis zur Beendigung der Sekundarstufe I;
+- g. die Spezielle Förderung bis zur Beendigung der Sekundarstufe II;
 - h. die Sonderschulung;
 - i. die Musikschule;
 - j. die Tertiärstufe;
@@ -302,7 +302,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Die Einwohnergemeinden können ihre Schulen und den Schulsozialdienst auf der Primarstufe mit anderen Einwohnergemeinden führen. Sie können Teile ihres Unterrichtsangebots an der Musikschule Privatschulen übertragen, sofern diese die an die öffentliche Musikschule gestellten Anforderungen erfüllen.
 
-<sup>2</sup> Der Kanton kann Schulen zusammen mit anderen Kantonen führen. Er kann Teile seines Bildungsangebots Privatschulen oder weiteren Leistungserbringenden im Bildungsbereich übertragen, sofern diese die an die öffentlichen Schulen gestellten Anforderungen erfüllen.
+<sup>2</sup> Der Kanton kann Schulen sowie bei Bedarf die betriebliche Grundbildung in der Berufsbildung zusammen mit anderen Kantonen führen. Er kann Teile seines Bildungsangebots Privatschulen oder weiteren Leistungserbringenden übertragen, sofern diese die an die öffentlichen Schulen gestellten Anforderungen erfüllen bzw. die Anforderungen an die berufliche Grundbildung gemäss Bundesgesetzgebung erfüllen.
+
+<sup>2a</sup> Der Kanton kann Beratungsangebote für Schülerinnen und Schülern mit einer Behinderung sowie für deren Erziehungsberechtige an Private übertragen.
 
 <sup>2<sup>bis</sup></sup> Die Einwohnergemeinden können ihre Schulsozialdienste anderen Einwohnergemeinden, dem Kanton oder Privaten übertragen, und der Kanton kann seine Schulsozialdienste Einwohnergemeinden oder Privaten übertragen.
 
@@ -604,11 +606,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ### 2.7 Spezielle Förderung
 
-#### § 43 Ziel <a id="art-43"></a>
+#### 2.7.1 Volksschule
+
+##### § 43 Ziel <a id="art-43"></a>
 
 <sup>1</sup> Die Spezielle Förderung hilft Schülerinnen und Schülern mit einer speziellen Begabung, einer Lernbeeinträchtigung, einem Lernrückstand oder besonderen sozialen bzw. emotionalen Lernbedürfnissen, ihre Fähigkeiten so weit als möglich innerhalb der öffentlichen Schulen zu entwickeln.
 
-#### § 44 Angebot an der Volksschule <a id="art-44"></a>
+##### § 44 Angebot an der Volksschule <a id="art-44"></a>
 
 <sup>1</sup> Die Spezielle Förderung umfasst an der Volksschule:
 
@@ -627,7 +631,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Das Nähere regelt die Verordnung.
 
-#### § 45 Inanspruchnahme und Zuweisung <a id="art-45"></a>
+##### § 45 Inanspruchnahme und Zuweisung <a id="art-45"></a>
 
 <sup>1</sup> Die Aufnahme einer Integrativen Speziellen Förderung mit individuellen Lernzielen, der Beschulung in einer Kleinklasse, der Logopädie oder einer Privatschule setzt eine vorherige Abklärung durch eine vom Kanton bestimmte Fachstelle voraus.
 
@@ -645,7 +649,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>5</sup> Das Nähere regelt die Verordnung.
 
-#### § 46 Spezielle Förderung an Privatschulen und in Spezialangeboten <a id="art-46"></a>
+##### § 46 Spezielle Förderung an Privatschulen und in Spezialangeboten <a id="art-46"></a>
 
 <sup>1</sup> Die Bildungs-, Kultur- und Sportdirektion kann ein Angebot der Speziellen Förderung einer Privatschule oder weiteren Leistungserbringenden im Bildungsbereich übertragen. Vorrang haben Massnahmen der Speziellen Förderung innerhalb der öffentlichen Schulen des Kantons und der Einwohnergemeinden.
 
@@ -656,6 +660,51 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>4</sup> Zur Förderung von besonders sportbegabten Jugendlichen können Sportklassen geführt werden.
 
 <sup>5</sup> Das Angebot und die Aufnahmebedingungen regelt die Verordnung.
+
+#### 2.7.2 Sekundarstufe II
+
+##### § 46a Angebot <a id="art-46a"></a>
+
+<sup>1</sup> Die Spezielle Förderung auf der Sekundarstufe II umfasst:
+
+- a. Förderangebot in der beruflichen Grundbildung für besonders befähigte Lernende oder Lernende mit Lernschwierigkeiten bzw. Behinderungen gemäss Art. 18 des Bundesgesetzes über die Berufsbildung[^art_46a-1] in Verbindung mit Art. 10 der Verordnung über die Berufsbildung[^art_46a-2];
+- b. Deutsch als Zweitsprache für ausländische bzw. fremdsprachige Schülerinnen, Schüler und Lernende;
+- c. Förderangebot Französisch für Schülerinnen, Schüler und Lernende, die infolge Wohnsitzwechsel nicht über ausreichende Französischkenntnisse verfügen;
+- d. Logopädie;
+- e. Begabungsförderung an den Gymnasien und Fachmittelschulen.
+
+<sup>2</sup> Für Schülerinnen, Schüler und Lernende mit einer Invalidität gelten die Bestimmungen über die erstmalige berufliche Ausbildung der Invalidengesetzgebung (Art. 16 des Bundesgesetzes über die Invalidenversicherung[^art_46a-3] in Verbindung mit Art. 5 der Verordnung über die Invalidenversicherung[^art_46a-4]).
+
+<sup>3</sup> Bei Vorliegen einer von der Invalidenversicherung nicht anerkannten Behinderung kann die Bildungs-, Kultur- und Sportdirektion individuelle Unterstützungsangebote vorsehen.
+
+<sup>4</sup> Der Anspruch auf Spezielle Förderung vermittelt keinen Anspruch auf einen bestimmten Bildungsabschluss auf der Sekundarstufe II oder die Erhöhung der Qualifikationsstufe.
+
+<sup>5</sup> Das Nähere regelt die Verordnung.
+
+[^art_46a-1]: [SR 412.10](https://db.clex.ch/link/Bund/412.10/de)
+[^art_46a-2]: [SR 412.101](https://db.clex.ch/link/Bund/412.101/de)
+[^art_46a-3]: [SR 831.20](https://db.clex.ch/link/Bund/831.20/de)
+[^art_46a-4]: [SR 831.201](https://db.clex.ch/link/Bund/831.201/de)
+
+##### § 46b Inanspruchnahme <a id="art-46b"></a>
+
+<sup>1</sup> Die Inanspruchnahme der Logopädie richtet sich nach § 45.
+
+<sup>2</sup> Die weiteren Massnahmen der Speziellen Förderung gemäss § 46a Abs. 1 legt die Schulleitung fest und weist diese zu.
+
+<sup>3</sup> Für Leistungen der Invalidenversicherung gilt der Kriterien- und Bewilligungskatalog der Invalidenversicherung.
+
+<sup>4</sup> Die Aufnahme einer individuellen Unterstützungsmassnahme gemäss § 46a Abs. 3 setzt eine vorherige Abklärung durch eine vom Kanton bestimmte Fachstelle voraus.
+
+<sup>5</sup> Die Abklärung erfolgt im Einverständnis mit den Erziehungsberechtigten oder den volljährigen Schülerinnen, Schülern oder Lernenden.
+
+<sup>6</sup> Über die Aufnahme der Unterstützungsmassnahme entscheidet die Bildungs-, Kultur- und Sportdirektion auf Antrag der Fachstelle. Vorrang haben Massnahmen der Invalidenversicherung.
+
+##### § 46c Spezialangebote <a id="art-46c"></a>
+
+<sup>1</sup> Zur Förderung von besonders sportbegabten Jugendlichen können Sportklassen geführt werden.
+
+<sup>2</sup> Die Verordnung regelt das Angebot und die Aufnahmebedingungen.
 
 ### 2.8 Sonderschulung
 
@@ -852,7 +901,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>2</sup> Das Schulprogramm gibt insbesondere Auskunft über:
 
 - a. das pädagogische und organisatorische Konzept der Schule;
-- b. die Massnahmen zur Integration;
+- b. die Massnahmen zur Umsetzung der Förderung bei besonderem Bildungsbedarf;
 - c. die interne Evaluation;
 - d. den Einsatz der im Rahmen des Budgets zugesprochenen Mittel;
 - e. die Form der Mitsprache der Schülerinnen und Schüler;
@@ -1673,7 +1722,7 @@ Fundstelle: GS 34.0637
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/18726)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19579)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1962,6 +2011,16 @@ Fundstelle: GS 34.0637
 | 15.09.2022 | 01.04.2023 | § 111 Abs. 2 | geändert | GS 2023.018 |
 | 15.09.2022 | 01.04.2023 | § 111b | eingefügt | GS 2023.018 |
 | 15.09.2022 | 01.04.2023 | Anhang 1 | Inhalt geändert | GS 2023.018 |
+| 26.01.2023 | 01.01.2024 | § 6 Abs. 1, Bst. g. | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 16 Abs. 2 | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 16 Abs. 2a | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Titel 2.7.1 | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Titel 2.7.2 | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 46a | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 46b | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 46c | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 59 Abs. 2, Bst. b. | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
 | 14.09.2023 | 01.10.2023 | § 59b Abs. 1, Bst. a. | geändert | GS 2023.080 |
 | 14.09.2023 | 01.10.2023 | § 59d Abs. 1 | geändert | GS 2023.080 |
 | 14.09.2023 | 01.10.2023 | § 59d Abs. 2 | totalrevidiert | GS 2023.080 |
