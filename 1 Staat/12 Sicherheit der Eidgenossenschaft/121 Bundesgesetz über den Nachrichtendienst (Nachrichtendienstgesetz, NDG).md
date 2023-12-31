@@ -3,8 +3,8 @@ sr: "121"
 title: "Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG)"
 short: "NDG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20230901/de"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20240101/de"
+version_date: "2024-01-01"
 type: "Bundesgesetz"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Nachrichtendienstgesetz, NDG)
 
-vom 25. September 2015 (Stand am 1. September 2023)
+vom 25. September 2015 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -25,7 +25,7 @@ nach Einsicht in die Botschaft des Bundesrates vom 19. Februar 2014[^preamble-3]
 
 beschliesst:
 
-[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 [^preamble-2]: Fassung gemäss Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^preamble-3]: [BBl **2014** 2105](https://fedlex.data.admin.ch/eli/fga/2014/407)
 
@@ -97,7 +97,7 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
   - 1. Terrorismus,
   - 2. verbotenem Nachrichtendienst,
   - 3. der Weiterverbreitung nuklearer, biologischer oder chemischer Waffen, einschliesslich ihrer Trägersysteme, sowie aller zur Herstellung dieser Waffen notwendigen zivil und militärisch verwendbaren Güter und Technologien (NBC-Proliferation) oder dem illegalen Handel mit radioaktiven Substanzen, Kriegsmaterial und anderen Rüstungsgütern,
-  - 4. Angriffen auf Informations-, Kommunikations-, Energie-, Transport- und weitere Infrastrukturen, die für das Funktionieren von Gesellschaft, Wirtschaft und Staat unerlässlich sind (kritische Infrastrukturen),
+  - 4.[^art_6-1] Angriffen auf die Trinkwasser- und Energieversorgung, Informations-, Kommunikations- und Transportinfrastrukturen sowie weitere Prozesse, Systeme und Einrichtungen, die essenziell für das Funktionieren der Wirtschaft beziehungsweise das Wohlergehen der Bevölkerung sind (kritische Infrastrukturen),
   - 5. gewalttätigem Extremismus;
 - a.
 - b. zur Feststellung, Beobachtung und Beurteilung von sicherheitspolitisch bedeutsamen Vorgängen im Ausland;
@@ -116,6 +116,8 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
 
 <sup>7</sup> Er schützt seine Mitarbeiterinnen und Mitarbeiter, seine Einrichtungen, seine Quellen und die von ihm bearbeiteten Daten.
 
+[^art_6-1]: Fassung gemäss Anhang 1 Ziff. 2 des Informationssicherheitsgesetz vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 ([AS **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [BBl **2017** 2953](https://fedlex.data.admin.ch/eli/fga/2017/647)).
+
 #### Art. 7 Schutz- und Sicherheitsmassnahmen <a id="art-7"></a>
 
 <sup>1</sup> Der NDB trifft Massnahmen, um den Schutz und die Sicherheit seiner Mitarbeiterinnen und Mitarbeiter, seiner Einrichtungen und der von ihm bearbeiteten Daten zu gewährleisten. Er kann dazu:
@@ -131,7 +133,7 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
 
 <sup>2</sup> Der NDB betreibt ein gesichertes Computernetzwerk für seine Informationssysteme, die besonders gegen Zugriffe Unbefugter geschützt werden müssen.
 
-[^art_7-1]: [SR **784.10**](https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187)
+[^art_7-1]: [SR **784.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9171)
 
 #### Art. 8 Bewaffnung <a id="art-8"></a>
 
@@ -219,7 +221,7 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
 
 <sup>5</sup> Die Massnahmen nach den Absätzen 3 und 4 sind auf den Zeitraum der konkreten Gefährdung begrenzt. Ausnahmsweise kann von einer zeitlichen Begrenzung abgesehen oder eine zeitlich begrenzte Massnahme in eine unbegrenzte umgewandelt werden, wenn die Risiken für die Betroffenen besonders gross sind und damit gerechnet werden muss, dass sie fortbestehen.
 
-[^art_15-1]: [SR **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
+[^art_15-1]: [SR **831.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10002)
 
 #### Art. 16 Personen- undSachfahndungsausschreibungen <a id="art-16"></a>
 
@@ -234,8 +236,8 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
 
 <sup>3</sup> Die Ausschreibung darf nicht vorgenommen werden, um das Fahrzeug einer Drittperson zu überwachen, die einer der in den Artikeln 171–173 der Strafprozessordnung (StPO)[^art_16-2] genannten Berufsgruppen angehört.
 
-[^art_16-1]: [SR **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
-[^art_16-2]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_16-1]: [SR **361**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6307)
+[^art_16-2]: [SR **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
 
 ### 2. Abschnitt: Legendierungen und Tarnidentitäten
 
@@ -293,9 +295,9 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
 
 <sup>5</sup> Der Bundesrat bestimmt in einer Verordnung die Organisationen, die zu Auskünften verpflichtet sind; darunter fallen namentlich Organisationen des öffentlichen und privaten Rechts, die nicht der Bundesverwaltung angehören, soweit sie Erlasse oder erstinstanzliche Verfügungen im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_19-3] erlassen oder soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen; ausgenommen sind Kantone.
 
-[^art_19-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_19-2]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_19-3]: [SR **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
+[^art_19-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_19-2]: [SR **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_19-3]: [SR **172.021**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5059)
 
 #### Art. 20 Besondere Auskunfts- und Meldepflicht <a id="art-20"></a>
 
@@ -318,7 +320,7 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
 
 <sup>4</sup> Der Bundesrat legt in einer nicht öffentlichen Liste fest, welche Vorgänge und Feststellungen dem NDB unaufgefordert zu melden sind. Er umschreibt den Umfang der Meldepflicht und das Verfahren der Auskunftserteilung.
 
-[^art_20-1]: [SR **955.0**](https://fedlex.data.admin.ch/eli/cc/1998/892_892_892)
+[^art_20-1]: [SR **955.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11599)
 [^art_20-2]: Die Berichtigung der RedK der BVers vom 12. März 2020, publiziert am 24. März 2020 betrifft nur den französischen Text ([AS **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
 #### Art. 21 Berufsgeheimnis <a id="art-21"></a>
@@ -331,7 +333,7 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 
 <sup>2</sup> Bei Meinungsverschiedenheiten zwischen dem NDB und einer Organisation, einem Organ oder einer Behörde, die oder das nicht der Bundesverwaltung angehört, über eine Auskunftspflicht nach Artikel 19 oder 20 entscheidet das Bundesverwaltungsgericht nach Artikel 36*a* des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^art_22-1].
 
-[^art_22-1]: [SR **173.32**](https://fedlex.data.admin.ch/eli/cc/2006/352)
+[^art_22-1]: [SR **173.32**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5621)
 
 #### Art. 23 Meldungen und Auskünfte von Dritten <a id="art-23"></a>
 
@@ -358,7 +360,7 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 
 <sup>2</sup> Der NDB kann ferner Auskünfte nach Artikel 15 des Bundesgesetzes vom 18. März 2016[^art_25-1] betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) einholen.[^art_25-2]
 
-[^art_25-1]: [SR **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)
+[^art_25-1]: [SR **780.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9117)
 [^art_25-2]: Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
 
 ### 4. Abschnitt: Genehmigungspflichtige Beschaffungsmassnahmen
@@ -380,7 +382,7 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 <sup>2</sup> Die Massnahmen werden verdeckt durchgeführt; die betroffene Person wird darüber nicht in Kenntnis gesetzt.
 
 [^art_26-1]: Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
-[^art_26-2]: [SR **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)
+[^art_26-2]: [SR **780.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9117)
 [^art_26-3]: Eingefügt durch Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
 
 #### Art. 27 Grundsatz <a id="art-27"></a>
@@ -401,7 +403,7 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 
 <sup>2</sup> Die Massnahme darf nicht angeordnet werden, wenn die Drittperson einer der in den Artikeln 171–173 StPO[^art_28-1] genannten Berufsgruppen angehört.
 
-[^art_28-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_28-1]: [SR **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
 
 #### Art. 29 Genehmigungsverfahren <a id="art-29"></a>
 
@@ -514,7 +516,7 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 
 <sup>7</sup> Der NDB sorgt für den Schutz seiner im Ausland eingesetzten Mitarbeiterinnen und Mitarbeiter.
 
-[^art_36-1]: [SR **833.1**](https://fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043)
+[^art_36-1]: [SR **833.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10252)
 
 #### Art. 37 Eindringen in Computersysteme und Computernetzwerke <a id="art-37"></a>
 
@@ -721,7 +723,10 @@ Der NDB weist eingehende Daten wie folgt zu:
 - a. die Mitarbeiterinnen und Mitarbeiter des NDB auf die Daten nach Absatz 3 Buchstaben a und b, sofern sie mit dem frühzeitigen Erkennen und Verhindern von Bedrohungen für die Schweiz und ihre Bevölkerung beauftragt sind;
 - b. die Mitarbeiterinnen und Mitarbeiter der kantonalen Vollzugsbehörden zur Erfüllung ihrer Aufgaben nach diesem Gesetz sowie zur Bearbeitung und Weitergabe ihrer Daten aus Vorabklärungen und ihrer Berichte an den NDB und an andere kantonale Vollzugsbehörden; Zugriff auf die Daten nach Absatz 3 Buchstabe c haben ausschliesslich die Mitarbeiterinnen und Mitarbeiter der kantonalen Vollzugsbehörde, welche die Vorabklärungen durchgeführt hat, sowie die Mitarbeiterinnen und Mitarbeiter der Qualitätssicherungsstelle des NDB;
 - c. die Mitarbeiterinnen und Mitarbeiter des Bundesamtes für Polizei auf die Daten nach Absatz 3 Buchstabe a zur Durchführung sicherheits-, kriminal- und verwaltungspolizeilicher Aufgaben und zur Überprüfung von Verdachtsfällen von Geldwäscherei und Terrorfinanzierung bei Meldungen von schweizerischen Finanzinstituten;
-- d. die Mitarbeiterinnen und Mitarbeiter der für die Informations- und Objektsicherheit zuständigen Dienststelle des VBS auf die Daten nach Absatz 3 Buchstabe a zur Durchführung von Personensicherheitsprüfungen.
+- d.[^art_51-1] die Mitarbeiterinnen und Mitarbeiter der für die Durchführung der Personensicherheitsprüfungen zuständigen Fachstellen nach Artikel 31 Absatz 2 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^art_51-2] auf die Daten nach Absatz 3 Buchstabe a zur Durchführung von Personensicherheitsprüfungen und von Prüfungen der Vertrauenswürdigkeit sowie zur Beurteilung des Gewaltpotenzials.
+
+[^art_51-1]: Fassung gemäss Anhang 1 Ziff. 2 des Informationssicherheitsgesetz vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 ([AS **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [BBl **2017** 2953](https://fedlex.data.admin.ch/eli/fga/2017/647)).
+[^art_51-2]: [SR **128**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40013)
 
 #### Art. 52 GEVER NDB <a id="art-52"></a>
 
@@ -805,8 +810,8 @@ Der NDB weist eingehende Daten wie folgt zu:
 - c. die Aufbewahrungsdauer der Daten und das Verfahren der Datenvernichtung;
 - d. die Datensicherheit.
 
-[^art_58-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
-[^art_58-2]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_58-1]: [SR **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
+[^art_58-2]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; [SR **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)).
 
 ### 4. Abschnitt: Besondere Bestimmungen über den Datenschutz
 
@@ -824,8 +829,8 @@ Der NDB stellt vor jeder Bekanntgabe von Personendaten oder Produkten sicher, da
 
 <sup>4</sup> Der NDB weist die Strafverfolgungsbehörden auf die Herkunft der Daten hin. Das weitere Verfahren richtet sich nach der StPO[^art_60-1] oder dem Militärstrafprozess vom 23. März 1979[^art_60-2].
 
-[^art_60-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
-[^art_60-2]: [SR **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
+[^art_60-1]: [SR **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
+[^art_60-2]: [SR **322.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6248)
 
 #### Art. 61 Bekanntgabe von Personendaten an ausländische Behörden <a id="art-61"></a>
 
@@ -847,9 +852,9 @@ Der NDB stellt vor jeder Bekanntgabe von Personendaten oder Produkten sicher, da
 
 <sup>6</sup> Werden die Personendaten in einem rechtlichen Verfahren benötigt, so gelten die massgebenden Bestimmungen über die Rechtshilfe.
 
-[^art_61-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_61-1]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_61-2]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_61-3]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
+[^art_61-3]: [SR **0.101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/3)
 
 #### Art. 62 Bekanntgabe von Personendaten an Dritte <a id="art-62"></a>
 
@@ -878,7 +883,7 @@ Die Bekanntgabe von Personendaten an Dritte ist nur zulässig, wenn:
 
 <sup>5</sup> Personen, über die keine Daten bearbeitet wurden, informiert der NDB spätestens drei Jahre nach Eingang ihres Gesuches über diese Tatsache.
 
-[^art_63-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_63-1]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 #### Art. 64 Prüfung durch den EDÖB <a id="art-64"></a>
 
@@ -892,7 +897,7 @@ Die Bekanntgabe von Personendaten an Dritte ist nur zulässig, wenn:
 
 <sup>5</sup> Legt die gesuchstellende Person glaubhaft dar, dass ihr bei einem Aufschub der Auskunft ein erheblicher, nicht wiedergutzumachender Schaden erwächst, so kann der EDÖB verfügen, dass der NDB ausnahmsweise sofort Auskunft erteilt, sofern damit keine Gefährdung der inneren oder äusseren Sicherheit verbunden ist.[^art_64-5]
 
-[^art_64-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_64-1]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_64-2]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 [^art_64-3]: Aufgehoben durch Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 [^art_64-4]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
@@ -914,7 +919,7 @@ Die Bekanntgabe von Personendaten an Dritte ist nur zulässig, wenn:
 
 Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^art_67-1] gilt nicht für den Zugang zu amtlichen Dokumenten betreffend die Informationsbeschaffung nach diesem Gesetz.
 
-[^art_67-1]: [SR **152.3**](https://fedlex.data.admin.ch/eli/cc/2006/355)
+[^art_67-1]: [SR **152.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4937)
 
 ### 5. Abschnitt: Archivierung
 
@@ -928,7 +933,7 @@ Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^art_67-1] gilt nicht für den 
 
 <sup>4</sup> Er vernichtet die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten und Akten.
 
-[^art_68-1]: [SR **152.1**](https://fedlex.data.admin.ch/eli/cc/1999/354)
+[^art_68-1]: [SR **152.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4931)
 
 ## 5. Kapitel: Dienstleistungen
 
@@ -1013,9 +1018,9 @@ Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^art_67-1] gilt nicht für den 
 
 [^art_74-1]: Fassung gemäss Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^art_74-2]: Fassung gemäss Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
-[^art_74-3]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_74-3]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 [^art_74-4]: Eingefügt durch Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
-[^art_74-5]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_74-5]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 [^art_74-6]: Fassung gemäss Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^art_74-7]: Fassung gemäss Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 
@@ -1050,7 +1055,7 @@ Der NDB stellt durch geeignete Qualitätssicherungs- und Kontrollmassnahmen sich
 
 <sup>4</sup> Das Arbeitsverhältnis der Leiterin oder des Leiters sowie des Personals der unabhängigen Aufsichtsbehörde richtet sich nach dem Bundespersonalgesetz vom 24. März 2000[^art_77-1]. Die Leiterin oder der Leiter untersteht nicht dem Beurteilungssystem nach Artikel 4 Absatz 3 des Bundespersonalgesetzes.[^art_77-2]
 
-[^art_77-1]: [SR **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)
+[^art_77-1]: [SR **172.220.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5345)
 [^art_77-2]: Die Berichtigung der RedK der BVers vom 12. März 2020, publiziert am 24. März 2020 betrifft nur den französischen Text ([AS **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
 #### Art. 78 Aufgaben, Informationsrechte und Empfehlungen der Aufsichtsbehörde <a id="art-78"></a>
@@ -1102,7 +1107,7 @@ Der NDB stellt durch geeignete Qualitätssicherungs- und Kontrollmassnahmen sich
 
 <sup>2</sup> Kantonale parlamentarische Aufsichtsorgane können den Vollzug nach Artikel 85 Absatz 1 überprüfen.
 
-[^art_81-1]: [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)
+[^art_81-1]: [SR **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)
 
 #### Art. 82 Kantonale Aufsicht <a id="art-82"></a>
 
@@ -1118,7 +1123,7 @@ Der NDB stellt durch geeignete Qualitätssicherungs- und Kontrollmassnahmen sich
 
 <sup>6</sup> Der Bundesrat regelt die Unterstützung der kantonalen Dienstaufsicht durch Stellen des Bundes.
 
-[^art_82-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_82-1]: [SR **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)
 
 ### 3. Abschnitt: Rechtsschutz
 
@@ -1132,7 +1137,7 @@ Der NDB stellt durch geeignete Qualitätssicherungs- und Kontrollmassnahmen sich
 
 <sup>4</sup> Gegen Beschwerdeentscheide des Bundesverwaltungsgerichts ist die Beschwerde an das Bundesgericht zulässig. Das Verfahren richtet sich nach dem Bundesgerichtsgesetz vom 17. Juni 2005[^art_83-1].
 
-[^art_83-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_83-1]: [SR **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)
 
 ## 7. Kapitel: Schlussbestimmungen
 
