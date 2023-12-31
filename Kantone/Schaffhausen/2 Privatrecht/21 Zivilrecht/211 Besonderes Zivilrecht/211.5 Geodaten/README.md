@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [211.500](211.500%20Kantonales%20Geoinformationsgesetz%20%28KGeoIG%29.md) | Kantonales Geoinformationsgesetz | KGeoIG | 2014-01-01 | 2014-01-01 |
-| [211.501](211.501%20Kantonale%20Geoinformationsverordnung%20%28KGeoIV%29.md) | Kantonale Geoinformationsverordnung | KGeoIV | 2014-01-01 | 2014-01-01 |
+| [211.501](211.501%20Kantonale%20Geoinformationsverordnung%20%28KGeoIV%29.md) | Kantonale Geoinformationsverordnung | KGeoIV | 2014-01-01 | 2024-01-01 |
