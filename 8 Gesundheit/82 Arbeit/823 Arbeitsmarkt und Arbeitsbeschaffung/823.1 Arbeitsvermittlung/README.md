@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,8 @@
 |---|---|---|---|---|
 | [823.11](823.11%20Bundesgesetz%20%C3%BCber%20die%20Arbeitsvermittlung%20und%20den%20Personalverleih%20%28Arbeitsvermittlungsgesetz%2C%20AVG%29.md) | Bundesgesetz vom 6. Oktober 1989 über die Arbeitsvermittlung und den Personalverleih  (Arbeitsvermittlungsgesetz, AVG) | AVG | 1991-07-01 | 2024-01-01 ([AS 2020 811](https://fedlex.data.admin.ch/eli/oc/2020/149)) |
 | [823.111](823.111%20Verordnung%20%C3%BCber%20die%20Arbeitsvermittlung%20und%20den%20Personalverleih%20%28Arbeitsvermittlungsverordnung%2C%20AVV%29.md) | Verordnung vom 16. Januar 1991 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsverordnung, AVV) | AVV | 1991-07-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
-| [823.111.3](823.111.3%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Unterstellung%20von%20Berufsarten%20unter%20die%20Stellenmeldepflicht%20im%20Jahr%202023.md) | Verordnung des WBF vom 30 November 2022 über die Unterstellung von Berufsarten unter die Stellenmeldepflicht im Jahr 2023 |  | 2023-01-01 | 2023-01-01 ([AS 2022 766](https://fedlex.data.admin.ch/eli/oc/2022/766)) |
+| [823.111.3](823.111.3%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Unterstellung%20von%20Berufsarten%20unter%20die%20Stellenmeldepflicht%20im%20Jahr%202023%20%282022%29.md) | Verordnung des WBF vom 30 November 2022 über die Unterstellung von Berufsarten unter die Stellenmeldepflicht im Jahr 2023 |  | 2023-01-01 | - |
+| [823.111.3](823.111.3%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Unterstellung%20von%20Berufsarten%20unter%20die%20Stellenmeldepflicht%20im%20Jahr%202024.md) | Verordnung des WBF vom 24. November 2023 über die Unterstellung von Berufsarten unter die Stellenmeldepflicht im Jahr 2024 |  | 2024-01-01 | 2024-01-01 ([AS 2023 714](https://fedlex.data.admin.ch/eli/oc/2023/714)) |
 | [823.113](823.113%20Verordnung%20%C3%BCber%20Geb%C3%BChren%2C%20Provisionen%20und%20Kautionen%20im%20Bereich%E2%80%A6%20%28Geb%C3%BChrenverordnung%20AVG%2C%20GebV-AVG%29.md) | Verordnung vom 16. Januar 1991 über Gebühren, Provisionen und Kautionen im Bereich des Arbeitsvermittlungsgesetzes (Gebührenverordnung AVG, GebV-AVG) | GebV-AVG | 1991-07-01 | 2014-01-01 ([AS 2013 5325](https://fedlex.data.admin.ch/eli/oc/2013/848)) |
 | [823.12](823.12%20Bundesgesetz%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Kosten%20der%20Kantone%20f%C3%BCr%20die%20Kontrolle%20der%20Einhaltung%E2%80%A6%20%28BKSG%29.md) | Bundesgesetz vom 27. September 2019 über die Beiträge an die Kosten der Kantone für die Kontrolle der Einhaltung der Stellenmeldepflicht (BKSG) | BKSG | 2020-01-01 | 2020-01-01 ([AS 2020 811](https://fedlex.data.admin.ch/eli/oc/2020/149)) |
 | [823.121](823.121%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Kosten%20der%20Kantone%20f%C3%BCr%20die%20Kontrolle%20der%20Einhaltung%E2%80%A6%20%28BKSV%29.md) | Verordnung vom 26. Februar 2020 über die Beiträge an die Kosten der Kantone für die Kontrolle der Einhaltung der Stellenmeldepflicht (BKSV) | BKSV | 2020-01-01 | 2020-01-01 ([AS 2020 815](https://fedlex.data.admin.ch/eli/oc/2020/150)) |
