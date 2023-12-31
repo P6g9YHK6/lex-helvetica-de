@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VIII C/12/3](VIII%20C-12-3%20Normalarbeitsvertrag%20Hauswirtschaft%20%28NAV%20HW%29.md) | Normalarbeitsvertrag Hauswirtschaft | NAV HW | 1988-01-01 | 2014-09-01 ([GL SBE 2014 26](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/106/pdf_file)) |
+| [VIII C/12/3](VIII%20C-12-3%20Kantonaler%20Normalarbeitsvertrag%20Hauswirtschaft%20%28NAV%20HW%29.md) | Kantonaler Normalarbeitsvertrag Hauswirtschaft | NAV HW | 1988-01-01 | 2024-01-01 ([GL SBE 2023 46](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/588/pdf_file)) |
