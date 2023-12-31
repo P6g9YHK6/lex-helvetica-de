@@ -4,7 +4,7 @@ nr: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 short: "Gemeindegesetz, GemG"
 link: "https://bl.clex.ch/app/de/texts_of_law/180"
-version_date: "2023-07-01"
+version_date: "2024-01-01"
 type: "Gesetz"
 adopted: "1970-05-28"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gemeindegesetz, GemG)
 
-Vom 28.05.1970 (Stand 01.07.2023)
+Vom 28.05.1970 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -337,7 +337,7 @@ beschliesst:[^preamble-2]
 - b. das Personalrecht inklusive des Disziplinarrechts;
 - c. die eigene Rechnungs- und Geschäftsprüfung;
 - d. die Bereitstellung der berufsmässigen Führung von Mandaten;
-- e. die Kontrolle der Buchhaltung der Berufsbeistandschaft;
+- e. …
 - f. die Kostenverteilung unter den Gemeinden insbesondere für:
   - 1. die Kindes- und Erwachsenenschutzbehörde sowie von betroffenen Personen nicht bezahlbarer Entschädigungen und Spesenersatz für die Mandatsführung;
   - 2. Rückgriffsforderungen in Haftungsfällen;
@@ -2302,7 +2302,7 @@ Fundstelle: GS 24.293
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16029)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/18836)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -2895,3 +2895,5 @@ Fundstelle: GS 24.293
 | 09.02.2023 | 01.07.2023 | § 103 Abs. 1<sup>bis</sup> | eingefügt | GS 2023.032 |
 | 09.02.2023 | 01.07.2023 | § 148 Abs. 3 | geändert | GS 2023.032 |
 | 09.02.2023 | 01.07.2023 | Anhang 1 | Inhalt geändert | GS 2023.032 |
+| 14.09.2023 | 01.01.2024 | § 34b<sup>bis</sup> Abs. 2, Bst. e. | aufgehoben | GS 2023.082 |
+| 14.09.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.082 |
