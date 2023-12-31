@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [861.512](861.512%20Verordnung%20%C3%BCber%20Leistungen%20f%C3%BCr%20Menschen%20mit%20Behinderung%20und%20Betreuungsbedarf%20%28LBBV%29.md) | Verordnung über Leistungen für Menschen mit Behinderung und Betreuungsbedarf | LBBV | 2011-01-01 | 2024-01-01 ([ZG 2023/065](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3044/pdf_file)) |
 | [861.514](861.514%20Reglement%20%C3%BCber%20die%20Bemessung%20der%20Eigenleistung%20von%20betreuten%20Personen%E2%80%A6%20%28Reglement%20Eigenleistung%2C%20RegE%29.md) | Reglement über die Bemessung der Eigenleistung von betreuten Personen an die Kosten für den Aufenthalt in einer sozialen Einrichtung | Reglement Eigenleistung, RegE | 2011-01-01 | 2023-01-01 ([ZG 2022/072](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2977/pdf_file)) |
 | [861.52](861.52%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für Soziale Einrichtungen | IVSE | 2007-01-01 | 2020-03-07 ([ZG 2020/010](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2735/pdf_file)) |
+| [861.512-A1](861.512-A1%20Anhang%20zur%20Verordnung%20%C3%BCber%20Leistungen%20f%C3%BCr%20Menschen%20mit%20Behinderung%20und%20Betreuungsbedarf%20%28LBBV-Anhang%29.md) | Anhang zur Verordnung über Leistungen für Menschen mit Behinderung und Betreuungsbedarf | LBBV-Anhang | 2024-01-01 | 2024-01-01 ([ZG 2023/066](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3045/pdf_file)) |
 | [861.52-A1](861.52-A1%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Soziale%20Einrichtungen%20%28Anhang%201%20-%20Inkrafttreten%20der%20IVSE%29.md) | Interkantonale Vereinbarung für Soziale Einrichtungen (Anhang 1: Inkrafttreten der IVSE) | IVSE | 2007-01-01 | 2008-01-01 ([ZG 28/227](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/232/pdf_file)) |
 | [861.52-A2](861.52-A2%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Soziale%20Einrichtungen%20%28Anhang%202%20-%20Abk%C3%BCrzungen%2C%20IVSE%29.md) | Interkantonale Vereinbarung für Soziale Einrichtungen (Anhang 2: Abkürzungen) | IVSE | 2007-01-01 | 2007-01-01 ([ZG 28/227](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/232/pdf_file)) |
 | [861.52-A3](861.52-A3%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Soziale%20Einrichtungen%20%28Anhang%203%20-%20Liste%20der%20Vereinbarungskantone%E2%80%A6%20%28IVSE%29.md) | Interkantonale Vereinbarung für Soziale Einrichtungen (Anhang 3: Liste der Vereinbarungskantone mit den Bereichen, für die der Beitritt gilt) | IVSE | 2008-01-01 | 2008-01-01 ([ZG 28/227](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/232/pdf_file)) |
