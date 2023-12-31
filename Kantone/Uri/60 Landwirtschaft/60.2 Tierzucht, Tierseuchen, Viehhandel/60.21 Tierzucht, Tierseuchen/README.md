@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [60.2111](60.2111%20Veterin%C3%A4rverordnung%20%28KTSV%29.md) | Veterinärverordnung | KTSV | 2004-01-01 | 2017-01-01 |
+| [60.2111](60.2111%20Veterin%C3%A4rverordnung%20%28KTSV%29.md) | Veterinärverordnung | KTSV | 2004-01-01 | 2024-01-01 |
 | [60.2113](60.2113%20Veterin%C3%A4rreglement%20%28KTSR%29.md) | Veterinärreglement | KTSR | 2001-01-01 | 2017-01-01 |
 | [60.2131](60.2131%20Reglement%20%C3%BCber%20die%20Viehs%C3%B6mmerung%20%28Alpfahrtsvorschriften%29.md) | Reglement über die Viehsömmerung | Alpfahrtsvorschriften | 2001-05-01 | 2012-03-01 |
