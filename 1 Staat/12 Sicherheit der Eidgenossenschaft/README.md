@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [128](128%20Bundesgesetz%20%C3%BCber%20die%20Informationssicherheit%20%28Informationssicherheitsgesetz%2C%20ISG%29.md) | Bundesgesetz vom 18. Dezember 2020 über die Informationssicherheit (Informationssicherheitsgesetz, ISG) | ISG | 2022-05-01 | 2024-01-01 ([AS 2021 758](https://fedlex.data.admin.ch/eli/oc/2021/758)) |
 | [128.1](128.1%20Verordnung%20%C3%BCber%20die%20Informationssicherheit%E2%80%A6%20%28Informationssicherheitsverordnung%2C%20ISV%29.md) | Verordnung vom 8. November 2023 über die Informationssicherheit in der Bundesverwaltung und der Armee (Informationssicherheitsverordnung, ISV) | ISV | 2024-01-01 | 2024-01-01 ([AS 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
 | [128.31](128.31%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28VPSP%29.md) | Verordnung vom 8. November 2023 über die Personensicherheitsprüfungen (VPSP) | VPSP | 2024-01-01 | 2024-01-01 ([AS 2023 736](https://fedlex.data.admin.ch/eli/oc/2023/736)) |
+| [128.41](128.41%20Verordnung%20%C3%BCber%20das%20Betriebssicherheitsverfahren%20%28VBSV%29.md) | Verordnung vom 8. November 2023 über das Betriebssicherheitsverfahren (VBSV) | VBSV | 2024-01-01 | 2024-01-01 ([AS 2023 737](https://fedlex.data.admin.ch/eli/oc/2023/737)) |
