@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [761.100](761.100%20Jagd-%20und%20Wildschutzgesetz%20%28JWG%29.md) | Jagd- und Wildschutzgesetz | JWG | 1972-07-28 | 2022-04-01 |
-| [761.111](761.111%20Jagd-%20und%20Wildschutzverordnung%20%28JWV%29.md) | Jagd- und Wildschutzverordnung | JWV | 2000-08-18 | 2021-01-01 |
+| [761.100](761.100%20Jagd-%20und%20Wildschutzgesetz%20%28JWG%29.md) | Jagd- und Wildschutzgesetz | JWG | 1972-07-28 | 2024-01-01 |
+| [761.111](761.111%20Jagd-%20und%20Wildschutzverordnung%20%28JWV%29.md) | Jagd- und Wildschutzverordnung | JWV | 2000-08-18 | 2024-01-01 |
