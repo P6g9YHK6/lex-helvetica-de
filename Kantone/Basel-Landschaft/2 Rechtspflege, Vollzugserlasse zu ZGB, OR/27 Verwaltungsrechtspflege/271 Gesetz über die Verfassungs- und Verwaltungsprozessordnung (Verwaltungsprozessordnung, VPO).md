@@ -4,7 +4,7 @@ nr: "271"
 title: "Gesetz über die Verfassungs- und Verwaltungsprozessordnung"
 short: "Verwaltungsprozessordnung, VPO"
 link: "https://bl.clex.ch/app/de/texts_of_law/271"
-version_date: "2019-01-01"
+version_date: "2024-01-01"
 type: "Gesetz"
 adopted: "1993-12-16"
 in_force_since: "2006-03-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Verwaltungsprozessordnung, VPO)
 
-Vom 16.12.1993 (Stand 01.01.2019)
+Vom 16.12.1993 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -60,7 +60,7 @@ beschliesst:[^preamble-2]
 
 - a. die beschwerdeführende oder klagende Person;
 - b. die Vorinstanz oder beklagte Person;
-- c. andere Personen, Organisationen oder Behörden, deren schutzwürdige Interessen durch die Verfügung oder den Entscheid betroffen werden und die von der präsidierenden Person von Amtes wegen oder auf Antrag zum Verfahren beigeladen worden sind.
+- c. andere Personen, Organisationen oder Behörden, deren schutzwürdige Interessen durch die Verfügung oder den Entscheid betroffen werden und die von der präsidierenden Person von Amts wegen oder auf Antrag zum Verfahren beigeladen worden sind.
 
 <sup>2</sup> Die Parteien können sich verbeiständen und, soweit nicht persönliches Erscheinen notwendig ist, vertreten lassen. Die vertretende Person muss sich durch eine schriftliche Vollmacht ausweisen.
 
@@ -150,11 +150,11 @@ beschliesst:[^preamble-2]
 
 ### § 12 Feststellung des Sachverhalts <a id="art-12"></a>
 
-<sup>1</sup> Das Gericht stellt von Amtes wegen die für den Entscheid wesentlichen Tatsachen fest. Es ist in der Beweiswürdigung frei.
+<sup>1</sup> Das Gericht stellt von Amts wegen die für den Entscheid wesentlichen Tatsachen fest. Es ist in der Beweiswürdigung frei.
 
-<sup>2</sup> Die präsidierende Person und das Gericht können von sich aus oder auf Antrag und unter Mitteilung an die Parteien die Akten ergänzen, Erhebungen und Augenscheine vornehmen sowie Sachverständige und Zeugen bzw. Zeuginnen anhören.
+<sup>2</sup> Die präsidierende Person und das Gericht können von sich aus oder auf Antrag und unter Mitteilung an die Parteien die Akten ergänzen, Erhebungen und Augenscheine vornehmen sowie Sachverständige und Zeuginnen bzw. Zeugen anhören.
 
-<sup>3</sup> Für die Einvernahme von Zeugen und Zeuginnen und den Beizug von Sachverständigen gelten sinngemäss die Bestimmungen der Schweizerischen Zivilprozessordnung[^art_12-1].
+<sup>3</sup> Für die Einvernahme von Zeugen und Zeuginnen und den Beizug von Sachverständigen gelten sinngemäss die Bestimmungen der ZPO[^art_12-1].
 
 [^art_12-1]: [SR 272](https://db.clex.ch/link/Bund/272/de)
 
@@ -189,7 +189,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Bei Rechtsverweigerung oder Rechtsverzögerung kann nur auf Rückweisung erkannt werden.
 
-### § 18 Änderung der Verfügung oder des Entscheides <a id="art-18"></a>
+### § 18 Änderung der Verfügung oder des Entscheids <a id="art-18"></a>
 
 <sup>1</sup> Das Gericht ist an die Begehren der Parteien gebunden. Zuungunsten einer privaten Partei darf die angefochtene Verfügung oder der angefochtene Entscheid nur geändert werden, wenn dies zugunsten des Begehrens einer privaten Gegenpartei erforderlich ist.
 
@@ -208,6 +208,8 @@ beschliesst:[^preamble-2]
 ### § 20 Verfahrenskosten <a id="art-20"></a>
 
 <sup>1</sup> Es werden Verfahrenskosten erhoben.
+
+<sup>1<sup>bis</sup></sup> Das Verfahren wegen Verletzung der Rechte von Menschen mit Behinderungen ist für die Parteien kostenlos. Einer Partei, die sich mutwillig oder leichtsinnig verhält, können jedoch Verfahrenskosten auferlegt werden.
 
 <sup>2</sup> Das Verfahren in Sozialversicherungssachen ist vorbehältlich Abs. 2<sup>bis</sup> für die Parteien kostenlos. Einer Partei, die sich mutwillig oder leichtsinnig verhält, können jedoch Verfahrenskosten auferlegt werden.
 
@@ -233,15 +235,15 @@ beschliesst:[^preamble-2]
 
 ### § 22 Unentgeltliche Rechtspflege <a id="art-22"></a>
 
-<sup>1</sup> Fehlen einer Partei die nötigen Mittel und erscheint ihr Begehren nicht offensichtlich als aussichtslos, so wird sie auf ihr Begehren von der Bezahlung der Verfahrenskosten und der Kosten von Beweismassnahmen befreit. Für die Darlegung der Mittellosigkeit gilt die Schweizerische Zivilprozessordnung[^art_22-1].
+<sup>1</sup> Fehlen einer Partei die nötigen Mittel und erscheint ihr Begehren nicht offensichtlich als aussichtslos, so wird sie auf ihr Begehren von der Bezahlung der Verfahrenskosten und der Kosten von Beweismassnahmen befreit. Für die Darlegung der Mittellosigkeit gilt die ZPO[^art_22-1].
 
-<sup>2</sup> Unter den gleichen Voraussetzungen wird einer Partei der kostenlose Beizug eines Anwaltes bzw. einer Anwältin gewährt, sofern dies zur Wahrung ihrer Rechte notwendig erscheint.
+<sup>2</sup> Unter den gleichen Voraussetzungen wird einer Partei der kostenlose Beizug einer Anwältin bzw. eines Anwalts gewährt, sofern dies zur Wahrung ihrer Rechte notwendig erscheint.
 
 [^art_22-1]: [SR 272](https://db.clex.ch/link/Bund/272/de)
 
 ### § 23 Erläuterung, Revision und Wiederherstellung von Fristen <a id="art-23"></a>
 
-<sup>1</sup> Für die Erläuterung und die Revision der Urteile sowie für die Wiederherstellung von Fristen gelten sinngemäss die Bestimmungen des Verwaltungsverfahrensgesetzes[^art_23-1]. Eine Revision kann nur aus den in § 40 Abs. 2 Bst. a und c des Verwaltungsverfahrensgesetzes genannten Gründen verlangt werden.
+<sup>1</sup> Für die Erläuterung und die Revision der Urteile sowie für die Wiederherstellung von Fristen gelten sinngemäss die Bestimmungen des Verwaltungsverfahrensgesetzes Basel-Landschaft[^art_23-1]. Eine Revision kann nur aus den in § 40 Abs. 2 Bst. a und c des Verwaltungsverfahrensgesetzes genannten Gründen verlangt werden.
 
 [^art_23-1]: [SGS 175](https://bl.clex.ch/data/175/de)
 
@@ -325,7 +327,7 @@ beschliesst:[^preamble-2]
 
 ### § 32 Zulässigkeit <a id="art-32"></a>
 
-<sup>1</sup> Die Beschwerde wegen Verletzung verfassungsmässiger Rechte ist zulässig gegen Verfügungen und Entscheide des Regierungsrates, letztinstanzliche Entscheide der Direktionen sowie Beschlüsse des Landrates, sofern dem Verfassungsgericht die Zuständigkeit nicht durch dieses Gesetz, durch andere Gesetze oder durch die Verfassung entzogen ist.
+<sup>1</sup> Die Beschwerde wegen Verletzung verfassungsmässiger Rechte ist zulässig gegen Verfügungen und Entscheide des Regierungsrats, letztinstanzliche Entscheide der Direktionen sowie Beschlüsse des Landrats, sofern dem Verfassungsgericht die Zuständigkeit nicht durch dieses Gesetz, durch andere Gesetze oder durch die Verfassung entzogen ist.
 
 <sup>2</sup> Die Beschwerde ist auch zulässig gegen Verfügungen und Entscheide von anderen Behörden und Gerichten, welche die kantonale Gesetzgebung und die Verfassung der Verwaltungsgerichtsbarkeit unterstellt.
 
@@ -553,10 +555,10 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Das Kantonsgericht beurteilt als Versicherungsgericht als einzige gerichtliche Instanz des Kantons folgende bundesrechtliche Streitigkeiten:
 
-- a. Beschwerden gegen Einspracheentscheide der Versicherungsträger oder gegen Verfügungen der Versicherungsträger, gegen welche eine Einsprache ausgeschlossen ist, gemäss Art. 56 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000[^art_54-1];
+- a. Beschwerden gegen Einspracheentscheide der Versicherungsträger oder gegen Verfügungen der Versicherungsträger, gegen welche eine Einsprache ausgeschlossen ist, gemäss Art. 56 des ATSG[^art_54-1];
 - b. Beschwerden gegen Verfügungen der kantonalen IV-Stelle gemäss Art. 69 Abs. 1 Bst. a des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni 1959[^art_54-2];
 - c. Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und Anspruchsberechtigten gemäss Art. 73 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^art_54-3];
-- d. Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994[^art_54-4]. Für diese Streitigkeiten gilt die Schweizerische Zivilprozessordnung[^art_54-5].
+- d. Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994[^art_54-4]. Für diese Streitigkeiten gilt die ZPO[^art_54-5].
 
 <sup>2</sup> Das Kantonsgericht ist ferner für die Beurteilung folgender kantonalrechtlicher Sozialversicherungsstreitigkeiten zuständig:
 
@@ -597,7 +599,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die Beschwerde ist vorbehältlich spezialgesetzlicher Bestimmungen des Bundesrechts innerhalb von 30 Tagen nach Eröffnung des Einspracheentscheides oder der Verfügung einzureichen.
 
-<sup>2</sup> Die Art. 38–41 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000[^art_57b-1]sind sinngemäss anwendbar.
+<sup>2</sup> Die Art. 38–41 des ATSG[^art_57b-1] sind sinngemäss anwendbar.
 
 [^art_57b-1]: [SR 830.1](https://db.clex.ch/link/Bund/830.1/de)
 
@@ -609,7 +611,10 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Im Klageverfahren kann es der klagenden Partei mehr zusprechen, als diese verlangt hat, wobei den Parteien vorher Gelegenheit zur Stellungnahme zu geben ist.
 
-## 4.2 Verfahren vor Schiedsgericht (Art. 89 KVG und Art. 57 UVG)
+## 4.2 Verfahren vor Schiedsgericht (Art. 89 KVG[^art_58-1] und Art. 57 UVG[^art_58-2])
+
+[^art_58-1]: [SR 832.10](https://db.clex.ch/link/Bund/832.10/de)
+[^art_58-2]: [SR 832.20](https://db.clex.ch/link/Bund/832.20/de)
 
 ### § 59 Geltungsbereich <a id="art-59"></a>
 
@@ -672,14 +677,14 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Das Gesetz vom 7. Februar 1974[^art_68-1] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_68-2]
 
-[^art_68-1]: GS 25.427, SGS [331](https://bl.clex.ch/data/331/de)
+[^art_68-1]: [SGS 331](https://bl.clex.ch/data/331/de)
 [^art_68-2]: GS 31.866
 
 ### § 69 Änderung des Enteignungsgesetzes <a id="art-69"></a>
 
-<sup>1</sup> Das Gesetz vom 19. Juni 1950[^art_69-1] über die Enteignung (Enteignungsgesetz) wird wie folgt geändert: ...[^art_69-2]
+<sup>1</sup> Das Gesetz vom 19. Juni 1950[^art_69-1] über die Enteignung wird wie folgt geändert: ...[^art_69-2]
 
-[^art_69-1]: GS 20.169, SGS [410](https://bl.clex.ch/data/410/de)
+[^art_69-1]: [SGS 410](https://bl.clex.ch/data/410/de)
 [^art_69-2]: GS 31.867
 
 ### § 70 Änderung des Felderregulierungsgesetzes <a id="art-70"></a>
@@ -693,7 +698,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Das Gesetz vom 28. Mai 1970[^art_71-1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_71-2]
 
-[^art_71-1]: GS 24.293, SGS [180](https://bl.clex.ch/data/180/de)
+[^art_71-1]: [SGS 180](https://bl.clex.ch/data/180/de)
 [^art_71-2]: GS 31.867
 
 ### § 72 Änderung des EG ZGB <a id="art-72"></a>
@@ -707,7 +712,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^art_73-1]wird wie folgt geändert: ...[^art_73-2]
 
-[^art_73-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de)
+[^art_73-1]: [SGS 175](https://bl.clex.ch/data/175/de)
 [^art_73-2]: GS 31.868
 
 ### § 74 Änderung des Pflegekindergesetzes <a id="art-74"></a>
@@ -753,7 +758,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.[^art_79-1]
 
-<sup>2</sup> Die Bestimmungen über das Verfahren in Sozialversicherungssachen bedürfen der Genehmigung des Bundesrates.[^art_79-2]
+<sup>2</sup> Die Bestimmungen über das Verfahren in Sozialversicherungssachen bedürfen der Genehmigung des Bundesrats.[^art_79-2]
 
 [^art_79-1]: In Kraft seit 1. Januar 1995
 [^art_79-2]: Genehmigt am 30. September 1994.
@@ -762,7 +767,7 @@ Fundstelle: GS 31.847
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19513)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/24780)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -869,3 +874,5 @@ Fundstelle: GS 31.847
 | 17.05.2018 | 01.01.2019 | § 55 Abs. 1 | geändert | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 55 Abs. 2 | aufgehoben | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2018.069 |
+| 26.01.2023 | 01.01.2024 | § 20 Abs. 1<sup>bis</sup> | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
