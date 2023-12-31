@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [930](930%20Spitalgesetz.md) | Spitalgesetz |  | 2006-01-01 | 2019-01-01 ([BL 2018.076](https://bl.clex.ch/api/de/change_documents/file_dictionaries/499/pdf_file)) |
 | [930.001](930.001%20Staatsvertrag%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20betreffend%20Planung%2C%20Regulation%E2%80%A6.md) | Staatsvertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft betreffend Planung, Regulation und Aufsicht in der Gesundheitsversorgung |  | 2019-07-01 | 2019-07-01 ([BL 2019.016](https://bl.clex.ch/api/de/change_documents/file_dictionaries/535/pdf_file)) |
-| [930.002](930.002%20Spitalliste%20f%C3%BCr%20den%20Kanton%20Basel-Landschaft.md) | Spitalliste für den Kanton Basel-Landschaft |  | 2021-07-01 | 2023-01-01 |
 | [930.1](930.1%20Dekret%20%C3%BCber%20die%20Betriebsstandorte%20des%20Kantonsspitals%20Baselland%20%28KSBL%29.md) | Dekret über die Betriebsstandorte des Kantonsspitals Baselland (KSBL) |  | 2021-01-01 | 2021-01-01 ([BL 2020.098](https://bl.clex.ch/api/de/change_documents/file_dictionaries/707/pdf_file)) |
 | [930.11](930.11%20Verordnung%20%C3%BCber%20die%20Taxen%20und%20Tarife%20der%20kantonalen%20Krankenh%C3%A4user%20%28Spitaltax-%20und%20Tarifverordnung%29.md) | Verordnung über die Taxen und Tarife der kantonalen Krankenhäuser | Spitaltax- und Tarifverordnung | 2006-01-01 | 2012-01-01 |
 | [930.131](930.131%20Vertrag%20f%C3%BCr%20halbprivatversicherte%20Patientinnen%20und%20Patienten.md) | Vertrag für halbprivatversicherte Patientinnen und Patienten |  | 1998-01-01 | 1998-01-01 |
