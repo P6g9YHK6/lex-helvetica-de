@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [172.600](172.600%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20revidierten%20Interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%E2%80%A6.md) | Gesetz über den Beitritt zur revidierten Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019 |  | 2023-01-01 | 2023-01-01 |
 | [172.610](172.610%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2023-01-01 | 2023-01-01 |
 | [172.700](172.700%20Gesetz%20%C3%BCber%20die%20Informatik%20Schaffhausen%20%28ITSH-Gesetz%2C%20ITSHG%29.md) | Gesetz über die Informatik Schaffhausen | ITSH-Gesetz, ITSHG | 2024-01-01 | 2024-01-01 |
+| [172.701](172.701%20Vereinbarung%20zwischen%20dem%20Kanton%20Schaffhausen%20und%20der%20Stadt%20Schaffhausen%20%C3%BCber%20die%20Aufl%C3%B6sung%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Schaffhausen und der Stadt Schaffhausen über die Auflösung der Vereinbarung über die E-Government- und Informatikstrategie sowie den gemeinsamen Informatikbetrieb vom 9. / 16. November 2010 und über die künftige Zusammenarbeit im Informatikbereich |  | 2024-01-01 | 2024-01-01 |
