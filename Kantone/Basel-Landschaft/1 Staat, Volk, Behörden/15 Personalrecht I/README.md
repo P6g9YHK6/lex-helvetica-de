@@ -16,7 +16,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [150](150%20Gesetz%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20des%20Kantons%20%28Personalgesetz%29.md) | Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons | Personalgesetz | 2005-07-01 | 2022-07-01 ([BL 2022.064](https://bl.clex.ch/api/de/change_documents/file_dictionaries/927/pdf_file)) |
+| [150](150%20Gesetz%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20des%20Kantons%20%28Personalgesetz%29.md) | Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons | Personalgesetz | 2005-07-01 | 2024-01-01 ([BL 2023.088](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1070/pdf_file)) |
 | [150.1](150.1%20Dekret%20zum%20Personalgesetz%20%28Personaldekret%29.md) | Dekret zum Personalgesetz | Personaldekret | 2005-08-01 | 2023-08-01 ([BL 2023.005](https://bl.clex.ch/api/de/change_documents/file_dictionaries/985/pdf_file)) |
 | [150.11](150.11%20Verordnung%20zum%20Personalgesetz%20%28Personalverordnung%29.md) | Verordnung zum Personalgesetz | Personalverordnung | 2005-07-01 | 2023-08-01 ([BL 2023.051](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1033/pdf_file)) |
 | [150.12](150.12%20Verordnung%20%C3%BCber%20die%20Personalorganisation%20des%20Kantons%20Basel-Landschaft%20%28Personalorganisationsverordnung%29.md) | Verordnung über die Personalorganisation des Kantons Basel-Landschaft | Personalorganisationsverordnung | 2022-07-01 | 2023-07-01 ([BL 2023.049](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1031/pdf_file)) |
