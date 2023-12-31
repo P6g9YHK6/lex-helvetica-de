@@ -4,7 +4,7 @@ nr: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 short: "Lohnverordnung, LohnV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-C.1.1"
-version_date: "2023-01-01"
+version_date: "2024-01-01"
 type: "Dekret"
 adopted: "2017-06-28"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Lohnverordnung, LohnV)
 
-Vom 28.06.2017 (Stand 01.01.2023)
+Vom 28.06.2017 (Stand 01.01.2024)
 
 Der Landrat,
 
@@ -282,7 +282,7 @@ erlässt:
 
 #### Art. 23 Richterinnen und Richter <a id="art-23"></a>
 
-<sup>1</sup> Nebenamtliche Richterinnen und Richter haben Anspruch auf ein Sitzungsgeld von 200 Franken, präsidierende nebenamtliche Richterinnen und Richter auf ein solches von 250 Franken.
+<sup>1</sup> Nebenamtliche Richterinnen und Richter haben Anspruch auf ein Sitzungsgeld von 250 Franken, präsidierende nebenamtliche Richterinnen und Richter auf ein solches von 300 Franken.
 
 <sup>2</sup> In besonders aufwändigen Streitsachen können zusätzliche Sitzungsgelder ausgerichtet werden.
 
@@ -304,12 +304,14 @@ erlässt:
 
 #### Art. 25 Sitzungsgeld <a id="art-25"></a>
 
-<sup>1</sup> Die Ratsmitglieder haben Anspruch auf ein Sitzungsgeld von 150 Franken.
+<sup>1</sup> Die Ratsmitglieder haben Anspruch auf ein Sitzungsgeld von 250 Franken.
+
+<sup>1a</sup> Pro Halbtag wird maximal ein Sitzungsgeld ausbezahlt. Vorbehalten bleibt Absatz 3.
 
 <sup>2</sup> Das Sitzungsgeld wird ausgerichtet für:
 
 - a. Landratssitzungen;
-- b. Sitzungen des Büros;
+- b. Sitzungen des Büros und des erweiterten Büros;
 - c. Sitzungen der Kommissionen.
 
 <sup>3</sup> Das Landratspräsidium und die Kommissionspräsidien haben für die von ihnen geleiteten Sitzungen Anspruch auf das doppelte Sitzungsgeld.
@@ -347,7 +349,7 @@ erlässt:
 
 #### Art. 30 Kantonale Schlichtungsbehörde <a id="art-30"></a>
 
-<sup>1</sup> Die Mitglieder der Kantonalen Schlichtungsbehörde haben Anspruch auf ein Sitzungsgeld von 200 Franken, das vorsitzende Mitglied auf ein solches von 250 Franken.
+<sup>1</sup> Die Mitglieder der Kantonalen Schlichtungsbehörde haben Anspruch auf ein Sitzungsgeld von 250 Franken, das vorsitzende Mitglied auf ein solches von 300 Franken.
 
 <sup>2</sup> Für das Studium umfangreicher Akten oder Rechtsschriften kann ein zusätzliches Sitzungsgeld und in besonders aufwändigen Streitsachen ein doppeltes Sitzungsgeld ausgerichtet werden.
 
@@ -357,9 +359,9 @@ erlässt:
 
 <sup>5</sup> Die Ansätze für Auslagenersatz richten sich nach den personalrechtlichen Vorgaben.
 
-#### Art. 31 Kindes- und Erwachsenenschutzbehörden, Rekurs- und Anwaltskommissionen <a id="art-31"></a>
+#### Art. 31 Kindes- und Erwachsenenschutzbehörde, Rekurs- und Anwaltskommissionen <a id="art-31"></a>
 
-<sup>1</sup> Die Mitglieder der Rekurskommissionen, der Anwaltskommission, der Anwaltsprüfungskommission und die Mitglieder der Kindes- und Erwachsenenschutzbehörde haben Anspruch auf ein Sitzungsgeld von 200 Franken, die nicht vollamtlichen Präsidien auf ein solches von 250 Franken.
+<sup>1</sup> Die Mitglieder der Rekurskommissionen, der Anwaltskommission, der Anwaltsprüfungskommission und die Mitglieder der Kindes- und Erwachsenenschutzbehörde haben Anspruch auf ein Sitzungsgeld von 250 Franken, die nicht vollamtlichen Präsidien auf ein solches von 300 Franken.
 
 <sup>2</sup> Für das Studium umfangreicher Akten oder Rechtsschriften kann ein zusätzliches Sitzungsgeld und in besonders aufwändigen Streitsachen ein doppeltes Sitzungsgeld ausgerichtet werden.
 
@@ -367,7 +369,7 @@ erlässt:
 
 #### Art. 32 Übrige Kommissionen <a id="art-32"></a>
 
-<sup>1</sup> Die Mitglieder der übrigen Kommissionen haben Anspruch auf ein Sitzungsgeld von 150 Franken.
+<sup>1</sup> Die Mitglieder der übrigen Kommissionen haben Anspruch auf ein Sitzungsgeld von 250 Franken.
 
 <sup>2</sup> Bei ungewöhnlich starker Beanspruchung kann ihnen der Regierungsrat oder die Verwaltungskommission der Gerichte eine ausserordentliche Vergütung ausrichten.
 
@@ -500,3 +502,11 @@ SBE 2018 14
 | 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 15" / "LB Maximum" | geändert | SBE 2022 51 |
 | 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 16" / "LB Minimum" | geändert | SBE 2022 51 |
 | 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 16" / "LB Maximum" | geändert | SBE 2022 51 |
+| 22.11.2023 | 01.01.2024 | Art. 23 Abs. 1 | geändert | SBE 2023 41 |
+| 22.11.2023 | 01.01.2024 | Art. 25 Abs. 1 | geändert | SBE 2023 41 |
+| 22.11.2023 | 01.01.2024 | Art. 25 Abs. 1a | eingefügt | SBE 2023 41 |
+| 22.11.2023 | 01.01.2024 | Art. 25 Abs. 2, b. | geändert | SBE 2023 41 |
+| 22.11.2023 | 01.01.2024 | Art. 30 Abs. 1 | geändert | SBE 2023 41 |
+| 22.11.2023 | 01.01.2024 | Art. 31 | Sachüberschrift geänd. | SBE 2023 41 |
+| 22.11.2023 | 01.01.2024 | Art. 31 Abs. 1 | geändert | SBE 2023 41 |
+| 22.11.2023 | 01.01.2024 | Art. 32 Abs. 1 | geändert | SBE 2023 41 |
