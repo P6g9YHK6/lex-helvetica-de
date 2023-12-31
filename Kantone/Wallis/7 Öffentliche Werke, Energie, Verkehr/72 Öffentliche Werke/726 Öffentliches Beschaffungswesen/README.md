@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [726.1](726.1%20Gesetz%20betreffend%20den%20Beitritt%20des%20Kantons%20Wallis%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28kGIV%C3%B6B%29.md) | Gesetz betreffend den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen | kGIVöB | 2003-06-01 | 2012-01-01 |
+| [726.1](726.1%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Wallis%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28kGIV%C3%B6B%29.md) | Gesetz über den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019 | kGIVöB | 2003-06-01 | 2024-01-01 ([VS RO/AGS 2023-115](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2248/pdf_file)) |
 | [726.100](726.100%20Verordnung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28kV%C3%B6B%29.md) | Verordnung über das öffentliche Beschaffungswesen | kVöB | 2005-08-01 | 2018-05-04 ([VS 2018-030](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/434/pdf_file)) |
 | [726.101](726.101%20Verordnung%20betreffend%20die%20F%C3%BChrung%20st%C3%A4ndiger%20Listen%20%28VVTE%29.md) | Verordnung betreffend die Führung ständiger Listen | VVTE | 2003-06-01 | 2021-05-01 ([VS 2021-051](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1148/pdf_file)) |
 | [726.1-1](726.1-1%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2010-07-01 | 2010-07-01 |
