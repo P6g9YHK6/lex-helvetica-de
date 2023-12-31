@@ -4,7 +4,7 @@ nr: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 short: "VwVG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/175"
-version_date: "2022-01-01"
+version_date: "2024-01-01"
 type: "Gesetz"
 adopted: "1988-06-13"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VwVG BL)
 
-Vom 13.06.1988 (Stand 01.01.2022)
+Vom 13.06.1988 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -265,7 +265,8 @@ zu schaffen oder zu erhalten.
 - f. Beschwerden gegen den Umlegungsperimeter gemäss § 59 Abs. 3 des Raumplanungs- und Baugesetzes (RBG) vom 8. Januar 1998[^art_20a-4];
 - g. Beschwerden gegen den Neuzuteilungsplan gemäss § 69 Abs. 4 des Raumplanungs- und Baugesetzes (RBG) vom 8. Januar 1998[^art_20a-5];
 - h. Beschwerden gegen den Perimeter gemäss § 28 Abs. 2 des Landwirtschaftsgesetzes Basel-Landschaft (LG BL) vom 8. Januar 1998[^art_20a-6];
-- i. Beschwerden gegen Einsprachen gemäss § 29a Abs. 5 des Landwirtschaftsgesetzes Basel-Landschaft (LG BL) vom 8. Januar 1998[^art_20a-7].
+- i. Beschwerden gegen Einsprachen gemäss § 29a Abs. 5 des Landwirtschaftsgesetzes Basel-Landschaft (LG BL) vom 8. Januar 1998[^art_20a-7];
+- j. Beschwerden wegen Verletzung der Rechte von Menschen mit Behinderungen.
 
 <sup>6</sup> Wenn nichts anderes bestimmt wird, haben mehrere Personen die ihnen gemeinsam auferlegten Verfahrenskosten zu gleichen Teilen und in solidarischer Haftung zu tragen.
 
@@ -275,7 +276,7 @@ zu schaffen oder zu erhalten.
 [^art_20a-4]: [SGS 400](https://bl.clex.ch/data/400/de/art59)
 [^art_20a-5]: [SGS 400](https://bl.clex.ch/data/400/de/art69)
 [^art_20a-6]: [SGS 510](https://bl.clex.ch/data/510/de/art28)
-[^art_20a-7]: [SGS 510](https://bl.clex.ch/data/510/de/art29a)
+[^art_20a-7]: [SGS 510](https://bl.clex.ch/data/510/de)
 
 #### § 21 Kostenvorschuss <a id="art-21"></a>
 
@@ -789,7 +790,7 @@ Fundstelle: GS 29.677
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/11529)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/20970)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -850,3 +851,6 @@ Fundstelle: GS 29.677
 | 10.09.2020 | 01.01.2022 | § 19 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.115 |
 | 10.09.2020 | 01.01.2022 | § 19 Abs. 4 | eingefügt | GS 2021.115 |
 | 10.09.2020 | 01.01.2022 | Anhang 1 | Name und Inhalt geändert | GS 2021.115 |
+| 26.01.2023 | 01.01.2024 | § 20a Abs. 5, Bst. i. | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 20a Abs. 5, Bst. j. | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |

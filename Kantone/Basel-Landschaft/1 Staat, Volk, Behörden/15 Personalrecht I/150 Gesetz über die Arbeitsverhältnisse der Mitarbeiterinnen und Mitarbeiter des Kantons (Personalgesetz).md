@@ -4,7 +4,7 @@ nr: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 short: "Personalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/150"
-version_date: "2022-07-01"
+version_date: "2024-01-01"
 type: "Gesetz"
 adopted: "1997-09-25"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz)
 
-Vom 25.09.1997 (Stand 01.07.2022)
+Vom 25.09.1997 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -98,7 +98,7 @@ beschliesst:[^preamble-2]
 - g. die Vereinbarkeit der beruflichen Tätigkeit mit Familienpflichten und ausserberuflichen Aktivitäten zum Wohl der Gesellschaft unterstützen;
 - h. die Chancengleichheit für alle gewährleisten;
 - i. das Angebot an Ausbildungsplätzen in den Arbeitsfeldern des Kantons und die aktive Zusammenarbeit mit Ausbildungsinstitutionen fördern;
-- j. die Beschäftigung und Eingliederung von Erwerbslosen und Menschen mit einer Leistungsbeeinträchtigung ermöglichen.
+- j. die Beschäftigung und Eingliederung von Erwerbslosen und Menschen mit Behinderungen ermöglichen und fördern.
 
 <sup>2</sup> Der Regierungsrat und das Kantonsgericht wirken auf eine einheitliche Personalpolitik hin und unterstützen sich dabei gegenseitig.
 
@@ -121,6 +121,17 @@ beschliesst:[^preamble-2]
 <sup>2</sup> Die Mitarbeitenden sowie die Vorgesetzten fordern und fördern sich gegenseitig und setzen dabei auf Eigenverantwortung.
 
 <sup>3</sup> Die Vorgesetzten streben die Delegation von Aufgaben, Kompetenzen und Verantwortung an. Sie informieren die Mitarbeitenden frühzeitig und vollständig über Tatsachen und Vorhaben, die für deren Tätigkeit von Bedeutung sind.
+
+#### § 9a Massnahmen zur Gleichstellung von Menschen mit einer Behinderung <a id="art-9a"></a>
+
+<sup>1</sup> Der Kanton ergreift angemessene Massnahmen zur Gleichstellung von Menschen mit Behinderungen und sorgt insbesondere dafür:
+
+- a. den Anteil der Mitarbeitenden mit Behinderungen an der Gesamtzahl der Mitarbeitenden in der kantonalen Verwaltung zu erhöhen;
+- b. die Beschäftigung von Menschen mit Behinderungen in der kantonalen Verwaltung durch geeignete Strategien und Massnahmen zu fördern;
+- c. die notwendigen Anpassungen der Arbeitsplätze vorzunehmen;
+- d. geeignete Personalentwicklungsmassnahmen anzubieten.
+
+<sup>2</sup> Der Regierungsrat legt periodisch Zielvorgaben zur Gleichstellung von Menschen mit Behinderungen fest, deren Einhaltung durch die Anlaufstelle für die Rechte von Menschen mit Behinderungen geprüft wird.
 
 ### 1.4 Datenschutz
 
@@ -315,6 +326,15 @@ beschliesst:[^preamble-2]
 #### § 28 Gesundheitsschutz <a id="art-28"></a>
 
 <sup>1</sup> Der Kanton trifft zum Schutze der Gesundheit seiner Mitarbeiterinnen und Mitarbeiter und zur Verhütung von Berufsunfällen und -krankheiten alle Massnahmen, die nach der Erfahrung notwendig, nach dem Stand der Technik möglich und den betrieblichen Verhältnissen angemessen sind.
+
+<sup>2</sup> Er bietet Mitarbeiterinnen und Mitarbeitern, die ihre Arbeit aufgrund einer Behinderung nicht weiter ausüben können, eine ihren Fähigkeiten entsprechende Beschäftigung bei der gleichen Direktion an, soweit dies mit verhältnismässigen Massnahmen möglich ist.
+
+<sup>3</sup> Die Begründung eines neuen Arbeitsverhältnisses gemäss Abs. 2 gilt als unverhältnismässig, wenn die Interessen an der Neuanstellung der Mitarbeiterinnen und Mitarbeiter mit Behinderungen in einem Missverhältnis stehen, insbesondere:
+
+- a. zum wirtschaftlichen Aufwand für die Direktion;
+- b. zum Aufwand für zusätzliche betriebliche Abläufe.
+
+<sup>4</sup> Das Nähere regelt die Verordnung.
 
 #### § 29 Lohngleichheit <a id="art-29"></a>
 
@@ -770,7 +790,7 @@ Fundstelle: GS 32.1008
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13299)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19404)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -850,3 +870,9 @@ Fundstelle: GS 32.1008
 | 13.01.2022 | 01.04.2022 | § 38a Abs. 2 | geändert | GS 2022.043 |
 | 13.01.2022 | 01.04.2022 | § 71 Abs. 1, Bst. b. | geändert | GS 2022.043 |
 | 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |
+| 26.01.2023 | 01.01.2024 | § 7 Abs. 1, Bst. j. | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 9a | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 28 Abs. 2 | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 28 Abs. 3 | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 28 Abs. 4 | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
