@@ -4,7 +4,7 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung, VBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2023-08-01"
+version_date: "2024-01-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.08.2023)
+vom 16.12.2008 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -377,21 +377,26 @@ beschliesst:
 
 ### § 26 Berechnungsgrundlagen der Kantonsbeiträge <a id="art-26"></a>
 
-<sup>1</sup> Die Kantonsbeiträge werden gestützt auf die gesamten Betriebskosten des vorletzten Jahres von der Dienststelle Volksschulbildung jährlich neu berechnet.
+<sup>1</sup> Die Kantonsbeiträge für die Lernenden des Kindergartens oder der Basisstufe, der Primarschule und der Sekundarschule werden auf der Grundlage von Standardkosten pro Klasse und Schulstufe berechnet.
 
-<sup>1<sup>bis</sup></sup> Die Gemeinden ermitteln ihre Betriebskosten nach den folgenden Vorgaben:
+<sup>1<sup>bis</sup></sup> Für die Ermittlung der Standardkosten werden berücksichtigt:
 
-- a. Bei den Besoldungen der Lehrpersonen dürfen nur die Kosten berücksichtigt werden, die für kantonal vorgegebene Aufgaben anfallen.
-- b. Für Bereiche mit kantonalen Vorgaben, namentlich die Schulleitungspensen, dürfen nur die Kosten für Aufwände im vorgegebenen Umfang berücksichtigt werden.
-- c. Für Bereiche mit kantonalen Mindestvorgaben, namentlich die Integrative Förderung, dürfen nur die Kosten für Aufwände bis maximal fünf Prozent über der Mindestvorgabe berücksichtigt werden.
-- d. Bei den Kosten für Schulbauten ist ein pauschaler Abzug von zehn Prozent für nichtschulische Zwecke vorzunehmen, sofern die Gemeinde keine direkte Umlage auf andere Aufgabenbereiche ausweist.
-- e. Von den Kosten der allgemeinen Verwaltung, die Leistungen für die Schule erbringt, dürfen fünf Prozent eingerechnet werden, sofern die Gemeinde keine entsprechende Zeit- und Leistungserfassung führt.
+- a. die Besoldung der Lehrpersonen pro Klasse aufgrund der Lektionenzahl gemäss den Wochenstundentafeln,
+- b. die Besoldung der Lehrpersonen für die Integrative Förderung,
+- c. die Besoldung der Fachpersonen der Schuldienste,
+- d. die Kosten der Lektionen des Schulpools,
+- e. die Raumkosten und die Kosten für den Betriebsunterhalt und
+- f. die übrigen Kosten wie die Besoldung der Schulleitung sowie die Aufwendungen für die Schuladministration und -verwaltung, für Transporte sowie für Lehrmittel und Unterrichtsmaterialien.
 
-<sup>2</sup> Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. September des Vorjahres massgebend.
+<sup>2</sup> Für die Berechnung des Pro-Kopf-Beitrages ist die durchschnittliche Anzahl Lernender pro Klasse und Schulstufe massgebend.
+
+<sup>3</sup> Der aus den Standardkosten errechnete Pro-Kopf-Beitrag wird von der Dienststelle Volksschulbildung jährlich an die Besoldungsentwicklung der Lehrpersonen und der Fachpersonen der schulischen Dienste sowie an die geänderten kantonalen Vorgaben angepasst.
+
+<sup>4</sup> Spätestens alle vier Jahre oder wenn sonstige Änderungen eine Anpassung erfordern, berechnet die Dienststelle Volksschulbildung die Standardkosten in Zusammenarbeit mit der Volksschuldelegation neu.
 
 ### § 27 Kantonsbeiträge <a id="art-27"></a>
 
-<sup>1</sup> Die Kantonsbeiträge werden an die Wohnortsgemeinden der Lernenden, welche eine öffentliche Schule besuchen, ausgerichtet.
+<sup>1</sup> Die Kantonsbeiträge werden an die Wohnortsgemeinden der Lernenden, welche eine öffentliche Schule besuchen, ausgerichtet. Massgebend ist die Anzahl Lernender am 1. September des Vorjahres.
 
 <sup>2</sup> Für Lernende, die auf das zweite Semester des Schuljahres in den Kindergarten oder die Basisstufe eintreten, wird den Wohnortsgemeinden die Hälfte des jährlichen Kantonsbeitrages ausgerichtet.
 
@@ -399,16 +404,16 @@ beschliesst:
 
 ### § 28 Beiträge an schul- und familienergänzende Tagesstrukturen <a id="art-28"></a>
 
-<sup>1</sup> Der Kanton leistet gestützt auf die Anzahl belegter Plätze (Stichtage 1. September und 1. März) Beiträge an schul- und familienergänzende Tagesstrukturen, sofern die Vorgaben des Gesetzes über die Volksschulbildung und dieser Verordnung und die von der Dienststelle Volksschulbildung erlassenen Richtlinien eingehalten werden.
+<sup>1</sup> Der Kanton leistet Beiträge an schul- und familienergänzende Tagesstrukturen, sofern die Vorgaben des Gesetzes über die Volksschulbildung und dieser Verordnung und die von der Dienststelle Volksschulbildung erlassenen Richtlinien eingehalten werden.
 
-<sup>2</sup> Die Beiträge werden als Pauschalen geleistet. Die Pauschale für alle vier Betreuungselemente der schul- und familienergänzenden Tagesstrukturen umfasst 20 Anteile und wird wie folgt auf die einzelnen Elemente aufgeteilt:
+<sup>2</sup> Der Kantonsbeitrag deckt nach Abzug der Elternbeiträge und allfälliger weiterer Einnahmen die Hälfte der anerkannten Nettobetriebskosten. Die Dienststelle Volksschulbildung legt die anerkannten Nettobetriebskosten fest.
 
-- a. Betreuungselement I: · 1 Anteil
-- b. Betreuungselement II: · 8 Anteile
-- c. Betreuungselement III: · 5 Anteile
-- d. Betreuungselement IV: · 6 Anteile
+- a. …
+- b. …
+- c. …
+- d. …
 
-<sup>2<sup>bis</sup></sup> Für Lernende, die auf das zweite Semester des Schuljahres in die schul- und familienergänzenden Tagesstrukturen eintreten, wird der Wohnortsgemeinde die Hälfte des jährlichen Kantonsbeitrages ausgerichtet.
+<sup>2<sup>bis</sup></sup> Die Beiträge werden im Folgejahr gestützt auf die Abrechnung der Gemeinden ausgerichtet.
 
 <sup>3</sup> Sofern Gemeinden schul- und familienergänzende Tagesstrukturen zusammen mit anderen Gemeinden anbieten, haben die Wohnortsgemeinden die Schulgeldkosten zu übernehmen.
 
@@ -418,15 +423,19 @@ beschliesst:
 
 <sup>2</sup> Die Beiträge werden in Form von Pauschalen pro Halbtag geleistet, an dem ein Kind ein Angebot der frühen Sprachförderung gemäss Absatz 1 besucht. Stichtag ist der 1. September.
 
-<sup>3</sup> Die Pauschalen orientieren sich an den Durchschnittskosten entsprechender Angebote und sollen durchschnittlich einen Viertel der Kosten decken.
+<sup>3</sup> Die Pauschalen werden von der Dienststelle Volksschulbildung festgelegt. Sie orientieren sich an den Durchschnittskosten entsprechender Angebote und decken durchschnittlich die Hälfte der nach Abzug der Elternbeiträge verbleibenden Kosten.
 
-### § 28b Beiträge an Schulen mit einem hohen Anteil fremdsprachiger Lernender <a id="art-28b"></a>
+### § 28b Beiträge für Lernende fremder Sprache <a id="art-28b"></a>
 
-<sup>1</sup> Der Kanton leistet Schulen mit einem Anteil von mehr als 35 Prozent fremdsprachigen Lernenden pro Schuljahr (Stichtag 1. September) folgende Zusatzbeiträge:
+<sup>1</sup> Der Kanton richtet Schulen mit einem Anteil von mehr als 35 Prozent fremdsprachigen Lernenden pro Schuljahr folgende Zusatzbeiträge aus:
 
 - a. Schulen mit weniger als 100 Lernenden: 40 000 Franken,
 - b. Schulen mit 100 bis 250 Lernenden: 70 000 Franken,
 - c. Schulen mit mehr als 250 Lernenden: 100 000 Franken.
+
+<sup>2</sup> Der Kanton leistet einen Pro-Kopf-Beitrag für Lernende fremder Sprache. Dieser berechnet sich aus den Kosten für die Angebote in «Deutsch als Zweitsprache» (DaZ) und für den Beizug von Übersetzerinnen und Übersetzern. Er wird von der Dienststelle Volksschulbildung pro Schulstufe festgelegt.
+
+<sup>3</sup> Als fremdsprachige Lernende gelten jene Lernenden, welche Lektionen in «Deutsch als Zweitsprache» (DaZ) besuchen. Stichtag ist der 1. September des Vorjahres.
 
 ### § 29 … <a id="art-29"></a>
 
@@ -438,15 +447,7 @@ beschliesst:
 
 <sup>3</sup> Die Dienststelle Volksschulbildung erstellt jährlich die definitive Kostenabrechnung. Ein allfälliger Überschuss oder ein Fehlbetrag wird bei der nächsten Rechnungstellung berücksichtigt.
 
-### § 29b Ausgleichzahlungen der Gemeinden <a id="art-29b"></a>
-
-<sup>1</sup> Die Gemeinden leisten dem Kanton pro Klasse, welche die Vorgaben der Klassengrössen gemäss § 7 unterschreitet, folgende Ausgleichszahlung:
-
-- a. Kindergarten und Basisstufe: 3750 Franken pro Semester,
-- b. Primarschule: 10 000 Franken pro Schuljahr,
-- c. Sekundarschule: 12 500 Franken pro Schuljahr.
-
-<sup>2</sup> Für die Berechnung der Zahlung ist die Anzahl Lernender am 1. September des Schuljahres massgebend. Werden die Mindestvorgaben im Kindergarten und in der Basisstufe im zweiten Semester erfüllt, ist für dieses Semester keine Zahlung zu leisten.
+### § 29b … <a id="art-29b"></a>
 
 ### § 30 Beiträge an private Anbieterinnen <a id="art-30"></a>
 
@@ -601,3 +602,28 @@ G 2008 478
 | 04.01.2022 | 01.08.2022 | § 33a | eingefügt | G 2022-003 |
 | 09.05.2023 | 01.08.2023 | § 15 Abs. 2, b. | geändert | G 2023-047 |
 | 09.05.2023 | 01.08.2023 | § 33b | eingefügt | G 2023-047 |
+| 27.06.2023 | 01.01.2024 | § 26 Abs. 1 | geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 26 Abs. 1<sup>bis</sup> | geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 26 Abs. 1<sup>bis</sup>, a. | geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 26 Abs. 1<sup>bis</sup>, b. | geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 26 Abs. 1<sup>bis</sup>, c. | geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 26 Abs. 1<sup>bis</sup>, d. | geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 26 Abs. 1<sup>bis</sup>, e. | geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 26 Abs. 1<sup>bis</sup>, f. | eingefügt | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 26 Abs. 2 | geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 26 Abs. 3 | eingefügt | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 26 Abs. 4 | eingefügt | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 27 Abs. 1 | geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 28 Abs. 1 | geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 28 Abs. 2 | geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 28 Abs. 2, a. | aufgehoben | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 28 Abs. 2, b. | aufgehoben | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 28 Abs. 2, c. | aufgehoben | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 28 Abs. 2, d. | aufgehoben | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 28 Abs. 2<sup>bis</sup> | geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 28a Abs. 3 | geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 28b | Titel geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 28b Abs. 1 | geändert | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 28b Abs. 2 | eingefügt | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 28b Abs. 3 | eingefügt | G 2023-063 |
+| 27.06.2023 | 01.01.2024 | § 29b | aufgehoben | G 2023-063 |

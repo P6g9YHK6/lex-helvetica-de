@@ -3,7 +3,7 @@ canton: "LU"
 nr: "408"
 title: "Verordnung über die Schuldienste"
 link: "https://srl.lu.ch/app/de/texts_of_law/408"
-version_date: "2018-04-01"
+version_date: "2024-01-01"
 type: "Verordnung"
 adopted: "1999-12-21"
 in_force_since: "2003-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Schuldienste
 
-vom 21.12.1999 (Stand 01.04.2018)
+vom 21.12.1999 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -208,7 +208,7 @@ beschliesst:
 
 <sup>1</sup> In den vom Kanton gestützt auf § 62 des Gesetzes über die Volksschulbildung[^art_18-1] gewährten Staatsbeiträgen an die Volksschulen sind die Beiträge an die Schuldienste enthalten.
 
-<sup>2</sup> Für die Schulsozialarbeit werden den Standortgemeinden separate Betriebsbeiträge im Rahmen der vom Kantonsrat bewilligten Mittel ausgerichtet.
+<sup>2</sup> …
 
 [^art_18-1]: SRL Nr. [400a](https://srl.lu.ch/data/400a/de)
 
@@ -308,3 +308,4 @@ G 1999 392
 | 20.02.2018 | 01.04.2018 | § 18 Abs. 2 | geändert | G 2018-016 |
 | 20.02.2018 | 01.04.2018 | § 21a | aufgehoben | G 2018-016 |
 | 20.02.2018 | 01.04.2018 | § 21b | eingefügt | G 2018-016 |
+| 27.06.2023 | 01.01.2024 | § 18 Abs. 2 | aufgehoben | G 2023-063 |
