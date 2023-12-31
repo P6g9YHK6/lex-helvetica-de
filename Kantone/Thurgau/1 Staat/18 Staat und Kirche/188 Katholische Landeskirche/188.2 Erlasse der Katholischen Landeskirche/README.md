@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,6 @@
 | [188.21](188.21%20Verfassung%20der%20Katholischen%20Landeskirche%20des%20Kantons%20Thurgau%20%28LKV%29.md) | Verfassung der Katholischen Landeskirche des Kantons Thurgau | LKV | 1993-12-01 | 2022-01-01 |
 | [188.211](188.211%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20die%20Besoldungen%2C%20Taggelder%E2%80%A6%20%28Besoldungsverordnung%29.md) | Verordnung der Katholischen Synode betreffend die Besoldungen, Taggelder und Entschädigungen | Besoldungsverordnung | 2002-01-01 | 2022-08-15 |
 | [188.212](188.212%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20Kloster%20Fischingen.md) | Verordnung der Katholischen Synode betreffend Kloster Fischingen |  | 1979-06-25 | 2011-01-01 |
-| [188.213](188.213%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20Schlichtungsstelle%E2%80%A6%20%28Personalombudsstelle%29.md) | Verordnung der Katholischen Synode betreffend Schlichtungsstelle für Personalfragen (Personalombudsstelle) |  | 2004-10-01 | 2004-10-01 |
 | [188.215](188.215%20Verordnung%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Gemeindeseelsorge%20und%20die%20caritative%20Diakonie.md) | Verordnung der Katholischen Synode über die Gemeindeseelsorge und die caritative Diakonie |  | 1996-06-24 | 1996-08-17 |
 | [188.216](188.216%20Verordnung%20der%20Katholischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Anderssprachigenseelsorge%20%28FSS%29.md) | Verordnung der Katholischen Synode des Kantons Thurgau über die Anderssprachigenseelsorge | FSS | 2004-01-01 | 2013-01-01 |
 | [188.217](188.217%20Reglement%20des%20Katholischen%20Kirchenrates%20betreffend%20Bau-%20und%20Strukturhilfefonds.md) | Reglement des Katholischen Kirchenrates betreffend Bau- und Strukturhilfefonds |  | 1991-04-27 | 1991-04-27 |
@@ -19,7 +18,6 @@
 | [188.23](188.23%20Gesetz%20der%20Katholischen%20Synode%20%C3%BCber%20die%20katholischen%20Kirchgemeinden%20des%20Kantons%20Thurgau%20%28KGG%29.md) | Gesetz der Katholischen Synode über die katholischen Kirchgemeinden des Kantons Thurgau | KGG | 1997-01-23 | 2022-01-01 |
 | [188.24](188.24%20Reglement%20f%C3%BCr%20die%20Katholische%20Synode%20%28Synodalreglement%29.md) | Reglement für die Katholische Synode | Synodalreglement | 1997-01-01 | 2010-06-28 |
 | [188.251](188.251%20Verordnung%20des%20Katholischen%20Kirchenrates%20%C3%BCber%20das%20Rechnungswesen%20der%20katholischen%20Kirchgemeinden%20%28RWV%29.md) | Verordnung des Katholischen Kirchenrates über das Rechnungswesen der katholischen Kirchgemeinden | RWV | 2005-01-01 | 2005-01-01 |
-| [188.252](188.252%20Verordnung%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Zentralsteuer%20und%20den%20Finanzausgleich%20der%20Katholischen%E2%80%A6%20%282002%29.md) | Verordnung der Katholischen Synode über die Zentralsteuer und den Finanzausgleich der Katholischen Synode |  | 2002-12-12 | 2013-01-01 |
 | [188.252](188.252%20Verordnung%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Zentralsteuer%20und%20den%20Finanzausgleich%E2%80%A6%20%28AVFA%29.md) | Verordnung der Katholischen Synode über die Zentralsteuer und den Finanzausgleich der Katholischen Synode | AVFA | 2010-08-14 | 2013-01-01 |
 | [188.26](188.26%20Verordnung%20der%20Katholischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Pensionskasse%20der%20Katholischen%E2%80%A6%20%28PKL%29.md) | Verordnung der Katholischen Synode des Kantons Thurgau über die Pensionskasse der Katholischen Landeskirche (PKL) |  | 1985-01-01 | 2013-07-01 |
 | [188.27](188.27%20Stipendienreglement%20der%20Katholischen%20Landeskirche.md) | Stipendienreglement der Katholischen Landeskirche |  | 1979-01-01 | 2010-01-01 |
