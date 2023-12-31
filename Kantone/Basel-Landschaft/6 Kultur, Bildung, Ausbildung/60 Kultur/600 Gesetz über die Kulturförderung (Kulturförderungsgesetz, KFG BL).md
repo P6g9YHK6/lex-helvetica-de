@@ -4,7 +4,7 @@ nr: "600"
 title: "Gesetz über die Kulturförderung"
 short: "Kulturförderungsgesetz, KFG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/600"
-version_date: "2016-01-01"
+version_date: "2024-01-01"
 type: "Gesetz"
 adopted: "2015-06-04"
 in_force_since: "2016-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kulturförderungsgesetz, KFG BL)
 
-Vom 04.06.2015 (Stand 01.01.2016)
+Vom 04.06.2015 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -49,7 +49,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Der Kanton und die Gemeinden fördern die Kultur in ihrer ganzen Vielfalt und Breite.
 
-<sup>2</sup> Sie sorgen für Rahmenbedingungen, welche der Entfaltung kultureller Aktivitäten dienen und den öffentlichen Zugang zu diesen ermöglichen und erleichtern.
+<sup>2</sup> Sie sorgen für Rahmenbedingungen, welche der Entfaltung kultureller Aktivitäten dienen und den öffentlichen Zugang zu diesen barrierefrei ermöglichen bzw. erleichtern.
 
 <sup>3</sup> Sie achten die Freiheit der Kulturschaffenden und fördern den chancengleichen Zugang zur Kulturförderung.
 
@@ -64,6 +64,8 @@ beschliesst:[^preamble-2]
 <sup>4</sup> Er berücksichtigt dabei die kulturelle Vielfalt des Kantons Basel-Landschaft.
 
 <sup>5</sup> Er unterstützt öffentlich zugängliche, kulturelle Aktivitäten der Gemeinden durch Gewährung von Beiträgen im Rahmen der Bestimmungen dieses Gesetzes.
+
+<sup>6</sup> Er kann Vorhaben zur Stärkung der Teilhabe der Bevölkerung am kulturellen Leben unterstützen.
 
 ### § 5 Aufgaben der Gemeinden <a id="art-5"></a>
 
@@ -80,8 +82,9 @@ beschliesst:[^preamble-2]
 - a. Berücksichtigung der inhaltlichen Bedeutung kultureller Aktivitäten für die Öffentlichkeit sowie der Erhaltung und Pflege des kulturellen Erbes;
 - b. Förderung der Vielfalt der kulturellen Aktivitäten unter Berücksichtigung der verschiedenen künstlerischen Sparten;
 - c. Förderung der Vermittlung von Kunst und Kultur und des kulturellen Austauschs;
-- d. Unterstützung und Förderung kultureller Aktivitäten an den Schulen und
-- e. Gewährleistung von geeigneten Strukturen und transparenten Verfahren.
+- d. Unterstützung und Förderung kultureller Aktivitäten an den Schulen;
+- e. Gewährleistung von geeigneten Strukturen und transparenten Verfahren;
+- f. Förderung der selbständigen kulturellen Betätigung und Abbau von Hindernissen zur Teilhabe am kulturellen Leben.
 
 ### § 7 Zusammenarbeit <a id="art-7"></a>
 
@@ -265,10 +268,16 @@ Fundstelle: GS 2016.001
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19560)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19570)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 04.06.2015 | 01.01.2016 | Erlass | Erstfassung | GS 2016.001 |
+| 26.01.2023 | 01.01.2024 | § 3 Abs. 2 | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 4 Abs. 6 | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 6 Abs. 1, Bst. d. | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 6 Abs. 1, Bst. e. | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 6 Abs. 1, Bst. f. | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
