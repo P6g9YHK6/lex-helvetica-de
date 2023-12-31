@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -14,8 +14,6 @@
 | [642.034](642.034%20Vereinbarung%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Besteuerung%20der%20Erwerbseink%C3%BCnfte%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Besteuerung der Erwerbseinkünfte von Grenzgängern |  | 1986-06-24 | 1986-06-24 |
 | [642.1](642.1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-01-01 | 2021-01-01 ([VS RO/AGS 2024-149](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2658/pdf_file)) |
 | [642.100](642.100%20Ausf%C3%BChrungsreglement%20zum%20Steuergesetz%20%28ARStG%29.md) | Ausführungsreglement zum Steuergesetz | ARStG | 2001-01-01 | 2020-01-01 |
-| [642.101](642.101%20Organisations-%20und%20Gesch%C3%A4ftsreglement%20der%20kantonalen%20Steuerrekurskommission.md) | Organisations- und Geschäftsreglement der kantonalen Steuerrekurskommission |  | 2000-03-31 | 2000-03-31 |
-| [642.102](642.102%20Beschluss%20zur%20Festlegung%20der%20Entsch%C3%A4digungen%20f%C3%BCr%20die%20Mitglieder%20der%20kantonalen%E2%80%A6.md) | Beschluss zur Festlegung der Entschädigungen für die Mitglieder der kantonalen Steuerrekurskommission |  | 1999-01-01 | 2011-01-01 |
 | [642.103](642.103%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20kantonalen%20Kommission%E2%80%A6.md) | Beschluss betreffend die Entschädigungen an die Mitglieder der kantonalen Kommission für die Einschätzung der juristischen Personen und der kantonalen Steuerkommission für die natürlichen Personen |  | 1997-01-01 | 2009-01-01 |
 | [642.104](642.104%20Beschluss%20betreffend%20den%20Geb%C3%BChrentarif%20der%20kantonalen%20Steuerverwaltung.md) | Beschluss betreffend den Gebührentarif der kantonalen Steuerverwaltung |  | 2004-01-01 | 2017-01-01 |
 | [642.105](642.105%20Beschluss%20%C3%BCber%20die%20Pauschalsteuer.md) | Beschluss über die Pauschalsteuer |  | 1993-01-01 | 1993-01-01 |
