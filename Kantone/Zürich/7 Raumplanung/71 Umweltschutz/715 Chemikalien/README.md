@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [715.1](715.1%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Chemikaliengesetzgebung%20%28VVChem%29.md) | Verordnung über den Vollzug der Chemikaliengesetzgebung | VVChem | 2007-07-01 | 2023-05-01 |
+| [715.1](715.1%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Chemikaliengesetzgebung%20%28VVChem%29.md) | Verordnung über den Vollzug der Chemikaliengesetzgebung | VVChem | 2007-07-01 | 2024-01-01 |
