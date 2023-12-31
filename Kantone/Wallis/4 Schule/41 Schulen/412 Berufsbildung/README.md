@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [412.101](412.101%20Verordnung%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20und%20die%20Besoldung%20der%20Berufsschullehrer%20der%20%C3%BCberbetrieblichen%E2%80%A6.md) | Verordnung über das Dienstverhältnis und die Besoldung der Berufsschullehrer der überbetrieblichen Kurse, die in den kantonalen Berufsfachschulen organisiert werden |  | 2005-08-01 | 2013-09-01 |
 | [412.102](412.102%20Beschluss%20betreffend%20die%20Entsch%C3%A4digung%20der%20Branchenkommiss%C3%A4re%20und%20der%20Experten%20im%20Rahmen%E2%80%A6.md) | Beschluss betreffend die Entschädigung der Branchenkommissäre und der Experten im Rahmen der Qualifikationsverfahren |  | 2011-09-01 | 2011-09-01 |
 | [412.103](412.103%20Verordnung%20%C3%BCber%20die%20Berufs-%2C%20Studien-%20und%20Laufbahnberatung%20%28VBSLB%29.md) | Verordnung über die Berufs-, Studien- und Laufbahnberatung | VBSLB | 2012-08-01 | 2022-04-22 ([VS RO/AGS 2022-066](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1857/pdf_file)) |
+| [412.104](412.104%20Verordnung%20%C3%BCber%20die%20beruflichen%20Qualifikationsverfahren%20f%C3%BCr%20Erwachsene.md) | Verordnung über die beruflichen Qualifikationsverfahren für Erwachsene |  | 2024-01-01 | 2024-01-01 ([VS RO/AGS 2024-037](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2388/pdf_file)) |
 | [412.106](412.106%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Berufsmaturit%C3%A4t%20%28VOBM%29.md) | Verordnung über die Organisation der Berufsmaturität | VOBM | 2001-05-01 | 2014-09-01 |
 | [412.107](412.107%20Beschluss%20betreffend%20die%20Kostenbeitr%C3%A4ge%2C%20Geb%C3%BChren%20und%20Ausgaben%20zulasten%20der%20Teilnehmer%20einer%E2%80%A6.md) | Beschluss betreffend die Kostenbeiträge, Gebühren und Ausgaben zulasten der Teilnehmer einer berufsorientierten Weiterbildung |  | 2016-08-01 | 2017-04-01 ([VS 2017-018](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/266/pdf_file)) |
 | [412.309](412.309%20Verordnung%20%C3%BCber%20den%20Betrieb%20der%20kantonalen%20Berufsfachschulen%20der%20Sekundarstufe%20II.md) | Verordnung über den Betrieb der kantonalen Berufsfachschulen der Sekundarstufe II |  | 2013-09-01 | 2013-09-01 |
