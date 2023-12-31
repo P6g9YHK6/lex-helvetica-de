@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [370.100](370.100%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRG | 2007-01-01 | 2019-01-01 ([GR 2018-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3496/pdf_file)) |
+| [370.100](370.100%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRG | 2007-01-01 | 2024-01-01 ([GR 2023-035](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37223/pdf_file)) |
 | [370.110](370.110%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Barauslagen%20des%20Verwaltungsgerichtes%20%28VG%C3%96%29.md) | Verordnung über die Gebühren und Barauslagen des Verwaltungsgerichtes | VGÖ | 2007-01-01 | 2007-01-01 ([GR 2006-046](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1321/pdf_file)) |
 | [370.120](370.120%20Verordnung%20%C3%BCber%20die%20Kosten%20in%20Verwaltungsverfahren%20%28VKV%29.md) | Verordnung über die Kosten in Verwaltungsverfahren | VKV | 2007-01-01 | 2010-01-01 |
 | [370.300](370.300%20Einf%C3%BChrungsgesetz%20zum%20Schlichtungs-%20und%20Schiedsgerichtsverfahren%20nach%20eidgen%C3%B6ssischem%E2%80%A6%20%28EGzSSV%29.md) | Einführungsgesetz zum Schlichtungs- und Schiedsgerichtsverfahren nach eidgenössischem Sozialversicherungsrecht | EGzSSV | 2007-01-01 | 2011-01-01 ([GR 2010-047](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2275/pdf_file)) |
