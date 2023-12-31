@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [188.22](188.22%20Gesetz%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Katholische%20Landeskirche%20des%20Kantons%20Thurgau%20%28LKG%29%20%281970%29.md) | Gesetz der Katholischen Synode über die Katholische Landeskirche des Kantons Thurgau | LKG | 1970-03-07 | 2022-01-01 |
 | [188.23](188.23%20Gesetz%20der%20Katholischen%20Synode%20%C3%BCber%20die%20katholischen%20Kirchgemeinden%20des%20Kantons%20Thurgau%20%28KGG%29.md) | Gesetz der Katholischen Synode über die katholischen Kirchgemeinden des Kantons Thurgau | KGG | 1997-01-23 | 2022-01-01 |
 | [188.24](188.24%20Gesch%C3%A4ftsordnung%20der%20Katholischen%20Synode%20des%20Kantons%20Thurgau%20%28GOKS%29.md) | Geschäftsordnung der Katholischen Synode des Kantons Thurgau | GOKS | 1997-01-01 | 2024-01-01 |
+| [188.25](188.25%20Finanzausgleichsgesetz%20der%20Katholischen%20Landeskirche%20Thurgau%20%28FAGKL%29.md) | Finanzausgleichsgesetz der Katholischen Landeskirche Thurgau | FAGKL | 2024-01-01 | 2024-01-01 |
 | [188.251](188.251%20Verordnung%20des%20Katholischen%20Kirchenrates%20%C3%BCber%20das%20Rechnungswesen%20der%20katholischen%20Kirchgemeinden%20%28RWV%29.md) | Verordnung des Katholischen Kirchenrates über das Rechnungswesen der katholischen Kirchgemeinden | RWV | 2005-01-01 | 2005-01-01 |
 | [188.252](188.252%20Verordnung%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Zentralsteuer%20und%20den%20Finanzausgleich%E2%80%A6%20%28AVFA%29.md) | Verordnung der Katholischen Synode über die Zentralsteuer und den Finanzausgleich der Katholischen Synode | AVFA | 2010-08-14 | 2013-01-01 |
 | [188.26](188.26%20Verordnung%20der%20Katholischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Pensionskasse%20der%20Katholischen%E2%80%A6%20%28PKL%29.md) | Verordnung der Katholischen Synode des Kantons Thurgau über die Pensionskasse der Katholischen Landeskirche (PKL) |  | 1985-01-01 | 2013-07-01 |
