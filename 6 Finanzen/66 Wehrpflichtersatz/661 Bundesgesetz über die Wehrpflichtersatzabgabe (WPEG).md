@@ -3,8 +3,8 @@ sr: "661"
 title: "Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG)"
 short: "WPEG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20220101/de"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20240101/de"
+version_date: "2024-01-01"
 type: "Bundesgesetz"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -13,9 +13,9 @@ source_format: "xml"
 
 # Bundesgesetz über die Wehrpflichtersatzabgabe
 
-(WPEG)**[^preface-1]**
+(WPEG)[^preface-1]
 
-vom 12. Juni 1959 (Stand am 1. Januar 2022)
+vom 12. Juni 1959 (Stand am 1. Januar 2024)
 
 [^preface-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 ([AS **2003** 3707](https://fedlex.data.admin.ch/eli/oc/2003/527); [BBl **2002** 858](https://fedlex.data.admin.ch/eli/fga/2002/118)).
 
@@ -43,7 +43,7 @@ Schweizer Bürger, die ihre Wehrpflicht nicht oder nur teilweise durch persönli
 <sup>1</sup> Ersatzpflichtig sind die Wehrpflichtigen mit Wohnsitz im In- oder Ausland, die im Ersatzjahr, das dem Kalenderjahr entspricht:[^art_2-2]
 
 - a.[^art_2-3] während mehr als sechs Monaten weder in einer Formation der Armee eingeteilt noch der Zivildienstpflicht unterstellt sind;
-- b.[^art_2-4] ...
+- b.[^art_2-4] …
 - c.[^art_2-5] als Dienstpflichtige ihren Militär- oder Zivildienst nicht leisten.
 
 <sup>1bis</sup> Ersatzpflichtig sind ferner Militär- und Zivildienstleistende, die aus der Dienstpflicht entlassen werden, die Gesamtdienstleistungspflicht jedoch nicht erfüllt haben.[^art_2-6]
@@ -192,7 +192,7 @@ Schweizer Bürger, die ihre Wehrpflicht nicht oder nur teilweise durch persönli
 
 [^art_9a-1]: Eingefügt durch Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 ([AS **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [BBl **2017** 6191](https://fedlex.data.admin.ch/eli/fga/2017/1770)). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 
-## Zweiter Abschnitt: Taxpflichtiges Einkommen**[^zweiter_abschnitt_taxpflichtiges_einkomm-1]**
+## Zweiter Abschnitt: Taxpflichtiges Einkommen[^zweiter_abschnitt_taxpflichtiges_einkomm-1]
 
 [^zweiter_abschnitt_taxpflichtiges_einkomm-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 ([AS **1994** 2777](https://fedlex.data.admin.ch/eli/oc/1994/2777_2777_2777)[2784](https://fedlex.data.admin.ch/eli/oc/1994/2784_2784_2784)Art. 1; [BBl **1993** II 730](https://fedlex.data.admin.ch/eli/fga/1993/2_730_708_639)).
 
@@ -210,10 +210,10 @@ Die Ersatzabgabe wird nach der Gesetzgebung über die direkte Bundessteuer auf d
 
 <sup>1</sup> Vom Reineinkommen werden abgezogen:
 
-- a.[^art_12-2] ...
+- a.[^art_12-2] …
 - b. die Sozialabzüge nach den für das Ersatzjahr geltenden Bestimmungen für die direkte Bundessteuer;
 - c. die steuerbaren Leistungen, die der Ersatzpflichtige von der Militärversicherung, der Invalidenversicherung, der Schweizerischen Unfallversicherungsanstalt oder von einer andern öffentlichrechtlichen oder privatrechtlichen Unfall-, Kranken- oder Invalidenversicherung erhält;
-- d.[^art_12-3] ...
+- d.[^art_12-3] …
 
 <sup>2</sup> Massgebend sind die Verhältnisse des Ersatzpflichtigen in der Veranlagungsperiode der Steuer, nach deren Grundlagen die Ersatzabgabe veranlagt wird. Wird die Ersatzabgabe aufgrund einer besonderen Ersatzabgabeerklärung veranlagt, so sind die Verhältnisse des Ersatzpflichtigen am Ende des Ersatzjahres massgebend.
 
@@ -435,6 +435,16 @@ Die Ersatzabgabe wird nach der Gesetzgebung über die direkte Bundessteuer auf d
 [^art_30-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 ([AS **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [BBl **1978** II 913](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913)).
 [^art_30-2]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 ([AS **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [BBl **2017** 6191](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 
+### Art. 30*a*[^art_30a-1] Elektronische Verfahren <a id="art-30a"></a>
+
+<sup>1</sup> Die Kantone sehen die Möglichkeit elektronischer Verfahren vor. Dabei stellen sie die Authentizität und Integrität der übermittelten Daten nach kantonalem Recht sicher.
+
+<sup>2</sup> Sie sehen bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der Unterzeichnung die Möglichkeit einer elektronischen Bestätigung der Angaben durch den Ersatzpflichtigen vor.
+
+<sup>3</sup> Sie sehen vor, dass die zuständige Behörde für die Wehrpflichtersatzabgabe dem Ersatzpflichtigen mit seinem Einverständnis Dokumente in elektronischer Form zustellt.
+
+[^art_30a-1]: Eingefügt durch Ziff. I 9 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2024 ([AS **2021** 673](https://fedlex.data.admin.ch/eli/oc/2021/673); [BBl **2020** 4705](https://fedlex.data.admin.ch/eli/fga/2020/1111)).
+
 ### Art. 31 Beschwerde <a id="art-31"></a>
 
 <sup>1</sup> Einspracheentscheide können innert 30 Tagen nach der Eröffnung durch schriftliche Beschwerde bei der kantonalen Rekurskommission angefochten werden. Die Bestimmungen von Artikel 30 Absätze 2–4 gelten sinngemäss.
@@ -592,7 +602,7 @@ Mit der Unterbrechung beginnt die Frist von neuem.
 [^art_38-2]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 ([AS **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [BBl **2017** 6191](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 [^art_38-3]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS **1996** 1445; BBl **1994** III 1609).Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR **824.0**).
 
-## Siebter Abschnitt:**[^siebter_abschnitt_rückerstattung_der_ers-1]** Rückerstattung der Ersatzabgabe
+## Siebter Abschnitt:[^siebter_abschnitt_rückerstattung_der_ers-1] Rückerstattung der Ersatzabgabe
 
 [^siebter_abschnitt_rückerstattung_der_ers-1]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 ([AS **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [BBl **2017** 6191](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 
@@ -704,13 +714,13 @@ Die Verwendung von Urkunden in einem Verfahren, das in Anwendung dieses Gesetzes
 [^art_48-1]: [BS **5** 157]
 [^art_48-2]: [BS **5** 162]
 [^art_48-3]: [BS **5** 193]
-[^art_48-4]: [BS **5** 3; [AS **1948** 425](https://fedlex.data.admin.ch/eli/oc/1948/425_417_365); [**1949** 1491](https://fedlex.data.admin.ch/eli/oc/1949/1491_1595_1525)Art. 1-3, 5 Bst. a-d; **1952** 331, 338 Art. 2; **1961** 231; **1968** 73 Ziff. I, III; **1970** 43; **1972** 909 Art. 15 Ziff. 3; **1975** 11, **1979** 114 Art. 72 Bst. e; **1984** 1324; **1990** 1882; **1991** 857 Anhang Ziff. 10, 1412; **1992** 288 Anhang Ziff. 20, 2392 Ziff. I 2, 2521 Art. 55 Ziff. 3; **1993** 501 Anhang Ziff. 5, 3043 Anhang Ziff. 2; **1994** 1622 Art. 22 Abs. 2. [AS **1995** 4093](https://fedlex.data.admin.ch/eli/oc/1995/4093_4093_4093)Anhang Ziff. 7]
+[^art_48-4]: [BS **5** 3; [AS **1948** 425](https://fedlex.data.admin.ch/eli/oc/1948/425_417_365); [**1949** 1491](https://fedlex.data.admin.ch/eli/oc/1949/1491_1595_1525)Art. 1–3, 5 Bst. a-d; **1952** 331, 338 Art. 2; **1961** 231; **1968** 73 Ziff. I, III; **1970** 43; **1972** 909 Art. 15 Ziff. 3; **1975** 11, **1979** 114 Art. 72 Bst. e; **1984** 1324; **1990** 1882; **1991** 857 Anhang Ziff. 10, 1412; **1992** 288 Anhang Ziff. 20, 2392 Ziff. I 2, 2521 Art. 55 Ziff. 3; **1993** 501 Anhang Ziff. 5, 3043 Anhang Ziff. 2; **1994** 1622 Art. 22 Abs. 2. [AS **1995** 4093](https://fedlex.data.admin.ch/eli/oc/1995/4093_4093_4093)Anhang Ziff. 7]
 
 ### Art. 49 Inkrafttreten[^art_49-1] <a id="art-49"></a>
 
 <sup>1</sup> Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-<sup>2 und 3</sup> ...[^art_49-2]
+<sup>2</sup> und<sup> 3 </sup>...[^art_49-2]
 
 Datum des Inkrafttretens: 1. Januar 1960[^art_49-3]
 
@@ -718,7 +728,7 @@ Datum des Inkrafttretens: 1. Januar 1960[^art_49-3]
 [^art_49-2]: Aufgehoben durch Ziff. I des BG vom 16. März 2018, mit Wirkung seit 1. Jan. 2019 ([AS **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [BBl **2017** 6191](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 [^art_49-3]: BRB vom 14. Dez. 1959
 
-## Übergangsbestimmungen der Änderung vom 22. Juni 1979**[^übergangsbestimmungen_der_änderung_vom_2-1]**
+## Übergangsbestimmungen der Änderung vom 22. Juni 1979[^übergangsbestimmungen_der_änderung_vom_2-1]
 
 [^übergangsbestimmungen_der_änderung_vom_2-1]: [AS **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [BBl **1978** II 913](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913)
 
@@ -734,7 +744,7 @@ III
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten dieses Gesetzes und das Ersatzjahr, auf das es erstmals anzuwenden[^übergangsbestimmungen_der_änderung_vom_2-4] ist.
 
-## Übergangsbestimmungen der Änderung vom 17. Juni 1994**[^übergangsbestimmungen_der_änderung_vom_1-1]**
+## Übergangsbestimmungen der Änderung vom 17. Juni 1994[^übergangsbestimmungen_der_änderung_vom_1-1]
 
 [^übergangsbestimmungen_der_änderung_vom_2-2]: [[AS **1964** 898](https://fedlex.data.admin.ch/eli/oc/1964/898_894_914)]
 [^übergangsbestimmungen_der_änderung_vom_2-3]: Aufgehoben durch Ziff. 8 des Anhangs zum BG vom 22. Juni 1990, mit Wirkung seit 1. Jan. 1991 ([AS **1990** 1882](https://fedlex.data.admin.ch/eli/oc/1990/1882_1882_1882); [BBl **1989** II 1194](https://fedlex.data.admin.ch/eli/fga/1989/2_1194_1078_942)).
@@ -753,7 +763,7 @@ IV
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten dieses Gesetzes und das Ersatzjahr, auf das es erstmals anzuwenden[^übergangsbestimmungen_der_änderung_vom_1-2] ist.
 
-## Übergangsbestimmungen zur Änderung vom 16. März 2018**[^übergangsbestimmungen_zur_änderung_vom_1-1]**
+## Übergangsbestimmungen zur Änderung vom 16. März 2018[^übergangsbestimmungen_zur_änderung_vom_1-1]
 
 [^übergangsbestimmungen_der_änderung_vom_1-2]: Anwendbar erstmals auf das Jahr 1995 (Art. 1 der V vom 9. Nov. 1994 – AS **1994** 2874).
 [^übergangsbestimmungen_zur_änderung_vom_1-1]: [AS **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [BBl **2017** 6191](https://fedlex.data.admin.ch/eli/fga/2017/1770)
