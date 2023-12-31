@@ -4,7 +4,7 @@ nr: "IX D/4/1"
 title: "Verordnung über die landwirtschaftlichen Strukturverbesserungen und die sozialen Begleitmassnahmen"
 short: "Strukturverbesserungsverordnung; kant. SVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.4.1"
-version_date: "2015-01-01"
+version_date: "2024-01-01"
 type: "Verordnung"
 adopted: "2014-12-16"
 in_force_since: "2003-02-01"
@@ -15,9 +15,13 @@ source_format: "lexwork"
 
 (Strukturverbesserungsverordnung; kant. SVV)
 
-Vom 16.12.2014 (Stand 01.01.2015)
+Vom 16.12.2014 (Stand 01.01.2024)
+
+Der Regierungsrat,
 
 gestützt auf Artikel 2 Absatz 2 Buchstabe h und Artikel 13 Absatz 2 des Einführungsgesetzes zu den Bundesgesetzen über die Landwirtschaft, über das bäuerliche Bodenrecht und über die landwirtschaftliche Pacht (EG LwG)[^preamble-1],
+
+erlässt:
 
 [^preamble-1]: GS [IX D/1/1](https://gesetze.gl.ch/data/IX-D.1.1/de)
 
@@ -91,7 +95,9 @@ gestützt auf Artikel 2 Absatz 2 Buchstabe h und Artikel 13 Absatz 2 des Einfüh
 <sup>1</sup> Die Mindesthöhe wird festgesetzt:
 
 - a. bei Strukturverbesserungsbeiträgen für natürliche Personen auf 8000 Franken und für juristische Personen auf 12'000 Franken;
-- b. bei Investitonskrediten für einzelbetriebliche Massnahmen auf 20'000 Franken und für gemeinschaftliche Massnahmen auf 30'000 Franken.
+- b. bei Investitionskrediten für einzelbetriebliche Massnahmen auf 20'000 Franken und für gemeinschaftliche Massnahmen auf 30'000 Franken.
+
+<sup>2</sup> Die Mindesthöhe gilt nicht für Finanzhilfen für mobile Hirtenunterkünfte für den Herdenschutz.
 
 ### Art. 9 Projektierung und Bauleitung von Bauten und Anlagen <a id="art-9"></a>
 
@@ -203,3 +209,5 @@ SBE 2014 70
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | SBE 2014 70 |
+| 19.12.2023 | 01.01.2024 | Art. 8 Abs. 1, b. | geändert | SBE 2023 48 |
+| 19.12.2023 | 01.01.2024 | Art. 8 Abs. 2 | eingefügt | SBE 2023 48 |
