@@ -4,7 +4,7 @@ nr: "162"
 title: "Gesetz über die Information und den Datenschutz"
 short: "Informations- und Datenschutzgesetz, IDG"
 link: "https://bl.clex.ch/app/de/texts_of_law/162"
-version_date: "2022-01-01"
+version_date: "2024-01-01"
 type: "Gesetz"
 adopted: "2011-02-10"
 in_force_since: "1998-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Informations- und Datenschutzgesetz, IDG)
 
-Vom 10.02.2011 (Stand 01.01.2022)
+Vom 10.02.2011 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -89,6 +89,10 @@ beschliesst:[^preamble-2]
 ### § 4 Transparenzprinzip <a id="art-4"></a>
 
 <sup>1</sup> Das öffentliche Organ gestaltet den Umgang mit Informationen so, dass es rasch, umfassend und sachlich informieren kann.
+
+<sup>2</sup> Dabei beachtet es die Anforderungen des Behindertenrechtegesetzes BL[^art_4-1].
+
+[^art_4-1]: [SGS 109](https://bl.clex.ch/data/109/de)
 
 ### § 5 Informationsverwaltung <a id="art-5"></a>
 
@@ -637,7 +641,7 @@ Fundstelle: GS 37.1165
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19436)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19446)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -720,3 +724,5 @@ Fundstelle: GS 37.1165
 | 14.01.2021 | 01.01.2022 | § 41 Abs. 1 | geändert | GS 2021.106 |
 | 14.01.2021 | 01.01.2022 | § 41 Abs. 2 | geändert | GS 2021.106 |
 | 14.01.2021 | 01.01.2022 | Anhang 1 | Inhalt geändert | GS 2021.106 |
+| 26.01.2023 | 01.01.2024 | § 4 Abs. 2 | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
