@@ -3,7 +3,7 @@ canton: "LU"
 nr: "415"
 title: "Verordnung über die kommunalen Musikschulen und die ausserschulische musikalische Talentförderung"
 link: "https://srl.lu.ch/app/de/texts_of_law/415"
-version_date: "2023-08-01"
+version_date: "2024-01-01"
 type: "Verordnung"
 adopted: "2010-04-27"
 in_force_since: "2010-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die kommunalen Musikschulen und die ausserschulische musikalische Talentförderung
 
-vom 27.04.2010 (Stand 01.08.2023)
+vom 27.04.2010 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -50,11 +50,11 @@ beschliesst:
 
 ### § 5 Kantonsbeiträge <a id="art-5"></a>
 
-<sup>1</sup> Der Kanton leistet den Trägergemeinden an die Betriebskosten der Musikschulen einen gewichteten Kantonsbeitrag von durchschnittlich 975 Franken pro Lernenden oder Lernende und Schuljahr. Bei der Gewichtung werden die Lektionsdauer, die Art des Unterrichts und die Ausbildung der Lehrpersonen berücksichtigt.
+<sup>1</sup> Der Kanton leistet den anerkannten Musikschulen einen Pro-Kopf-Beitrag an die Betriebskosten. Dieser wird von der Dienststelle Volksschulbildung jährlich gestützt auf die gesamten Betriebskosten des vorletzten Rechnungsjahres berechnet und pro Art des Unterrichtsangebots festgelegt.
 
 <sup>1<sup>bis</sup></sup> Die Kantonsbeiträge werden für Lernende bis zum Abschluss einer Ausbildung auf der Sekundarstufe II und längstens bis zur Erfüllung des 20. Altersjahres ausgerichtet.
 
-<sup>2</sup> Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. November des Vorjahres massgebend.
+<sup>2</sup> Der Pro-Kopf-Beitrag wird an die Trägerschaft der Musikschule ausgerichtet. Massgebend ist die Anzahl Lernender am 1. November des Vorjahres.
 
 <sup>3</sup> Die Dienststelle Volksschulbildung berechnet die Beiträge und zahlt sie jeweils im ersten Quartal des Kalenderjahres aus.
 
@@ -116,6 +116,8 @@ G 2010 67
 | 06.06.2023 | 01.08.2023 | Erlasstitel | geändert | G 2023-055 |
 | 06.06.2023 | 01.08.2023 | Ingress | geändert | G 2023-055 |
 | 06.06.2023 | 01.08.2023 | Titel 1 | eingefügt | G 2023-055 |
+| 06.06.2023 | 01.01.2024 | § 5 Abs. 1 | geändert | G 2023-055 |
+| 06.06.2023 | 01.01.2024 | § 5 Abs. 2 | geändert | G 2023-055 |
 | 06.06.2023 | 01.08.2023 | Titel 2 | eingefügt | G 2023-055 |
 | 06.06.2023 | 01.08.2023 | § 6a | eingefügt | G 2023-055 |
 | 06.06.2023 | 01.08.2023 | § 7 Abs. 1 | aufgehoben | G 2023-055 |
