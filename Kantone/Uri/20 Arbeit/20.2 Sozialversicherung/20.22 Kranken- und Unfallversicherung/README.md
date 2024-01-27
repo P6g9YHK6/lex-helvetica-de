@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [20.2201](20.2201%20Gesetz%20%C3%BCber%20die%20Aufhebung%20des%20Einf%C3%BChrungsgesetzes%20zum%20Bundesgesetz%20%C3%BCber%20die%20Kranken%E2%80%A6%20%28EG-KUVG%29.md) | Gesetz über die Aufhebung des Einführungsgesetzes zum Bundesgesetz über die Kranken- und Unfallversicherung (EG/KUVG) |  | 1996-01-01 | 1996-01-01 |
 | [20.2202](20.2202%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung.md) | Verordnung zum Bundesgesetz über die Krankenversicherung |  | 1996-01-01 | 2023-07-01 |
 | [20.2204](20.2204%20Reglement%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%20zulasten%E2%80%A6%20%28Zulassungsreglement%29.md) | Reglement über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung | Zulassungsreglement | 2002-12-01 | 2023-10-01 |
 | [20.2205](20.2205%20Pflegeheimliste%20f%C3%BCr%20den%20Kanton%20Uri.md) | Pflegeheimliste für den Kanton Uri |  | 2003-10-01 | 2023-10-01 |
