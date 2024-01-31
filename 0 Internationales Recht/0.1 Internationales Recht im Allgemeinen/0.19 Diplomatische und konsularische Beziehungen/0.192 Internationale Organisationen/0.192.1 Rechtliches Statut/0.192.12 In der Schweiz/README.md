@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 100](https://img.shields.io/badge/Erlasse-100-A3261F)
+![Erlasse: 101](https://img.shields.io/badge/Erlasse-101-A3261F)
 
 ## Erlasse
 
@@ -106,5 +106,6 @@
 | [0.192.122.972.0](0.192.122.972.0%20Briefwechsel%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Departement%20f%C3%BCr%20ausw%C3%A4rtige%20Angelegenheiten%E2%80%A6%20%281979%29.md) | Briefwechsel vom 13./26. Juli 1979 zwischen dem Eidgenössischen Departement für auswärtige Angelegenheiten und dem Internationalen Fonds für landwirtschaftliche Entwicklung über die Vorrechte und Immunitäten des Fonds in der Schweiz |  | 1977-11-30 | 2012-05-01 ([AS 2012 2025](https://fedlex.data.admin.ch/eli/oc/2012/270)) |
 | [0.192.122.972.11](0.192.122.972.11%20Abkommen%20mit%20dem%20Centre%20Sud%20zur%20Festlegung%20des%20rechtlichen%20Statuts%20des%20Centre%20in%20der%20Schweiz%20%281997%29.md) | Abkommen vom 20. März 1997 zwischen der Schweizerischen Eidgenossenschaft und dem Centre Sud zur Festlegung des rechtlichen Statuts des Centre in der Schweiz |  | 1997-03-20 | 1997-03-20 ([AS 2001 2594](https://fedlex.data.admin.ch/eli/oc/2001/390)) |
 | [0.192.122.972.111](0.192.122.972.111%20Briefwechsel%20mit%20dem%20Centre%20Sud%20%C3%BCber%20den%20Status%20der%20internationalen%20Beamten%E2%80%A6%20%28AHV-IV-EO%20und%20ALV%29.md) | Briefwechsel vom 20. März 1997 zwischen der Schweizerischen Eidgenossenschaft und dem Centre Sud über den Status der internationalen Beamten schweizerischer Nationalität hinsichtlich der schweizerischen Sozialversicherungen (AHV/IV/EO und ALV) |  | 1997-03-20 | 1997-03-20 ([AS 2001 2606](https://fedlex.data.admin.ch/eli/oc/2001/391)) |
+| [0.192.122.973.1](0.192.122.973.1%20Abkommen%20mit%20dem%20%C2%ABFund%20for%20the%20Afghan%20People%C2%BB%20betreffend%20die%20Vorrechte%20und%20Immunit%C3%A4ten%20des%20Funds%E2%80%A6%20%282024%29.md) | Abkommen vom 1. Februar 2024 zwischen dem Schweizerischen Bundesrat und dem «Fund for the Afghan People» betreffend die Vorrechte und Immunitäten des Funds in der Schweiz |  | 2024-02-01 | 2024-02-01 ([AS 2024 64](https://fedlex.data.admin.ch/eli/oc/2024/64)) |
 | [0.192.122.974](0.192.122.974%20Vereinbarung%20%C3%BCber%20die%20rechtliche%20Stellung%20der%20Europ%C3%A4ischen%20Investitionsbank%20in%20der%20Schweiz%20%281972%29.md) | Vereinbarung vom 24. März 1972 über die rechtliche Stellung der Europäischen Investitionsbank in der Schweiz |  | 1971-08-01 | 1974-07-01 ([AS 1972 2764](https://fedlex.data.admin.ch/eli/oc/1972/2764_2820_2600)) |
 | [0.192.122.975](0.192.122.975%20Briefwechsel%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Politischen%20Departement%20und%20der%20Asiatischen%E2%80%A6%20%281971%29.md) | Briefwechsel vom 23. Juli/11. August 1971 zwischen dem Eidgenössischen Politischen Departement und der Asiatischen Entwicklungsbank über das Büro der Bank in Zürich und die darin tätigen Mitarbeiter der Bank |  | 1971-08-11 | 1971-08-11 ([AS 1971 1360](https://fedlex.data.admin.ch/eli/oc/1971/1360_1355_1355)) |
