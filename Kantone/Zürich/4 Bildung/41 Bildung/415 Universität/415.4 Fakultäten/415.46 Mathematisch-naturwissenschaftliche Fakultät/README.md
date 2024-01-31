@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,4 @@
 | [415.463](415.463%20Verordnung%20%C3%BCber%20die%20Promotion%20an%20der%20Mathematisch-naturwissenschaftlichen%E2%80%A6%20%28Promotionsverordnung%29.md) | Verordnung über die Promotion an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich | Promotionsverordnung | 2002-10-01 | 2024-01-01 |
 | [415.463.1](415.463.1%20Verordnung%20%C3%BCber%20die%20Promotion%20im%20gemeinsamen%20Doktorat%E2%80%A6%20%28PromVO%20MNF%20ETHZ%29.md) | Verordnung über die Promotion im gemeinsamen Doktorat der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich und der Eidgenössischen Technischen Hochschule Zürich | PromVO MNF ETHZ | 2019-08-01 | 2019-08-01 |
 | [415.466](415.466%20Habilitationsordnung%20der%20Mathematisch-naturwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%E2%80%A6%20%28HabilO%20MNF%29.md) | Habilitationsordnung der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich | HabilO MNF | 2003-01-01 | 2024-01-01 |
-| [415.467](415.467%20Reglement%20f%C3%BCr%20das%20Zoologische%20und%20das%20Pal%C3%A4ontologische%20Museum%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement für das Zoologische und das Paläontologische Museum der Universität Zürich |  | 1960-03-01 | 1960-03-01 |
 | [415.468](415.468%20Verordnung%20%C3%BCber%20die%20Titularprofessur%20an%20der%20Mathematisch-naturwissenschaftlichen%20Fakult%C3%A4t%E2%80%A6%20%28TPV%20MNF%29.md) | Verordnung über die Titularprofessur an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich | TPV MNF | 2021-10-01 | 2021-10-01 |
