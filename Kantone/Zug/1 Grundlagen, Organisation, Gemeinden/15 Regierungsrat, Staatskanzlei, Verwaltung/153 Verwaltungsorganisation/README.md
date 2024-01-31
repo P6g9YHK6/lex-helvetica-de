@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [153.5](153.5%20Kantonsratsbeschluss%20betreffend%20Textverarbeitung%20und%20B%C3%BCroautomation%20in%20der%20kantonalen%20Verwaltung.md) | Kantonsratsbeschluss betreffend Textverarbeitung und Büroautomation in der kantonalen Verwaltung |  | 1988-09-01 | 1988-09-01 ([ZG 23/63](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1959/pdf_file)) |
 | [153.53](153.53%20Informatikverordnung%20%28ITV%29.md) | Informatikverordnung | ITV | 2004-07-01 | 2020-12-19 ([ZG 2020/089](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2817/pdf_file)) |
 | [153.62](153.62%20Verordnung%20betreffend%20Steuerung%20der%20Verwaltungst%C3%A4tigkeit%20%28Steuerungs-Verordnung%29.md) | Verordnung betreffend Steuerung der Verwaltungstätigkeit | Steuerungs-Verordnung | 2011-09-01 | 2012-03-01 ([ZG 31/112](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/811/pdf_file)) |
+| [153.64](153.64%20Verordnung%20%C3%BCber%20die%20digitale%20Postverarbeitung%20%28V%20DPV%29.md) | Verordnung über die digitale Postverarbeitung | V DPV | 2024-02-01 | 2024-02-01 ([ZG 2024/048](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3115/pdf_file)) |
 | [153.711](153.711%20Verf%C3%BCgung%20%C3%BCber%20die%20Unterzeichnungsbefugnisse%20in%20der%20Direktion%20des%20Innern%20und%20die%20Delegation%E2%80%A6.md) | Verfügung über die Unterzeichnungsbefugnisse in der Direktion des Innern und die Delegation von Zuständigkeiten der Direktion des Innern an die Ämter, besonders im Personalbereich |  | 2001-04-01 | 2019-02-23 ([ZG 2019/015](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2644/pdf_file)) |
 | [153.712](153.712%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20der%20Aufsichts-%20und%20Entscheidbefugnisse%20der%20Direktion%E2%80%A6%20%28DelV%20ZiB%C3%BC%29.md) | Verfügung über die Delegation der Aufsichts- und Entscheidbefugnisse der Direktion des Innern und des Zivilstands- und Bürgerrechtsdienstes in den Bereichen Zivilstandsrecht, Bürgerrecht sowie Namensänderungen | DelV ZiBü | 2000-03-20 | 2019-01-05 ([ZG 2019/001](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2627/pdf_file)) |
 | [153.713](153.713%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Direktion%20des%20Innern%20an%20das%20Amt%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Grundbuch und Geoinformation |  | 2018-01-01 | 2019-11-30 ([ZG 2019/063](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2696/pdf_file)) |
