@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,3 @@
 |---|---|---|---|---|
 | [122.11](122.11%20Gesetz%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20der%20Schweizer%20%28GNA%29.md) | Gesetz über Niederlassung und Aufenthalt der Schweizer | GNA | 1998-01-01 | 2013-01-01 |
 | [122.161](122.161%20Verordnung%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20der%20Schweizer%20%28VNA%29.md) | Verordnung über Niederlassung und Aufenthalt der Schweizer | VNA | 2005-01-01 | 2021-04-01 ([BE 21-020](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3835/pdf_file)) |
-| [122.162](122.162%20Versuchsverordnung%20zum%20elektronischen%20Umzug%20%28eUmzug%20VV%29.md) | Versuchsverordnung zum elektronischen Umzug | eUmzug VV | 2019-02-01 | 2020-11-01 |
