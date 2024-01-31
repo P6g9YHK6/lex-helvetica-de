@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,7 @@
 | [140.12](140.12%20Verordnung%20%C3%BCber%20die%20Generalsekret%C3%A4ren-Konferenz.md) | Verordnung über die Generalsekretären-Konferenz |  | 2002-01-01 | 2022-07-01 ([BL 2022.065](https://bl.clex.ch/api/de/change_documents/file_dictionaries/928/pdf_file)) |
 | [140.13](140.13%20Verordnung%20%C3%BCber%20die%20Aktenf%C3%BChrung%20und%20die%20Gesch%C3%A4ftsverwaltung%20%28GEVER-Verordnung%29.md) | Verordnung über die Aktenführung und die Geschäftsverwaltung | GEVER-Verordnung | 2003-01-01 | 2024-01-01 ([BL 2023.077](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1059/pdf_file)) |
 | [140.14](140.14%20Verordnung%20betreffend%20Pflichtenheft%20des%20Planungs-%20und%20Strategieausschusses.md) | Verordnung betreffend Pflichtenheft des Planungs- und Strategieausschusses |  | 2011-01-01 | 2018-01-01 ([BL 2017.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
-| [140.15](140.15%20Verordnung%20zum%20Projekt-%20und%20Projektportfolio-Management%20%28VPPM%29.md) | Verordnung zum Projekt- und Projektportfolio-Management | VPPM | 2012-11-01 | 2019-11-01 ([BL 2019.057](https://bl.clex.ch/api/de/change_documents/file_dictionaries/583/pdf_file)) |
+| [140.15](140.15%20Verordnung%20zum%20Projekt-%20und%20Projektportfolio-Management%20%28VPPM%29.md) | Verordnung zum Projekt- und Projektportfolio-Management | VPPM | 2012-11-01 | 2024-02-01 ([BL 2024.006](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1100/pdf_file)) |
 | [140.16](140.16%20Verordnung%20%C3%BCber%20das%20Risikomanagement.md) | Verordnung über das Risikomanagement |  | 2014-02-01 | 2018-01-01 ([BL 2017.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
 | [140.18](140.18%20Verordnung%20%C3%BCber%20das%20Versicherungswesen%20%28Versicherungsverordnung%20BL%29.md) | Verordnung über das Versicherungswesen | Versicherungsverordnung BL | 2021-01-01 | 2021-01-01 ([BL 2020.102](https://bl.clex.ch/api/de/change_documents/file_dictionaries/714/pdf_file)) |
 | [140.21](140.21%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeitsordnung%20f%C3%BCr%20die%20Unterzeichnung%20von%20Anweisungen.md) | Verordnung über die Zuständigkeitsordnung für die Unterzeichnung von Anweisungen |  | 1997-01-01 | 2018-01-01 ([BL 2017.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
@@ -23,6 +23,7 @@
 | [140.31](140.31%20Verordnung%20%C3%BCber%20das%20Mitberichtsverfahren%20und%20das%20Vernehmlassungsverfahren.md) | Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren |  | 2006-07-01 | 2019-01-01 ([BL 2018.084](https://bl.clex.ch/api/de/change_documents/file_dictionaries/506/pdf_file)) |
 | [140.32](140.32%20Verordnung%20%C3%BCber%20die%20Anh%C3%B6rung%20der%20Gemeinden.md) | Verordnung über die Anhörung der Gemeinden |  | 2006-07-01 | 2018-01-01 ([BL 2017.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
 | [140.41](140.41%20Verordnung%20%C3%BCber%20die%20regierungsr%C3%A4tlichen%20Kommissionen%20%28Kommissionsverordnung%2C%20KoV%29.md) | Verordnung über die regierungsrätlichen Kommissionen | Kommissionsverordnung, KoV | 2015-05-01 | 2017-09-01 ([BL 2017.039](https://bl.clex.ch/api/de/change_documents/file_dictionaries/380/pdf_file)) |
+| [140.50](140.50%20Verordnung%20Digitale%20Transformation%20%28VoDiT%29.md) | Verordnung Digitale Transformation | VoDiT | 2024-02-01 | 2024-02-01 ([BL 2024.006](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1100/pdf_file)) |
 | [140.51](140.51%20Verordnung%20%C3%BCber%20die%20Informatik%20%28Informatikverordnung%29.md) | Verordnung über die Informatik | Informatikverordnung | 2003-01-01 | 2017-03-01 ([BL 2017.011](https://bl.clex.ch/api/de/change_documents/file_dictionaries/340/pdf_file)) |
 | [140.52](140.52%20Verordnung%20%C3%BCber%20das%20IT-Forum%20Kanton-Gemeinden.md) | Verordnung über das IT-Forum Kanton-Gemeinden |  | 2019-01-01 | 2019-01-01 ([BL 2018.070](https://bl.clex.ch/api/de/change_documents/file_dictionaries/488/pdf_file)) |
 | [140.551](140.551%20Benutzungsreglement%20Informatikmittel.md) | Benutzungsreglement Informatikmittel |  | 2003-01-01 | 2022-07-01 ([BL 2022.068](https://bl.clex.ch/api/de/change_documents/file_dictionaries/931/pdf_file)) |
