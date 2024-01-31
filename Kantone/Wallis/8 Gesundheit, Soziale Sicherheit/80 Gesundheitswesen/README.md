@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [800.001](800.001%20Verordnung%20%C3%BCber%20das%20elektronische%20Informationsaustauschsystem%20im%20Gesundheitswesen.md) | Verordnung über das elektronische Informationsaustauschsystem im Gesundheitswesen |  | 2013-10-01 | 2019-08-01 |
 | [800.1](800.1%20Gesundheitsgesetz%20%28GG%29.md) | Gesundheitsgesetz | GG | 2004-01-01 | 2021-01-01 ([VS 2020-103](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/980/pdf_file)) |
 | [800.10](800.10%20Gesetz%20%C3%BCber%20die%20Krankenanstalten%20und%20-institutionen%20%28GKAI%29.md) | Gesetz über die Krankenanstalten und -institutionen | GKAI | 2004-07-16 | 2023-04-15 ([VS RO/AGS 2023-044](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2092/pdf_file)) |
 | [800.100](800.100%20Verordnung%20%C3%BCber%20das%20Spital%20Wallis.md) | Verordnung über das Spital Wallis |  | 2012-01-01 | 2018-01-01 ([VS 2018-021](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/410/pdf_file)) |
