@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 119](https://img.shields.io/badge/Erlasse-119-A3261F)
+![Erlasse: 120](https://img.shields.io/badge/Erlasse-120-A3261F)
 
 ## Erlasse
 
@@ -118,6 +118,7 @@
 | [731.150.238](731.150.238%20Bebauungsplan%20238%20-%20Basel%20Bereich%20Gartenstrasse-Nauenstrasse-Peter%E2%80%A6%20%28Areal%20Nauentor%2C%20BP%20238%29.md) | Bebauungsplan 238: Basel Bereich Gartenstrasse / Nauenstrasse / Peter Merian-Strasse / Peter Merian-Brücke / Hochstrasse / Solothurnerstrasse / Meret Oppenheim-Strasse / Bahnhof Basel SBB (Areal Nauentor) | BP 238 | 2021-05-13 | 2021-05-13 ([BS RS-BS40-0000000334](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1102/pdf_file)) |
 | [731.150.239](731.150.239%20Bebauungsplan%20239%20-%20Basel%E2%80%A6%20%28Hochhaus%20Heuwaage%2C%20BP%20239%29.md) | Bebauungsplan 239: Basel Steinenvorstadt / Steinentorstrasse / Birsig-Parkplatz (Hochhaus Heuwaage) | BP 239 | 2021-06-10 | 2021-06-10 ([BS RS-BS40-0000000345](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1127/pdf_file)) |
 | [731.150.240](731.150.240%20Bebauungsplan%20240%20-%20Basel%20St.%20Jakobs-Strasse-G%C3%BCterbahnhof%20Wolf%20%28Areal%20Wolf%2C%20BP%20240%29.md) | Bebauungsplan 240: Basel St. Jakobs-Strasse / Güterbahnhof Wolf (Areal Wolf) | BP 240 | 2023-05-11 | 2023-05-11 ([BS RS-BS40-0000000618](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1446/pdf_file)) |
+| [731.150.241](731.150.241%20Bebauungsplan%20241%20-%20Basel%20Innerer%20Egliseeweg%2C%20Riehenstrasse%E2%80%A6%20%28Areal%20zur%20Eiche%2C%20BP%20241%29.md) | Bebauungsplan 241: Basel Innerer Egliseeweg, Riehenstrasse, Säckingerstrasse, Laufenburgerstrasse (Areal zur Eiche) | BP 241 | 2024-02-08 | 2024-02-08 ([BS RS-BS40-0000000706](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1545/pdf_file)) |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
 | [731.150.207.2A](731.150.207.2A%20Bebauungsplan%20207.2A%20-%20Stadtrandentwicklung%20Am%E2%80%A6%20%28Gebiet%20M%C3%BCnchensteinerstrasse%2C%20Walkeweg%2C%20BP%20207.2A%29.md) | Bebauungsplan 207.2A: Stadtrandentwicklung Am Walkeweg (Gebiet Münchensteinerstrasse, Walkeweg) | BP 207.2A | 2020-08-20 | 2020-08-20 ([BS RS-BS40-0000000197](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/914/pdf_file)) |
