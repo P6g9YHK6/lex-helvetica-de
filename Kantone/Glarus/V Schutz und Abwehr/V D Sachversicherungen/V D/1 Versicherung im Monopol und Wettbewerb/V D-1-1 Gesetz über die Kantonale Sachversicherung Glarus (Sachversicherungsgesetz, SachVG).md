@@ -4,7 +4,7 @@ nr: "V D/1/1"
 title: "Gesetz über die Kantonale Sachversicherung Glarus"
 short: "Sachversicherungsgesetz, SachVG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-D.1.1"
-version_date: "2023-01-01"
+version_date: "2024-03-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sachversicherungsgesetz, SachVG)
 
-Vom 02.05.2010 (Stand 01.01.2023)
+Vom 02.05.2010 (Stand 01.03.2024)
 
 Die Landsgemeinde,
 
@@ -48,6 +48,10 @@ beschliesst:
 ### Art. 3 Beteiligungen und Zusammenarbeit <a id="art-3"></a>
 
 <sup>1</sup> Die Glarnersach kann im Rahmen ihrer Aufgaben alle Geschäfte tätigen, die ihrer Entwicklung dienen. Insbesondere kann sie Verbindungen mit anderen Institutionen eingehen, Rückversicherungsverträge abschliessen und sich an Schadenpools beteiligen.
+
+### Art. 3a Öffentliches Beschaffungswesen <a id="art-3a"></a>
+
+<sup>1</sup> Die Glarnersach ist für Anlageinvestitionen dem öffentlichen Beschaffungswesen nicht unterstellt.
 
 ## 2. Organisation
 
