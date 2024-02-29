@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2024-01-01"
+version_date: "2024-03-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BVO)
 
-vom 24.09.2002 (Stand 01.01.2024)
+vom 24.09.2002 (Stand 01.03.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -76,23 +76,29 @@ beschliesst:
 [^art_6-1]: SRL Nr. [73](https://srl.lu.ch/data/73/de). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 [^art_6-2]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 6, 16, 22 und 31 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
 
-### § 7 Lohnband <a id="art-7"></a>
+### § 7 Lohnanteile und Tendenzkurve <a id="art-7"></a>
 
-<sup>1</sup> Für jede Lohnklasse besteht ein Lohnband, welches sich aus den folgenden drei Lohnanteilen ergibt:
+<sup>1</sup> Der Lohn innerhalb einer Lohnklasse ergibt sich aus den folgenden drei Lohnanteilen:
 
 - a. Der Funktionsanteil berücksichtigt die Grundanforderungen der Funktion. Er entspricht dem Mindestlohn der Lohnklasse.
-- b. Der Erfahrungsanteil berücksichtigt die nutzbare Erfahrung der Angestellten. Er beträgt maximal 22,5 Prozent des Funktionsanteils. Es bestehen 15 degressiv zunehmende Erfahrungsstufen. In der Regel erhöht sich die nutzbare Erfahrung jedes Jahr um eine Stufe. Die Erhöhung erfolgt auf denselben Zeitpunkt wie die generelle und die individuelle Lohnanpassung. Funktionsanteil und Erfahrungsanteil ergeben addiert den unteren Rand des Lohnbandes.
-- c. Der Leistungsanteil berücksichtigt die Leistung der Angestellten und ist wie folgt definiert: Der untere Rand des Lohnbandes gemäss Unterabsatz b entspricht dem 90‑Prozent-Wert des Leistungsanteils, woraus sich der 100-Prozent-Wert als mittlerer Verlauf und der obere Rand des Lohnbandes bei 110 Prozent ergeben. Die Abweichung vom mittleren Verlauf beträgt höchstens +/–10 Prozent. Die Leistung der Angestellten wird gemäss den §§ 62 ff. der Personalverordnung[^art_7-1] beurteilt.
+- b. Der Erfahrungsanteil berücksichtigt die nutzbare Erfahrung der oder des Angestellten. Es bestehen 15 degressiv zunehmende Erfahrungsstufen. Eine Stufe stellt die durchschnittliche nutzbare Erfahrung eines Jahres dar. Für die Beurteilung des Erfahrungszuwachses der oder des Angestellten können die Erfahrungsstufen in halbe Stufen aufgeteilt werden. Massgebend dabei ist die Abweichung vom für die Funktion typischen durchschnittlichen Erfahrungszuwachs. Die Dienststelle Personal erlässt Weisungen dazu.
+- c. Der Leistungsanteil berücksichtigt die Leistung der oder des Angestellten. Die Leistung wird gemäss den §§ 62 ff. der Personalverordnung[^art_7-1] beurteilt.
+
+<sup>2</sup> Für jede Lohnklasse wird eine Tendenzkurve festgelegt, welche den Lohn bei guter Leistung und entsprechender Erfahrung aufzeigt. Sie verläuft degressiv zwischen 111 Prozent des Minimalwertes der Lohnklasse bei Erfahrungsstufe 0 und 90 Prozent des Maximalwertes der Lohnklasse bei Erfahrungsstufe 15.
+
+<sup>3</sup> Die Tendenzkurve dient als Grundlage für die Festlegung und Entwicklung des Lohnes. Aus ihr lassen sich keine direkten Lohnansprüche ableiten.
 
 [^art_7-1]: SRL Nr. [52](https://srl.lu.ch/data/52/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 ### § 7a Lohnfestlegung <a id="art-7a"></a>
 
-<sup>1</sup> Die zuständige Behörde legt den Lohn innerhalb des Lohnbandes fest. Die Höhe des Lohnes richtet sich grundsätzlich nach
+<sup>1</sup> Die zuständige Behörde legt den Lohn innerhalb der zugewiesenen Lohnklasse fest. Die Höhe des Lohnes richtet sich grundsätzlich nach
 
 - a. der Lohnklasse, der die ausgeübte Funktion zugewiesen ist,
 - b. der nutzbaren Erfahrung und der Leistung der oder des Angestellten,
 - c. den bewilligten Mitteln.
+
+<sup>1<sup>bis</sup></sup> Der Erfahrungszuwachs und die Leistung der oder des Angestellten werden jedes Jahr gemäss § 7 Absatz 1b und c beurteilt.
 
 <sup>2</sup> Interne Quervergleiche und die Lage auf dem Arbeitsmarkt können ergänzend berücksichtigt werden.
 
@@ -100,7 +106,7 @@ beschliesst:
 
 ### § 8 Erstmalige Einreihung in das Lohnsystem <a id="art-8"></a>
 
-<sup>1</sup> Die zuständige Behörde legt den Lohn zu Beginn des Arbeitsverhältnisses aufgrund der Kriterien gemäss § 7a fest, wobei an die Stelle der gemessenen Leistung die Leistungserwartung tritt.
+<sup>1</sup> Die zuständige Behörde legt den Lohn zu Beginn des Arbeitsverhältnisses aufgrund der Kriterien gemäss § 7a fest, wobei an die Stelle der beurteilten Leistung die Leistungserwartung tritt.
 
 <sup>2</sup> Die berufliche und die ausserberufliche Erfahrung werden berücksichtigt, soweit sie für die Funktion nutzbar sind. Berücksichtigt werden insbesondere
 
@@ -132,7 +138,7 @@ beschliesst:
 
 ### § 12 Individuelle Lohnanpassungen <a id="art-12"></a>
 
-<sup>1</sup> Die zuständige Behörde legt unter Berücksichtigung des Beurteilungswertes und der für die Lohnfestlegung massgebenden Kriterien nach den jährlichen Vorgaben des Regierungsrates die individuellen Lohnanpassungen fest und teilt diese den Angestellten mit.
+<sup>1</sup> Die zuständige Behörde legt unter Berücksichtigung der erbrachten Leistung und des individuellen Erfahrungszuwachses nach den jährlichen Vorgaben des Regierungsrates die individuellen Lohnanpassungen fest und teilt diese den Angestellten mit.
 
 <sup>2</sup> Die individuellen Lohnanpassungen von Angestellten, die von einem gesetzgebenden Organ gewählt werden, richten sich nach der Entwicklung der nutzbaren Erfahrung.
 
@@ -368,7 +374,7 @@ beschliesst:
 
 [^art_38-1]: SR [281.1](https://db.clex.ch/link/Bund/281.1/de)
 
-## 8 Schlussbestimmungen
+## 8 Übergangs- und Schlussbestimmungen
 
 ### § 39 Festsetzung der Besoldung per 1. Januar 2003 <a id="art-39"></a>
 
@@ -382,6 +388,18 @@ beschliesst:
 
 [^art_40-1]: K 1989 1398 und G 1990 97 und 220 (SRL Nr. 73a)
 
+### § 40a Übergangsbestimmung zur Änderung vom (Tendenzkurve) <a id="art-40a"></a>
+
+<sup>1</sup> Die Tendenzkurven der Lohnklassen 14 bis 18 betragen per 1. März 2024 mindestens 111 Prozent des Minimalwerts der Lohnklasse und maximal
+
+- a. 87,1 Prozent des Maximalwertes der Lohnklasse bei Lohnklasse 14
+- b. 86,5 Prozent des Maximalwertes der Lohnklasse bei Lohnklasse 15
+- c. 86,0 Prozent des Maximalwertes der Lohnklasse bei Lohnklasse 16
+- d. 85,4 Prozent des Maximalwertes der Lohnklasse bei Lohnklasse 17
+- e. 84,9 Prozent des Maximalwertes der Lohnklasse bei Lohnklasse 18
+
+<sup>2</sup> Die Werte in Absatz 1a–e werden jährlich per 1. März in jeweils fünf gleichmässigen Schritten angehoben, bis sie 90 Prozent des Maximalwerts der jeweiligen Lohnklasse entsprechen. Die erste Anhebung erfolgt per 1. März 2024, die letzte per 1. März 2028.
+
 ### § 41 Inkrafttreten <a id="art-41"></a>
 
 <sup>1</sup> Die Verordnung tritt am 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
@@ -390,12 +408,12 @@ G 2002 379
 
 ## Anhänge
 
-- [Anhang 1: Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/4996)
-- [Anhang 2: Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/4997)
-- [Anhang 2a: Einreihung der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des Kantons](https://srl.lu.ch/api/annex_document_dictionaries/4998)
-- [Anhang 3: Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz sowie Stundenlöhne gemäss § 3 der Besoldungsordnung](https://srl.lu.ch/api/annex_document_dictionaries/4999)
+- [Anhang 1: Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/5108)
+- [Anhang 2: Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/5109)
+- [Anhang 2a: Einreihung der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des Kantons](https://srl.lu.ch/api/annex_document_dictionaries/5110)
+- [Anhang 3: Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz sowie Stundenlöhne gemäss § 3 der Besoldungsordnung](https://srl.lu.ch/api/annex_document_dictionaries/5111)
 - [Anhang 4: Ausser Kraft](#)
-- [Anhang 5: Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung](https://srl.lu.ch/api/annex_document_dictionaries/5001)
+- [Anhang 5: Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung](https://srl.lu.ch/api/annex_document_dictionaries/5113)
 - [Anhang 6: Ausser Kraft](#)
 
 ## Änderungstabelle - nach Beschlussdatum
@@ -458,4 +476,16 @@ G 2002 379
 | 03.05.2022 | 01.01.2023 | Anhang 2 | Inhalt geändert | G 2022-025 |
 | 03.05.2022 | 01.01.2023 | Anhang 3 | Inhalt geändert | G 2022-025 |
 | 28.03.2023 | 01.06.2023 | Anhang 3 | Inhalt geändert | G 2023-031 |
+| 12.12.2023 | 01.03.2024 | § 7 | Titel geändert | G 2023-099 |
+| 12.12.2023 | 01.03.2024 | § 7 Abs. 1 | geändert | G 2023-099 |
+| 12.12.2023 | 01.03.2024 | § 7 Abs. 1, b. | geändert | G 2023-099 |
+| 12.12.2023 | 01.03.2024 | § 7 Abs. 1, c. | geändert | G 2023-099 |
+| 12.12.2023 | 01.03.2024 | § 7 Abs. 2 | eingefügt | G 2023-099 |
+| 12.12.2023 | 01.03.2024 | § 7 Abs. 3 | eingefügt | G 2023-099 |
+| 12.12.2023 | 01.03.2024 | § 7a Abs. 1 | geändert | G 2023-099 |
+| 12.12.2023 | 01.03.2024 | § 7a Abs. 1<sup>bis</sup> | eingefügt | G 2023-099 |
+| 12.12.2023 | 01.03.2024 | § 8 Abs. 1 | geändert | G 2023-099 |
+| 12.12.2023 | 01.03.2024 | § 12 Abs. 1 | geändert | G 2023-099 |
+| 12.12.2023 | 01.03.2024 | Titel 8 | geändert | G 2023-099 |
+| 12.12.2023 | 01.03.2024 | § 40a | eingefügt | G 2023-099 |
 | 05.11.2024 | 01.01.2024 | Anhang 3 | Inhalt geändert | G 2024-071 |
