@@ -4,7 +4,7 @@ nr: "760"
 title: "Wasserbaugesetz"
 short: "WBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/760"
-version_date: "2020-01-01"
+version_date: "2024-03-01"
 type: "Gesetz"
 adopted: "2019-06-17"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (WBG)
 
-vom 17.06.2019 (Stand 01.01.2020)
+vom 17.06.2019 (Stand 01.03.2024)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -211,6 +211,8 @@ beschliesst:
 ##### § 17 Bewilligungsverfahren <a id="art-17"></a>
 
 <sup>1</sup> Das Wasserbauprojekt ist nach den vom Regierungsrat in der Verordnung festgelegten Vorgaben öffentlich bekannt zu machen und zusammen mit den Beilagen öffentlich aufzulegen. Ist das Projektbewilligungsverfahren (Leitverfahren gemäss § 192a des Planungs- und Baugesetzes[^art_17-1]) mit weiteren Verfahren zu koordinieren, sorgt die Instruktionsinstanz für eine gemeinsame öffentliche Auflage aller massgebenden Unterlagen.
+
+<sup>1<sup>bis</sup></sup> Vor der öffentlichen Auflage ist den von einem Landerwerb betroffenen Grundeigentümerschaften frühzeitig ein Entwurf des Landerwerbsvertrags zu unterbreiten. Der Regierungsrat kann in der Verordnung Ausnahmen vorsehen für den Erwerb von geringfügigen Flächen oder wenn die frühzeitige Aushändigung des Entwurfes aufgrund besonderer Umstände zu erheblichen Verzögerungen in der weiteren Projektplanung führen würde.
 
 <sup>2</sup> Das Projekt ist während 20 Tagen öffentlich aufzulegen, sofern das Bundesrecht nichts anderes vorsieht.
 
@@ -512,3 +514,4 @@ G 2019-043
 | 09.09.2019 | 01.01.2020 | § 40 Abs. 2 | eingefügt | G 2019-060 |
 | 09.09.2019 | 01.01.2020 | § 44 Abs. 1 | geändert | G 2019-060 |
 | 09.09.2019 | 01.01.2020 | § 44 Abs. 4 | eingefügt | G 2019-060 |
+| 04.12.2023 | 01.03.2024 | § 17 Abs. 1<sup>bis</sup> | eingefügt | G 2024-002 |
