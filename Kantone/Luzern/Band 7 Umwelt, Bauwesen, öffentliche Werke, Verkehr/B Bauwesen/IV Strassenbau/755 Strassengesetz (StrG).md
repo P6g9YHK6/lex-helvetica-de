@@ -4,7 +4,7 @@ nr: "755"
 title: "Strassengesetz"
 short: "StrG"
 link: "https://srl.lu.ch/app/de/texts_of_law/755"
-version_date: "2020-01-01"
+version_date: "2024-03-01"
 type: "Gesetz"
 adopted: "1995-03-21"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StrG)
 
-vom 21.03.1995 (Stand 01.01.2020)
+vom 21.03.1995 (Stand 01.03.2024)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -653,6 +653,8 @@ beschliesst:
 ##### § 69 Projektauflage, Aussteckung, Markierung <a id="art-69"></a>
 
 <sup>1</sup> Das Kantonsstrassenprojekt ist durch die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz öffentlich bekannt zu machen und zusammen mit den Beilagen öffentlich aufzulegen. Ist das Projektbewilligungsverfahren (Leitverfahren gemäss § 192a des Planungs- und Baugesetzes) mit weiteren Verfahren zu koordinieren, sorgt die Instruktionsinstanz für eine gemeinsame öffentliche Auflage aller massgebenden Unterlagen.
+
+<sup>1<sup>bis</sup></sup> Vor der öffentlichen Auflage ist den von einem Landerwerb betroffenen Grundeigentümerschaften frühzeitig ein Entwurf des Landerwerbsvertrags zu unterbreiten. Der Regierungsrat kann in der Verordnung Ausnahmen vorsehen für den Erwerb von geringfügigen Flächen oder wenn die frühzeitige Aushändigung des Entwurfes aufgrund besonderer Umstände zu erheblichen Verzögerungen in der weiteren Projektplanung führen würde.
 
 <sup>2</sup> Das Projekt ist während 20 Tagen öffentlich aufzulegen. In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist hinzuweisen.
 
