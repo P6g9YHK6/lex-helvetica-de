@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -28,3 +28,4 @@
 | [414.422.2](414.422.2%20Reglement%20zum%20Joint%20Degree%20Masterstudiengang%20Fachdidaktik%20Schulsprache%20Deutsch%20an%20der%20P%C3%A4dagogischen%E2%80%A6.md) | Reglement zum Joint Degree Masterstudiengang Fachdidaktik Schulsprache Deutsch an der Pädagogischen Hochschule Zürich und an der Philosophischen Fakultät der Universität Zürich |  | 2012-08-01 | 2012-08-01 |
 | [414.422.3](414.422.3%20Reglement%20zum%20Joint%20Degree%20Masterstudiengang%20Fachdidaktik%20Mathematik%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Reglement zum Joint Degree Masterstudiengang Fachdidaktik Mathematik an der Pädagogischen Hochschule Zürich und am Departement Geistes-, Sozial- und Staatswissenschaften der Eidgenössischen Technischen Hochschule Zürich |  | 2017-03-01 | 2017-03-01 |
 | [414.422.4](414.422.4%20Reglement%20zum%20Joint%20Degree%20Masterstudiengang%20Fachdidaktik%20K%C3%BCnste%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Reglement zum Joint Degree Masterstudiengang Fachdidaktik Künste an der Pädagogischen Hochschule Zürich und der Zürcher Hochschule der Künste |  | 2018-02-01 | 2022-09-01 |
+| [414.422.5](414.422.5%20Reglement%20zum%20Joint%20Degree%20Masterstudiengang%20Fachdidaktik%20Ethik%2C%20Religionen%2C%20Gemeinschaft%E2%80%A6.md) | Reglement zum Joint Degree Masterstudiengang Fachdidaktik Ethik, Religionen, Gemeinschaft an der Pädagogischen Hochschule Zürich und an der Universität Zürich |  | 2024-03-01 | 2024-03-01 |
