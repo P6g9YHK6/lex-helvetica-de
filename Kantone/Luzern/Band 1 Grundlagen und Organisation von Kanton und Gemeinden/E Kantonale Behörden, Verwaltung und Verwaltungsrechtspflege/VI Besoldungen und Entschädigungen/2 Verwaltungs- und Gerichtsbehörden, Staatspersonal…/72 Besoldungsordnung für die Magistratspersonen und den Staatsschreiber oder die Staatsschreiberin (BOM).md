@@ -4,16 +4,18 @@ nr: "72"
 title: "Besoldungsordnung für die Magistratspersonen und den Staatsschreiber oder die Staatsschreiberin"
 short: "BOM"
 link: "https://srl.lu.ch/app/de/texts_of_law/72"
-version_date: "2019-07-01"
+version_date: "2024-03-01"
 type: "Anderes"
 adopted: "1989-09-11"
 in_force_since: "2003-01-01"
 source_format: "lexwork"
 ---
 
-# Besoldungsordnung für die Mitglieder der obersten Verwaltungs- und Gerichtsbehörden und für den Staatsschreiber
+# Besoldungsordnung für die Magistratspersonen und den Staatsschreiber oder die Staatsschreiberin
 
-vom 11.09.1989 (Stand 01.07.2019)
+(BOM)
+
+vom 11.09.1989 (Stand 01.03.2024)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -26,34 +28,58 @@ beschliesst:
 [^preamble-1]: SRL Nr. [50](https://srl.lu.ch/data/50/de)
 [^preamble-2]: GR 1989 738
 
-## § 1 Mitglieder des Regierungsrates <a id="art-1"></a>
+## § 1 Besoldung der Mitglieder des Regierungsrates <a id="art-1"></a>
 
-<sup>1</sup> Jedes Mitglied des Regierungsrates bezieht eine jährliche Besoldung von 112 bis 120 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal[^art_1-1].
+<sup>1</sup> Jedes Mitglied des Regierungsrates bezieht eine jährliche Besoldung von 110 bis 118 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal[^art_1-1].
 
 <sup>2</sup> Der Regierungspräsident oder die Regierungspräsidentin[^art_1-2] erhält eine Zulage von 8 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
 
 [^art_1-1]: SRL Nr. [73](https://srl.lu.ch/data/73/de). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 [^art_1-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 252), wurde die Bezeichnung «Schultheiss» durch «Regierungspräsident oder Regierungspräsidentin» ersetzt.
 
+## § 1a Spesenersatz der Mitglieder des Regierungsrates <a id="art-1a"></a>
+
+<sup>1</sup> Jedes Mitglied des Regierungsrates hat Anspruch auf pauschalen Ersatz der Klein- und Repräsentationsspesen sowie der Reisespesen in der Höhe von 12 000 Franken pro Jahr.
+
+<sup>2</sup> Mit dem pauschalen Spesenersatz sind mit Ausnahme von Ausgaben bei Auslandreisen und bei Einladungen von Gruppen ab vier Personen sämtliche Auslagen abgegolten.
+
+<sup>3</sup> Bei Auslandreisen werden die Kosten für Verpflegung und Übernachtung sowie die Kosten für Bahnreisen ab der Grenze oder die Kosten für Flugreisen gegen Vorlage der Belege vergütet. Für Flüge in Europa werden in der Regel die Kosten für Economy Class und für Interkontinentalflüge die Kosten für Business Class vergütet.
+
+<sup>4</sup> Die Mitglieder des Regierungsrates können ein SBB-Generalabonnement der 1. Klasse beziehen. Sofern sie davon Gebrauch machen, reduziert sich der Anspruch gemäss Absatz 1 um zwei Drittel der Kosten des Generalabonnements.
+
+<sup>5</sup> Die Spesenpauschale wird in zwölf monatlichen Anteilen ausbezahlt.
+
 ## § 2 … <a id="art-2"></a>
 
-## § 3 Staatsschreiber <a id="art-3"></a>
+## § 3 Besoldung des Staatsschreibers oder der Staatsschreiberin <a id="art-3"></a>
 
-<sup>1</sup> Der Staatsschreiber bezieht eine jährliche Besoldung von 101 bis 109 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+<sup>1</sup> Der Staatsschreiber oder die Staatsschreiberin bezieht eine jährliche Besoldung von 97 bis 105 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
 
-## § 4 Mitglieder des Kantonsgerichtes <a id="art-4"></a>
+## § 3a Spesenersatz des Staatsschreibers oder der Staatsschreiberin <a id="art-3a"></a>
 
-<sup>1</sup> Jedes Mitglied des Kantonsgerichtes bezieht eine jährliche Besoldung von 99 bis 107 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal. Vorbehalten bleiben die besonderen Bestimmungen für die Fachrichter.
+<sup>1</sup> Der Staatsschreiber oder die Staatsschreiberin hat Anspruch auf pauschalen Ersatz der Klein- und Repräsentationsspesen sowie der Reisespesen in der Höhe von 6000 Franken pro Jahr.
 
-<sup>2</sup> Der Präsident des Kantonsgerichtes erhält eine Zulage von 7 Prozent, der Vizepräsident eine Zulage von 3 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+<sup>2</sup> Im Übrigen richtet sich der Spesenersatz für den Staatsschreiber oder die Staatsschreiberin sinngemäss nach § 1a.
 
-<sup>3</sup> Die Abteilungspräsidenten erhalten eine Zulage von 2 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+## § 4 Besoldung der Mitglieder des Kantonsgerichtes <a id="art-4"></a>
+
+<sup>1</sup> Jedes Mitglied des Kantonsgerichtes bezieht eine jährliche Besoldung von 93 bis 101 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal. Vorbehalten bleiben die besonderen Bestimmungen für die Fachrichterinnen und Fachrichter.
+
+<sup>2</sup> Der Präsident oder die Präsidentin des Kantonsgerichtes erhält eine Zulage von 7 Prozent, der Vizepräsident oder die Vizepräsidentin eine Zulage von 3 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+
+<sup>3</sup> Die Abteilungspräsidentinnen und -präsidenten erhalten eine Zulage von 2 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+
+## § 4a Spesenersatz der Mitglieder des Kantonsgerichtes <a id="art-4a"></a>
+
+<sup>1</sup> Die Mitglieder des Kantonsgerichtes haben Anspruch auf Spesenersatz gemäss den §§ 22–30 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_4a-1].
+
+[^art_4a-1]: SRL Nr. [73a](https://srl.lu.ch/data/73a/de)
 
 ## § 5 … <a id="art-5"></a>
 
-## § 5a Anteilmässiger Besoldungsanspruch <a id="art-5a"></a>
+## § 5a Anteilmässiger Anspruch auf Besoldung und Spesen <a id="art-5a"></a>
 
-<sup>1</sup> Bei Teilzeitarbeit besteht ein anteilmässiger Besoldungsanspruch entsprechend dem Beschäftigungsgrad.
+<sup>1</sup> Bei Teilzeitarbeit besteht der Anspruch auf die Besoldung und den pauschalen Spesenersatz anteilmässig entsprechend dem Beschäftigungsgrad.
 
 ## § 5b Besoldungsentwicklung <a id="art-5b"></a>
 
@@ -65,7 +91,7 @@ beschliesst:
 
 <sup>1</sup> Die Fortzahlung der Besoldung bei vorübergehender oder dauernder Arbeitsunfähigkeit richtet sich nach den §§ 23 und 24 der Verordnung zum Personalgesetz (Personalverordnung, PVO) vom 24. September 2002[^art_5c-1].
 
-<sup>2</sup> Der Anspruch auf Fortzahlung der Besoldung oder die Entschädigung wird um die Höhe allfälliger Sonderleistungen des Kantons gemäss dem Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers (Magistratenpensionsordnung) vom 31. März 2003[^art_5c-2] gekürzt. Taggeld- und Rentenleistungen von in- und ausländischen Sozialversicherern sind von den Anspruchsberechtigten geltend zu machen und fallen an den Kanton. Sie können mit der Besoldung verrechnet werden, sofern sie bereits ausbezahlt worden sind.
+<sup>2</sup> Der Anspruch auf Fortzahlung der Besoldung oder die Entschädigung wird um die Höhe allfälliger Sonderleistungen des Kantons gemäss dem Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers (Magistratenpensionsordnung) vom 31. März 2003[^art_5c-2] gekürzt. Taggeld- und Rentenleistungen von in- und ausländischen Sozialversicherungen sind von den Anspruchsberechtigten geltend zu machen und fallen an den Kanton. Sie können mit der Besoldung verrechnet werden, sofern sie bereits ausbezahlt worden sind.
 
 [^art_5c-1]: SRL Nr. [52](https://srl.lu.ch/data/52/de)
 [^art_5c-2]: SRL Nr. [130](https://srl.lu.ch/data/130/de)
