@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -18,9 +18,6 @@
 | [821.0.17](821.0.17%20Reglement%20%C3%BCber%20die%20Ambulanzdienste%20und%20Patiententransporte.md) | Reglement über die Ambulanzdienste und Patiententransporte |  | 2001-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [821.0.18](821.0.18%20Verordnung%20%C3%BCber%20die%20in%20den%20Spit%C3%A4lern%20des%20Kantons%20Freiburg%20anzuwendenden%20sanit%C3%A4tsdienstlichen%E2%80%A6%20%28ORKAF%20B%29.md) | Verordnung über die in den Spitälern des Kantons Freiburg anzuwendenden sanitätsdienstlichen Notmassnahmen im begrenzten Katastrophenfall (ORKAF B) |  | 2002-06-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [821.0.19](821.0.19%20Verordnung%20%C3%BCber%20die%20Meldepflicht%20f%C3%BCr%20automatische%20externe%20Defibrillatoren.md) | Verordnung über die Meldepflicht für automatische externe Defibrillatoren |  | 2016-04-01 | 2016-04-01 ([FR 2016_022](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4495/pdf_file)) |
-| [821.0.21](821.0.21%20Verordnung%20%C3%BCber%20die%20Bekanntgabe%20von%20Personendaten%20an%20das%20Freiburger%20Krebsregister.md) | Verordnung über die Bekanntgabe von Personendaten an das Freiburger Krebsregister |  | 2007-11-01 | 2007-11-01 |
-| [821.0.22](821.0.22%20Verordnung%20%C3%BCber%20das%20Register%20f%C3%BCr%20das%20kantonale%20Programm%20zur%20Fr%C3%BCherkennung%20von%20Brustkrebs%20durch%E2%80%A6.md) | Verordnung über das Register für das kantonale Programm zur Früherkennung von Brustkrebs durch Mammographie |  | 2003-11-01 | 2013-09-01 |
-| [821.0.222](821.0.222%20Verordnung%20GSD%20%C3%BCber%20die%20Verwendung%20der%20Personendaten%20von%20Frauen%2C%20die%20nicht%20am%20kantonalen%20Programm%E2%80%A6.md) | Verordnung GSD über die Verwendung der Personendaten von Frauen, die nicht am kantonalen Programm zur Früherkennung von Brustkrebs durch Mammographie teilnehmen |  | 2008-07-01 | 2008-07-01 |
 | [821.0.31](821.0.31%20Verordnung%20%C3%BCber%20das%20sanit%C3%A4tsdienstliche%20F%C3%BChrungsorgan.md) | Verordnung über das sanitätsdienstliche Führungsorgan |  | 2013-09-01 | 2013-09-01 ([FR 2013_116](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3849/pdf_file)) |
 | [821.0.41](821.0.41%20Verordnung%20%C3%BCber%20die%20Sanit%C3%A4tsnotruf-Zentrale%20144.md) | Verordnung über die Sanitätsnotruf-Zentrale 144 |  | 2016-01-01 | 2017-07-01 ([FR 2017_048](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4917/pdf_file)) |
 | [821.0.51](821.0.51%20Verordnung%20%C3%BCber%20die%20Inbetriebnahme%20schwerer%20technischer%20und%20anderer%20spitzenmedizinischer%E2%80%A6.md) | Verordnung über die Inbetriebnahme schwerer technischer und anderer spitzenmedizinischer Ausrüstungen |  | 2016-03-14 | 2021-12-07 ([FR 2021_168](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7097/pdf_file)) |
