@@ -4,7 +4,7 @@ nr: "73"
 title: "Besoldungsordnung für das Staatspersonal"
 short: "BO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73"
-version_date: "2012-01-01"
+version_date: "2024-03-01"
 type: "Anderes"
 adopted: "2011-09-12"
 in_force_since: "2003-01-01"
@@ -13,7 +13,9 @@ source_format: "lexwork"
 
 # Besoldungsordnung für das Staatspersonal
 
-vom 12.09.2011 (Stand 01.01.2012)
+(BO)
+
+vom 12.09.2011 (Stand 01.03.2024)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -32,28 +34,28 @@ beschliesst:
 
 | Klasse | Minimum (Fr.) | Maximum (Fr.) |
 |---|---|---|
-| 1 | 40 688 | 60 919 |
-| 2 | 43 943 | 65 793 |
-| 3 | 47 459 | 71 057 |
-| 4 | 51 257 | 76 744 |
-| 5 | 55 357 | 82 882 |
-| 6 | 59 624 | 89 271 |
-| 7 | 64 214 | 96 143 |
-| 8 | 69 149 | 103 532 |
-| 9 | 74 480 | 111 514 |
-| 10 | 80 218 | 120 105 |
-| 11 | 86 384 | 129 337 |
-| 12 | 93 040 | 139 302 |
-| 13 | 100 019 | 149 751 |
-| 14 | 107 523 | 160 986 |
-| 15 | 115 579 | 173 048 |
-| 16 | 124 136 | 185 860 |
-| 17 | 133 320 | 199 610 |
-| 18 | 143 048 | 214 175 |
+| 1 | 46 116 | 62 639 |
+| 2 | 46 116 | 67 651 |
+| 3 | 48 799 | 73 064 |
+| 4 | 52 704 | 78 911 |
+| 5 | 56 920 | 85 222 |
+| 6 | 61 307 | 91 792 |
+| 7 | 66 027 | 98 858 |
+| 8 | 71 102 | 106 455 |
+| 9 | 76 583 | 114 663 |
+| 10 | 82 483 | 123 496 |
+| 11 | 88 823 | 132 989 |
+| 12 | 95 667 | 143 235 |
+| 13 | 102 843 | 153 980 |
+| 14 | 110 559 | 172 815 |
+| 15 | 118 842 | 186 983 |
+| 16 | 127 641 | 202 124 |
+| 17 | 137 084 | 218 457 |
+| 18 | 147 087 | 235 869 |
 
-<sup>2</sup> Der minimal ausgerichtete Lohn für in Klassen eingereihte Funktionen beträgt grundsätzlich 44 850 Franken. Der Regierungsrat regelt die Ausnahmen.
+<sup>2</sup> Der minimal ausgerichtete Lohn für in Klassen eingereihte Funktionen beträgt grundsätzlich 52 000 Franken. Der Regierungsrat regelt die Ausnahmen.
 
-<sup>3</sup> Die Minimal- und die Maximalwerte der Lohnklassen und der minimal ausgerichtete Lohn entsprechen dem Stand im Jahr 2011. Diese Werte erhöhen sich durch die ab 2012 gewährten generellen Lohnanpassungen.
+<sup>3</sup> Die Minimal- und die Maximalwerte der Lohnklassen entsprechen dem Stand im Jahr 2023. Diese Werte erhöhen sich durch die ab 2024 gewährten generellen Lohnanpassungen.
 
 ### § 2 Funktionsgruppen <a id="art-2"></a>
 
@@ -94,3 +96,42 @@ K 2011 2462 | G 2011 284
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 12.09.2011 | 01.01.2012 | Erlass | Erstfassung | K 2011 2462 \| G 2011 284 |
+| 11.09.2023 | 01.03.2024 | Erlasstitel | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "1" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "1" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "2" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "2" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "3" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "3" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "4" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "4" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "5" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "5" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "6" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "6" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "7" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "7" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "8" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "8" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "9" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "9" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "10" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "10" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "11" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "11" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "12" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "12" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "13" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "13" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "14" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "14" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "15" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "15" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "16" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "16" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "17" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "17" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "18" / "Minimum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1, Tabelle, "18" / "Maximum (Fr.)" | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 2 | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 3 | geändert | G 2023-109 |
