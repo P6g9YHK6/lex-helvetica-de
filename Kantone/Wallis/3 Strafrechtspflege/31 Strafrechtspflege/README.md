@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [311.1](311.1%20Einf%C3%BChrungsgesetz%20zum%20Strafgesetzbuch%20%28EGStGB%29.md) | Einführungsgesetz zum Strafgesetzbuch | EGStGB | 2001-01-01 | 2024-01-01 ([VS RO/AGS 2023-088](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2192/pdf_file)) |
+| [311.1](311.1%20Einf%C3%BChrungsgesetz%20zum%20Strafgesetzbuch%20%28EGStGB%29.md) | Einführungsgesetz zum Strafgesetzbuch | EGStGB | 2001-01-01 | 2024-03-01 ([VS RO/AGS 2024-020](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2352/pdf_file)) |
 | [311.200](311.200%20Allgemeine%20Ausf%C3%BChrungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Strafgesetzbuch%20%28AVEGStGB%29.md) | Allgemeine Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Strafgesetzbuch | AVEGStGB | 2007-01-01 | 2018-01-01 |
 | [311.210](311.210%20Verordnung%20%C3%BCber%20den%20Vollzug%20von%20Einziehungen%20%28VVE%29.md) | Verordnung über den Vollzug von Einziehungen | VVE | 2018-01-01 | 2018-01-01 |
 | [311.300](311.300%20Reglement%20%C3%BCber%20die%20Verwendung%20eines%20Fonds%20zur%20Unterst%C3%BCtzung%20von%20Gefangenen.md) | Reglement über die Verwendung eines Fonds zur Unterstützung von Gefangenen |  | 2016-02-19 | 2016-02-19 |
