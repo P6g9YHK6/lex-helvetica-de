@@ -1,0 +1,147 @@
+---
+canton: "LU"
+nr: "72"
+title: "Besoldungsordnung für die Magistratspersonen und den Staatsschreiber oder die Staatsschreiberin"
+short: "BOM"
+link: "https://srl.lu.ch/app/de/texts_of_law/72"
+version_date: "2024-03-01"
+type: "Anderes"
+adopted: "1989-09-11"
+in_force_since: "2003-01-01"
+source_format: "lexwork"
+---
+
+# Besoldungsordnung für die Magistratspersonen und den Staatsschreiber oder die Staatsschreiberin
+
+(BOM)
+
+vom 11.09.1989 (Stand 01.03.2024)
+
+Der Grosse Rat des Kantons Luzern,
+
+gestützt auf § 13 Absatz 1 des Behördengesetzes vom 17. November 1970[^preamble-1],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 6. Juni 1989[^preamble-2],
+
+beschliesst:
+
+[^preamble-1]: SRL Nr. [50](https://srl.lu.ch/data/50/de)
+[^preamble-2]: GR 1989 738
+
+## § 1 Besoldung der Mitglieder des Regierungsrates <a id="art-1"></a>
+
+<sup>1</sup> Jedes Mitglied des Regierungsrates bezieht eine jährliche Besoldung von 110 bis 118 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal[^art_1-1].
+
+<sup>2</sup> Der Regierungspräsident oder die Regierungspräsidentin[^art_1-2] erhält eine Zulage von 8 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+
+[^art_1-1]: SRL Nr. [73](https://srl.lu.ch/data/73/de). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^art_1-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 252), wurde die Bezeichnung «Schultheiss» durch «Regierungspräsident oder Regierungspräsidentin» ersetzt.
+
+## § 1a Spesenersatz der Mitglieder des Regierungsrates <a id="art-1a"></a>
+
+<sup>1</sup> Jedes Mitglied des Regierungsrates hat Anspruch auf pauschalen Ersatz der Klein- und Repräsentationsspesen sowie der Reisespesen in der Höhe von 12 000 Franken pro Jahr.
+
+<sup>2</sup> Mit dem pauschalen Spesenersatz sind mit Ausnahme von Ausgaben bei Auslandreisen und bei Einladungen von Gruppen ab vier Personen sämtliche Auslagen abgegolten.
+
+<sup>3</sup> Bei Auslandreisen werden die Kosten für Verpflegung und Übernachtung sowie die Kosten für Bahnreisen ab der Grenze oder die Kosten für Flugreisen gegen Vorlage der Belege vergütet. Für Flüge in Europa werden in der Regel die Kosten für Economy Class und für Interkontinentalflüge die Kosten für Business Class vergütet.
+
+<sup>4</sup> Die Mitglieder des Regierungsrates können ein SBB-Generalabonnement der 1. Klasse beziehen. Sofern sie davon Gebrauch machen, reduziert sich der Anspruch gemäss Absatz 1 um zwei Drittel der Kosten des Generalabonnements.
+
+<sup>5</sup> Die Spesenpauschale wird in zwölf monatlichen Anteilen ausbezahlt.
+
+## § 2 … <a id="art-2"></a>
+
+## § 3 Besoldung des Staatsschreibers oder der Staatsschreiberin <a id="art-3"></a>
+
+<sup>1</sup> Der Staatsschreiber oder die Staatsschreiberin bezieht eine jährliche Besoldung von 97 bis 105 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+
+## § 3a Spesenersatz des Staatsschreibers oder der Staatsschreiberin <a id="art-3a"></a>
+
+<sup>1</sup> Der Staatsschreiber oder die Staatsschreiberin hat Anspruch auf pauschalen Ersatz der Klein- und Repräsentationsspesen sowie der Reisespesen in der Höhe von 6000 Franken pro Jahr.
+
+<sup>2</sup> Im Übrigen richtet sich der Spesenersatz für den Staatsschreiber oder die Staatsschreiberin sinngemäss nach § 1a.
+
+## § 4 Besoldung der Mitglieder des Kantonsgerichtes <a id="art-4"></a>
+
+<sup>1</sup> Jedes Mitglied des Kantonsgerichtes bezieht eine jährliche Besoldung von 93 bis 101 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal. Vorbehalten bleiben die besonderen Bestimmungen für die Fachrichterinnen und Fachrichter.
+
+<sup>2</sup> Der Präsident oder die Präsidentin des Kantonsgerichtes erhält eine Zulage von 7 Prozent, der Vizepräsident oder die Vizepräsidentin eine Zulage von 3 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+
+<sup>3</sup> Die Abteilungspräsidentinnen und -präsidenten erhalten eine Zulage von 2 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+
+## § 4a Spesenersatz der Mitglieder des Kantonsgerichtes <a id="art-4a"></a>
+
+<sup>1</sup> Die Mitglieder des Kantonsgerichtes haben Anspruch auf Spesenersatz gemäss den §§ 22–30 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_4a-1].
+
+[^art_4a-1]: SRL Nr. [73a](https://srl.lu.ch/data/73a/de)
+
+## § 5 … <a id="art-5"></a>
+
+## § 5a Anteilmässiger Anspruch auf Besoldung und Spesen <a id="art-5a"></a>
+
+<sup>1</sup> Bei Teilzeitarbeit besteht der Anspruch auf die Besoldung und den pauschalen Spesenersatz anteilmässig entsprechend dem Beschäftigungsgrad.
+
+## § 5b Besoldungsentwicklung <a id="art-5b"></a>
+
+<sup>1</sup> Im ersten Amtsjahr richtet sich die Besoldung nach dem niedrigsten Prozentwert des Besoldungsmaximums der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+
+<sup>2</sup> Danach erfolgt jährlich auf den 1. März eine Erhöhung der Besoldung um einen Prozentwert des Besoldungsmaximums der jeweils geltenden Besoldungsordnung für das Staatspersonal bis zum Erreichen des maximalen Prozentsatzes nach acht Amtsjahren.
+
+## § 5c Besoldungsanspruch bei Arbeitsunfähigkeit <a id="art-5c"></a>
+
+<sup>1</sup> Die Fortzahlung der Besoldung bei vorübergehender oder dauernder Arbeitsunfähigkeit richtet sich nach den §§ 23 und 24 der Verordnung zum Personalgesetz (Personalverordnung, PVO) vom 24. September 2002[^art_5c-1].
+
+<sup>2</sup> Der Anspruch auf Fortzahlung der Besoldung oder die Entschädigung wird um die Höhe allfälliger Sonderleistungen des Kantons gemäss dem Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers (Magistratenpensionsordnung) vom 31. März 2003[^art_5c-2] gekürzt. Taggeld- und Rentenleistungen von in- und ausländischen Sozialversicherungen sind von den Anspruchsberechtigten geltend zu machen und fallen an den Kanton. Sie können mit der Besoldung verrechnet werden, sofern sie bereits ausbezahlt worden sind.
+
+[^art_5c-1]: SRL Nr. [52](https://srl.lu.ch/data/52/de)
+[^art_5c-2]: SRL Nr. [130](https://srl.lu.ch/data/130/de)
+
+## § 6 Sozialzulagen, Dienstaltersgeschenk und Leistungen im Todesfall <a id="art-6"></a>
+
+<sup>1</sup> Für die Sozialzulagen, das Dienstaltersgeschenk und die Leistungen im Todesfall gelten die Bestimmungen für das Staatspersonal.
+
+## § 7 Aufhebung eines Erlasses <a id="art-7"></a>
+
+<sup>1</sup> Die Besoldungsordnung für die obersten Verwaltungs- und Gerichtsbehörden vom 1. Juli 1974[^art_7-1] wird aufgehoben.
+
+[^art_7-1]: G XVIII 468 (SRL Nr. 72)
+
+## § 8 Inkrafttreten <a id="art-8"></a>
+
+<sup>1</sup> Dieser Grossratsbeschluss tritt am 1. Januar 1990 in Kraft. Er ist zu veröffentlichen.
+
+K 1989 1734 | G 1989 318
+
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 11.09.1989 | 01.01.1990 | Erlass | Erstfassung | K 1989 1734 \| G 1989 318 |
+| 25.06.1996 | 01.01.1997 | § 5a | eingefügt | G 1996 191 |
+| 24.06.2002 | 01.01.2003 | Erlasstitel | geändert | G 2002 336 |
+| 24.06.2002 | 01.01.2003 | § 1 Abs. 1 | geändert | G 2002 336 |
+| 24.06.2002 | 01.01.2003 | § 2 | aufgehoben | G 2002 336 |
+| 24.06.2002 | 01.01.2003 | § 3 | geändert | G 2002 336 |
+| 24.06.2002 | 01.01.2003 | § 5b | eingefügt | G 2002 336 |
+| 14.05.2012 | 01.06.2013 | § 4 | geändert | G 2012 205 |
+| 14.05.2012 | 01.06.2013 | § 5 | aufgehoben | G 2012 205 |
+| 04.11.2013 | 01.06.2013 | § 4 Abs. 3 | eingefügt | G 2013 585 |
+| 18.06.2019 | 01.07.2019 | § 5b Abs. 2 | geändert | G 2019-024 |
+| 18.06.2019 | 01.07.2019 | § 5c | eingefügt | G 2019-024 |
+| 18.06.2019 | 01.07.2019 | § 6 | Titel geändert | G 2019-024 |
+| 18.06.2019 | 01.07.2019 | § 6 Abs. 1 | geändert | G 2019-024 |
+| 11.09.2023 | 01.03.2024 | Erlasstitel | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 | Titel geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1 | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1a | eingefügt | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 3 | Titel geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 3 Abs. 1 | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 3a | eingefügt | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 4 | Titel geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 4 Abs. 1 | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 4 Abs. 2 | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 4 Abs. 3 | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 4a | eingefügt | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 5a | Titel geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 5a Abs. 1 | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 5c Abs. 2 | geändert | G 2023-109 |
