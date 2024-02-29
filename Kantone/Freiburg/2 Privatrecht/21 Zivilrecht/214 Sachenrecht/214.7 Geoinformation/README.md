@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [214.7.1](214.7.1%20Gesetz%20%C3%BCber%20Geoinformation%20%28kGeoIG%29.md) | Gesetz über Geoinformation | kGeoIG | 2013-04-01 | 2013-04-01 ([FR 2012_104](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3553/pdf_file)) |
+| [214.7.1](214.7.1%20Gesetz%20%C3%BCber%20Geoinformation%20%28KGeoIG%29.md) | Gesetz über Geoinformation | KGeoIG | 2013-04-01 | 2024-03-01 ([FR 2023_113](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9277/pdf_file)) |
