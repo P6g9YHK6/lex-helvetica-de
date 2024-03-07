@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -34,3 +34,4 @@
 | [1021.024](1021.024%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%20381%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 381, Talacher–Moosrank, Gemeinde Baar» |  | 2023-10-06 | 2023-10-06 ([ZG 2023/056](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3040/pdf_file)) |
 | [1021.025](1021.025%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Planung%20der%20Gesamtinstandsetzung%20Kantonsschule%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Planung der Gesamtinstandsetzung Kantonsschule Zug |  | 2024-01-12 | 2024-01-12 ([ZG 2024/001](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3067/pdf_file)) |
 | [1021.026](1021.026%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%20P%2C%20Knoten%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS P, Knoten Blatt–Hinterburgmühle, Gemeinde Neuheim» |  | 2024-03-08 | 2024-03-08 ([ZG 2024/017](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3083/pdf_file)) |
+| [1021.027](1021.027%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABRadstrecke%2029%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «Radstrecke 29, Unterführung SBB-Brücke Brüggli, Gemeinde Zug» |  | 2024-03-08 | 2024-03-08 ([ZG 2024/018](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3084/pdf_file)) |
