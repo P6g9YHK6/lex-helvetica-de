@@ -4,7 +4,7 @@ nr: "164"
 title: "Gesetz über die elektronische Geschäftsabwicklung und Kommunikation"
 short: "E-Government-Gesetz, E-GovG"
 link: "https://bl.clex.ch/app/de/texts_of_law/164"
-version_date: "2024-01-01"
+version_date: "2024-03-14"
 type: "Gesetz"
 adopted: "2020-09-10"
 in_force_since: "2022-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (E-Government-Gesetz, E-GovG)
 
-Vom 10.09.2020 (Stand 01.01.2024)
+Vom 10.09.2020 (Stand 14.03.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -91,7 +91,10 @@ beschliesst:[^preamble-2]
 
 - a. sich über elektronisch verfügbare Leistungen zu informieren;
 - b. Behördengänge zu tätigen;
+- c. ein elektronisches Benutzerkonto zu nutzen;
+- d. eine elektronische Identität einzusetzen;
 - e. eine elektronische Signatur zu verwenden;
+- f. sich für die Nutzung von weiteren elektronischen Leistungen von Behörden zu authentisieren.
 
 #### § 8 Datenspeicherung und Protokollierung <a id="art-8"></a>
 
@@ -119,6 +122,39 @@ beschliesst:[^preamble-2]
 <sup>3</sup> Verlangen Benutzerinnen oder Benutzer über die ordentliche Nutzung der Online-Service-Plattform hinausgehende Leistungen, können ihnen diese in Rechnung gestellt werden.
 
 <sup>4</sup> Der Regierungsrat kann Vorteile finanzieller Natur vorsehen, um die Benutzung der Online-Service-Plattform zu fördern.
+
+### 2.3 Elektronisches Benutzerkonto und Benutzeridentifikation
+
+#### § 10 Elektronisches Benutzerkonto (BL-Konto) <a id="art-10"></a>
+
+<sup>1</sup> Benutzerinnen und Benutzer können ein persönliches elektronisches Benutzerkonto (BL-Konto) beantragen, mit dem sie über die Online-Service-Plattform Transaktionen mit Behörden durchführen können.
+
+<sup>2</sup> Zur Nutzung des BL-Kontos wird zwischen der Benutzerin oder dem Benutzer und dem Kanton ein öffentlich-rechtlicher Nutzungsvertrag abgeschlossen.
+
+<sup>3</sup> Der Regierungsrat regelt die Anforderungen und Modalitäten der Eröffnung, Nutzung und Auflösung des BL-Kontos.
+
+#### § 11 Elektronische Benutzeridentifikation (BL-ID) <a id="art-11"></a>
+
+<sup>1</sup> Mit der Eröffnung des BL-Kontos erhält die Benutzerin oder der Benutzer eine eindeutige, nicht sprechende und unveränderliche elektronische Benutzeridentifikation (BL-ID)
+
+<sup>2</sup> Verfügt eine Benutzerin oder ein Benutzer über eine andere vom Kanton anerkannte elektronische Benutzeridentifikation, kann diese an Stelle der BL-ID verwendet werden.
+
+<sup>3</sup> Die BL-ID darf von den Behörden ausschliesslich zur Ermöglichung der Nutzung der Online-Service-Plattform gemäss § 7 bearbeitet werden.
+
+#### § 12 Beendigung des Nutzungsvertrags <a id="art-12"></a>
+
+<sup>1</sup> Die Benutzerinnen und Benutzer können den Nutzungsvertrag über das BL-Konto unter Wahrung einer Kündigungsfrist von 10 Tagen ohne Angabe von Gründen jederzeit kündigen.
+
+<sup>2</sup> Der Kanton kann den Nutzungsvertrag nach vorgängiger Mitteilung an die Benutzerin oder den Benutzer auflösen:
+
+- a. wenn sich die Benutzerin oder der Benutzer während 2 Jahren nicht mehr im BL-Konto angemeldet hat;
+- b. bei erheblichen oder mehrfachen Verstössen gegen den Nutzungsvertrag.
+
+<sup>3</sup> Mit der Beendigung des Nutzungsvertrags werden das BL-Konto und die damit im Zusammenhang stehenden Daten nach Massgabe der Verordnung gelöscht.
+
+#### § 13 Verhinderung von Missbrauch <a id="art-13"></a>
+
+<sup>1</sup> Bei konkreten Hinweisen auf einen Missbrauch ergreift der Kanton die erforderlichen Massnahmen, um den Missbrauch zu verhindern.
 
 ### 2.4 Datenschutz
 
@@ -156,7 +192,7 @@ Fundstelle: GS 2021.115
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/20991)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/21000)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -166,5 +202,14 @@ Fundstelle: GS 2021.115
 | 10.09.2020 | 10.09.2023 | § 5 Abs. 1, Bst. b. | eingefügt | GS 2023.058 |
 | 10.09.2020 | 10.09.2023 | § 5 Abs. 2 | eingefügt | GS 2023.058 |
 | 10.09.2020 | 10.09.2023 | Anhang 1 | Inhalt geändert | GS 2023.058 |
+| 10.09.2020 | 14.03.2024 | § 7 Abs. 1, Bst. c. | eingefügt | GS 2024.012 |
+| 10.09.2020 | 14.03.2024 | § 7 Abs. 1, Bst. d. | eingefügt | GS 2024.012 |
+| 10.09.2020 | 14.03.2024 | § 7 Abs. 1, Bst. f. | eingefügt | GS 2024.012 |
+| 10.09.2020 | 14.03.2024 | Titel 2.3 | eingefügt | GS 2024.012 |
+| 10.09.2020 | 14.03.2024 | § 10 | eingefügt | GS 2024.012 |
+| 10.09.2020 | 14.03.2024 | § 11 | eingefügt | GS 2024.012 |
+| 10.09.2020 | 14.03.2024 | § 12 | eingefügt | GS 2024.012 |
+| 10.09.2020 | 14.03.2024 | § 13 | eingefügt | GS 2024.012 |
+| 10.09.2020 | 14.03.2024 | Anhang 1 | Inhalt geändert | GS 2024.012 |
 | 26.01.2023 | 01.01.2024 | § 1 Abs. 2 | eingefügt | GS 2023.088 |
 | 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
