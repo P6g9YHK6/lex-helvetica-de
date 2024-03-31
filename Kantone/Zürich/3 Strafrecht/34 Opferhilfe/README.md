@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [341](341%20Einf%C3%BChrungsgesetz%20zum%20Opferhilfegesetz%20%28EG%20OHG%29.md) | Einführungsgesetz zum Opferhilfegesetz | EG OHG | 1996-01-01 | 2016-07-01 |
-| [341.1](341.1%20Kantonale%20Opferhilfeverordnung%20%28KOHV%29.md) | Kantonale Opferhilfeverordnung | KOHV | 2006-01-01 | 2013-07-01 |
+| [341](341%20Einf%C3%BChrungsgesetz%20zum%20Opferhilfegesetz%20%28EG%20OHG%29.md) | Einführungsgesetz zum Opferhilfegesetz | EG OHG | 1996-01-01 | 2024-04-01 |
+| [341.1](341.1%20Kantonale%20Opferhilfeverordnung%20%28KOHV%29.md) | Kantonale Opferhilfeverordnung | KOHV | 2006-01-01 | 2024-04-01 |

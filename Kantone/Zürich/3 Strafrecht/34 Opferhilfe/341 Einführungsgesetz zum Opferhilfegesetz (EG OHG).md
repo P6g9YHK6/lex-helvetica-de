@@ -4,7 +4,7 @@ nr: "341"
 title: "Einführungsgesetz zum Opferhilfegesetz"
 short: "EG OHG"
 link: "https://www.lexfind.ch/fe/de/tol/22570"
-version_date: "2016-07-01"
+version_date: "2024-04-01"
 type: "Gesetz"
 in_force_since: "1996-01-01"
 source_format: "pdf"
@@ -16,31 +16,41 @@ source_format: "pdf"
 
 [^preamble-1]: OS 53, 225.
 
-## A. Beratung der Opfer von Straftaten
+## A. Beratung und Hilfeleistung<sup>10</sup>
 
 ### Beratungsstellen
 
+### a. Allgemeines
+
 #### § 1. <a id="art-1"></a>
 
-<sup>1</sup> Private Organisationen oder Einrichtungen von Gemeinden können als Beratungsstellen im Sinne des Opferhilfegesetzes anerkannt werden.
+<sup>1</sup> Nicht gewinnorientierte private Organisationen oder Einrichtungen von Gemeinden können als Beratungsstellen im Sinne des Bundesgesetzes vom 23. März 2007 über die Hilfe an Opfer von Straftraten (Opferhilfegesetz, OHG)[^art_1-1] anerkannt werden.<sup>10</sup>
 
 <sup>2</sup> Der Regierungsrat kann kantonale Beratungsstellen schaffen und durch Verordnung ihre Unterstellung und ihren Betrieb regeln.
 
-### Anerkennung von Beratungsstellen
+[^art_1-1]: SR 312.5.
 
-#### § 2. <a id="art-2"></a>
+### b. Anerkennung
 
-Der Regierungsrat anerkennt Beratungsstellen der Gemeinden und privater Organisationen, wenn sie dafür Gewähr bieten, dass ihre Tätigkeit den Anforderungen des Opferhilfegesetzes genügt und sie einem Bedürfnis entsprechen.
+#### § 2.<sup>10</sup> <a id="art-2"></a>
 
-### Kostentragung
+<sup>1</sup> Der Regierungsrat kann Beratungsstellen anerkennen, wenn
 
-#### § 3. <a id="art-3"></a>
+a. sie dafür Gewähr bieten, dass ihre Tätigkeit den Anforderungen des Opferhilfegesetzes genügt,
 
-<sup>1</sup> Der Staat leistet den anerkannten Beratungsstellen angemessene Kostenanteile an die für die Erfüllung ihrer Aufgaben gemäss Opferhilfegesetz notwendigen Aufwendungen jeweils nach Genehmigung der Jahresrechnung und des Tätigkeitsberichts.
+b. ihr Angebot einem Bedarf entspricht.
 
-<sup>2</sup> Die zuständige Direktion setzt die Höhe der Kostenanteile im Einzelnen fest. Sie kann Kostenvorschüsse gewähren, erstmals nach Genehmigung der ersten Jahresrechnung.
+<sup>2</sup> Er kann weitere Anforderungen festlegen.
 
-### Aufsicht
+### c. Kostentragung
+
+#### § 3.<sup>10</sup> <a id="art-3"></a>
+
+<sup>1</sup> Der Kanton leistet den anerkannten Beratungsstellen für die Erfüllung ihrer Aufgaben gemäss Opferhilfegesetz Kostenanteile in voller Höhe der beitragsberechtigten Ausgaben.
+
+<sup>2</sup> Die zuständige Direktion setzt die Kostenanteile unabhängig von ihrer Höhe im Einzelnen fest und schliesst dazu Leistungsvereinbarungen ab.
+
+### d.10 Aufsicht
 
 #### § 4. <a id="art-4"></a>
 
@@ -48,7 +58,7 @@ Der Regierungsrat anerkennt Beratungsstellen der Gemeinden und privater Organisa
 
 <sup>2</sup> Sind die Voraussetzungen für eine Anerkennung nicht mehr gegeben, wird diese entzogen.
 
-### Zuständigkeit für die Hilfeleistung
+### e.10 Zuständigkeit für die Hilfeleistung
 
 #### § 5. <a id="art-5"></a>
 
@@ -58,35 +68,59 @@ Der Regierungsrat anerkennt Beratungsstellen der Gemeinden und privater Organisa
 
 <sup>3</sup> Die Beratungsstellen führen ein Register der Personen, die materielle Hilfe in Anspruch nehmen. Sie geben anderen anerkannten Beratungsstellen auf Anfrage darüber Auskunft, ob eine Person materielle Hilfe erhalten hat.
 
-### Akteneinsicht durch Beratungsstellen
+#### Zusammenarbeit mit Dritten
 
-#### § 6. <a id="art-6"></a>
+##### § 6.<sup>10</sup> <a id="art-6"></a>
 
-Polizei, Strafuntersuchungsbehörden und Gerichte gewähren den anerkannten Beratungsstellen Einsicht in die Akten des Verfahrens, in dem das Opfer einer Straftat, das ihre Hilfe in Anspruch nimmt, als geschädigte Person auftritt. Das Akteneinsichtsrecht darf nur insoweit verweigert werden, als dies gemäss Strafprozessordnung[^art_6-1] auch gegenüber der geschädigten Person selbst zulässig wäre.
+<sup>1</sup> Die zuständige Direktion kann zur Erfüllung weiterer von den anerkannten Beratungsstellen nicht gewährleisteter Hilfeleistungen Dritte beiziehen.
 
-[^art_6-1]: SR 312.0.
+<sup>2</sup> Sie kann zu diesem Zweck Leistungsverträge abschliessen.
 
-### Ausbildung des Personals der Beratungsstellen
+#### Schutzunterkünfte
 
-#### § 7. <a id="art-7"></a>
+### a. Allgemeines
 
-Der Regierungsrat kann die Anforderungen an die Ausbildung des Personals, welches Opfer von Straftaten berät, festlegen.
+#### § 7.<sup>10</sup> <a id="art-7"></a>
 
-## B. Entschädigung und Genugtuung
+Der Kanton sorgt für ein ausreichendes Angebot an Schutzunterkünften für gewaltbetroffene Menschen.
+
+### b. Anerkennung
+
+#### § 7 a.<sup>9</sup> <a id="art-7a"></a>
+
+<sup>1</sup> Der Regierungsrat kann Organisationen, die Schutzunterkünfte betreiben, anerkennen, wenn
+
+a. ihre Tätigkeit wirtschaftlich und zweckmässig sowie die Qualität der Beratung, Betreuung und Unterbringung gewährleistet ist,
+
+b. ihr Angebot einem Bedarf entspricht.
+
+<sup>2</sup> Er kann weitere Anforderungen festlegen.
+
+### c. Kostentragung
+
+#### § 7 b.<sup>9</sup> <a id="art-7b"></a>
+
+<sup>1</sup> Der Kanton kann den anerkannten Organisationen Subventionen zur Senkung des Bereitstellungsrisikos bis zur vollen Höhe der beitragsberechtigten Kosten ausrichten. Bei der Festsetzung der Höhe der Subventionen wird die Leistungsabgeltung nach Art. 13 und 14 OHG berücksichtigt.
+
+<sup>2</sup> Die zuständige Direktion legt die Subventionen unabhängig von ihrer Höhe im Einzelnen fest und schliesst dazu Leistungsvereinbarungen ab.
+
+### d. Aufsicht
+
+#### § 7 c.<sup>9</sup> <a id="art-7c"></a>
+
+Die Schutzunterkünfte der anerkannten Organisationen unterstehen der Aufsicht des Bezirksrates und der übergeordneten Aufsicht der zuständigen Direktion.
+
+## B. Finanzielle Leistungen<sup>10</sup>
 
 ### Kantonale Opferhilfestelle
 
-#### § 8. <a id="art-8"></a>
+#### § 8.<sup>10</sup> <a id="art-8"></a>
 
 <sup>1</sup> Der Regierungsrat errichtet eine kantonale Opferhilfestelle.
 
-<sup>2</sup> Die Opferhilfestelle setzt auf Gesuch des Opfers einer Straftat die Höhe von Entschädigung und Genugtuung im Sinne des Opferhilfegesetzes fest und richtet diese aus. Sie richtet sich dabei nach der Gerichtspraxis.
+<sup>2</sup> Die Opferhilfestelle setzt auf Gesuch des Opfers einer Straftat oder seiner Angehörigen die Höhe der finanziellen Leistungen im Sinne des Opferhilfegesetzes fest und richtet diese aus.
 
-<sup>3</sup> Das Personal der kantonalen Opferhilfestelle unterliegt nicht der Anzeigepflicht gemäss § 167 GOG[^art_8-1].<sup>7</sup>
-
-<sup>4</sup> Der Regierungsrat erlässt eine Verordnung über Unterstellung und Verfahren der Opferhilfestelle.
-
-[^art_8-1]: LS 211.1.
+<sup>3</sup> Der Regierungsrat erlässt eine Verordnung über Unterstellung und Verfahren der Opferhilfestelle.
 
 ### Verfahren
 
@@ -122,13 +156,7 @@ b. der Untersuchungszweck durch den Zugriff nicht gefährdet wird.
 
 Benötigt das Opfer sofortige finanzielle Hilfe oder können die Folgen der Straftat nicht kurzfristig mit hinreichender Sicherheit festgestellt werden, entscheidet die Opferhilfestelle innert vier Wochen über die Ausrichtung eines Vorschusses. Übersteigt der Vorschuss die Entschädigung, ist der Mehrbetrag zurückzuerstatten. Auf die Rückforderung wird verzichtet, wenn diese das Opfer in eine schwierige wirtschaftliche Lage bringen würde.
 
-#### Berechnung der Entschädigung
-
-##### § 11.<sup>6</sup> <a id="art-11"></a>
-
-<sup>1</sup> Die Entschädigung richtet sich nach dem Schaden und den wirtschaftlichen Verhältnissen des Opfers.
-
-<sup>2</sup> Bei der Bestimmung der anrechenbaren Einnahmen des Opfers werden Einkommen und Vermögen der Person, welche die Straftat begangen hat, nicht berücksichtigt, wenn diese und das Opfer verheiratet oder verwandt sind, eine eingetragene Partnerschaft bilden oder in Hausgemeinschaft leben.
+##### § 11.<sup>11</sup> <a id="art-11"></a>
 
 #### Verzicht auf Begründung
 
@@ -138,21 +166,7 @@ Benötigt das Opfer sofortige finanzielle Hilfe oder können die Folgen der Stra
 
 <sup>2</sup> Die Rechtsmittelfrist beginnt mit der Zustellung des begründeten Entscheids zu laufen.
 
-#### Frist
-
-##### § 13. <a id="art-13"></a>
-
-Wurde die Straftat im Kanton begangen und hatte das Opfer sowohl im Zeitpunkt der Straftat als auch im Zeitpunkt der Einreichung des Gesuchs um Entschädigung oder Genugtuung seinen Wohnsitz im Kanton, beginnt die Frist gemäss Art. 16 Abs. 3 Opferhilfegesetz
-
-a. für Opfer, die zur Zeit der Straftat minderjährig waren, mit dem Eintritt der Volljährigkeit;
-
-b. für Opfer, die zur Zeit der Straftat mit der Täterin oder dem Täter in Hausgemeinschaft lebten, mit dem Verlassen dieser Hausgemeinschaft.
-
-#### Zustelladresse
-
-##### § 14. <a id="art-14"></a>
-
-Hat die gesuchstellende Person weder Wohnsitz noch eine Vertretung in der Schweiz, hat sie eine Zustelladresse im Kanton zu bezeichnen. Kommt sie dieser Aufforderung nicht nach, kann die Zustellung durch Veröffentlichung erfolgen oder mit der gleichen Wirkung unterbleiben.
+§§ 13 und 14.<sup>11</sup>
 
 #### Ansprüche gegenüber der Täterin oder
 
@@ -178,11 +192,7 @@ Das Opfer kann gegen den Entscheid der kantonalen Opferhilfestelle über Entsch�
 
 ## E. Schlussbestimmungen
 
-### Vorläufige Anpassung
-
-#### § 18. <a id="art-18"></a>
-
-Der Regierungsrat ist berechtigt, das Gesetz durch Verordnung an übergeordnetes Recht vorläufig anzupassen.
+### § 18.<sup>11</sup> <a id="art-18"></a>
 
 ### Übergangsbestimmungen
 
@@ -202,4 +212,12 @@ Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zei
 
 <sup>8</sup> Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11- 15). In Kraft seit 1. Juli 2016.
 
+<sup>9</sup> Eingefügt durch G vom 20. März 2023 (OS 79, 56; ABl 2022-05-06). In Kraft seit 1. April 2024.
+
+<sup>10</sup> Fassung gemäss G vom 20. März 2023 (OS 79, 56; ABl 2022-05-06). In Kraft seit 1. April 2024.
+
+<sup>11</sup> Aufgehoben durch G vom 20. März 2023 (OS 79, 56; ABl 2022-05-06). In Kraft seit 1. April 2024.
+
 [^art_20-1]: In Kraft seit 1. Januar 1996 (OS 53, 251).
+
+<sup>2</sup> LS 211.1.
