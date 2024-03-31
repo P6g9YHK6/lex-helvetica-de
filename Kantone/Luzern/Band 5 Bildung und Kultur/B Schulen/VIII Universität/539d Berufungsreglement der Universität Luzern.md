@@ -3,7 +3,7 @@ canton: "LU"
 nr: "539d"
 title: "Berufungsreglement der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/539d"
-version_date: "2023-08-01"
+version_date: "2024-04-01"
 type: "Reglement"
 adopted: "2002-04-10"
 in_force_since: "2006-11-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Berufungsreglement der Universität Luzern
 
-vom 10.04.2002 (Stand 01.08.2023)
+vom 10.04.2002 (Stand 01.04.2024)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -28,9 +28,11 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Bei der Besetzung von Professuren ist auf eine ausgewogene nationale und vielfältige internationale Herkunft zu achten.
 
-<sup>2</sup> Ordentliche und ausserordentliche Professorinnen der Universität Luzern werden in der Regel auf Grund eines Verfahrens unter Mitwirkung einer Berufungskommission angestellt.
+<sup>2</sup> Ordentliche und ausserordentliche Professorinnen und Professoren sowie Assistenzprofessorinnen und Assistenzprofessoren der Universität Luzern werden in der Regel auf Grund eines Verfahrens unter Mitwirkung einer Berufungskommission angestellt.
 
 <sup>3</sup> Von einem Verfahren nach Absatz 2 kann ausnahmsweise abgesehen werden, wenn die Berufung einer Persönlichkeit mit herausragendem Ausweis in Forschung und Lehre nur auf dem Wege der Direktberufung möglich ist.
+
+<sup>3<sup>bis</sup></sup> Von einem Verfahren nach Absatz 2 wird zudem abgesehen, wenn und solange eine Assistenzprofessur oder eine befristete ausserordentliche Professur duch eine nationale oder internationale Forschungsförderungsinstitution im Anschluss an ein kompetitives Verfahren vollumfänglich finanziert wird. Die Fakultätsversammlung der betroffenen Fakultät muss der Berufung und Anstellung vor einer entsprechenden Gesuchseinreichung zustimmen. Nach der Mittelzusprache sind Senat und Universitätsrat über die Berufung und Anstellung zu informieren.
 
 <sup>4</sup> Die Berufungskommission soll in der Regel mindestens 1,5 Jahre vor einer fälligen Emeritierung eingesetzt werden und das Berufungsverfahren einleiten. Wird eine Professur aus anderen Gründen frei, so ist ebenfalls für die rechtzeitige Einsetzung der Berufungskommission zu sorgen.
 
@@ -133,3 +135,5 @@ G 2002 169
 | 05.04.2023 | 01.08.2023 | § 5 Abs. 1<sup>bis</sup> | geändert | G 2023-046 |
 | 05.04.2023 | 01.08.2023 | § 5 Abs. 3 | aufgehoben | G 2023-046 |
 | 05.04.2023 | 01.08.2023 | § 5 Abs. 4 | geändert | G 2023-046 |
+| 27.03.2024 | 01.04.2024 | § 1 Abs. 2 | geändert | G 2024-007 |
+| 27.03.2024 | 01.04.2024 | § 1 Abs. 3<sup>bis</sup> | eingefügt | G 2024-007 |
