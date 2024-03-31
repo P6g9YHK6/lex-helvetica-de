@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [910.100](910.100%20Verordnung%20%C3%BCber%20die%20Landwirtschaft%20und%20die%20Entwicklung%20des%20l%C3%A4ndlichen%20Raumes%20%28kVLw%29.md) | Verordnung über die Landwirtschaft und die Entwicklung des ländlichen Raumes | kVLw | 1999-01-01 | 2019-05-01 ([VS 2019-044](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/626/pdf_file)) |
 | [910.103](910.103%20Reglement%20zur%20Festlegung%20des%20Tarifs%20der%20kantonalen%20Leistungen%20in%20Sachen%20Landwirtschaft%20%28RTLSL%29.md) | Reglement zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Landwirtschaft | RTLSL | 2017-02-01 | 2022-05-01 ([VS 2022-031](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1768/pdf_file)) |
 | [910.105](910.105%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20kantonalen%20Rekurskommission%E2%80%A6.md) | Beschluss betreffend die Entschädigungen an die Mitglieder der kantonalen Rekurskommission für den Bereich Landwirtschaft und Landumlegung |  | 2008-01-01 | 2013-06-01 |
+| [910.110](910.110%20Reglement%20%C3%BCber%20die%20Spezialfinanzierung%20f%C3%BCr%20meteorologische%20oder%20phytosanit%C3%A4re%20Risiken%E2%80%A6%20%28RSFRL%29.md) | Reglement über die Spezialfinanzierung für meteorologische oder phytosanitäre Risiken im Bereich der Landwirtschaft | RSFRL | 2024-04-01 | 2024-04-01 ([VS RO/AGS 2024-049](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2414/pdf_file)) |
 | [916.120](916.120%20Dekret%20%C3%BCber%20die%20Blockierung-Finanzierung%20im%20Walliser%20Weinbau.md) | Dekret über die Blockierung-Finanzierung im Walliser Weinbau |  | 2013-10-11 | 2013-10-11 |
 | [916.142](916.142%20Verordnung%20%C3%BCber%20den%20Rebbau%20und%20den%20Wein%20%28VRW%29.md) | Verordnung über den Rebbau und den Wein | VRW | 2004-05-01 | 2022-07-01 ([VS 2022-061](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1830/pdf_file)) |
 | [916.148](916.148%20Verordnung%20%C3%BCber%20die%20Echtheit%20der%20Walliser%20Rebpflanzen.md) | Verordnung über die Echtheit der Walliser Rebpflanzen |  | 1999-09-01 | 1999-09-01 |
