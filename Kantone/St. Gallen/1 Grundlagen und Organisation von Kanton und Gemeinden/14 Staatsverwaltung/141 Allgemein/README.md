@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,5 @@
 | [141.31](141.31%20Regierungsratsbeschluss%20%C3%BCber%20die%20%C3%9Cbertragung%20von%20Befugnissen%20des%20Regierungsrates%20auf%E2%80%A6.md) | Regierungsratsbeschluss über die Übertragung von Befugnissen des Regierungsrates auf die Departemente |  | 2000-05-02 | 2021-10-01 ([SG 2021-066](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2129/pdf_file)) |
 | [141.41](141.41%20Delegationsverordnung%20%28DelV%29.md) | Delegationsverordnung | DelV | 2006-02-14 | 2024-01-01 ([SG 2023-072](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2337/pdf_file)) |
 | [141.81](141.81%20Verordnung%20%C3%BCber%20die%20Raumnutzung%20im%20Regierungsgeb%C3%A4ude.md) | Verordnung über die Raumnutzung im Regierungsgebäude |  | 2012-01-01 | 2014-02-01 ([SG 2014-025](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1444/pdf_file)) |
-| [141.93](141.93%20Grossratsbeschluss%20%C3%BCber%20Erwerb%2C%20Umbau%20und%20Erweiterung%20von%20Liegenschaften%E2%80%A6.md) | Grossratsbeschluss über Erwerb, Umbau und Erweiterung von Liegenschaften an der Lämmlisbrunnenstrasse/Sternackerstrasse in St.Gallen |  | 1996-03-11 | 1996-03-11 |
 | [141.96](141.96%20Grossratsbeschluss%20%C3%BCber%20die%20Miete%20des%20Kantonalbankgeb%C3%A4udes%20an%20der%20Sch%C3%BCtzengasse%20in%20St.Gallen.md) | Grossratsbeschluss über die Miete des Kantonalbankgebäudes an der Schützengasse in St.Gallen |  | 1982-01-07 | 1982-01-07 |
 | [141.97](141.97%20Kantonsratsbeschluss%20%C3%BCber%20Erwerb%20sowie%20Neu-%20und%20Umbau%20von%20Liegenschaften%20am%20Oberen%20Graben%E2%80%A6.md) | Kantonsratsbeschluss über Erwerb sowie Neu- und Umbau von Liegenschaften am Oberen Graben und an der Frongartenstrasse in St.Gallen |  | 2008-06-01 | 2008-06-02 |
