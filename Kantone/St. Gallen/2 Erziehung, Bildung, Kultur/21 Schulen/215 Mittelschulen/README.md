@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,6 @@
 | [215.353](215.353%20Vereinbarung%20betreffend%20%C3%9Cbernahme%20der%20st%C3%A4dtischen%20Mittelschule%20Talhof%20durch%20den%20Staat.md) | Vereinbarung betreffend Übernahme der städtischen Mittelschule Talhof durch den Staat |  | 1992-01-01 | 1992-01-01 |
 | [215.354](215.354%20Vereinbarung%20%C3%BCber%20die%20Beteiligung%20des%20Kantons%20Thurgau%20an%20der%20Kantonsschule%20Wil.md) | Vereinbarung über die Beteiligung des Kantons Thurgau an der Kantonsschule Wil |  | 2000-09-24 | 2012-04-17 |
 | [215.355](215.355%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Appenzell%20Ausserrhoden%20%C3%BCber%20die%20gegenseitige%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Appenzell Ausserrhoden über die gegenseitige Aufnahme von Mittelschülerinnen und Mittelschülern |  | 2010-05-04 | 2010-05-04 |
-| [215.395.3](215.395.3%20Kantonsratsbeschluss%20%C3%BCber%20Sanierung%20und%20Erweiterung%20der%20Kantonsschule%20in%20Heerbrugg.md) | Kantonsratsbeschluss über Sanierung und Erweiterung der Kantonsschule in Heerbrugg |  | 2009-09-28 | 2009-09-28 |
 | [215.395.4](215.395.4%20Kantonsratsbeschluss%20%C3%BCber%20Teilabbruch%20und%20Erweiterung%20der%20Kantonsschule%20Sargans.md) | Kantonsratsbeschluss über Teilabbruch und Erweiterung der Kantonsschule Sargans |  | 2014-09-29 | 2014-09-29 |
 | [215.395.5](215.395.5%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erstellung%20des%20%C2%ABCampus%20Wattwil%C2%BB%20%28Ersatzneubau%20Kantonsschule%20Wattwil%E2%80%A6.md) | Kantonsratsbeschluss über die Erstellung des «Campus Wattwil» (Ersatzneubau Kantonsschule Wattwil sowie Erneuerung und Erweiterung Berufs- und Weiterbildungszentrum Toggenburg) |  | 2019-11-17 | 2019-11-17 ([SG 2019-084](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1925/pdf_file)) |
 | [215.65](215.65%20Vereinbarung%20%C3%BCber%20die%20Interstaatliche%20Maturit%C3%A4tsschule%20f%C3%BCr%20Erwachsene%20St.Gallen-Sargans.md) | Vereinbarung über die Interstaatliche Maturitätsschule für Erwachsene St.Gallen/Sargans |  | 1994-01-01 | 1994-01-01 |
