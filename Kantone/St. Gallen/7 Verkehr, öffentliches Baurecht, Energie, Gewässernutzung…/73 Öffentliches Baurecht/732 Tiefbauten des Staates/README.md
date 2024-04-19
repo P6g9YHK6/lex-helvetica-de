@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,5 @@
 | [732.326](732.326%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Glarus%20%C3%BCber%20den%20Unterhalt%20der%20Br%C3%BCcke%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Glarus über den Unterhalt der Brücke über den Linthkanal bei Ziegelbrücke |  | 1991-01-01 | 2012-04-24 |
 | [732.46](732.46%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20Wattwil%20%282.%20Etappe%29.md) | Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Wattwil (2. Etappe) |  | 2010-01-26 | 2010-01-26 |
 | [732.47](732.47%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20B%C3%BCtschwil.md) | Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Bütschwil |  | 2010-01-26 | 2010-01-26 |
-| [732.48](732.48%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Br%C3%BCcke%20Pf%C3%A4fers%E2%80%93Valens.md) | Kantonsratsbeschluss über den Bau der Brücke Pfäfers–Valens |  | 2011-04-19 | 2011-04-19 |
-| [732.49](732.49%20Kantonsratsbeschluss%20%C3%BCber%20die%20Kapazit%C3%A4tsanpassung%20der%20Kantonsstrasse%20Nr.%208%2C%20Wil%E2%80%A6.md) | Kantonsratsbeschluss über die Kapazitätsanpassung der Kantonsstrasse Nr. 8, Wil, Georg-Renner-Strasse–Flawiler Strasse–Toggenburger Strasse |  | 2013-08-06 | 2013-08-06 |
 | [732.50](732.50%20Kantonsratsbeschluss%20%C3%BCber%20die%20Instandsetzung%20des%20Viadukts%20M%C3%BChle%20Rickenbach%20der%20Kantonsstrasse%20Nr.%E2%80%A6.md) | Kantonsratsbeschluss über die Instandsetzung des Viadukts Mühle Rickenbach der Kantonsstrasse Nr. 125 in Wil |  | 2016-06-28 | 2016-06-28 |
 | [732.51](732.51%20Kantonsratsbeschluss%20%C3%BCber%20den%20Ersatz%20der%20Br%C3%BCcke%20Luteren%20Ennetb%C3%BChl%20der%20Kantonsstrasse%20Nr.%2055%E2%80%A6.md) | Kantonsratsbeschluss über den Ersatz der Brücke Luteren Ennetbühl der Kantonsstrasse Nr. 55 in Nesslau |  | 2021-07-01 | 2021-07-01 ([SG 2021-047](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2113/pdf_file)) |
