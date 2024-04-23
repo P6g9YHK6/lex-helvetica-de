@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -23,7 +23,6 @@
 | [365.21](365.21%20Verordnung%20%C3%BCber%20die%20Handschin-Stiftung.md) | Verordnung über die Handschin-Stiftung |  | 1999-09-07 | 2019-01-01 ([BL 2019.003](https://bl.clex.ch/api/de/change_documents/file_dictionaries/522/pdf_file)) |
 | [365.31](365.31%20Reglement%20f%C3%BCr%20die%20Verwaltung%20der%20Wehrli-Stiftung%20des%20Birsecks.md) | Reglement für die Verwaltung der Wehrli-Stiftung des Birsecks |  | 1978-05-09 | 2018-10-16 ([BL 2018.064](https://bl.clex.ch/api/de/change_documents/file_dictionaries/518/pdf_file)) |
 | [365.511](365.511%20Weisung%20%C3%BCber%20die%20Staatsbeitr%C3%A4ge%20an%20die%20Fortbildungskurse%20f%C3%BCr%20Lehrer%20an%20den%20basellandschaftlichen%E2%80%A6.md) | Weisung über die Staatsbeiträge an die Fortbildungskurse für Lehrer an den basellandschaftlichen Volksschulen und Kindergärten |  | 1987-02-10 | 1987-02-10 |
-| [365.512](365.512%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%2C%20vertreten%20durch%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Landschaft und Basel-Stadt, vertreten durch das Erziehungsdepartement Basel-Stadt und die Erziehungs- und Kulturdirektion des Kantons Basel-Landschaft, über die Abgeltung von Fortbildungsleistungen des Instituts für Unterrichtsfragen und Lehrer/-innenfortbildung (ULEF) zugunsten des Kantons Basel-Landschaft |  | 1994-01-01 | 1994-01-01 |
 | [365.515](365.515%20Vereinbarung%20%C3%BCber%20die%20Abgeltung%20der%20unterrichtsbezogenen%20Dienstleistungen%20zugunsten%20der%20Schulen%E2%80%A6.md) | Vereinbarung über die Abgeltung der unterrichtsbezogenen Dienstleistungen zugunsten der Schulen des Kantons Basel-Landschaft |  | 1994-01-01 | 1994-01-01 |
 | [366.14](366.14%20Verordnung%20%C3%BCber%20die%20Benutzung%20des%20K%C3%BCnstlerateliers%20des%20Kantons%20Basel-Landschaft%20in%20der%20Cit%C3%A9%E2%80%A6.md) | Verordnung über die Benutzung des Künstlerateliers des Kantons Basel-Landschaft in der Cité Internationale des Arts in Paris |  | 1987-07-01 | 1987-07-01 |
 | [366.15](366.15%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%20%C3%BCber%20die%20Abgeltung%E2%80%A6%20%28Kulturvertrag%29.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die Abgeltung kultureller Zentrumsleistungen | Kulturvertrag | 1997-01-01 | 2022-01-01 ([BL 2020.045](https://bl.clex.ch/api/de/change_documents/file_dictionaries/654/pdf_file)) |
