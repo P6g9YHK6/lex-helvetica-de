@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.213.1](172.213.1%20Organisationsverordnung%20f%C3%BCr%20das%20Eidgen%C3%B6ssische%20Justiz-%20und%20Polizeidepartement%20%28OV-EJPD%29.md) | Organisationsverordnung vom 17. November 1999 für das Eidgenössische Justiz- und Polizeidepartement (OV-EJPD) | OV-EJPD | 2000-01-01 | 2023-08-01 ([AS 2023 319](https://fedlex.data.admin.ch/eli/oc/2023/319)) |
+| [172.213.1](172.213.1%20Organisationsverordnung%20f%C3%BCr%20das%20Eidgen%C3%B6ssische%20Justiz-%20und%20Polizeidepartement%20%28OV-EJPD%29.md) | Organisationsverordnung vom 17. November 1999 für das Eidgenössische Justiz- und Polizeidepartement (OV-EJPD) | OV-EJPD | 2000-01-01 | 2024-05-01 ([AS 2024 133](https://fedlex.data.admin.ch/eli/oc/2024/133)) |
 | [172.213.80](172.213.80%20Verordnung%20%C3%BCber%20den%20Sonderstab%20Geiselnahme%20und%20Erpressung.md) | Verordnung vom 25. November 1998 über den Sonderstab Geiselnahme und Erpressung |  | 1999-01-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
