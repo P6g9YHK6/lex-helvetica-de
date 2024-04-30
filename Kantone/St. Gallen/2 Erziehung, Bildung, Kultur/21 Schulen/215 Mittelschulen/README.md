@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [215.1](215.1%20Mittelschulgesetz%20%28MSG%29.md) | Mittelschulgesetz | MSG | 2004-08-01 | 2024-01-01 ([SG 2023-057](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2309/pdf_file)) |
-| [215.11](215.11%20Mittelschulverordnung%20%28MSV%29.md) | Mittelschulverordnung | MSV | 2000-08-01 | 2015-08-01 ([SG 2015-046](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1542/pdf_file)) |
+| [215.11](215.11%20Mittelschulverordnung%20%28MSV%29.md) | Mittelschulverordnung | MSV | 2000-08-01 | 2024-05-01 ([SG 2024-010](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2348/pdf_file)) |
 | [215.110](215.110%20Aufnahmereglement%20der%20Mittelschulen.md) | Aufnahmereglement der Mittelschulen |  | 2011-08-01 | 2023-02-01 ([SG 2022-068](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2238/pdf_file)) |
 | [215.111](215.111%20Aufnahmereglement%20des%20Untergymnasiums.md) | Aufnahmereglement des Untergymnasiums |  | 1998-10-01 | 2019-08-01 ([SG 2019-078](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1903/pdf_file)) |
 | [215.15](215.15%20Tarif%20der%20Schulgelder%20und%20Geb%C3%BChren%20der%20staatlichen%20Mittelschulen%20%28TSG%29.md) | Tarif der Schulgelder und Gebühren der staatlichen Mittelschulen | TSG | 2006-03-01 | 2017-08-01 ([SG 2017-034](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1721/pdf_file)) |
