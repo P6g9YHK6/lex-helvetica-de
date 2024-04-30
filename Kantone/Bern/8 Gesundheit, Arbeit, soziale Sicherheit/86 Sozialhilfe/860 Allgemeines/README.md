@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [860.221](860.221%20Direktionsverordnung%20%C3%BCber%20die%20Leistungsangebote%20der%20Familien-%2C%20Kinder-%20und%20Jugendf%C3%B6rderung%20%28FKJDV%29.md) | Direktionsverordnung über die Leistungsangebote der Familien-, Kinder- und Jugendförderung | FKJDV | 2022-01-01 | 2022-01-01 ([BE 21-125](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4059/pdf_file)) |
 | [860.3](860.3%20Gesetz%20%C3%BCber%20die%20Leistungen%20f%C3%BCr%20Menschen%20mit%20Behinderungen%20%28BLG%29.md) | Gesetz über die Leistungen für Menschen mit Behinderungen | BLG | 2024-01-01 | 2024-01-01 ([BE 23-086](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4549/pdf_file)) |
 | [860.31](860.31%20Verordnung%20%C3%BCber%20die%20Leistungen%20f%C3%BCr%20Menschen%20mit%20Behinderungen%20%28BLV%29.md) | Verordnung über die Leistungen für Menschen mit Behinderungen | BLV | 2024-01-01 | 2024-01-01 ([BE 23-087](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4551/pdf_file)) |
+| [860.311](860.311%20Direktionsverordnung%20%C3%BCber%20die%20Leistungen%20f%C3%BCr%20Menschen%20mit%20Behinderungen%20%28BLDV%29.md) | Direktionsverordnung über die Leistungen für Menschen mit Behinderungen | BLDV | 2024-05-01 | 2024-05-01 ([BE 24-025](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4615/pdf_file)) |
