@@ -94,7 +94,7 @@ Erlasse, die veröffentlicht, aber noch nicht in Kraft sind, warten als Pull Req
 
 | Erlasse | Geschichte seit | Änderungserlasse |
 |---|---|---|
-| 7100+ | 1825 | 24100+ |
+| 7100+ | 1825 | 24200+ |
 
 ## Lizenz und Haftung
 
