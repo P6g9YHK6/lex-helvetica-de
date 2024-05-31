@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
-| [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2023-09-22 ([AS 2023 537](https://fedlex.data.admin.ch/eli/oc/2023/537)) |
+| [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2024-06-01 ([AS 2021 219](https://fedlex.data.admin.ch/eli/oc/2021/219)) |
 | [916.401.348.2](916.401.348.2%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Ausbreitung%20der%20Blauzungenkrankheit.md) | Verordnung des BLV vom 10. November 2017 über Massnahmen zur Verhinderung der Ausbreitung der Blauzungenkrankheit |  | 2017-11-11 | 2017-11-11 ([AS 2017 5881](https://fedlex.data.admin.ch/eli/oc/2017/640)) |
 | [916.402](916.402%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Weiter-%20und%20Fortbildung%20der%20Personen%20im%20%C3%B6ffentlichen%20Veterin%C3%A4rwesen.md) | Verordnung vom 16. November 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen |  | 2012-01-01 | 2024-02-01 ([AS 2024 8](https://fedlex.data.admin.ch/eli/oc/2024/8)) |
 | [916.403](916.403%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20der%20Tiergesundheitsdienste%20%28TGDV%29.md) | Verordnung vom 7. Oktober 2020 über die Unterstützung der Tiergesundheitsdienste | TGDV | 2020-12-01 | 2020-12-01 ([AS 2020 4547](https://fedlex.data.admin.ch/eli/oc/2020/802)) |
