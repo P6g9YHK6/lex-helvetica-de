@@ -4,7 +4,7 @@ nr: "IX D/633/5"
 title: "Verordnung über die Viehsteuer"
 short: "Viehsteuerverordnung, ViehStV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.633.5"
-version_date: "2023-01-01"
+version_date: "2024-06-01"
 type: "Verordnung"
 adopted: "2014-04-22"
 in_force_since: "2010-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Viehsteuerverordnung, ViehStV)
 
-Vom 22.04.2014 (Stand 01.01.2023)
+Vom 22.04.2014 (Stand 01.06.2024)
 
 Der Regierungsrat,
 
@@ -40,9 +40,15 @@ verordnet:
 
 <sup>2</sup> Je Bienenvolk beträgt die Steuer 1.00 Franken.
 
+<sup>3</sup> Für Schafe wird während der Dauer des nationalen Programms zur Bekämpfung der Moderhinke gemäss Artikel 229 ff. Tierseuchenverordnung[^art_1-1] in Ergänzung zur Abgabe gemäss Absatz 1 Buchstabe e eine Abgabe von 1.00 Franken pro Tier erhoben.
+
+[^art_1-1]: SR [916.401](https://db.clex.ch/link/Bund/916.401/de)
+
 ## Art. 2 Einzug <a id="art-2"></a>
 
 <sup>1</sup> Die Viehsteuern werden dem Tierhalter oder der Tierhalterin gleichzeitig mit den Entsorgungsbeiträgen gemäss Artikel 13 Absatz 3 der Veterinärverordnung[^art_2-1] vom kantonstierärztlichen Dienst in Rechnung gestellt. Für die Berechnung gelten als Stichtage die Viehzählung gemäss landwirtschaftlicher Betriebsdatenerhebung und für ausserkantonale Alptiere der Tag der Alpfahrt.
+
+<sup>2</sup> Viehsteuern gemäss Artikel 1 und Entsorgungsbeiträge gemäss Absatz 1, die sich zusammen auf weniger als 20 Franken belaufen, werden nicht bezogen.
 
 [^art_2-1]: GS [IX D/633/2](https://gesetze.gl.ch/data/IX-D.633.2/de)
 
@@ -69,3 +75,5 @@ SBE 2014 10
 | 24.01.2023 | 01.01.2023 | Erlasstitel | geändert | SBE 2023 06 |
 | 24.01.2023 | 01.01.2023 | Art. 1 Abs. 1, c. | geändert | SBE 2023 06 |
 | 24.01.2023 | 01.01.2023 | Art. 1 Abs. 1, e. | geändert | SBE 2023 06 |
+| 14.11.2023 | 01.06.2024 | Art. 1 Abs. 3 | eingefügt | SBE 2023 40 |
+| 14.11.2023 | 01.06.2024 | Art. 2 Abs. 2 | eingefügt | SBE 2023 40 |
