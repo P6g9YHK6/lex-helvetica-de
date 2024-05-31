@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [680](680%20Bundesgesetz%20%C3%BCber%20die%20gebrannten%20Wasser%20%28Alkoholgesetz%2C%20AlkG%29.md) | Bundesgesetz vom 21. Juni 1932 über die gebrannten Wasser (Alkoholgesetz, AlkG) | AlkG | 1933-01-01 | 2022-01-01 ([AS 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
+| [680](680%20Bundesgesetz%20%C3%BCber%20die%20gebrannten%20Wasser%20%28Alkoholgesetz%2C%20AlkG%29.md) | Bundesgesetz vom 21. Juni 1932 über die gebrannten Wasser (Alkoholgesetz, AlkG) | AlkG | 1933-01-01 | 2024-06-01 ([AS 2024 128](https://fedlex.data.admin.ch/eli/oc/2024/128)) |
 | [680.11](680.11%20Alkoholverordnung%20%28AlkV%29.md) | Alkoholverordnung vom 15. September 2017 (AlkV) | AlkV | 2018-01-01 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [680.114](680.114%20Verordnung%20des%20EFD%20%C3%BCber%20die%20als%20steuerbefreit%20anerkannten%20Fehlmengen%E2%80%A6%20%28Alkoholfehlmengenverordnung%29.md) | Verordnung des EFD vom 15. September 2017 über die als steuerbefreit anerkannten Fehlmengen und Verluste von gebrannten Wassern (Alkoholfehlmengenverordnung) |  | 2018-01-01 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [681.41](681.41%20Verordnung%20%C3%BCber%20die%20%C3%9Cbernahme%20gebrannter%20Wasser%20durch%20das%20Bundesamt%20f%C3%BCr%20Zoll%20und%20Grenzsicherheit.md) | Verordnung vom 5. Juni 1989 über die Übernahme gebrannter Wasser durch das Bundesamt für Zoll und Grenzsicherheit |  | 1989-07-01 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
