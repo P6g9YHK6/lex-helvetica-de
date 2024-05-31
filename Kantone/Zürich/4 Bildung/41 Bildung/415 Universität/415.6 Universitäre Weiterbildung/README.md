@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,6 @@
 | [415.618](415.618%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20DAS%20in%20Psychotraumatologie%20an%20der%20Medizinischen%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang DAS in Psychotraumatologie an der Medizinischen Fakultät der Universität Zürich |  | 2007-09-15 | 2014-06-01 |
 | [415.619](415.619%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20DAS%20und%20MAS%20in%20Neuropsychologie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge DAS und MAS in Neuropsychologie an der Philosophischen Fakultät der Universität Zürich |  | 2007-11-01 | 2018-10-01 |
 | [415.621](415.621%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20Executive%20Master%20in%20Arts%20Administration%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Executive Master in Arts Administration an der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2010-02-01 | 2017-12-01 |
-| [415.622](415.622%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Applied%20History%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Applied History an der Philosophischen Fakultät der Universität Zürich |  | 2010-02-01 | 2016-05-01 |
 | [415.629](415.629%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Parodontologie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Parodontologie an der Medizinischen Fakultät der Universität Zürich |  | 2010-06-01 | 2019-04-01 |
 | [415.634](415.634%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20DAS%20in%20Kognitiv-verhaltenstherapeutischer%20Supervision%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang DAS in Kognitiv-verhaltenstherapeutischer Supervision an der Philosophischen Fakultät der Universität Zürich |  | 2011-06-01 | 2019-01-01 |
 | [415.635](415.635%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20Master%20in%20Public%20Health%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Master in Public Health an den Medizinischen Fakultäten der Universitäten Basel, Bern und Zürich |  | 2011-06-01 | 2017-06-01 |
