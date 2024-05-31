@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [RiE 731.150](RiE%20731.150%20Verzeichnis%20der%20Bebauungspl%C3%A4ne%20der%20Gemeinde%20Riehen.md) | Verzeichnis der Bebauungspläne der Gemeinde Riehen |  | 2024-06-01 | 2024-06-01 |
 | [RiE 731.150.007](RiE%20731.150.007%20Bebauungsplan%207%20-%20Riehen%20Vorplatz%20Gottesacker%20am%20H%C3%B6rnli%20%28BP%207%29.md) | Bebauungsplan 7: Riehen Vorplatz Gottesacker am Hörnli | BP 7 | 1990-08-30 | 1990-08-30 |
 | [RiE 731.150.028](RiE%20731.150.028%20Bebauungsplan%2028%20-%20Riehen%20Im%20Hirshalm-Niederholzstrasse-%C3%84ussere%E2%80%A6%20%28BP%2028%29.md) | Bebauungsplan 28: Riehen Im Hirshalm / Niederholzstrasse / Äussere Baselstrasse / Bäumlihofstrasse / In den Neumatten / Rauracherstrasse / Keltenweg | BP 28 | 1990-08-30 | 1990-08-30 |
 | [RiE 731.150.032](RiE%20731.150.032%20Bebauungsplan%2032%20-%20Riehen%20Wiesentalbahn-Landesgrenze%20-%20BRD-L%C3%B6rracherstrasse%20%28BP%2032%29.md) | Bebauungsplan 32: Riehen Wiesentalbahn / Landesgrenze: BRD / Lörracherstrasse | BP 32 | 1990-08-30 | 1990-08-30 |
