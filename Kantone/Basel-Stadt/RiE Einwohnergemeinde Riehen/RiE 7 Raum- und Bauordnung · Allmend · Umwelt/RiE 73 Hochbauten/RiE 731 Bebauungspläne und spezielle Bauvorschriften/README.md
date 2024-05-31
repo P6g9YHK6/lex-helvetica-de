@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -36,3 +36,4 @@
 | [RiE 731.150.224](RiE%20731.150.224%20Bebauungsplan%20224%20-%20Riehen%20Nutzungsplanung%20Stettenfeld%20%28BP%20224%29.md) | Bebauungsplan 224: Riehen Nutzungsplanung Stettenfeld | BP 224 | 2017-01-01 | 2017-01-01 ([BS 2014-146](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/509/pdf_file)) |
 | [RiE 731.150.227](RiE%20731.150.227%20Bebauungsplan%20227%20-%20Riehen%20Liegenschaft%20Kilchgrundstrasse%2062%20und%2070%20%28BP%20227%29.md) | Bebauungsplan 227: Riehen Liegenschaft Kilchgrundstrasse 62 und 70 | BP 227 | 2019-01-01 | 2019-01-01 ([BS 2017-201](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/643/pdf_file)) |
 | [RiE 731.150.231](RiE%20731.150.231%20Bebauungsplan%20231%20-%20Riehen%20Pflanz-%20und%20Kleing%C3%A4rten%20Im%20Br%C3%BChl%2C%20Auf%20Hutzlen%E2%80%A6%20%28BP%20231%29.md) | Bebauungsplan 231: Riehen Pflanz- und Kleingärten Im Brühl, Auf Hutzlen und In den Wenkenmatten | BP 231 | 2017-01-01 | 2017-01-01 ([BS 2014-147](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/510/pdf_file)) |
+| [RiE 731.150.242](RiE%20731.150.242%20Bebauungsplan%20242%20-%20Riehen%20Spezielle%20Nutzungsvorschriften%20Autal%20%28BP%20242%29.md) | Bebauungsplan 242: Riehen Spezielle Nutzungsvorschriften Autal | BP 242 | 2024-06-01 | 2024-06-01 ([BS RS-BS65-0000000270](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1583/pdf_file)) |
