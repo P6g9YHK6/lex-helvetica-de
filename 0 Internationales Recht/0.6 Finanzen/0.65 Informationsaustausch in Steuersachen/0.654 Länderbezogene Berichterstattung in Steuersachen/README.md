@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.654.1](0.654.1%20Multilaterale%20Vereinbarung%20der%20zust%C3%A4ndigen%20Beh%C3%B6rden%20%C3%BCber%20den%20Austausch%20l%C3%A4nderbezogener%20Berichte%20%282016%29.md) | Multilaterale Vereinbarung vom 27. Januar 2016 der zuständigen Behörden über den Austausch länderbezogener Berichte |  | 2017-12-01 | 2024-05-01 ([AS 2024 187](https://fedlex.data.admin.ch/eli/oc/2024/187)) |
+| [0.654.1](0.654.1%20Multilaterale%20Vereinbarung%20der%20zust%C3%A4ndigen%20Beh%C3%B6rden%20%C3%BCber%20den%20Austausch%20l%C3%A4nderbezogener%20Berichte%20%282016%29.md) | Multilaterale Vereinbarung vom 27. Januar 2016 der zuständigen Behörden über den Austausch länderbezogener Berichte |  | 2017-12-01 | 2024-06-01 ([AS 2024 260](https://fedlex.data.admin.ch/eli/oc/2024/260)) |
