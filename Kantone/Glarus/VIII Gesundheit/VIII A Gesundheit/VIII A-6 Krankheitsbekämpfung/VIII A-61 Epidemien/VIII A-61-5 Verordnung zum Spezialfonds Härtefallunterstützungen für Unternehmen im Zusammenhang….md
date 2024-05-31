@@ -4,7 +4,7 @@ nr: "VIII A/61/5"
 title: "Verordnung zum Spezialfonds Härtefallunterstützungen für Unternehmen im Zusammenhang mit der Covid-19-Pandemie"
 short: "Kantonale Härtefallmassnahmenverordnung, KHFMV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.61.5"
-version_date: "2022-04-01"
+version_date: "2024-06-01"
 type: "Verordnung"
 adopted: "2022-03-15"
 in_force_since: "2021-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Härtefallmassnahmenverordnung, KHFMV)
 
-Vom 15.03.2022 (Stand 01.04.2022)
+Vom 15.03.2022 (Stand 01.06.2024)
 
 Der Regierungsrat,
 
@@ -113,12 +113,12 @@ erlässt:
 
 ## Art. 6 Missbrauchbekämpfung <a id="art-6"></a>
 
-<sup>1</sup> Die kantonale Finanzkontrolle führt laufend Stichproben durch. Sie kann dafür Hilfspersonen beiziehen. Dabei überprüft sie die Gesuchunterlagen vertieft, namentlich auch die Mittelverwendung nach Artikel 3 HFMV 22.
+<sup>1</sup> Die Hauptabteilung Wirtschaft und Arbeit führt laufend Stichproben durch. Sie kann dafür Hilfspersonen beiziehen. Dabei überprüft sie die Gesuchunterlagen vertieft, namentlich auch die Mittelverwendung gemäss den bundesrechtlichen Vorgaben.
 
 <sup>2</sup> Sie kann Beiträge zurückfordern, namentlich wenn:
 
 - a. sich Gesuchangaben als unrichtig oder unvollständig erweisen;
-- b. die Gesuchstellenden ihre Mittel entgegen der eigenen Bestätigung oder entgegen den Vorgaben der HFMV 22 verwenden.
+- b. die Gesuchstellenden ihre Mittel entgegen der eigenen Bestätigung oder entgegen den bundesrechtlichen Vorgaben verwenden.
 
 <sup>3</sup> Verstösse gegen diese Verordnung können mit Busse bis zu 5000 Franken geahndet werden. In schweren Fällen erfolgt eine Verzeigung.
 
@@ -138,3 +138,5 @@ SBE 2022 13
 |---|---|---|---|---|
 | 15.03.2022 | 01.04.2022 | Erlass | Erstfassung | SBE 2022 13 |
 | 29.03.2022 | 01.04.2022 | Art. 2 Abs. 3 | eingefügt | SBE 2022 16 |
+| 30.04.2024 | 01.06.2024 | Art. 6 Abs. 1 | geändert | SBE 2024 09 |
+| 30.04.2024 | 01.06.2024 | Art. 6 Abs. 2, b. | geändert | SBE 2024 09 |
