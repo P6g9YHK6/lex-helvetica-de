@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [220.3](220.3%20Gesetz%20%C3%BCber%20das%20Handelsregisteramt%20%28HRAG%29.md) | Gesetz über das Handelsregisteramt | HRAG | 2003-01-01 | 2022-01-01 ([FR 2021_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6889/pdf_file)) |
+| [220.3](220.3%20Gesetz%20%C3%BCber%20das%20Handelsregisteramt%20%28HRAG%29.md) | Gesetz über das Handelsregisteramt | HRAG | 2003-01-01 | 2024-06-01 ([FR 2024_008](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9355/pdf_file)) |
