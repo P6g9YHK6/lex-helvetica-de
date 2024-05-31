@@ -4,7 +4,7 @@ nr: "II A/6/2"
 title: "Personalverordnung"
 short: "PV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.2"
-version_date: "2024-03-01"
+version_date: "2024-06-01"
 type: "Verordnung"
 adopted: "2017-07-06"
 in_force_since: "2007-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PV)
 
-Vom 06.07.2017 (Stand 01.03.2024)
+Vom 06.07.2017 (Stand 01.06.2024)
 
 Der Regierungsrat,
 
@@ -1330,6 +1330,7 @@ erlässt:
 - b. Staatsanwaltschaft: 250 Fr./Monat;
 - c. Umwelt und Energie: 200 Fr./Monat;
 - d. Wildhüter: 200 Fr./Monat für Pikettentschädigung, 200 Fr./Monat für Nacht- und Sonntagsarbeit;
+- d1. Fischereiaufseher: 120 Fr./Monat für Nacht- und Sonntagsarbeit;
 - e. Winterpikett Strassenunterhalt: 21 Fr./Tag;
 - f. Bereitschaftsdienst Lawinenzentrale (für die Monate November bis April): 200 Fr./Monat;
 - g. Gefängnisaufsicht: 21 Fr./Tag;
@@ -1460,3 +1461,4 @@ SBE 2017 12
 | 20.02.2024 | 01.03.2024 | Art. A1-2 Abs. 1, d. | geändert | SBE 2024 06 |
 | 20.02.2024 | 01.03.2024 | Titel A2. | eingefügt | SBE 2024 06 |
 | 20.02.2024 | 01.03.2024 | Art. A2-1 | eingefügt | SBE 2024 06 |
+| 30.04.2024 | 01.06.2024 | Art. A1-2 Abs. 1, d1. | eingefügt | SBE 2024 08 |
