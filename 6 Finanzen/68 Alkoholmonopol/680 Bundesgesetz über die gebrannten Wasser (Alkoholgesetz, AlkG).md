@@ -3,8 +3,8 @@ sr: "680"
 title: "Bundesgesetz vom 21. Juni 1932 über die gebrannten Wasser (Alkoholgesetz, AlkG)"
 short: "AlkG"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20220101/de"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20240601/de"
+version_date: "2024-06-01"
 type: "Bundesgesetz"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -13,9 +13,9 @@ source_format: "xml"
 
 # Bundesgesetz über die gebrannten Wasser
 
-(Alkoholgesetz, AlkG)**[^preface-1]**
+(Alkoholgesetz, AlkG)[^preface-1]
 
-vom 21. Juni 1932 (Stand am 1. Januar 2022)
+vom 21. Juni 1932 (Stand am 1. Juni 2024)
 
 [^preface-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
@@ -25,7 +25,7 @@ gestützt auf die Artikel 105 und 131 Absatz 1 Buchstabe b der Bundesverfassung[
 
 beschliesst:
 
-[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 [^preamble-2]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 [^preamble-3]: [BBl **1931** I 697](https://fedlex.data.admin.ch/eli/fga/1931/1_697_729_)
 
@@ -37,17 +37,17 @@ beschliesst:
 
 Den Vorschriften dieses Gesetzes sind unterstellt die Herstellung gebrannter Wasser, ihre Reinigung, ihre Einfuhr, Ausfuhr und Durchfuhr, ihr Verkauf und ihre fiskalische Belastung. Vorbehalten bleibt die Gesetzgebung über das Zollwesen und den Verkehr mit Lebensmitteln und Gebrauchsgegenständen, soweit nicht dieses Gesetz davon abweichende Bestimmungen aufstellt.
 
-### II. Begriffs- umschreibung
+### II. Begriffsumschreibung
 
 #### Art. 2 <a id="art-2"></a>
 
-<sup>1</sup> Als «gebrannte Wasser» im Sinne dieses Gesetzes gilt der Äthylalkohol in jeder Form und ohne Rücksicht auf die Art seiner Herstellung.
+<sup>1</sup> Als «gebrannte Wasser» im Sinne dieses Gesetzes gilt der Ethylalkohol in jeder Form und ohne Rücksicht auf die Art seiner Herstellung.
 
 <sup>2</sup> Die ausschliesslich durch Vergärung gewonnenen alkoholischen Erzeugnisse sind, unter Vorbehalt der Vorschrift in Absatz 3, den Bestimmungen dieses Gesetzes nicht unterworfen, sofern ihr Alkoholgehalt 15 Volumenprozente, bei Naturweinen aus frischen Weintrauben 18 Volumenprozente nicht übersteigt.[^art_2-1]
 
 <sup>3</sup> Auf Erzeugnisse, die neben andern Stoffen gebrannte Wasser enthalten, werden die Bestimmungen dieses Gesetzes entsprechend angewendet.
 
-<sup>4</sup> Jede andere Alkoholart, die zu Trinkzwecken dienen kann und den Äthylalkohol zu ersetzen vermag, wird durch Verordnung des Bundesrates diesem Gesetz unterstellt.
+<sup>4</sup> Jede andere Alkoholart, die zu Trinkzwecken dienen kann und den Ethylalkohol zu ersetzen vermag, wird durch Verordnung des Bundesrates diesem Gesetz unterstellt.
 
 [^art_2-1]: Fassung gemäss Anhang Ziff. 1 des BG vom 12. Juni 2000 über die technischen Handelshemmnisse, in Kraft seit 1. Juli 2010 ([AS **2010** 2617](https://fedlex.data.admin.ch/eli/oc/2010/349); [BBl **2008** 7275](https://fedlex.data.admin.ch/eli/fga/2008/1231)).
 
@@ -195,7 +195,7 @@ Den Vorschriften dieses Gesetzes sind unterstellt die Herstellung gebrannter Was
 
 <sup>3</sup> Die Preise für gebrannte Wasser, welche das BAZG zur Marktentlastung übernimmt, werden nach der Menge gestaffelt festgesetzt. Sie müssen tiefer sein als die nach Absatz 2 festgesetzten Preise.[^art_11-2]
 
-<sup>4–5</sup> ...[^art_11-3]
+<sup>4–5</sup> …[^art_11-3]
 
 <sup>6</sup> Der den Industriebrennereien und Alkoholfabriken zu bezahlende Übernahmepreis soll in der Regel den mittleren Einstandskosten des vom BAZG eingeführten Auslandethanols gleicher Qualität entsprechen. Dabei können die nachgewiesenen Herstellungskosten einschliesslich Verzinsung und Abschreibung des Anlagekapitals angemessen berücksichtigt werden.[^art_11-4]
 
@@ -411,7 +411,7 @@ Der Hausbrenner kann lediglich die in seinem Haushalt und Landwirtschaftsbetrieb
 [^art_23bis-3]: Fassung gemäss Anhang Ziff. 1 des BG vom 12. Juni 2009 über die technischen Handelshemmnisse, in Kraft seit 1. Juli 2010 ([AS **2010** 2617](https://fedlex.data.admin.ch/eli/oc/2010/349); [BBl **2008** 7275](https://fedlex.data.admin.ch/eli/fga/2008/1231)).
 [^art_23bis-4]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Febr. 2004 ([AS **2004** 455](https://fedlex.data.admin.ch/eli/oc/2004/34); [BBl **2003** 2170](https://fedlex.data.admin.ch/eli/fga/2003/271)).
 
-### VI. ...
+### VI. …
 
 #### Art. 24[^art_24-1] <a id="art-24"></a>
 
@@ -431,7 +431,7 @@ Das BAZG kann anordnen, dass Brennereieinrichtungen, die nicht mehr konzessionsb
 
 ## Dritter Abschnitt: Einfuhr, Ausfuhr und Durchfuhr gebrannter Wasser
 
-### I. ...
+### I. …
 
 #### Art. 27[^art_27-1] <a id="art-27"></a>
 
@@ -457,7 +457,7 @@ Alkoholhaltige Esswaren werden nach dem Ansatz des darin enthaltenen alkoholisch
 
 [^art_29-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
-##### c. ...
+##### c. …
 
 ###### Art. 30[^art_30-1] <a id="art-30"></a>
 
@@ -509,7 +509,7 @@ Alkoholhaltige Esswaren werden nach dem Ansatz des darin enthaltenen alkoholisch
 
 [^art_34-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
-### III. ...
+### III. …
 
 #### 4. Kontrolle
 
@@ -535,11 +535,11 @@ Alkoholhaltige Esswaren werden nach dem Ansatz des darin enthaltenen alkoholisch
 
 <sup>5</sup> Die Durchfuhr von Alkohol und alkoholhaltigen Erzeugnissen unterliegt keiner fiskalischen Belastung im Sinne dieses Gesetzes. Für die Sicherstellung der in diesem Gesetz vorgesehenen Abgaben gelten die Bestimmungen der Zollgesetzgebung.[^art_36-3]
 
-[^art_36-1]: [SR **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
+[^art_36-1]: [SR **631.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7812)
 [^art_36-2]: Zweiter Satz eingefügt durch Ziff. I 4 des BG vom 17. Dez. 2010 über den Einkauf von Waren in Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 ([AS **2011** 1743](https://fedlex.data.admin.ch/eli/oc/2011/263); [BBl **2010** 2169](https://fedlex.data.admin.ch/eli/fga/2010/380)).
 [^art_36-3]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Juli 1999 ([AS **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379), [**1999** 1730](https://fedlex.data.admin.ch/eli/oc/1999/275); [BBl **1996** I 369](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
-## Vierter Abschnitt: ...
+## Vierter Abschnitt: …
 
 ### Art. 37[^art_37-1] <a id="art-37"></a>
 
@@ -549,7 +549,7 @@ Alkoholhaltige Esswaren werden nach dem Ansatz des darin enthaltenen alkoholisch
 
 [^art_38-1]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2019 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149), [**2018** 3501](https://fedlex.data.admin.ch/eli/oc/2018/568); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
-## Fünfter Abschnitt: Handel mit gebrannten Wasser zu Trinkzwecken**[^fünfter_abschnitt_handel_mit_gebrannten_-1]**
+## Fünfter Abschnitt: Handel mit gebrannten Wasser zu Trinkzwecken[^fünfter_abschnitt_handel_mit_gebrannten_-1]
 
 [^fünfter_abschnitt_handel_mit_gebrannten_-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983 ([AS **1982** 694](https://fedlex.data.admin.ch/eli/oc/1982/694_694_694); [BBl **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)).
 
@@ -567,13 +567,13 @@ Alkoholhaltige Esswaren werden nach dem Ansatz des darin enthaltenen alkoholisch
 
 [^art_39-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983 ([AS **1982** 694](https://fedlex.data.admin.ch/eli/oc/1982/694_694_694); [BBl **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)).
 
-### II. ...
+### II. …
 
 #### Art. 39*a*[^art_39a-1] <a id="art-39a"></a>
 
 [^art_39a-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1980 (AS **1982** 6940; [BBl **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)). Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
-### III. ...
+### III. …
 
 #### Art. 40[^art_40-1] <a id="art-40"></a>
 
@@ -585,7 +585,7 @@ Alkoholhaltige Esswaren werden nach dem Ansatz des darin enthaltenen alkoholisch
 
 <sup>3bis</sup> …[^art_40-5]
 
-<sup>4</sup> und <sup>5 </sup>...[^art_40-6]
+<sup>4 und <sup>5 </sup></sup> …[^art_40-6]
 
 [^art_40-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983 ([AS **1982** 694](https://fedlex.data.admin.ch/eli/oc/1982/694_694_694); [BBl **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)).
 [^art_40-2]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
@@ -688,7 +688,7 @@ Das BAZG fördert die Koordination unter den Kantonen in der Regelung des Kleinh
 
 [^art_43-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983 ([AS **1982** 694](https://fedlex.data.admin.ch/eli/oc/1982/694_694_694); [BBl **1979** I 53](https://fedlex.data.admin.ch/eli/fga/1979/1_53_57_53)).
 
-## Abschnitt V*a*: Weitere Massnahmen zur Verminderung des Verbrauchs gebrannter Wasser zu Trinkzwecken**[^abschnitt_va_weitere_massnahmen_zur_verm-1]**
+## Abschnitt V*a*: Weitere Massnahmen zur Verminderung des Verbrauchs gebrannter Wasser zu Trinkzwecken[^abschnitt_va_weitere_massnahmen_zur_verm-1]
 
 [^abschnitt_va_weitere_massnahmen_zur_verm-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968 ([AS **1968** 83](https://fedlex.data.admin.ch/eli/oc/1968/83_83_85); BBl **1967** I 354).
 
@@ -730,7 +730,7 @@ Das BAZG fördert die Koordination unter den Kantonen in der Regelung des Kleinh
 
 [^art_45-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986 ([AS **1985** 1965](https://fedlex.data.admin.ch/eli/oc/1985/1965_1965_1965); [BBl **1981** III 737](https://fedlex.data.admin.ch/eli/fga/1981/3_737_705_677)).
 
-## Abschnitt VI*a*: Steuerpfand**[^abschnitt_via_steuerpfand-1]**
+## Abschnitt VI*a*: Steuerpfand[^abschnitt_via_steuerpfand-1]
 
 [^abschnitt_via_steuerpfand-1]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
@@ -787,7 +787,7 @@ Das BAZG fördert die Koordination unter den Kantonen in der Regelung des Kleinh
 
 [^art_48-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
-## Siebenter Abschnitt:**[^siebenter_abschnitt_rechtsmittel-1]** Rechtsmittel
+## Siebenter Abschnitt:[^siebenter_abschnitt_rechtsmittel-1] Rechtsmittel
 
 [^siebenter_abschnitt_rechtsmittel-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
@@ -821,12 +821,12 @@ Verfügungen gestützt auf Artikel 42*b* können ohne Einsprache innert 30 Tagen
 
 <sup>2</sup> Gegen andere Verfügungen der Zollstellen oder der Zollkreisdirektionen gestützt auf dieses Gesetz kann innerhalb von 30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.
 
-[^art_51-1]: [SR **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
+[^art_51-1]: [SR **631.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7812)
 
-## Achter Abschnitt:**[^achter_abschnitt_strafbestimmungen-1]** Strafbestimmungen**[^achter_abschnitt_strafbestimmungen-2]**
+## Achter Abschnitt:[^achter_abschnitt_strafbestimmungen-1] Strafbestimmungen[^achter_abschnitt_strafbestimmungen-2]
 
 [^achter_abschnitt_strafbestimmungen-1]: Fassung gemäss Anhang Ziff. 11 VStrR, in Kraft seit 1. Jan. 1975 ([AS **1974** 1857](https://fedlex.data.admin.ch/eli/oc/1974/1857_1857_1857); [BBl **1971** I 993](https://fedlex.data.admin.ch/eli/fga/1971/1_993_1017_727)).
-[^achter_abschnitt_strafbestimmungen-2]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches ([SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)) in der Fassung des BG vom 13. Dez. 2002 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); BBl **1999** 1979) zu interpretieren beziehungsweise umzurechnen.
+[^achter_abschnitt_strafbestimmungen-2]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches ([SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)) in der Fassung des BG vom 13. Dez. 2002 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); BBl **1999** 1979) zu interpretieren beziehungsweise umzurechnen.
 
 ### A. Widerhandlungen
 
@@ -848,7 +848,7 @@ Verfügungen gestützt auf Artikel 42*b* können ohne Einsprache innert 30 Tagen
 <sup>3</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zum Drei-fachen des Fiskalausfalles.
 
 [^art_52-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2019 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149), [**2018** 3501](https://fedlex.data.admin.ch/eli/oc/2018/568); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
-[^art_52-2]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_52-2]: [SR **313.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6234)
 
 ##### 2. Gefährdung der Hoheitsrechte
 
@@ -881,9 +881,9 @@ Verfügungen gestützt auf Artikel 42*b* können ohne Einsprache innert 30 Tagen
 <sup>6</sup> Die Absätze 1–5 finden nur Anwendung, sofern nicht die Strafbestimmung von Artikel 14 VStrR[^art_54-2] zutrifft.
 
 [^art_54-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
-[^art_54-2]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_54-2]: [SR **313.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6234)
 
-#### III. ...
+#### III. …
 
 ##### Art. 55[^art_55-1] <a id="art-55"></a>
 
@@ -927,7 +927,7 @@ Wer gebrannte Wasser erwirbt, sich schenken lässt, zum Pfand oder sonst wie in 
 
 <sup>2</sup> Vorbehalten bleibt die Überweisung an den Strafrichter auf Grund von Artikel 285 oder 286 des Strafgesetzbuches[^art_58-1].
 
-[^art_58-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_58-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 #### VII. Steuerpfandunterschlagung
 
@@ -948,7 +948,7 @@ Wer vom BAZG als Steuerpfand beschlagnahmte Spirituosen oder Ethanol, die in sei
 <sup>2</sup> Verfolgende und urteilende Verwaltungsbehörde ist, unter Vorbehalt von Artikel 57 Absatz 5, das BAZG.
 
 [^art_59-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
-[^art_59-2]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_59-2]: [SR **313.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6234)
 
 #### II. Widerhandlungen in Geschäftsbetrieben
 
@@ -957,7 +957,7 @@ Wer vom BAZG als Steuerpfand beschlagnahmte Spirituosen oder Ethanol, die in sei
 Fällt eine Busse von höchstens 50 000 Franken in Betracht und können die nach Artikel 6 VStrR[^art_59a-2] strafbaren Personen nicht oder nur mit unverhältnismässigen Untersuchungsmassnahmen ermittelt werden, so kann das BAZG von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb zur Bezahlung der Busse verurteilen.
 
 [^art_59a-1]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
-[^art_59a-2]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_59a-2]: [SR **313.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6234)
 
 #### III. Konkurrenz
 
@@ -974,7 +974,7 @@ Erfüllt eine Handlung gleichzeitig einen oder mehrere Straftatbestände nach di
 Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR[^art_60-2] gilt auch für die Widerhandlungen der Artikel 52, 53 und 56.
 
 [^art_60-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
-[^art_60-2]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_60-2]: [SR **313.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6234)
 
 ##### Art. 61[^art_61-1] <a id="art-61"></a>
 
@@ -990,7 +990,7 @@ Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR[^art_60-2] gilt auch f
 
 <sup>3</sup> Hat jemand sich oder einem anderen zu Unrecht einen in der Alkoholgesetzgebung vorgesehenen Beitrag (Beihilfe) oder eine anderweitige Vergünstigung verschafft oder zu verschaffen versucht, so kann er oder der von ihm vertretene Geschäftsbetrieb während höchstens dreier Jahre vom Bezug von Beiträgen ausgeschlossen werden.[^art_62-3]
 
-[^art_62-1]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_62-1]: [SR **313.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6234)
 [^art_62-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 ([AS **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [BBl **1996** I 369](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 [^art_62-3]: Fassung gemäss Anhang Ziff. 13 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 ([AS **1991** 857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857); [BBl **1987** I 369](https://fedlex.data.admin.ch/eli/fga/1987/1_369_369_297)).
 
@@ -1030,7 +1030,7 @@ Wer dem BAZG durch eine Widerhandlung in anderer Weise einen Vermögensschaden z
 
 <sup>3</sup> …[^art_66-2]
 
-[^art_66-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_66-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_66-2]: Aufgehoben durch Anhang Ziff. 11 VStrR, mit Wirkung seit 1. Jan. 1975 ([AS **1974** 1857](https://fedlex.data.admin.ch/eli/oc/1974/1857_1857_1857); [BBl **1971** I 993](https://fedlex.data.admin.ch/eli/fga/1971/1_993_1017_727)).
 
 ### III. Sicherstellungsverfügung
@@ -1054,9 +1054,9 @@ Wer dem BAZG durch eine Widerhandlung in anderer Weise einen Vermögensschaden z
 <sup>5</sup> Die Beschwerde gegen eine Sicherstellungsverfügung hat keine aufschiebende Wirkung.
 
 [^art_67-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
-[^art_67-2]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_67-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
-### IV. ...
+### IV. …
 
 #### Art. 68[^art_68-1] <a id="art-68"></a>
 
@@ -1097,32 +1097,15 @@ Wer dem BAZG durch eine Widerhandlung in anderer Weise einen Vermögensschaden z
 
 [^art_70-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 ([AS **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [BBl **1996** I 369](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
 
-#### 2. EAV
+#### 2. BAZG und Bundesamt für Landwirtschaft
 
-##### Art. 71 <a id="art-71"></a>
+##### Art. 71[^art_71-1] <a id="art-71"></a>
 
-<sup>1</sup> Die aus der Durchführung der Alkoholgesetzgebung sich ergebenden Geschäfte werden durch die EAV besorgt. Sie hat das Recht der Persönlichkeit.
+<sup>1</sup> Das BAZG ist um die Geschäfte besorgt, die sich aus der Durchführung der Alkoholgesetzgebung ergeben.
 
-<sup>1bis</sup> Die aus der brennlosen Verwendung von Brennereirohstoffen sich ergebenden Geschäfte werden durch das Bundesamt für Landwirtschaft besorgt.[^art_71-1]
+<sup>2</sup> Das Bundesamt für Landwirtschaft ist um die Geschäfte besorgt, die sich aus der brennlosen Verwendung von Brennereirohstoffen ergeben.
 
-<sup>2</sup> Die Beamten und Angestellten der EAV unterstehen dem Beamtengesetz vom 30. Juni 1927[^art_71-2].[^art_71-3]
-
-<sup>3</sup> Die EAV hat eine eigene Rechnung zu führen. Der Bund hat der EAV die zur Durchführung dieses Gesetzes erforderlichen Summen vorzuschiessen.[^art_71-4]
-
-<sup>4</sup> Die EAV ist von jeder Besteuerung durch Bund, Kantone oder Gemeinden befreit, soweit es sich nicht um Steuern für Grundeigentum handelt, das mit dem Geschäftsbetrieb der EAV keine unmittelbaren Beziehungen hat.
-
-<sup>5</sup> …[^art_71-5]
-
-<sup>6</sup> Für die Ausübung der Kontrolle der konzessionspflichtigen Brennereien und der Aufsicht über die Hausbrennerei, für die Übernahme gebrannter Wasser oder die Mitwirkung dabei sowie für die Veranlagung und Erhebung der Steuer auf Spezialitätenbrand werden von der EAV örtliche Brennereiaufsichtstellen geschaffen. Der Bundesrat wird die Aufgabe und die Verantwortlichkeit dieser Organe sowie die Entschädigung für ihren Mühewalt festsetzen. Die Kosten trägt die EAV.
-
-<sup>7</sup> …[^art_71-6]
-
-[^art_71-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 ([AS **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [BBl **1996** I 369](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
-[^art_71-2]: [BS **1** 489; [AS **1958** 1413](https://fedlex.data.admin.ch/eli/oc/1958/1413_1483_1489)Art. 27 Bst. c, [**1997** 2465](https://fedlex.data.admin.ch/eli/oc/1997/2465_2465_2465)Anhang Ziff. 4, [**2000** 411](https://fedlex.data.admin.ch/eli/oc/2000/90)Ziff. II [1853](https://fedlex.data.admin.ch/eli/oc/2000/284), [**2001** 894](https://fedlex.data.admin.ch/eli/oc/2001/123)Art. 39 Abs. 1 [2197](https://fedlex.data.admin.ch/eli/oc/2001/318)Art. 2 [3292](https://fedlex.data.admin.ch/eli/oc/2001/489)Art. 2. [AS **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)Ziff. I 1]. Siehe heute: das Bundespersonalgesetz vom 24. März 2000 ([SR **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)).
-[^art_71-3]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 ([AS **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [BBl **1996** I 369](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
-[^art_71-4]: Fassung gemäss Anhang Ziff. II 8 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 ([AS **2003** 3543](https://fedlex.data.admin.ch/eli/oc/2003/510); [BBl **2001** 3467](https://fedlex.data.admin.ch/eli/fga/2001/639)[5428](https://fedlex.data.admin.ch/eli/fga/2001/853)).
-[^art_71-5]: Aufgehoben durch Ziff. III Abs. 2 Bst. a des BG vom 21. Dez. 1966 über die Änderung des Postverkehrsgesetzes vom 2. Okt. 1924, mit Wirkung seit 1. Nov. 1967 ([AS **1967** 1485](https://fedlex.data.admin.ch/eli/oc/1967/1485_1533_1527)am Schluss, SchlB Änd. vom 21. Dez. 1966; [BBl **1966** I 1047](https://fedlex.data.admin.ch/eli/fga/1966/1_1047_1071_811)).
-[^art_71-6]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996, mit Wirkung seit 1. Febr. 1997 ([AS **1997** 379](https://fedlex.data.admin.ch/eli/oc/1997/379_379_379); [BBl **1996** I 369](https://fedlex.data.admin.ch/eli/fga/1996/1_369_341_329)).
+[^art_71-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Juni 2024 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149); [**2024** 128](https://fedlex.data.admin.ch/eli/oc/2024/128); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### 3. Ethanolregister
 
@@ -1136,14 +1119,14 @@ Das BAZG führt ein öffentliches Register der Inhaber von Bewilligungen nach de
 
 ##### Art. 73 <a id="art-73"></a>
 
-<sup>1</sup> Der Bundesrat kann mit der Durchführung bestimmter Aufgaben auch andere Verwaltungsabteilungen des Bundes sowie die Behörden der Kantone und Gemeinden beauftragen. Er setzt die Kostenbeiträge fest, welche das BAZG dafür zu leisten hat. ...[^art_73-1].[^art_73-2]
+<sup>1</sup> Der Bundesrat kann mit der Durchführung bestimmter Aufgaben auch andere Verwaltungsabteilungen des Bundes sowie die Behörden der Kantone und Gemeinden beauftragen. Er setzt die Kostenbeiträge fest, welche das BAZG dafür zu leisten hat. …[^art_73-1].[^art_73-2]
 
 <sup>2</sup> Überdies haben die Amtsstellen des Bundes, der Kantone, Bezirke, Kreise und Gemeinden im Rahmen ihres Wirkungskreises das BAZG bei der Durchführung ihrer Aufgaben zu unterstützen. Insbesondere haben sie Widerhandlungen, die ihnen amtlich zur Kenntnis gelangen, dem BAZG anzuzeigen und diesem bei der Feststellung des Tatbestandes und der Verfolgung des Täters beizustehen.
 
 [^art_73-1]: Dritter Satz aufgehoben durch Ziff. II 13 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 ([AS **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [BBl **2005** 6029](https://fedlex.data.admin.ch/eli/fga/2005/976)).
 [^art_73-2]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1969, in Kraft seit 1. April 1970 ([AS **1970** 529](https://fedlex.data.admin.ch/eli/oc/1970/529_529_529); [BBl **1969** I 995](https://fedlex.data.admin.ch/eli/fga/1969/1_995__)).
 
-### II. ...
+### II. …
 
 #### Art. 74[^art_74-1] <a id="art-74"></a>
 
@@ -1161,13 +1144,13 @@ Die Beamten und Angestellten des Bundes sowie alle andern mit der Durchführung 
 
 #### Art. 76 <a id="art-76"></a>
 
-<sup>1</sup> Alle aus der Alkoholgesetzgebung des Bundes herrührenden Rechte und Verpflichtungen richten sich nach den Vorschriften dieses Gesetzes. ...[^art_76-1]
+<sup>1</sup> Alle aus der Alkoholgesetzgebung des Bundes herrührenden Rechte und Verpflichtungen richten sich nach den Vorschriften dieses Gesetzes. …[^art_76-1]
 
 <sup>2</sup> Die aus der Anwendung von Artikel 18 des Bundesgesetzes vom 23. Dezember 1886[^art_76-2] betreffend gebrannte Wasser und die seither durch Abfindung von Losbrennereien entstandenen Rechtsverhältnisse bleiben bestehen.
 
-<sup>3</sup> Für die Durchführung der behördlichen Obliegenheiten gilt vom Zeitpunkt des Inkrafttretens dieses Gesetzes das darin vorgeschriebene Verfahren. ...[^art_76-3]
+<sup>3</sup> Für die Durchführung der behördlichen Obliegenheiten gilt vom Zeitpunkt des Inkrafttretens dieses Gesetzes das darin vorgeschriebene Verfahren. …[^art_76-3]
 
-<sup>4</sup> Beim Inkrafttreten dieses Gesetzes werden die verfügbaren Reserven der EAV gemäss Artikel 22 des Bundesgesetzes vom 29. Juni 1900[^art_76-4] über gebrannte Wasser unter die Kantone verteilt. Der Betrag wird durch Bundesbeschluss festgesetzt. Das übrige Vermögen gilt als Betriebsfonds der EAV.
+<sup>4</sup> Beim Inkrafttreten dieses Gesetzes werden die verfügbaren Reserven der Eidgenössischen Alkoholverwaltung (EAV) gemäss Artikel 22 des Bundesgesetzes vom 29. Juni 1900[^art_76-4] über gebrannte Wasser unter die Kantone verteilt. Der Betrag wird durch Bundesbeschluss festgesetzt. Das übrige Vermögen gilt als Betriebsfonds der EAV.
 
 [^art_76-1]: Gegenstandslose UeB.
 [^art_76-2]: [AS **10** 60. AS **18** 297 Art. 31]
@@ -1186,11 +1169,15 @@ Die Beamten und Angestellten des Bundes sowie alle andern mit der Durchführung 
 
 ### I*b*. Übergangsbestimmungen zur Änderung vom 30. September 2016
 
-#### 1. ...
+#### 1. Aufhebung der EAV
 
 ##### Art. 76*b*[^art_76b-1] <a id="art-76b"></a>
 
-[^art_76b-1]: Noch nicht in Kraft.
+<sup>1</sup> Die EAV wird aufgelöst. Ihre Rechtspersönlichkeit erlischt.
+
+<sup>2</sup> Mit der Aufhebung der Rechtspersönlichkeit der EAV gehen sämtliche Rechte und Pflichten sowie die damit verbundenen Verträge auf den Bund über.
+
+[^art_76b-1]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Juni 2024 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149); [**2024** 128](https://fedlex.data.admin.ch/eli/oc/2024/128); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
 
 #### 2. Privatisierung des Profitcenters Alcosuisse der EAV
 
@@ -1215,7 +1202,7 @@ Die Beamten und Angestellten des Bundes sowie alle andern mit der Durchführung 
 <sup>6</sup> Im Hinblick auf zukünftige Ausgaben für die Stilllegung und den Rückbau von nicht veräusserten Aktiven kann die EAV entsprechende Rückstellungen bilden.
 
 [^art_76c-1]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
-[^art_76c-2]: [SR **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
+[^art_76c-2]: [SR **221.301**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5917)
 
 #### 3. Überführung öffentlich-rechtlicher in privatrechtliche Arbeitsverhältnisse
 
@@ -1232,7 +1219,7 @@ Die Beamten und Angestellten des Bundes sowie alle andern mit der Durchführung 
 <sup>5</sup> Angestellte, deren Arbeitsverhältnisse nach den Absätzen 1 und 4 übergehen, haben keinen Anspruch auf Weiterführung der bisherigen Funktion und der organisatorischen Einordnung. Ihnen darf im neuen Arbeitsvertrag keine Probezeit angesetzt werden.
 
 [^art_76d-1]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 ([AS **2017** 777](https://fedlex.data.admin.ch/eli/oc/2017/149)[5159](https://fedlex.data.admin.ch/eli/oc/2017/567); [BBl **2016** 3649](https://fedlex.data.admin.ch/eli/fga/2016/709)).
-[^art_76d-2]: [SR **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)
+[^art_76d-2]: [SR **172.220.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5345)
 
 #### 4. Rentenbeziehende des Profitcenters Alcosuisse der EAV
 
