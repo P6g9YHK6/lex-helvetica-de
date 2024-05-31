@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
+![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [71](71%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="71%20Enteignung/710%20Gesetz%20%C3%BCber%20die%20Enteignung%20%28TG%20EntG%29.md">710</a> Gesetz über die Enteignung</details> |
 | [72](72%20Werke/) | Werke | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Werke/720%20Allgemein/">720</a> Allgemein. Submission (6)<br>📂 <a href="72%20Werke/721%20Wasserwirtschaft/">721</a> Wasserwirtschaft. Wasserbau. Gewässer (8)<br>📂 <a href="72%20Werke/723%20%C3%96ffentlicher%20Boden%2C%20Untergrund/">723</a> Öffentlicher Boden, Untergrund (2)<br>📂 <a href="72%20Werke/725%20Strassenwesen/">725</a> Strassenwesen (5)</details> |
 | [73](73%20Energie/) | Energie | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="73%20Energie/731.1%20Gesetz%20%C3%BCber%20die%20Energienutzung%20%28ENG%29.md">731.1</a> Gesetz über die Energienutzung<br>📄 <a href="73%20Energie/731.11%20Energienutzungsverordnung%20%28ENV%29.md">731.11</a> Energienutzungsverordnung<br>📄 <a href="73%20Energie/734.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Stromversorgung.md">734.1</a> Einführungsgesetz zum Bundesgesetz über die Stromversorgung</details> |
-| [74](74%20Verkehr/) | Verkehr | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/741%20Strassenverkehr/">741</a> Strassenverkehr (3)<br>📂 <a href="74%20Verkehr/742%20Eisenbahnen/">742</a> Eisenbahnen (2)<br>📂 <a href="74%20Verkehr/743%20Seilbahnen/">743</a> Seilbahnen (1)<br>📂 <a href="74%20Verkehr/746%20Rohrleitungsanlagen/">746</a> Rohrleitungsanlagen (1)<br>📂 <a href="74%20Verkehr/747%20Schiffahrt/">747</a> Schiffahrt (5)<br>📂 <a href="74%20Verkehr/748%20Luftfahrt/">748</a> Luftfahrt (1)</details> |
+| [74](74%20Verkehr/) | Verkehr | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/741%20Strassenverkehr/">741</a> Strassenverkehr (3)<br>📂 <a href="74%20Verkehr/742%20Eisenbahnen/">742</a> Eisenbahnen (2)<br>📂 <a href="74%20Verkehr/743%20Seilbahnen/">743</a> Seilbahnen (1)<br>📂 <a href="74%20Verkehr/746%20Rohrleitungsanlagen/">746</a> Rohrleitungsanlagen (1)<br>📂 <a href="74%20Verkehr/747%20Schiffahrt/">747</a> Schiffahrt (4)<br>📂 <a href="74%20Verkehr/748%20Luftfahrt/">748</a> Luftfahrt (1)</details> |
