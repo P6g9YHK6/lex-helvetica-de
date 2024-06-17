@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,5 +17,4 @@
 | [415.421](415.421%20Zentralschweizer%20Fachhochschul-Verordnung%20%28ZFHVo%29.md) | Zentralschweizer Fachhochschul-Verordnung | ZFHVo | 2000-11-30 | 2023-01-01 ([OW OGS 2023, 009 - ABl 2023, 392](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4468/pdf_file)) |
 | [415.422](415.422%20Personalverordnung%20der%20Hochschule%20Luzern%2C%20FH%20Zentralschweiz%20%28PVo-HSLU%29.md) | Personalverordnung der Hochschule Luzern, FH Zentralschweiz | PVo-HSLU | 2013-01-01 | 2021-10-01 ([OW OGS 2021, 032 - ABl 2021, 1482](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4395/pdf_file)) |
 | [415.423](415.423%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20an%20der%20Hochschule%20Luzern%2C%20FH%20Zentralschweiz%20%28Geb%C3%BChrenverordnung-HSLU%29.md) | Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz | Gebührenverordnung-HSLU | 2013-03-01 | 2013-09-01 ([OW OGS 2013, 038 - ABl 2013, 1354](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3881/pdf_file)) |
-| [415.51](415.51%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
 | [415.52](415.52%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2014-01-01 | 2014-01-01 ([OW OGS 2013, 052 - ABl 2013, 2169](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3895/pdf_file)) |
