@@ -26,7 +26,7 @@
 | [131.224.2](131.224.2%20Verfassung%20f%C3%BCr%20den%20Eidgen%C3%B6ssischen%20Stand%20Appenzell%20I.%20Rh.md) | Verfassung für den Eidgenössischen Stand Appenzell I. Rh., vom 24. November 1872 |  | 1873-04-27 | 2023-09-20 |
 | [131.225](131.225%20Verfassung%20des%20Kantons%20St.%20Gallen.md) | Verfassung des Kantons St. Gallen, vom 10. Juni 2001 |  | 2003-01-01 | 2010-06-08 |
 | [131.226](131.226%20Verfassung%20des%20Kantons%20Graub%C3%BCnden.md) | Verfassung des Kantons Graubünden, vom 14. September 2003 |  | 2004-01-01 | 2023-09-20 |
-| [131.227](131.227%20Verfassung%20des%20Kantons%20Aargau.md) | Verfassung des Kantons Aargau, vom 25. Juni 1980 |  | 1982-01-01 | 2023-09-20 |
+| [131.227](131.227%20Verfassung%20des%20Kantons%20Aargau.md) | Verfassung des Kantons Aargau, vom 25. Juni 1980 |  | 1982-01-01 | 2024-06-30 |
 | [131.228](131.228%20Verfassung%20des%20Kantons%20Thurgau.md) | Verfassung des Kantons Thurgau, vom 16. März 1987 |  | 1990-01-01 | 2020-09-17 |
 | [131.229](131.229%20Verfassung%20von%20Republik%20und%20Kanton%20Tessin.md) | Verfassung von Republik und Kanton Tessin, vom 14. Dezember 1997 |  | 1998-01-01 | 2023-09-20 |
 | [131.231](131.231%20Verfassung%20des%20Kantons%20Waadt.md) | Verfassung des Kantons Waadt, vom 14. April 2003 |  | 2003-04-14 | 2023-06-18 |
