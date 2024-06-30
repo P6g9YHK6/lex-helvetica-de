@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [811.212.1](811.212.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Akkreditierung%20der%20Studieng%C3%A4nge%20der%20Gesundheitsberufe%20nach%20GesBG.md) | Verordnung des EDI vom 13. Dezember 2019 über die Akkreditierung der Studiengänge der Gesundheitsberufe nach GesBG |  | 2020-02-01 | 2020-02-01 ([AS 2020 89](https://fedlex.data.admin.ch/eli/oc/2020/18)) |
 | [811.214](811.214%20Verordnung%20%C3%BCber%20die%20Anerkennung%20ausl%C3%A4ndischer%20und%20die%20Gleichstellung%20inl%C3%A4ndischer%20Bildungsabschl%C3%BCsse%E2%80%A6.md) | Verordnung vom 13. Dezember 2019 über die Anerkennung ausländischer und die Gleichstellung inländischer Bildungsabschlüsse nach bisherigem Recht in den Gesundheitsberufen nach dem GesBG (Gesundheitsberufeanerkennungsverordnung, GesBAV) | GesBAV | 2020-02-01 | 2020-02-01 ([AS 2020 105](https://fedlex.data.admin.ch/eli/oc/2020/19)) |
 | [811.216](811.216%20Verordnung%20%C3%BCber%20das%20Register%20der%20Gesundheitsberufe%20%28Registerverordnung%20GesBG%29.md) | Verordnung vom 13. Dezember 2019 über das Register der Gesundheitsberufe (Registerverordnung GesBG) |  | 2020-02-01 | 2022-01-01 ([AS 2021 800](https://fedlex.data.admin.ch/eli/oc/2021/800)) |
+| [811.22](811.22%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Ausbildung%20im%20Bereich%20der%20Pflege.md) | Bundesgesetz vom 16. Dezember 2022 über die Förderung der Ausbildung im Bereich der Pflege |  | 2024-07-01 | 2024-07-01 ([AS 2024 212](https://fedlex.data.admin.ch/eli/oc/2024/212)) |
