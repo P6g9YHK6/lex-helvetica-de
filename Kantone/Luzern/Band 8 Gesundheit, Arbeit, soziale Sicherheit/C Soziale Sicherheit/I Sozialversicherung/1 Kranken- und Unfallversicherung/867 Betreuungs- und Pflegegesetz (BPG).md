@@ -4,7 +4,7 @@ nr: "867"
 title: "Betreuungs- und Pflegegesetz"
 short: "BPG"
 link: "https://srl.lu.ch/app/de/texts_of_law/867"
-version_date: "2024-01-01"
+version_date: "2024-07-01"
 type: "Gesetz"
 adopted: "2010-09-13"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BPG)
 
-vom 13.09.2010 (Stand 01.01.2024)
+vom 13.09.2010 (Stand 01.07.2024)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -279,7 +279,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden sorgen dafür, dass in der ambulanten Krankenpflege und in der Krankenpflege im Pflegeheim genügend Pflegepersonal ausgebildet wird.
 
-<sup>2</sup> Der Regierungsrat kann Verbände von Leistungserbringern im Sinn von § 2 Absatz 2 ermächtigen, bei allen Leistungserbringern, die im Kanton Luzern Leistungen gemäss Artikel 25a KVG[^art_13-1] erbringen, einen Beitrag zu erheben und an diejenigen Leistungserbringer zu verteilen, die Betreuungs- und Pflegepersonal ausbilden. Der Beitrag ist zweckgebunden für die Ausbildung zu verwenden.
+<sup>2</sup> Der Kanton kann bei allen Leistungserbringern im Sinn von § 2 Absatz 2, die im Kanton Luzern ihren Sitz haben und Leistungen gemäss Artikel 25a KVG[^art_13-1] erbringen, einen Beitrag erheben und an diejenigen Leistungserbringer verteilen, die Betreuungs- und Pflegepersonal ausbilden.
 
 <sup>3</sup> Von Leistungserbringern, die sich bereits mittels Verbandsbeitrag an der Ausbildung beteiligen, Zahlungen in einen Berufsbildungsfonds leisten oder einer Ausbildungsverpflichtung nach den Bestimmungen des Spitalgesetzes vom 11. September 2006[^art_13-2] unterstehen, dürfen keine Beiträge gemäss Absatz 2 erhoben werden.
 
@@ -287,8 +287,11 @@ beschliesst:
 
 <sup>5</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere die Organisation, die Höhe des Beitrags der Leistungserbringer und die Kriterien für dessen Verteilung an die ausbildenden Leistungserbringer, durch Verordnung. Die Gemeinden sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen.
 
+<sup>6</sup> Während seiner Geltungsdauer richtet sich die Förderung der Ausbildung in Pflege HF und in Pflege FH nach dem Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 16. Dezember 2022[^art_13-3].
+
 [^art_13-1]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de)
 [^art_13-2]: SRL Nr. [800a](https://srl.lu.ch/data/800a/de)
+[^art_13-3]: SRL Nr. [810](https://srl.lu.ch/data/810/de)
 
 ## 4 Verfahren und ergänzendes Recht
 
@@ -445,3 +448,5 @@ K 2010 2622 | G 2010 276
 | 31.01.2023 | 01.01.2024 | § 16 Abs. 1 | geändert | G 2023-085 |
 | 31.01.2023 | 01.01.2024 | § 16 Abs. 2 | eingefügt | G 2023-085 |
 | 31.01.2023 | 01.01.2024 | § 17 Abs. 3 | geändert | G 2023-085 |
+| 18.03.2024 | 01.07.2024 | § 13 Abs. 2 | geändert | G 2024-026 |
+| 18.03.2024 | 01.07.2024 | § 13 Abs. 6 | eingefügt | G 2024-026 |
