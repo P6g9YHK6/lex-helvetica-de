@@ -3,7 +3,7 @@ canton: "LU"
 nr: "800a"
 title: "Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800a"
-version_date: "2021-09-01"
+version_date: "2024-07-01"
 type: "Gesetz"
 adopted: "2006-09-11"
 in_force_since: "2007-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Spitalgesetz
 
-vom 11.09.2006 (Stand 01.09.2021)
+vom 11.09.2006 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -64,11 +64,14 @@ beschliesst:
 - b. Nachweis der Aus- und Weiterbildung einer im Verhältnis zum gesamtkantonalen Bedarf angemessenen Zahl von medizinischem Fachpersonal,
 - c. Bereitschaft, die Daten gemäss § 6i betreffend das für einen Leistungsauftrag in Frage kommende Leistungsspektrum zur Verfügung zu stellen.
 
+<sup>2<sup>bis</sup></sup> Während seiner Geltungsdauer richtet sich die Förderung der Ausbildung in Pflege HF und in Pflege FH nach dem Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 16. Dezember 2022[^art_4a-2].
+
 <sup>3</sup> Ausnahmsweise können auch Spitäler und Geburtshäuser in die Spitalliste aufgenommen werden, welche die Anforderungen nach Absatz 2b und c zwar nicht erfüllen, aber zur Sicherstellung der Spitalversorgung erforderlich sind. Ergeben sich daraus für das Spital oder Geburtshaus finanzielle Vorteile, kann zum Ausgleich eine Ersatzabgabe verlangt werden.
 
 <sup>4</sup> Auf der Spitalliste wird für jedes Listenspital mindestens das Leistungsspektrum aufgeführt, das dem Leistungsauftrag nach § 5 Absatz 1 entspricht.
 
 [^art_4a-1]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_4a-2]: SRL Nr. [810](https://srl.lu.ch/data/810/de)
 
 #### § 5 Leistungsaufträge <a id="art-5"></a>
 
@@ -564,3 +567,4 @@ K 2006 2129 | G 2007 95
 | 27.01.2020 | 01.06.2020 | § 36 Abs. 3 | aufgehoben | G 2020-032 |
 | 27.01.2020 | 01.06.2020 | § 39 Abs. 1 | geändert | G 2020-032 |
 | 10.05.2021 | 01.09.2021 | § 6g Abs. 1 | geändert | G 2021-054 |
+| 18.03.2024 | 01.07.2024 | § 4a Abs. 2<sup>bis</sup> | eingefügt | G 2024-026 |
