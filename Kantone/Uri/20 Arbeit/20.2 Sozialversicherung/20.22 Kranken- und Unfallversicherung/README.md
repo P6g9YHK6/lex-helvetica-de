@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [20.2221](20.2221%20Verordnung%20%C3%BCber%20die%20Rechtspflege%20in%20der%20Unfallversicherung.md) | Verordnung über die Rechtspflege in der Unfallversicherung |  | 1995-06-01 | 1995-06-01 |
 | [20.2231](20.2231%20Gesetz%20%C3%BCber%20die%20Langzeitpflege.md) | Gesetz über die Langzeitpflege |  | 2011-01-01 | 2023-06-01 |
 | [20.2235](20.2235%20Verordnung%20%C3%BCber%20die%20Akut-%20und%20%C3%9Cbergangspflege.md) | Verordnung über die Akut- und Übergangspflege |  | 2011-01-01 | 2011-01-01 |
+| [20.2237](20.2237%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Ausbildung%20im%20Bereich%20der%20Pflege.md) | Verordnung zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege |  | 2024-07-01 | 2024-07-01 |
