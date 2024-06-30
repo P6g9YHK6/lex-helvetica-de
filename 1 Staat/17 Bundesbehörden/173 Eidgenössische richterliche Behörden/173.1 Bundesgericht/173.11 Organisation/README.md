@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [173.110](173.110%20Bundesgesetz%20%C3%BCber%20das%20Bundesgericht%20%28Bundesgerichtsgesetz%2C%20BGG%29.md) | Bundesgesetz vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz, BGG) | BGG | 2007-01-01 | 2024-02-01 ([AS 2023 804](https://fedlex.data.admin.ch/eli/oc/2023/804)) |
+| [173.110](173.110%20Bundesgesetz%20%C3%BCber%20das%20Bundesgericht%20%28Bundesgerichtsgesetz%2C%20BGG%29.md) | Bundesgesetz vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz, BGG) | BGG | 2007-01-01 | 2024-07-01 ([AS 2024 27](https://fedlex.data.admin.ch/eli/oc/2024/27)) |
 | [173.110.1](173.110.1%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Richterstellen%20am%20Bundesgericht.md) | Verordnung der Bundesversammlung vom 30. September 2011 über die Richterstellen am Bundesgericht |  | 2012-01-01 | 2023-01-01 ([AS 2022 819](https://fedlex.data.admin.ch/eli/oc/2022/819)) |
 | [173.110.131](173.110.131%20Reglement%20f%C3%BCr%20das%20Bundesgericht%20%28BGerR%29.md) | Reglement vom 20. November 2006 für das Bundesgericht (BGerR) | BGerR | 2007-01-01 | 2024-02-13 ([AS 2024 66](https://fedlex.data.admin.ch/eli/oc/2024/66)) |
 | [173.110.132](173.110.132%20Reglement%20des%20Bundesgerichts%20betreffend%20die%20Aufsicht%20%C3%BCber%20das%20Bundesstrafgericht%E2%80%A6.md) | Reglement des Bundesgerichts vom 11. September 2006 betreffend die Aufsicht über das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht (Aufsichtsreglement des Bundesgerichts, AufRBGer) | AufRBGer | 2007-01-01 | 2023-09-01 ([AS 2023 408](https://fedlex.data.admin.ch/eli/oc/2023/408)) |
