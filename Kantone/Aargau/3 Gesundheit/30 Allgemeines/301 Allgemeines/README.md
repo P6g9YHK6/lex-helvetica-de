@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [301.100](301.100%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2024-07-01 ([AG 2025/04-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1855/pdf_file)) |
 | [301.111](301.111%20Verordnung%20zum%20Gesundheitsgesetz%20%28GesV%29.md) | Verordnung zum Gesundheitsgesetz | GesV | 2010-01-01 | 2023-11-01 ([AG 2025/04-08](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1857/pdf_file)) |
 | [301.112](301.112%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Pilotprojekten%20in%20der%20Gesundheitsversorgung%20%28VDPG%29.md) | Verordnung über die Durchführung von Pilotprojekten in der Gesundheitsversorgung | VDPG | 2022-01-01 | 2024-01-01 ([AG 2025/02-07](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1848/pdf_file)) |
+| [301.113](301.113%20Verordnung%20zur%20Umsetzung%20des%20Bundesgesetzes%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Ausbildung%E2%80%A6%20%28V%20Pflegeausbildung%29.md) | Verordnung zur Umsetzung des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege | V Pflegeausbildung | 2024-07-01 | 2024-07-01 ([AG 2025/08-21](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1918/pdf_file)) |
 | [301.170](301.170%20Vereinbarung%20%C3%BCber%20die%20Einsetzung%20einer%20gemeinsamen%20Ethikkommission%20Nordwest-%20und%20Zentralschweiz.md) | Vereinbarung über die Einsetzung einer gemeinsamen Ethikkommission Nordwest- und Zentralschweiz | Vereinbarung Ethikkommission Nordwest- und Zentralschweiz - EKNZ | 2014-01-01 | 2014-01-01 ([AG 2013/7-12](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/540/pdf_file)) |
 | [301.200](301.200%20Pflegegesetz%20%28PflG%29.md) | Pflegegesetz | PflG | 2008-01-01 | 2018-12-29 |
 | [301.215](301.215%20Pflegeverordnung%20%28PflV%29.md) | Pflegeverordnung | PflV | 2013-01-01 | 2024-01-01 ([AG 2023/10-11](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1734/pdf_file)) |
