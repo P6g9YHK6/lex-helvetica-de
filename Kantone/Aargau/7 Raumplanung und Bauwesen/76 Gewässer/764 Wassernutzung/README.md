@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [764.100](764.100%20Wassernutzungsgesetz%20%28WnG%29.md) | Wassernutzungsgesetz | WnG | 2008-09-01 | 2017-01-01 |
+| [764.100](764.100%20Wassernutzungsgesetz%20%28WnG%29.md) | Wassernutzungsgesetz | WnG | 2008-09-01 | 2024-07-01 |
 | [764.110](764.110%20Wassernutzungsabgabendekret%20%28WnD%29.md) | Wassernutzungsabgabendekret | WnD | 2008-09-01 | 2015-01-01 |
 | [764.111](764.111%20Wassernutzungsverordnung%20%28WnV%29.md) | Wassernutzungsverordnung | WnV | 2008-09-01 | 2011-01-01 |
