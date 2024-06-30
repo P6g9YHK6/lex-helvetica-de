@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,6 @@
 | [150.400](150.400%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Statistik%20%28Statistikgesetz%2C%20StatG%29.md) | Gesetz über die öffentliche Statistik | Statistikgesetz, StatG | 2024-05-01 | 2024-05-01 ([AG 2024/03-05](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1768/pdf_file)) |
 | [150.411](150.411%20Statistikverordnung%20%28StatV%29.md) | Statistikverordnung | StatV | 2024-05-01 | 2024-05-01 ([AG 2024/03-12](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1775/pdf_file)) |
 | [150.600](150.600%20Gesetz%20%C3%BCber%20die%20amtlichen%20Publikationsorgane%20%28Publikationsgesetz%2C%20PuG%29.md) | Gesetz über die amtlichen Publikationsorgane | Publikationsgesetz, PuG | 2012-01-01 | 2024-07-01 ([AG 2024/04-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1777/pdf_file)) |
-| [150.611](150.611%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Publikationen%20im%20kantonalen%20Amtsblatt%20%28GebV%20Amtsblatt%29.md) | Verordnung über die Gebühren für Publikationen im kantonalen Amtsblatt | GebV Amtsblatt | 2020-04-27 | 2020-04-27 |
 | [150.700](150.700%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%20und%20das%20Archivwesen%20%28IDAG%29.md) | Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen | IDAG | 2008-07-01 | 2018-08-01 |
 | [150.711](150.711%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%E2%80%A6%20%28VIDAG%29.md) | Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen | VIDAG | 2005-09-01 | 2018-08-01 |
 | [150.717](150.717%20Interkantonale%20bzw.%20interbeh%C3%B6rdliche%20Vereinbarung%20%C3%BCber%20den%20Datenaustausch%20zum%20Betrieb%20von%20Lage%E2%80%A6.md) | Interkantonale bzw. interbehördliche Vereinbarung über den Datenaustausch zum Betrieb von Lage- und Analysesystemen im Bereich der seriellen Kriminalität |  | 2019-12-11 | 2019-12-11 |
