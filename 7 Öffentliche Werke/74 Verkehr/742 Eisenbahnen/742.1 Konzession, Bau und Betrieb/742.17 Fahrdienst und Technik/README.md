@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [742.173.001](742.173.001%20Schweizerische%20Eisenbahnen.%20Schweizerische%20Fahrdienstvorschriften%20FDV%20%28R%20300.1%E2%80%93.15%29.md) | Schweizerische Eisenbahnen. Schweizerische Fahrdienstvorschriften FDV vom 4. November 2019 (R 300.1.15) |  | 2020-07-01 | 2020-07-01 ([AS 2020 1353](https://fedlex.data.admin.ch/eli/oc/2020/260)) |
+| [742.173.001](742.173.001%20Schweizerische%20Eisenbahnen.%20Schweizerische%20Fahrdienstvorschriften%20FDV%20%28R%20300.1%E2%80%93.15%29.md) | Schweizerische Eisenbahnen. Schweizerische Fahrdienstvorschriften FDV vom 31. Oktober 2023 (R 300.1–.15) |  | 2024-07-01 | 2024-07-01 ([AS 2024 111](https://fedlex.data.admin.ch/eli/oc/2024/111)) |
