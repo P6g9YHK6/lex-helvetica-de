@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [915.712](915.712%20Verordnung%20%C3%BCber%20den%20Weinbau%20%28Weinbauverordnung%29.md) | Verordnung über den Weinbau | Weinbauverordnung | 2008-09-01 | 2019-11-01 |
+| [915.712](915.712%20Verordnung%20%C3%BCber%20den%20Weinbau%20%28Weinbauverordnung%29.md) | Verordnung über den Weinbau | Weinbauverordnung | 2008-09-01 | 2024-07-01 ([AG 2024/04-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1779/pdf_file)) |
