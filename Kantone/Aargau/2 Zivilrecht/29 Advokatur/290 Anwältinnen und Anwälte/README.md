@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [290.100](290.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Freiz%C3%BCgigkeit%20der%20Anw%C3%A4ltinnen%20und%20Anw%C3%A4lte%20%28EG%20BGFA%29.md) | Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte | EG BGFA | 2005-07-01 | 2022-01-01 ([AG 2021/12-15](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1555/pdf_file)) |
+| [290.100](290.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Freiz%C3%BCgigkeit%20der%20Anw%C3%A4ltinnen%20und%20Anw%C3%A4lte%20%28EG%20BGFA%29.md) | Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte | EG BGFA | 2005-07-01 | 2024-07-01 ([AG 2024/04-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1777/pdf_file)) |
 | [290.111](290.111%20Anwaltsverordnung%20%28AnwV%29.md) | Anwaltsverordnung | AnwV | 2005-07-01 | 2022-01-01 ([AG 2021/12-09](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1549/pdf_file)) |
