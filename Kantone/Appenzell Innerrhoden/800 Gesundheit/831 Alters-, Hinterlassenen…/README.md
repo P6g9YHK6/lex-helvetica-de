@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.010](831.010%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung.md) | Verordnung zum Bundesgesetz über die Alters- und Hinterlassenenversicherung |  | 2005-10-31 | 2005-10-31 |
+| [831.010](831.010%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung.md) | Verordnung zum Bundesgesetz über die Alters- und Hinterlassenenversicherung |  | 2005-10-31 | 2024-07-01 ([AI 2024-13](https://ai.clex.ch/api/de/change_documents/file_dictionaries/307/pdf_file)) |
 | [831.011](831.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Verwaltungskostenbeitr%C3%A4ge%20in%20der%20Alters%E2%80%A6.md) | Standeskommissionsbeschluss über die Verwaltungskostenbeiträge in der Alters- und Hinterlassenenversicherung |  | 2005-08-30 | 2005-08-30 |
 | [831.020](831.020%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung.md) | Verordnung zum Bundesgesetz über die Invalidenversicherung |  | 2005-10-31 | 2014-12-01 |
 | [831.101](831.101%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Gesch%C3%A4ftsf%C3%BChrung%20der%20kantonalen%20Ausgleichskasse.md) | Standeskommissionsbeschluss über die Geschäftsführung der kantonalen Ausgleichskasse |  | 2005-08-30 | 2005-08-30 |
