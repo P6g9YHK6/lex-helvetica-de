@@ -4,7 +4,7 @@ nr: "901"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://bl.clex.ch/app/de/texts_of_law/901"
-version_date: "2023-01-01"
+version_date: "2024-07-01"
 type: "Gesetz"
 adopted: "2008-02-21"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GesG)
 
-Vom 21.02.2008 (Stand 01.01.2023)
+Vom 21.02.2008 (Stand 01.07.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -359,6 +359,12 @@ beschliesst:[^preamble-2]
 <sup>1</sup> Die Bewilligung zur fachlich eigenverantwortlichen Tätigkeit in weiteren Gesundheitsberufen, namentlich als Logopädin oder Logopäde, Medizinische Masseurin oder Masseur, Podologin oder Podologe, Dentalhygienikerin oder Dentalhygieniker, als Tierphysiotherapeutin oder Tierphysiotherapeut sowie als Tierosteopathin oder Tierosteopath wird an Personen erteilt, welche über einen gesamtschweizerisch anerkannten Berufsabschluss verfügen.
 
 <sup>2</sup> Der Regierungsrat kann für einzelne Berufe die fachlichen Voraussetzungen für die Erteilung der Bewilligung näher regeln und Bestimmungen über die Berufsausübung und Befugnisse erlassen.
+
+### § 35c Beschränkung der Zulassung von Pflegefachpersonen und Organisationen, die Pflegefachpersonen beschäftigen <a id="art-35c"></a>
+
+<sup>1</sup> Der Regierungsrat kann einen sofortigen Zulassungsstopp von Pflegefachpersonen und Organisationen, die Pflegefachpersonen beschäftigen, anordnen, sofern die Voraussetzungen gemäss Art. 55b KVG[^art_35c-1] erfüllt sind.
+
+[^art_35c-1]: [SR 832.10](https://db.clex.ch/link/Bund/832.10/de)
 
 ## 4 Institutionen im Gesundheitsbereich
 
@@ -847,7 +853,7 @@ Fundstelle: GS 36.0808
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/21547)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/21993)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -975,3 +981,5 @@ Fundstelle: GS 36.0808
 | 03.11.2022 | 01.01.2023 | § 75a Abs. 1 | geändert | GS 2023.007 |
 | 03.11.2022 | 01.01.2023 | § 75a Abs. 2<sup>bis</sup> | eingefügt | GS 2023.007 |
 | 03.11.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2023.007 |
+| 27.06.2024 | 01.07.2024 | § 35c | eingefügt | GS 2024.037 |
+| 27.06.2024 | 01.07.2024 | Anhang 1 | Inhalt geändert | GS 2024.037 |
