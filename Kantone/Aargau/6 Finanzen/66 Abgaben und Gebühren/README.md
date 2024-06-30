@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
@@ -16,3 +16,4 @@
 |---|---|---|---|---|
 | [662.100](662.100%20Allgemeines%20Geb%C3%BChrengesetz%20%28Geb%C3%BChrG%29.md) | Allgemeines Gebührengesetz | GebührG | 2024-07-01 | 2024-07-01 ([AG 2024/04-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1777/pdf_file)) |
 | [662.110](662.110%20Geb%C3%BChrendekret%20%28Geb%C3%BChrD%29.md) | Gebührendekret | GebührD | 2024-07-01 | 2024-07-01 |
+| [662.111](662.111%20Geb%C3%BChrenverordnung%20%28Geb%C3%BChrV%29.md) | Gebührenverordnung | GebührV | 2024-07-01 | 2024-07-01 ([AG 2024/04-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1779/pdf_file)) |
