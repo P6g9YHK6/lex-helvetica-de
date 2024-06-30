@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [970.100](970.100%20Gesetz%20%C3%BCber%20das%20Gastgewerbe%20und%20den%20Kleinhandel%20mit%20alkoholhaltigen%20Getr%C3%A4nken%20%28Gastgewerbegesetz%2C%20GGG%29.md) | Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken | Gastgewerbegesetz, GGG | 1998-05-01 | 2018-03-01 ([AG 2018/1-05](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1146/pdf_file)) |
+| [970.100](970.100%20Gesetz%20%C3%BCber%20das%20Gastgewerbe%20und%20den%20Kleinhandel%20mit%20alkoholhaltigen%20Getr%C3%A4nken%20%28Gastgewerbegesetz%2C%20GGG%29.md) | Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken | Gastgewerbegesetz, GGG | 1998-05-01 | 2024-07-01 ([AG 2024/04-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1777/pdf_file)) |
 | [970.111](970.111%20Verordnung%20%C3%BCber%20das%20Gastgewerbe%20und%20den%20Kleinhandel%20mit%20alkoholhaltigen%E2%80%A6%20%28Gastgewerbeverordnung%2C%20GGV%29.md) | Verordnung über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken | Gastgewerbeverordnung, GGV | 2005-09-01 | 2021-01-01 |
