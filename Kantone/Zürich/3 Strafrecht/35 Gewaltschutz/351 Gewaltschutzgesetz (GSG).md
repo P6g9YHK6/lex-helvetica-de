@@ -4,7 +4,7 @@ nr: "351"
 title: "Gewaltschutzgesetz"
 short: "GSG"
 link: "https://www.lexfind.ch/fe/de/tol/23422"
-version_date: "2020-07-01"
+version_date: "2024-07-01"
 type: "Gesetz"
 in_force_since: "2007-04-01"
 source_format: "pdf"
@@ -212,23 +212,23 @@ b. dies zur Sicherung des Vollzugs einer Schutzmassnahme notwendig ist.
 
 #### § 15. <a id="art-15"></a>
 
-<sup>1</sup> Leben Minderjährige im Haushalt der gefährdeten oder gefährdenden Person, so teilt die Polizei bei häuslicher Gewalt die angeordneten Schutzmassnahmen der zuständigen Kindes- und Erwachsenenschutzbehörde (KESB) mit. Bei Stalking erfolgt nur eine Mitteilung, wenn das Kindeswohl gefährdet erscheint.[^art_15-1]
+<sup>1</sup> Leben Minderjährige im Haushalt der gefährdeten oder gefährdenden Person, übermittelt die Polizei bei häuslicher Gewalt die Verfügung, mit der Schutzmassnahmen angeordnet worden sind, sowie allenfalls weitere notwendige Unterlagen der zuständigen Kindes- und Erwachsenenschutzbehörde (KESB) und einer spezialisierten Beratungsstelle für mitbetroffene Minderjährige. Bei Stalking wird die Verfügung an die KESB übermittelt, wenn das Kindeswohl gefährdet erscheint.[^art_15-1]
 
 <sup>2</sup> Die Polizei informiert die gefährdete und die gefährdende Person über das weitere Verfahren und die spezialisierten Beratungsstellen. Sie übermittelt die Verfügung, mit der die Schutzmassnahmen angeordnet worden sind, sowie allenfalls weitere notwendige Unterlagen je einer Beratungsstelle für gefährdete und gefährdende Personen.
 
 <sup>3</sup> Die polizeilichen und haftrichterlichen Akten werden der KESB und den Organen der Zivilrechtspflege auf Anfrage zugestellt.
 
-[^art_15-1]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 301; ABl 2019-03-22). In Kraft seit 1. Juli 2020.
+[^art_15-1]: Fassung gemäss G vom 3. Juli 2023 (OS 79, 47; ABl 2022-11-25). In Kraft seit 1. Juli 2024.
 
 ### Beratungsstellen
 
-#### § 16. <a id="art-16"></a>
+#### § 16.[^art_16-1] <a id="art-16"></a>
 
-<sup>1</sup> Der Kanton bezeichnet spezialisierte Beratungsstellen für gefährdende und gefährdete Personen und unterstützt die Tätigkeit dieser Organisationen.
+<sup>1</sup> Der Kanton bezeichnet spezialisierte Beratungsstellen für gefährdete und gefährdende Personen sowie für mitbetroffene Minderjährige und unterstützt die Tätigkeit dieser Organisationen.
 
-<sup>2</sup> Nach Erhalt einer Verfügung gemäss § 15 Abs. 2 nehmen die Beratungsstellen mit den gefährdeten und den gefährdenden Personen umgehend Kontakt auf. Wünscht eine Person keine Beratung, werden die von der Polizei übermittelten Unterlagen von den Beratungsstellen vernichtet.[^art_16-1]
+<sup>2</sup> Nach Erhalt einer Verfügung gemäss § 15 Abs. 1 und 2 nehmen die Beratungsstellen mit den gefährdeten und den gefährdenden Personen sowie den mitbetroffenen Minderjährigen umgehend Kontakt auf. Wünscht eine Person keine Beratung, werden die von der Polizei übermittelten Unterlagen von den Beratungsstellen vernichtet.
 
-[^art_16-1]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 301; ABl 2019-03-22). In Kraft seit 1. Juli 2020.
+[^art_16-1]: Fassung gemäss G vom 3. Juli 2023 (OS 79, 47; ABl 2022-11-25). In Kraft seit 1. Juli 2024.
 
 ### Interventionsstelle
 
