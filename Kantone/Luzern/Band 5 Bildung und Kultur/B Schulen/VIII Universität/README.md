@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 91](https://img.shields.io/badge/Erlasse-91-A3261F)
+![Erlasse: 92](https://img.shields.io/badge/Erlasse-92-A3261F)
 
 ## Erlasse
 
@@ -32,6 +32,7 @@
 | [539q](539q%20Organisationsreglement%20zur%20Ermittlung%20des%20Antrages%20f%C3%BCr%20die%20Wahl%20der%20Rektorin%20oder%20des%20Rektors.md) | Organisationsreglement zur Ermittlung des Antrages für die Wahl der Rektorin oder des Rektors |  | 2024-02-01 | 2024-02-01 ([LU 2023-106](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2811/pdf_file)) |
 | [539r](539r%20Organisationsreglement%20Universit%C3%A4res%20Forschungszentrum%20%C2%ABGesundheit%20und%20Gesellschaft%C2%BB.md) | Organisationsreglement Universitäres Forschungszentrum «Gesundheit und Gesellschaft» |  | 2024-04-01 | 2024-04-01 |
 | [539s](539s%20Reglement%20zur%20Verleihung%20von%20Titular-%2C%20Honorar-%20und%20st%C3%A4ndigen%20Gastprofessuren%20sowie%20von%20Professuren%E2%80%A6.md) | Reglement zur Verleihung von Titular-, Honorar- und ständigen Gastprofessuren sowie von Professuren für medizinische Wissenschaften an der Universität Luzern |  | 2024-04-01 | 2024-04-01 ([LU 2024-011](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2826/pdf_file)) |
+| [539t](539t%20Organisationsreglement%20Universit%C3%A4res%20Forschungszentrum%20%C2%ABDigitale%20Transformation%C2%BB.md) | Organisationsreglement Universitäres Forschungszentrum «Digitale Transformation» |  | 2024-07-01 | 2024-07-01 |
 | [540a](540a%20Reglement%20der%20Fakult%C3%A4t%20III%20f%C3%BCr%20Rechtswissenschaft%20der%20Universit%C3%A4t%20Luzern%20%28Fakult%C3%A4tsreglement%29.md) | Reglement der Fakultät III für Rechtswissenschaft der Universität Luzern | Fakultätsreglement | 2006-01-01 | 2007-08-01 ([LU 2007-4](https://srl.lu.ch/api/de/change_documents/file_dictionaries/779/pdf_file)) |
 | [540b](540b%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Rechtswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Rechtswissenschaftlichen Fakultät der Universität Luzern |  | 2006-10-01 | 2017-08-01 ([LU 2016-48](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2086/pdf_file)) |
 | [540c](540c%20Reglement%20%C3%BCber%20den%20Zertifikatsstudiengang%20%C2%ABHaftpflicht-%20und%20Versicherungsrecht%C2%BB%20an%20der%20Universit%C3%A4t%E2%80%A6.md) | Reglement über den Zertifikatsstudiengang «Haftpflicht- und Versicherungsrecht» an der Universität Luzern |  | 2008-04-15 | 2013-01-01 |
