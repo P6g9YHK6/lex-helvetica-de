@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 83](https://img.shields.io/badge/Erlasse-83-A3261F)
+![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
 
 ## Bereiche
 
@@ -12,6 +12,6 @@
 | [62](62%20Bundessteuern%20und%20-abgaben/) | Bundessteuern und -abgaben | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="62%20Bundessteuern%20und%20-abgaben/621%20Direkte%20Bundessteuer/">621</a> Direkte Bundessteuer (2)<br>📂 <a href="62%20Bundessteuern%20und%20-abgaben/623%20Weitere%20Bundessteuern%20und%20-abgaben/">623</a> Weitere Bundessteuern und -abgaben (3)</details> |
 | [63](63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/) | Internationale und Interkantonale Steuervereinbarungen | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/630%20Internationale%20Vereinbarungen/">630</a> Internationale Vereinbarungen (1)<br>📂 <a href="63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/631%20Interkantonale%20Vereinbarungen/">631</a> Interkantonale Vereinbarungen (1)<br>📂 <a href="63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/633%20Vereinbarungen%20mit%20einzelnen%20Kantonen/">633</a> Vereinbarungen mit einzelnen Kantonen (20)</details> |
 | [65](65%20Steuern/) | Steuern | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="65%20Steuern/651%20Allgemeines/">651</a> Allgemeines (13)</details> |
-| [66](66%20Abgaben%20und%20Geb%C3%BChren/) | Abgaben und Gebühren | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="66%20Abgaben%20und%20Geb%C3%BChren/661%20Kantonale%20und%20kommunale%20Abgaben%20und%20Geb%C3%BChren/">661</a> Kantonale und kommunale Abgaben und Gebühren (7)<br>📄 <a href="66%20Abgaben%20und%20Geb%C3%BChren/662.100%20Allgemeines%20Geb%C3%BChrengesetz%20%28Geb%C3%BChrG%29.md">662.100</a> Allgemeines Gebührengesetz</details> |
+| [66](66%20Abgaben%20und%20Geb%C3%BChren/) | Abgaben und Gebühren | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="66%20Abgaben%20und%20Geb%C3%BChren/661%20Kantonale%20und%20kommunale%20Abgaben%20und%20Geb%C3%BChren/">661</a> Kantonale und kommunale Abgaben und Gebühren (2)<br>📄 <a href="66%20Abgaben%20und%20Geb%C3%BChren/662.100%20Allgemeines%20Geb%C3%BChrengesetz%20%28Geb%C3%BChrG%29.md">662.100</a> Allgemeines Gebührengesetz</details> |
 | [67](67%20Staatliche%20Monopole/) | Staatliche Monopole | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="67%20Staatliche%20Monopole/671%20Bodensch%C3%A4tze/">671</a> Bodenschätze (3)<br>📂 <a href="67%20Staatliche%20Monopole/673%20Geb%C3%A4udeversicherung/">673</a> Gebäudeversicherung (13)</details> |
 | [68](68%20Kantonalbank/) | Kantonalbank | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="68%20Kantonalbank/681%20Allgemeines/">681</a> Allgemeines – Organisation – Reglemente (5)</details> |
