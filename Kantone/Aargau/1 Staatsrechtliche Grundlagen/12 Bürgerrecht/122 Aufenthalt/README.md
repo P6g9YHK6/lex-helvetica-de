@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [122.200](122.200%20Gesetz%20%C3%BCber%20die%20Register%20und%20das%20Meldewesen%20%28Register-%20und%20Meldegesetz%2C%20RMG%29.md) | Gesetz über die Register und das Meldewesen | Register- und Meldegesetz, RMG | 2009-05-01 | 2024-05-01 ([AG 2024/03-05](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1768/pdf_file)) |
+| [122.200](122.200%20Gesetz%20%C3%BCber%20die%20Register%20und%20das%20Meldewesen%20%28Register-%20und%20Meldegesetz%2C%20RMG%29.md) | Gesetz über die Register und das Meldewesen | Register- und Meldegesetz, RMG | 2009-05-01 | 2024-07-01 ([AG 2024/04-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1777/pdf_file)) |
 | [122.212](122.212%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Register%20und%20das%20Meldewesen%20%28Register-%20und%20Meldeverordnung%2C%20RMV%29.md) | Verordnung zum Gesetz über die Register und das Meldewesen | Register- und Meldeverordnung, RMV | 2021-09-01 | 2021-09-01 |
 | [122.315](122.315%20Vollziehungsverordnung%20zum%20Ausl%C3%A4nder-%20und%20Integrationsrecht%20%28VAIR%29.md) | Vollziehungsverordnung zum Ausländer- und Integrationsrecht | VAIR | 2008-01-01 | 2024-07-01 ([AG 2024/02-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1763/pdf_file)) |
 | [122.515](122.515%20Verordnung%20%C3%BCber%20die%20Integration%20der%20ausl%C3%A4ndischen%20Bev%C3%B6lkerung%20%28IntegrationsV%29.md) | Verordnung über die Integration der ausländischen Bevölkerung | IntegrationsV | 2009-03-01 | 2023-08-01 ([AG 2025/07-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1896/pdf_file)) |
