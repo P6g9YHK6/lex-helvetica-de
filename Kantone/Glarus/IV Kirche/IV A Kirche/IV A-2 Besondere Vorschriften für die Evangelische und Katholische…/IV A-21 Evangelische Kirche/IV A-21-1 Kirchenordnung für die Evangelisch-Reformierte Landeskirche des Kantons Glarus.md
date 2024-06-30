@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-A.21.1"
-version_date: "2024-01-01"
+version_date: "2024-07-01"
 type: "Anderes"
 adopted: "1991-01-24"
 in_force_since: "2002-05-30"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 01.01.2024)
+Vom 24.01.1991 (Stand 01.07.2024)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -1569,6 +1569,14 @@ Vom 24.01.1991 (Stand 01.01.2024)
 
 <sup>1</sup> Der kantonale Kirchenrat erlässt «Verhaltensgrundsätze zum Schutz der persönlichen Integrität im Bereich der kirchlichen Tätigkeit».
 
+<sup>2</sup> Sämtliche Pfarrpersonen und Angestellte der Kirchgemeinden und der Landeskirche reichen der Anstellungsinstanz jeweils auf Beginn der Amtsperiode einen Privatauszug und, sofern sie regelmässig mit Minderjährigen oder anderen besonders schutzbedürftigen Personen tätig sind, einen Sonderprivatauszug aus dem Strafregister ein.
+
+<sup>3</sup> Bei Neueinstellungen ist die Einholung eines Privatauszuges und, sofern regelmässig mit Minderjährigen oder anderen besonders schutzbedürftigen Personen gearbeitet wird, eines Sonderprivatauszuges obligatorisch.
+
+<sup>4</sup> Die Anstellungsinstanz kann Pfarrpersonen und Angestellte in begründeten Fällen jederzeit verpflichten, einen aktuellen Privat- und Sonderprivatauszug einzureichen.
+
+<sup>5</sup> Die Kosten der Privat- und Sonderprivatauszüge sind von der jeweiligen Anstellungsinstanz zu tragen.
+
 ##### Art. 218c Stiftungsaufsicht <a id="art-218c"></a>
 
 <sup>1</sup> Der kantonale Kirchenrat ist Aufsichtsbehörde über die kirchlichen Stiftungen. Er wacht darüber, dass diese die gesetzlichen Vorschriften einhalten und dass das Stiftungsvermögen seinen Zwecken gemäss verwendet wird. Der kantonale Kirchenrat ist zuständige Behörde bezüglich der kirchlichen Stiftungen im Sinne von Artikel 85, 86 und 86a ZGB.
@@ -1974,3 +1982,7 @@ SBE IV/6 415
 | 16.11.2023 | 01.01.2024 | Art. 173 Abs. 2, c. | geändert | SBE 2024 01 |
 | 16.11.2023 | 01.01.2024 | Art. 173 Abs. 4 | aufgehoben | SBE 2024 01 |
 | 16.11.2023 | 01.01.2024 | Art. 173a | eingefügt | SBE 2024 01 |
+| 06.06.2024 | 01.07.2024 | Art. 218b Abs. 2 | eingefügt | SBE 2024 23 |
+| 06.06.2024 | 01.07.2024 | Art. 218b Abs. 3 | eingefügt | SBE 2024 23 |
+| 06.06.2024 | 01.07.2024 | Art. 218b Abs. 4 | eingefügt | SBE 2024 23 |
+| 06.06.2024 | 01.07.2024 | Art. 218b Abs. 5 | eingefügt | SBE 2024 23 |
