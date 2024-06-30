@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [320.1](320.1%20Gesetz%20%C3%BCber%20die%20Spitalplanung%20und%20-finanzierung%20%28SPFG%29.md) | Gesetz über die Spitalplanung und -finanzierung | SPFG | 2012-01-01 | 2021-04-01 ([SG 2021-026](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2089/pdf_file)) |
+| [320.1](320.1%20Gesetz%20%C3%BCber%20die%20Spitalplanung%20und%20-finanzierung%20%28SPFG%29.md) | Gesetz über die Spitalplanung und -finanzierung | SPFG | 2012-01-01 | 2024-07-01 ([SG 2024-050](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2394/pdf_file)) |
 | [320.2](320.2%20Gesetz%20%C3%BCber%20die%20Spitalverbunde%20%28GSV%29.md) | Gesetz über die Spitalverbunde | GSV | 2006-01-01 | 2021-04-01 ([SG 2021-026](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2089/pdf_file)) |
 | [320.20](320.20%20Grossratsbeschluss%20%C3%BCber%20die%20Schaffung%20von%20Spitalverbunden.md) | Grossratsbeschluss über die Schaffung von Spitalverbunden |  | 2003-01-01 | 2004-01-08 |
 | [320.201](320.201%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%9Cbertragung%20der%20Spitalimmobilien.md) | Kantonsratsbeschluss über die Übertragung der Spitalimmobilien |  | 2017-01-01 | 2021-07-15 |
