@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [553.1](553.1%20Gastwirtschaftsgesetz%20%28GWG%29.md) | Gastwirtschaftsgesetz | GWG | 1999-01-01 | 2020-11-01 ([SG 2020-066](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2009/pdf_file)) |
+| [553.1](553.1%20Gastwirtschaftsgesetz%20%28GWG%29.md) | Gastwirtschaftsgesetz | GWG | 1999-01-01 | 2024-07-01 ([SG 2024-022](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2358/pdf_file)) |
 | [553.12](553.12%20Verordnung%20%C3%BCber%20Kurse%20und%20Pr%C3%BCfungen%20in%20Lebensmittelhygiene%20und%20Suchtpr%C3%A4vention.md) | Verordnung über Kurse und Prüfungen in Lebensmittelhygiene und Suchtprävention |  | 2021-01-01 | 2021-01-01 ([SG 2020-083](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2025/pdf_file)) |
 | [553.151](553.151%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Basel-Landschaft%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Basel-Landschaft über die Anerkennung von Fähigkeitsausweisen für Wirte |  | 1960-11-04 | 1960-11-04 |
 | [553.152](553.152%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Wallis%20%C3%BCber%20die%20Anerkennung%20von%20F%C3%A4higkeitsausweisen%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Wallis über die Anerkennung von Fähigkeitsausweisen für Wirte |  | 1964-06-27 | 1964-06-27 |
