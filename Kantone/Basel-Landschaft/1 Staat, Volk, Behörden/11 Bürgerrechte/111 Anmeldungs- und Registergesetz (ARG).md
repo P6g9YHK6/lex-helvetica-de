@@ -4,7 +4,7 @@ nr: "111"
 title: "Anmeldungs- und Registergesetz"
 short: "ARG"
 link: "https://bl.clex.ch/app/de/texts_of_law/111"
-version_date: "2021-10-01"
+version_date: "2024-07-01"
 type: "Gesetz"
 adopted: "2008-06-19"
 in_force_since: "1972-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (ARG)
 
-Vom 19.06.2008 (Stand 01.10.2021)
+Vom 19.06.2008 (Stand 01.07.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -195,7 +195,8 @@ beschliesst:[^preamble-2]
 - m. die Verwaltungen der gemeinsamen Behörden, der Kindes- und Erwachsenenschutzbehörden sowie der Zweckverbände der Einwohnergemeinden,
 - n. die Verwaltungen der Bürgergemeinden,
 - o. die Verwaltungen der Zweckverbände der Bürgergemeinden,
-- p. die Verwaltungen der Kirchgemeinden der Landeskirchen.
+- p. die Verwaltungen der Kirchgemeinden der Landeskirchen,
+- q. die Stelle Ausbildungsbeiträge Pflege beider Basel.
 
 <sup>3</sup> Der Regierungsrat legt in der Verordnung die Abfrageberechtigungen im Einzelnen fest.
 
@@ -332,4 +333,4 @@ GS 36.0752
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16766)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/21959)
