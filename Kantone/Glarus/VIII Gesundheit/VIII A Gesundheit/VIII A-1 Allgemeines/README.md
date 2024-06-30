@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [VIII A/1/4](VIII%20A-1-4%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin%20%28IVHSM%29.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin | IVHSM | 2009-01-01 | 2009-01-01 |
 | [VIII A/1/5](VIII%20A-1-5%20Pflege-%20und%20Betreuungsgesetz%20%28PBG%29.md) | Pflege- und Betreuungsgesetz | PBG | 2023-01-01 | 2023-01-01 ([GL SBE 2022 53](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/526/pdf_file)) |
 | [VIII A/1/6](VIII%20A-1-6%20Pflege-%20und%20Betreuungsverordnung%20%28PBV%29.md) | Pflege- und Betreuungsverordnung | PBV | 2023-01-01 | 2024-01-01 ([GL SBE 2023 39](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/581/pdf_file)) |
+| [VIII A/1/7](VIII%20A-1-7%20Verordnung%20%C3%BCber%20die%20Ausbildungspflicht%20im%20Bereich%20der%20Pflege%20%28Ausbildungspflichtverordnung%2C%20APV%29.md) | Verordnung über die Ausbildungspflicht im Bereich der Pflege | Ausbildungspflichtverordnung, APV | 2024-07-01 | 2024-07-01 ([GL SBE 2024 11](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/605/pdf_file)) |
