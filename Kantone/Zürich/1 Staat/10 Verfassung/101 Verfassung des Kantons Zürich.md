@@ -3,7 +3,7 @@ canton: "ZH"
 nr: "101"
 title: "Verfassung des Kantons Zürich"
 link: "https://www.lexfind.ch/fe/de/tol/21736"
-version_date: "2023-04-01"
+version_date: "2024-07-01"
 type: "Verfassung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -458,11 +458,17 @@ h. Art und Umfang der Übertragung öffentlicher Aufgaben an Private.
 
 #### Wählbarkeit
 
-##### Art. 40 <a id="art-40"></a>
+##### Art. 40[^art_40-1] <a id="art-40"></a>
 
-<sup>1</sup> In den Kantonsrat, den Regierungsrat, die obersten kantonalen Gerichte und den Ständerat kann gewählt werden, wer in kantonalen Angelegenheiten stimmberechtigt ist. Wer in die übrigen Behörden gewählt werden kann, bestimmt das Gesetz.
+<sup>1</sup> In den Kantonsrat, den Regierungsrat, die obersten kantonalen Gerichte und den Ständerat kann gewählt werden, wer in kantonalen Angelegenheiten stimmberechtigt ist.
 
-<sup>2</sup> Kanton und Gemeinden streben eine angemessene Vertretung beider Geschlechter in Behörden und Kommissionen an.
+<sup>2</sup> Für die Wahl in die obersten kantonalen Gerichte kann das Gesetz weitere Wählbarkeitsvoraussetzungen, Ausnahmen von der Wohnsitzpflicht und Bestimmungen zur Amtsdauer festlegen.
+
+<sup>3</sup> Wer in die übrigen Behörden gewählt werden kann, bestimmt das Gesetz.
+
+<sup>4</sup> Kanton und Gemeinden streben eine angemessene Vertretung beider Geschlechter in Behörden und Kommissionen an.
+
+[^art_40-1]: Fassung gemäss Änderung vom 25. September 2023 (OS 79, 191). In Kraft seit 1. Juli 2024. Vom Bund gewährleistet durch Bundesbeschluss vom 4. April 2025 (BBl 2025, 996).
 
 #### Amtsdauer
 
@@ -527,6 +533,8 @@ a. Staats- und Gemeindepersonal;
 b. Behördenmitgliedern;
 
 c. Privaten, die öffentliche Aufgaben wahrnehmen.
+
+#### Amtssprache
 
 ##### Art. 48 <a id="art-48"></a>
 
@@ -604,9 +612,7 @@ a. das Budget;
 
 b. den Steuerfuss für die Staatssteuer;
 
-c. die Genehmigung der Staatsrechnung;
-
-d. die Veräusserung von Vermögenswerten über 4 Millionen Franken, die öffentlichen Zwecken dienen.
+c. die Genehmigung der Staatsrechnung; d. die Veräusserung von Vermögenswerten über 4 Millionen Franken, die öffentlichen Zwecken dienen.
 
 <sup>2</sup> Der Zustimmung der Mehrheit aller Mitglieder bedürfen:
 
