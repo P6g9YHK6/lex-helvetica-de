@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [112.11](112.11%20Gesetz%20%C3%BCber%20das%20Kantons-%20und%20Gemeindeb%C3%BCrgerrecht%20%28B%C3%BCrgerrechtsgesetz%29.md) | Gesetz über das Kantons- und Gemeindebürgerrecht | Bürgerrechtsgesetz | 1994-01-01 | 2024-01-01 ([SO GS 2022, 35](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1523/pdf_file)) |
-| [112.12](112.12%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Kantons-%20und%20Gemeindeb%C3%BCrgerrecht%20%28B%C3%BCrgerrechtsverordnung%29.md) | Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht | Bürgerrechtsverordnung | 1994-01-01 | 2024-01-01 ([SO GS 2023, 1](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1522/pdf_file)) |
+| [112.12](112.12%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Kantons-%20und%20Gemeindeb%C3%BCrgerrecht%20%28B%C3%BCrgerrechtsverordnung%29.md) | Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht | Bürgerrechtsverordnung | 1994-01-01 | 2024-07-01 ([SO GS 2024, 2](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1587/pdf_file)) |
