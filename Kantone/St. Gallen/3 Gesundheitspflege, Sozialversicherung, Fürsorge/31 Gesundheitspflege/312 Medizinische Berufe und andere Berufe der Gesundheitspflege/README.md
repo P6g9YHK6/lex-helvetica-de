@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [312.0](312.0%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20medizinischen%20Berufe%20%28VMB%29.md) | Verordnung über die Ausübung der medizinischen Berufe | VMB | 2006-01-01 | 2023-03-01 ([SG 2022-077](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2243/pdf_file)) |
 | [312.1](312.1%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20von%20Berufen%20der%20Gesundheitspflege%20%28VBG%29.md) | Verordnung über die Ausübung von Berufen der Gesundheitspflege | VBG | 2006-01-01 | 2023-03-01 ([SG 2022-078](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2244/pdf_file)) |
+| [312.21](312.21%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Ausbildung%20im%20Bereich%E2%80%A6.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege |  | 2024-07-01 | 2024-07-01 ([SG 2024-048](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2395/pdf_file)) |
 | [312.31](312.31%20Reglement%20f%C3%BCr%20die%20interkantonale%20Pr%C3%BCfung%20von%20Osteopathinnen%20und%20Osteopathen%20in%20der%20Schweiz.md) | Reglement für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz |  | 2007-01-01 | 2018-05-25 ([SG 44-11](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/708/pdf_file)) |
 | [312.310](312.310%20Geb%C3%BChrenverordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%E2%80%A6.md) | Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren |  | 2009-05-14 | 2023-02-01 |
 | [312.311](312.311%20Reglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%20und%20-direktoren%E2%80%A6.md) | Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen |  | 2014-04-10 | 2014-04-10 |
