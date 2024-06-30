@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [40.7011](40.7011%20Kantonales%20Umweltgesetz%20%28KUG%29.md) | Kantonales Umweltgesetz | KUG | 2007-06-01 | 2022-01-01 |
+| [40.7011](40.7011%20Kantonales%20Umweltgesetz%20%28KUG%29.md) | Kantonales Umweltgesetz | KUG | 2007-06-01 | 2024-07-01 |
 | [40.7015](40.7015%20Kantonale%20Umweltverordnung%20%28KUV%29.md) | Kantonale Umweltverordnung | KUV | 2007-06-01 | 2009-01-01 |
 | [40.7017](40.7017%20Reglement%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28UVPR%29.md) | Reglement über die Umweltverträglichkeitsprüfung | UVPR | 2007-08-01 | 2018-01-01 |
 | [40.7040](40.7040%20Reglement%20%C3%BCber%20die%20Aufgaben%20und%20Zust%C3%A4ndigkeiten%20in%20der%20Chemikaliengesetzgebung.md) | Reglement über die Aufgaben und Zuständigkeiten in der Chemikaliengesetzgebung |  | 2015-04-01 | 2015-04-01 |
