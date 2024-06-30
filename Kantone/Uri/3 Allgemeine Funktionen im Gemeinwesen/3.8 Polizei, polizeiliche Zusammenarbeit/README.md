@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [3.8111](3.8111%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2009-01-01 | 2024-07-01 |
-| [3.8115](3.8115%20Videoverordnung.md) | Videoverordnung |  | 2011-01-01 | 2011-01-01 |
+| [3.8115](3.8115%20Videoverordnung.md) | Videoverordnung |  | 2011-01-01 | 2024-07-01 |
 | [3.8127](3.8127%20Polizeireglement%20%28PolR%29.md) | Polizeireglement | PolR | 2010-05-01 | 2010-05-01 |
 | [3.8314](3.8314%20%C3%9Cbereinkunft%20betreffend%20die%20Polizeitransporte.md) | Übereinkunft betreffend die Polizeitransporte |  | 1910-01-01 | 1910-01-01 |
 | [3.8317](3.8317%20Konkordat%20%C3%BCber%20die%20Grundlagen%20der%20Polizeizusammenarbeit%E2%80%A6%20%28Polizeikonkordat%20Zentralschweiz%29.md) | Konkordat über die Grundlagen der Polizeizusammenarbeit in der Zentralschweiz | Polizeikonkordat Zentralschweiz | 1995-07-13 | 2010-11-30 |
