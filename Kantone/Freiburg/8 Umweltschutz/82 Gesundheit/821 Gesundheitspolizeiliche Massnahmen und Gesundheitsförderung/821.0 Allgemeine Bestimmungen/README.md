@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [821.0.18](821.0.18%20Verordnung%20%C3%BCber%20die%20in%20den%20Spit%C3%A4lern%20des%20Kantons%20Freiburg%20anzuwendenden%20sanit%C3%A4tsdienstlichen%E2%80%A6%20%28ORKAF%20B%29.md) | Verordnung über die in den Spitälern des Kantons Freiburg anzuwendenden sanitätsdienstlichen Notmassnahmen im begrenzten Katastrophenfall (ORKAF B) |  | 2002-06-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [821.0.19](821.0.19%20Verordnung%20%C3%BCber%20die%20Meldepflicht%20f%C3%BCr%20automatische%20externe%20Defibrillatoren.md) | Verordnung über die Meldepflicht für automatische externe Defibrillatoren |  | 2016-04-01 | 2016-04-01 ([FR 2016_022](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4495/pdf_file)) |
 | [821.0.31](821.0.31%20Verordnung%20%C3%BCber%20das%20sanit%C3%A4tsdienstliche%20F%C3%BChrungsorgan.md) | Verordnung über das sanitätsdienstliche Führungsorgan |  | 2013-09-01 | 2013-09-01 ([FR 2013_116](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3849/pdf_file)) |
+| [821.0.32](821.0.32%20Verordnung%20%C3%BCber%20die%20Sanit%C3%A4tsdienstliche%20Einsatzgruppe%20%28GISPV%29.md) | Verordnung über die Sanitätsdienstliche Einsatzgruppe | GISPV | 2024-07-01 | 2024-07-01 ([FR 2024_046](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9473/pdf_file)) |
 | [821.0.41](821.0.41%20Verordnung%20%C3%BCber%20die%20Sanit%C3%A4tsnotruf-Zentrale%20144.md) | Verordnung über die Sanitätsnotruf-Zentrale 144 |  | 2016-01-01 | 2017-07-01 ([FR 2017_048](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4917/pdf_file)) |
 | [821.0.51](821.0.51%20Verordnung%20%C3%BCber%20die%20Inbetriebnahme%20schwerer%20technischer%20und%20anderer%20spitzenmedizinischer%E2%80%A6.md) | Verordnung über die Inbetriebnahme schwerer technischer und anderer spitzenmedizinischer Ausrüstungen |  | 2016-03-14 | 2021-12-07 ([FR 2021_168](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7097/pdf_file)) |
 | [821.0.61](821.0.61%20Verordnung%20%C3%BCber%20den%20Tarif%20der%20Geb%C3%BChren%20im%20Zusammenhang%20mit%20der%20Anwendung%20des%20Gesundheitsgesetzes.md) | Verordnung über den Tarif der Gebühren im Zusammenhang mit der Anwendung des Gesundheitsgesetzes |  | 2011-07-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
