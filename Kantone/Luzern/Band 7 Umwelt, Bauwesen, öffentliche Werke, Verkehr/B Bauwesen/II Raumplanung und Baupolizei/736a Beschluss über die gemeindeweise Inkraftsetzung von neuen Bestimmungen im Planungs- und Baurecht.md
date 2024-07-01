@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2024-04-16"
+version_date: "2024-07-02"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 16.04.2024)
+vom 04.07.2017 (Stand 02.07.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -66,6 +66,7 @@ beschliesst:
 | Schongau | 5. Juni 2023 | 12. Dezember 2023 |
 | Beromünster | 27. November 2022 | 9. Januar 2024 |
 | Mauensee | 20. Juni 2023 | 16. April 2024 |
+| Hohenrain | 5. Mai 2023 | 2. Juli 2024 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
@@ -115,3 +116,4 @@ K 2017 1947 | G 2017-084
 | 12.12.2023 | 12.12.2023 | Ziff. 1 Abs. 1, Tabelle, "Schongau" | eingefügt | G 2023-101 |
 | 09.01.2024 | 09.01.2024 | Ziff. 1 Abs. 1, Tabelle, "Beromünster" | eingefügt | G 2024-001 |
 | 16.04.2024 | 16.04.2024 | Ziff. 1 Abs. 1, Tabelle, "Mauensee" | eingefügt | G 2024-014 |
+| 02.07.2024 | 02.07.2024 | Ziff. 1 Abs. 1, Tabelle, "Hohenrain" | eingefügt | G 2024-046 |
