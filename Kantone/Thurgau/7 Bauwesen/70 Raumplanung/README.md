@@ -15,7 +15,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [700](700%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2002-04-01 | 2024-06-01 |
-| [700.1](700.1%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20und%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28PBV%29.md) | Verordnung zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe | PBV | 2002-03-19 | 2024-02-10 |
+| [700.1](700.1%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20und%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28PBV%29.md) | Verordnung zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe | PBV | 2002-03-19 | 2024-07-06 ([TG 27/2024](https://www.rechtsbuch.tg.ch/api/de/change_documents/file_dictionaries/13/pdf_file)) |
 | [700.11](700.11%20Weisung%20des%20Regierungsrates%20%C3%BCber%20die%20Abwicklung%20von%20Baugesuchs-%20und%20Planungsgesch%C3%A4ften%E2%80%A6%20%28BOA-Weisung%29.md) | Weisung des Regierungsrates über die Abwicklung von Baugesuchs- und Planungsgeschäften in der kantonalen Verwaltung | BOA-Weisung | 2024-01-01 | 2024-01-01 |
 | [700.2](700.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2013-01-01 | 2015-05-01 |
 | [700.3](700.3%20Kleinsiedlungsverordnung%20%28KSV%29.md) | Kleinsiedlungsverordnung | KSV | 2020-05-16 | 2022-10-08 |
