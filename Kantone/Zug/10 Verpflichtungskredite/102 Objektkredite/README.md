@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -38,3 +38,4 @@
 | [1021.028](1021.028%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%2025%2C%20Ersatzneubau%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 25, Ersatzneubau Brücke Seefeld, Gemeinde Walchwil» |  | 2024-05-10 | 2024-05-10 ([ZG 2024/033](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3100/pdf_file)) |
 | [1021.029](1021.029%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Planung%20der%20neuen%20Kantonsschule%20Rotkreuz%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Planung der neuen Kantonsschule Rotkreuz und den damit verbundenen Landerwerb |  | 2024-06-21 | 2024-06-21 ([ZG 2024/039](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3106/pdf_file)) |
 | [1021.030](1021.030%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20eine%20moderne%20Zuger%20Kantonsgeschichte.md) | Kantonsratsbeschluss betreffend Objektkredit für eine moderne Zuger Kantonsgeschichte |  | 2024-06-21 | 2024-06-21 ([ZG 2024/040](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3107/pdf_file)) |
+| [1021.031](1021.031%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABErsatz%20Bereichsrechner%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «Ersatz Bereichsrechner Lichtsignalanlagen» |  | 2024-07-12 | 2024-07-12 ([ZG 2024/045](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3112/pdf_file)) |
