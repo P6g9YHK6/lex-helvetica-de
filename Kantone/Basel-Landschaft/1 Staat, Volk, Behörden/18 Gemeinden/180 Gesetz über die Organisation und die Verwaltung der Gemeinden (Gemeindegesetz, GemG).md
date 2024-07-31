@@ -4,7 +4,7 @@ nr: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 short: "Gemeindegesetz, GemG"
 link: "https://bl.clex.ch/app/de/texts_of_law/180"
-version_date: "2024-01-01"
+version_date: "2024-08-01"
 type: "Gesetz"
 adopted: "1970-05-28"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gemeindegesetz, GemG)
 
-Vom 28.05.1970 (Stand 01.01.2024)
+Vom 28.05.1970 (Stand 01.08.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -1111,6 +1111,8 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Aufsichtsinstanz über den Gemeinderat ist der Regierungsrat.
 
+<sup>2</sup> Sofern sich die Einwohnergemeinde für ein Führungsmodell mit Gemeinderat entschieden hat, ist die Bildungs-, Kultur- und Sportdirektion Aufsichtsinstanz über den Gemeinderat in Bezug auf alle Fragen des Bildungswesens.
+
 ###### § 81 Strafverfahren vor dem Gemeinderat <a id="art-81"></a>
 
 <sup>1</sup> Bevor eine Strafe gemäss § 46a ausgesprochen wird, ist der oder die Verzeigte anzuhören. Diese Bestimmung gilt nicht für Bussen nach den §§ 20 und 58 dieses Gesetzes.
@@ -1261,11 +1263,16 @@ beschliesst:[^preamble-2]
 
 ##### 3.3.1.5 Die übrigen Gemeindebehörden
 
+###### § 90a Führungsmodell der kommunalen Schulen <a id="art-90a"></a>
+
+<sup>1</sup> Sofern die Gemeindeversammlung die Aufgaben des Schulrats gemäss Bildungsgesetz vom 6. Juni 2002 an den Gemeinderat delegiert, legt die Gemeinde in der Gemeindeordnung das für die Primarstufe geltende Führungsmodell fest.
+
 ###### § 91 Schulräte <a id="art-91"></a>
 
 <sup>1</sup> Die Gemeinde legt in der Gemeindeordnung fest:
 
-- a. die Anzahl ihrer Schulräte für Kindergarten, Primarschule und Musikschule;
+- a. die Anzahl ihrer Schulräte für die Primarstufe, sofern sich die Einwohnergemeinde nicht für ein Führungsmodell mit Gemeinderat entschieden hat;
+- a<sup>bis</sup>. die Anzahl ihrer Schulräte für die Musikschule;
 - b. die Zahl der Mitglieder sowie das Wahlorgan für die Schulräte gemäss Buchstabe a;
 - c. das Wahlorgan für die Mitglieder des Schulrates für die Sekundarschule.
 
@@ -2302,4 +2309,4 @@ GS 24.293
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/18836)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/18842)
