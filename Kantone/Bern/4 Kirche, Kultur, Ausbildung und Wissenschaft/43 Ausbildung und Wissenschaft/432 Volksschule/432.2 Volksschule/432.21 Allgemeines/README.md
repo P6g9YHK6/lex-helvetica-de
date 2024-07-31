@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [432.210](432.210%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 2005-09-01 | 2022-01-01 ([BE 21-102](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4021/pdf_file)) |
-| [432.211.1](432.211.1%20Volksschulverordnung%20%28VSV%29.md) | Volksschulverordnung | VSV | 2005-08-01 | 2023-08-01 ([BE 23-033](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4395/pdf_file)) |
+| [432.211.1](432.211.1%20Volksschulverordnung%20%28VSV%29.md) | Volksschulverordnung | VSV | 2005-08-01 | 2024-08-01 ([BE 24-023](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4613/pdf_file)) |
 | [432.211.10](432.211.10%20Volksschuldirektionsverordnung%20%28VSDV%29.md) | Volksschuldirektionsverordnung | VSDV | 2022-08-01 | 2024-08-01 ([BE 24-022](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4611/pdf_file)) |
 | [432.211.2](432.211.2%20Tagesschulverordnung%20%28TSV%29.md) | Tagesschulverordnung | TSV | 2008-08-01 | 2024-08-01 ([BE 24-006](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4577/pdf_file)) |
 | [432.213.11](432.213.11%20Direktionsverordnung%20%C3%BCber%20die%20Beurteilung%20und%20Schullaufbahnentscheide%20in%20der%20Volksschule%20%28DVBS%29.md) | Direktionsverordnung über die Beurteilung und Schullaufbahnentscheide in der Volksschule | DVBS | 2004-08-01 | 2022-08-01 ([BE 22-053](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4185/pdf_file)) |
