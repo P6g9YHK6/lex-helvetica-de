@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [732.1](732.1%20Strassengesetz%20%28StrG%29.md) | Strassengesetz | StrG | 2004-01-01 | 2021-07-01 ([SG 2021-052](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2118/pdf_file)) |
-| [732.11](732.11%20Strassenverordnung%20%28StrV%29.md) | Strassenverordnung | StrV | 2004-01-01 | 2021-10-01 ([SG 2021-066](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2129/pdf_file)) |
+| [732.11](732.11%20Strassenverordnung%20%28StrV%29.md) | Strassenverordnung | StrV | 2004-01-01 | 2024-08-01 ([SG 2024-020](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2361/pdf_file)) |
 | [732.12](732.12%20Verordnung%20%C3%BCber%20den%20Klosterplatz%20in%20St.Gallen%20%28KPV%29.md) | Verordnung über den Klosterplatz in St.Gallen | KPV | 2013-01-01 | 2021-10-01 ([SG 2021-066](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2129/pdf_file)) |
 | [732.15](732.15%20Kantonsratsbeschluss%20%C3%BCber%20den%20Kantonsstrassenplan.md) | Kantonsratsbeschluss über den Kantonsstrassenplan |  | 2002-07-01 | 2021-02-15 ([SG 2021-022](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2085/pdf_file)) |
 | [732.21](732.21%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bezeichnung%20der%20Fuss-%20und%20Wanderwegnetze.md) | Regierungsratsbeschluss über die Bezeichnung der Fuss- und Wanderwegnetze |  | 1988-10-18 | 1988-10-18 |
