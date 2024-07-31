@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,5 @@
 | [311.5](311.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 2017-01-01 |
 | [311.51](311.51%20Reglemente%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29%E2%80%A6.md) | Reglemente der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von Diplomen |  | 1900-01-01 | 1900-01-01 |
 | [311.52](311.52%20Verordnung%20zum%20Register%20%C3%BCber%20die%20Gesundheitsfachpersonen%20NAREG%20%28NAREG-VO%29.md) | Verordnung zum Register über die Gesundheitsfachpersonen NAREG | NAREG-VO | 2017-01-01 | 2022-02-01 |
+| [311.53](311.53%20Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4tsanerkennungsreglement%2C%20MAR%29.md) | Reglement der EDK über die Anerkennung von gymnasialen Maturitätszeugnissen | Maturitätsanerkennungsreglement, MAR | 2024-08-01 | 2024-08-01 ([NW 2025-024](https://gesetze.nw.ch/api/de/change_documents/file_dictionaries/216/pdf_file)) |
 | [311.561.3](311.561.3%20Reglement%20der%20GDK%20f%C3%BCr%20die%20interkantonale%20Pr%C3%BCfung%20von%20Osteopathinnen%20und%20Osteopathen%20in%20der%20Schweiz.md) | Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz |  | 2006-11-23 | 2018-05-25 |
