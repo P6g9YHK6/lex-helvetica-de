@@ -3,7 +3,7 @@ canton: "LU"
 nr: "800a"
 title: "Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800a"
-version_date: "2024-07-01"
+version_date: "2024-08-01"
 type: "Gesetz"
 adopted: "2006-09-11"
 in_force_since: "2007-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Spitalgesetz
 
-vom 11.09.2006 (Stand 01.07.2024)
+vom 11.09.2006 (Stand 01.08.2024)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -210,7 +210,7 @@ beschliesst:
 
 <sup>1</sup> Die Unternehmen stellen im Rahmen der Leistungsaufträge und -vereinbarungen des Kantons Luzern für alle Kantonseinwohnerinnen und -einwohner die Spitalversorgung gemäss § 2 wirksam, zweckmässig und wirtschaftlich sicher.
 
-<sup>2</sup> Die Luzerner Kantonsspital AG bietet Leistungen der Akut- und der Rehabilitationsmedizin mit Spitalbetrieben in Luzern, Montana, Sursee und Wolhusen an, die Luzerner Psychiatrie AG Leistungen der Psychiatrie mit Spitalbetrieben in Luzern, Kriens und St. Urban (Gemeinde Pfaffnau).
+<sup>2</sup> Die Luzerner Kantonsspital AG bietet Leistungen der Akut- und der Rehabilitationsmedizin mit Spitalbetrieben in Luzern, Sursee und Wolhusen an, die Luzerner Psychiatrie AG Leistungen der Psychiatrie mit Spitalbetrieben in Luzern, Kriens und St. Urban (Gemeinde Pfaffnau).
 
 <sup>3</sup> Sie können
 
