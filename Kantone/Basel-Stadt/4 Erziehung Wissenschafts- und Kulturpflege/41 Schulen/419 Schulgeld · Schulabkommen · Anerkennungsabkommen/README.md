@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [419.600](419.600%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20obligatorischen%20Schule%20%28HarmoS%29.md) | Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule | HarmoS | 2009-08-01 | 2009-08-01 |
 | [419.630](419.630%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Sonderp%C3%A4dagogik.md) | Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik |  | 2010-06-24 | 2011-01-01 |
 | [419.700](419.700%20Regionales%20Schulabkommen%20%C3%BCber%20die%20gegenseitige%20Aufnahme%20von%20Auszubildenden%20und%20Ausrichtung%E2%80%A6%20%28RSA%202009%29.md) | Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen | RSA 2009 | 2000-08-01 | 2010-08-08 |
+| [419.720](419.720%20Vertrag%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20des%20Kantons%20Aargau%20an%20Basler%20Gymnasien.md) | Vertrag über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an Basler Gymnasien |  | 2024-08-01 | 2024-08-01 ([BS RS-BS45-0000000842](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1529/pdf_file)) |
 | [419.750](419.750%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung | Berufsfachschulvereinbarung, BFSV | 2007-08-01 | 2022-08-01 |
 | [419.810](419.810%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2014-01-01 | 2014-01-01 |
 | [419.900](419.900%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 2017-01-01 |
