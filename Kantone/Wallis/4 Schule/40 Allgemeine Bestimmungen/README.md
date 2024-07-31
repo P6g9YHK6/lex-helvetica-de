@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [400.050](400.050%20Reglement%20betreffend%20den%20Spezialfinanzierungsfonds%20Kantonale%20Lehrmittelausgabestelle.md) | Reglement betreffend den Spezialfinanzierungsfonds Kantonale Lehrmittelausgabestelle |  | 2013-07-05 | 2013-07-05 |
 | [400.1](400.1%20Gesetz%20%C3%BCber%20das%20%C3%B6ffentliche%20Unterrichtswesen%20%28GUW%29.md) | Gesetz über das öffentliche Unterrichtswesen | GUW | 1997-07-01 | 2021-08-01 ([VS 2021-111](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1536/pdf_file)) |
-| [400.100](400.100%20Reglement%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20diversen%20Beitr%C3%A4gen%20aufgrund%20des%20Gesetzes%20%C3%BCber%20das%20%C3%B6ffentliche%E2%80%A6.md) | Reglement über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen |  | 1988-01-01 | 2021-08-01 ([VS 2021-113](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1562/pdf_file)) |
+| [400.100](400.100%20Reglement%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20diversen%20Beitr%C3%A4gen%20aufgrund%20des%20Gesetzes%20%C3%BCber%20das%20%C3%B6ffentliche%E2%80%A6.md) | Reglement über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen |  | 1988-01-01 | 2024-08-01 ([VS RO/AGS 2024-113](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2572/pdf_file)) |
 | [400.101](400.101%20Reglement%20betreffend%20die%20%C3%9Cbernahme%20der%20Kosten%20f%C3%BCr%20Schulmaterial%20und%20kulturelle%20und%20sportliche%E2%80%A6.md) | Reglement betreffend die Übernahme der Kosten für Schulmaterial und kulturelle und sportliche Aktivitäten in Zusammenhang mit der obligatorischen Schule |  | 2019-08-01 | 2021-08-01 ([VS 2021-113](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1562/pdf_file)) |
 | [400.102](400.102%20Reglement%20%C3%BCber%20Turnen%20und%20Sport%20in%20der%20Schule.md) | Reglement über Turnen und Sport in der Schule |  | 1977-04-27 | 2015-08-01 |
 | [400.103](400.103%20Beschluss%20betreffend%20den%20Verkehrsunterricht%20in%20der%20Schule.md) | Beschluss betreffend den Verkehrsunterricht in der Schule |  | 2000-07-07 | 2015-08-01 |
@@ -19,6 +19,7 @@
 | [400.106](400.106%20Reglement%20%C3%BCber%20die%20Anerkennung%20einer%20privaten%20Sekundar-%20oder%20Mittelschule.md) | Reglement über die Anerkennung einer privaten Sekundar- oder Mittelschule |  | 1965-11-01 | 1965-11-01 |
 | [400.107](400.107%20Reglement%20%C3%BCber%20das%20Schulinspektorat%20der%20obligatorischen%20Schulzeit%20und%20des%20Unterrichts%E2%80%A6.md) | Reglement über das Schulinspektorat der obligatorischen Schulzeit und des Unterrichts der Sekundarstufe II |  | 2005-01-01 | 2015-08-01 |
 | [400.109](400.109%20Reglement%20betreffend%20den%20Erziehungsrat.md) | Reglement betreffend den Erziehungsrat |  | 1985-12-27 | 2008-08-15 |
+| [400.110](400.110%20Reglement%20%C3%BCber%20die%20Kosten%C3%BCbernahme%20f%C3%BCr%20p%C3%A4dagogische%20Ressourcen%20im%20Zusammenhang%E2%80%A6%20%28RKPR%29.md) | Reglement über die Kostenübernahme für pädagogische Ressourcen im Zusammenhang mit der obligatorischen Schulzeit | RKPR | 2024-08-01 | 2024-08-01 ([VS RO/AGS 2024-113](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2572/pdf_file)) |
 | [400.120](400.120%20Reglement%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20Fahrkosten%20im%20%C3%B6ffentlichen%20Verkehr%20der%20Lernenden%20und%20Sch%C3%BCler%E2%80%A6%20%28R%C3%9CF%C3%96V%29.md) | Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II | RÜFÖV | 2012-09-01 | 2024-07-01 ([VS RO/AGS 2024-099](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2526/pdf_file)) |
 | [400.2](400.2%20Gesetz%20%C3%BCber%20das%20Personal%20der%20obligatorischen%20Schulzeit%20und%20der%20allgemeinen%20Mittelschule%E2%80%A6%20%28GPOS%29.md) | Gesetz über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule | GPOS | 2012-09-01 | 2020-01-01 ([VS 2019-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/750/pdf_file)) |
 | [400.20](400.20%20Verordnung%20%C3%BCber%20das%20Personal%20der%20obligatorischen%20Schulzeit%20und%20der%20allgemeinen%20Mittelschule%E2%80%A6%20%28VPOS%29.md) | Verordnung über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule | VPOS | 2012-09-01 | 2022-11-01 ([VS RO/AGS 2022-078](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1887/pdf_file)) |
