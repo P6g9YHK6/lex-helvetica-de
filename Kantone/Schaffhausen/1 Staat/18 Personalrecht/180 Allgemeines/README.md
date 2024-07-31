@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [180.100](180.100%20Gesetz%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20des%20Staatspersonals%20%28Personalgesetz%29.md) | Gesetz über das Arbeitsverhältnis des Staatspersonals | Personalgesetz | 2005-11-01 | 2016-07-01 |
-| [180.101](180.101%20Verordnung%20%C3%BCber%20die%20Entl%C3%B6hnung%20des%20Staatspersonals%20%28Lohnverordnung%29.md) | Verordnung über die Entlöhnung des Staatspersonals | Lohnverordnung | 2005-11-01 | 2023-01-01 |
+| [180.101](180.101%20Verordnung%20%C3%BCber%20die%20Entl%C3%B6hnung%20des%20Staatspersonals%20%28Lohnverordnung%29.md) | Verordnung über die Entlöhnung des Staatspersonals | Lohnverordnung | 2005-11-01 | 2024-08-01 |
 | [180.110](180.110%20Dekret%20%C3%BCber%20die%20Besoldung%20der%20Richterinnen%20und%20Richter.md) | Dekret über die Besoldung der Richterinnen und Richter |  | 2006-01-01 | 2024-01-01 |
 | [180.111](180.111%20Verordnung%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20des%20Staatspersonals%20%28Personalverordnung%29.md) | Verordnung über die Arbeitsverhältnisse des Staatspersonals | Personalverordnung | 2005-11-01 | 2024-01-01 |
 | [180.112](180.112%20Verordnung%20%C3%BCber%20die%20Spesenverg%C3%BCtungen%20beim%20Kanton%20Schaffhausen%20%28Spesenverordnung%29.md) | Verordnung über die Spesenvergütungen beim Kanton Schaffhausen | Spesenverordnung | 2005-11-01 | 2007-01-01 |
