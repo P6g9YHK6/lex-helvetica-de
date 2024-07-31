@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 93](https://img.shields.io/badge/Erlasse-93-A3261F)
+![Erlasse: 94](https://img.shields.io/badge/Erlasse-94-A3261F)
 
 ## Erlasse
 
@@ -64,6 +64,7 @@
 | [541r](541r%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%28Certificate%20of%20Advanced%20Studies%2C%20CAS%29%20%C2%ABPhilosophy%2C%20Theology%E2%80%A6.md) | Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies, CAS) «Philosophy, Theology and Christianity» der Theologischen Fakultät der Universität Luzern |  | 2023-06-01 | 2023-06-01 ([LU 2023-043](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2746/pdf_file)) |
 | [541s](541s%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%28Certificate%20of%20Advanced%20Studies%2C%20CAS%29%20%C2%ABPhilosophy%2C%20Theology%E2%80%A6.md) | Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies, CAS) «Philosophy, Theology and Islam» der Theologischen Fakultät der Universität Luzern |  | 2023-06-01 | 2023-06-01 ([LU 2023-044](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2747/pdf_file)) |
 | [541t](541t%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%28Certificate%20of%20Advanced%20Studies%2C%20CAS%29%20%C2%ABPhilosophy%2C%20Theology%E2%80%A6.md) | Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies, CAS) «Philosophy, Theology and Judaism» der Theologischen Fakultät der Universität Luzern |  | 2023-06-01 | 2023-06-01 ([LU 2023-045](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2748/pdf_file)) |
+| [541u](541u%20Reglement%20zum%20Weiterbildungsangebot%20%C2%ABCAS%20Reflective%20Leadership%C2%BB%E2%80%A6%20%28Reglement%20CAS%20ReflLead%29.md) | Reglement zum Weiterbildungsangebot «CAS Reflective Leadership» der Theologischen Fakultät der Universität Luzern | Reglement CAS ReflLead | 2024-08-01 | 2024-08-01 ([LU 2024-017](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2831/pdf_file)) |
 | [541w](541w%20Reglement%20zum%20Weiterbildungsangebot%20%C2%ABMAS%20Leadership%20%26%20Purpose%C2%BB%E2%80%A6%20%28Reglement%20MAS%20LeadPurp%29.md) | Reglement zum Weiterbildungsangebot «MAS Leadership & Purpose» der Theologischen Fakultät der Universität Luzern | Reglement MAS LeadPurp | 2024-08-01 | 2024-08-01 ([LU 2024-016](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2830/pdf_file)) |
 | [542a](542a%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20die%20Bachelor-%20und%20Masterstufe%20der%20Kultur%E2%80%A6.md) | Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern |  | 2006-10-01 | 2022-08-01 ([LU 2022-041](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2658/pdf_file)) |
 | [542c](542c%20Promotionsordnung%20der%20Kultur-%20und%20Sozialwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern%E2%80%A6.md) | Promotionsordnung der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne |  | 2005-04-01 | 2020-08-01 ([LU 2020-024](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2444/pdf_file)) |
