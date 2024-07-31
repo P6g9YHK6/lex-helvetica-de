@@ -3,7 +3,7 @@ canton: "LU"
 nr: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/506"
-version_date: "2021-08-01"
+version_date: "2024-08-01"
 type: "Reglement"
 adopted: "2008-04-15"
 in_force_since: "2006-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement für die Maturitätsprüfungen im Kanton Luzern
 
-vom 15.04.2008 (Stand 01.08.2021)
+vom 15.04.2008 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -230,7 +230,15 @@ beschliesst:
 
 <sup>2</sup> Eine zweite Wiederholung ist nicht möglich.
 
-## 8 Schlussbestimmungen
+## 8 Verhinderung und Unredlichkeiten
+
+### § 24a Verhinderung <a id="art-24a"></a>
+
+<sup>1</sup> Wer eine oder mehrere Maturitätsprüfungen aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Schulleitung zu informieren und ein Arztzeugnis oder andere Dokumente, welche die Verhinderung belegen, nachzureichen. Die Schulleitung kann bei begründeter Absenz besondere Nachprüfungen anordnen.
+
+<sup>2</sup> Ein wichtiger Grund liegt insbesondere vor, wenn mit einem Arztzeugnis nachgewiesen wird, dass die Prüfungen aus gesundheitlichen Gründen nicht angetreten oder zu Ende geführt werden konnten.
+
+<sup>3</sup> Ist die Verhinderung unentschuldigt oder liegen keine wichtigen Gründe vor, so gilt die Maturitätsprüfung als nicht bestanden.
 
 ### § 25 Unredlichkeiten <a id="art-25"></a>
 
@@ -247,6 +255,8 @@ beschliesst:
 <sup>5</sup> Die Maturandinnen und Maturanden sind rechtzeitig auf diese Bestimmungen aufmerksam zu machen.
 
 [^art_25-1]: SRL Nr. [502](https://srl.lu.ch/data/502/de)
+
+## 9 Schlussbestimmungen
 
 ### § 26 Rechtsmittel <a id="art-26"></a>
 
