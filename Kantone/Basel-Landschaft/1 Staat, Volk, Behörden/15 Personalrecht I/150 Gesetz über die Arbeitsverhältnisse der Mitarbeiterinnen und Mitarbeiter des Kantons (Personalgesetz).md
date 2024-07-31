@@ -4,7 +4,7 @@ nr: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 short: "Personalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/150"
-version_date: "2024-01-01"
+version_date: "2024-08-01"
 type: "Gesetz"
 adopted: "1997-09-25"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz)
 
-Vom 25.09.1997 (Stand 01.01.2024)
+Vom 25.09.1997 (Stand 01.08.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -691,8 +691,8 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Innert 10 Tagen kann Beschwerde erhoben werden:
 
-- a. beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörde, unter Vorbehalt von Abs. 2;
-- a.<sup>bis</sup> beim Schulrat gegen Verfügungen der Schulleitung als Anstellungsbehörde;
+- a. beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörde sowie der Schulleitungen der kantonalen Schulen als Anstellungsbehörde, unter Vorbehalt von Abs. 2;
+- a.<sup>bis</sup> beim Schulrat der kommunalen Schulen bzw. beim Gemeinderat, sofern sich die Einwohnergemeinde für ein Führungsmodell mit Schulrat entschieden hat, gegen Verfügungen der Schulleitung als Anstellungsbehörde;
 - b. beim Kantonsgericht gegen Verfügungen der gerichtlichen Anstellungsbehörde, der Aufsichtsstelle Datenschutz, der Finanzkontrolle und der Ombudsperson.
 
 <sup>2</sup> Die Anfechtbarkeit von Verfügungen des Regierungsrates als Anstellungsbehörde richtet sich nach der Verwaltungsprozessordnung (VPO)[^art_71-1].
@@ -790,7 +790,7 @@ Fundstelle: GS 32.1008
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19404)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19486)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -870,6 +870,11 @@ Fundstelle: GS 32.1008
 | 13.01.2022 | 01.04.2022 | § 38a Abs. 2 | geändert | GS 2022.043 |
 | 13.01.2022 | 01.04.2022 | § 71 Abs. 1, Bst. b. | geändert | GS 2022.043 |
 | 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |
+| 15.09.2022 | 01.08.2024 | § 71 Abs. 1, Bst. a. | geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 71 Abs. 1, Bst. a.<sup>bis</sup> | geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | Anhang 1 | Inhalt geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 71 Abs. 1, Bst. a.<sup>bis</sup> | geändert | GS 2023.018 |
+| 15.09.2022 | 01.08.2024 | Anhang 1 | Inhalt geändert | GS 2023.018 |
 | 26.01.2023 | 01.01.2024 | § 7 Abs. 1, Bst. j. | geändert | GS 2023.088 |
 | 26.01.2023 | 01.01.2024 | § 9a | eingefügt | GS 2023.088 |
 | 26.01.2023 | 01.01.2024 | § 28 Abs. 2 | eingefügt | GS 2023.088 |
