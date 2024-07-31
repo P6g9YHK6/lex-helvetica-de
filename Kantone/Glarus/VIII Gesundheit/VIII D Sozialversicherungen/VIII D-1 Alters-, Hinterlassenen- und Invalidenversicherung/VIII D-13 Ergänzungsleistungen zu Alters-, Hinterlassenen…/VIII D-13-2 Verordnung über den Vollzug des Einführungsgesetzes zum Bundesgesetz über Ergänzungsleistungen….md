@@ -4,7 +4,7 @@ nr: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 short: "Kantonale Ergänzungsleistungsverordnung, KELV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.2"
-version_date: "2023-01-01"
+version_date: "2024-08-01"
 type: "Verordnung"
 adopted: "2007-11-27"
 in_force_since: "1990-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Ergänzungsleistungsverordnung, KELV)
 
-Vom 27.11.2007 (Stand 01.01.2023)
+Vom 27.11.2007 (Stand 01.08.2024)
 
 Der Regierungsrat,
 
@@ -284,10 +284,10 @@ verordnet:
 
 ### Art. A1-1a Stationäre Unterbringung im Hospiz
 
-<sup>1</sup> Die maximalen täglichen EL-Beiträge bei einem Aufenthalt im Hospiz des Alters- und Pflegeheims Salem sind:
+<sup>1</sup> Die maximalen täglichen EL-Beiträge bei einem Aufenthalt im Hospiz des Alters- und Pflegeheims Salem für die Zeit vom 1. August bis Ende 2024 betragen:
 
-- a. Pension · 130 Franken;
-- b. Betreuung, nicht kassenpflichtige Leistungen (N-KLV) · 60 Franken;
+- a. Pension · 157.85 Franken;
+- b. Betreuung, nicht kassenpflichtige Leistungen (N-KLV) · 64.80 Franken;
 - c. KLV (Pflege)
   - 1. Stufe 1 · 4.75 Franken;
   - 2. Stufe 2 · 22.60 Franken;
@@ -490,3 +490,6 @@ SBE X/6 414
 | 03.01.2023 | 01.01.2023 | Titel A2. | aufgehoben | SBE 2023 02 |
 | 03.01.2023 | 01.01.2023 | Art. A2-1 | aufgehoben | SBE 2023 02 |
 | 03.01.2023 | 01.01.2023 | Art. A2-2 | aufgehoben | SBE 2023 02 |
+| 04.07.2024 | 01.08.2024 | Art. A1-1a Abs. 1 | geändert | SBE 2024 16 |
+| 04.07.2024 | 01.08.2024 | Art. A1-1a Abs. 1, a. | geändert | SBE 2024 16 |
+| 04.07.2024 | 01.08.2024 | Art. A1-1a Abs. 1, b. | geändert | SBE 2024 16 |
