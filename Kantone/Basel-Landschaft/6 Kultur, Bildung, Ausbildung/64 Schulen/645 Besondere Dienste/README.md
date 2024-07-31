@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [645](645%20Schulgesundheitsgesetz.md) | Schulgesundheitsgesetz |  | 1997-08-11 | 2019-08-01 ([BL 2019.037](https://bl.clex.ch/api/de/change_documents/file_dictionaries/561/pdf_file)) |
+| [645](645%20Schulgesundheitsgesetz.md) | Schulgesundheitsgesetz |  | 1997-08-11 | 2024-08-01 ([BL 2023.016](https://bl.clex.ch/api/de/change_documents/file_dictionaries/997/pdf_file)) |
 | [645.1](645.1%20Dekret%20%C3%BCber%20die%20Unterstellung%20der%20nicht%20mehr%20schulpflichtigen%20Sch%C3%BCler%20und%20Lehrlinge%20unter%E2%80%A6.md) | Dekret über die Unterstellung der nicht mehr schulpflichtigen Schüler und Lehrlinge unter den gesundheitlichen Dienst |  | 1997-08-11 | 1997-08-11 |
 | [645.11](645.11%20Verordnung%20zum%20Schulgesundheitsgesetz%20%28Schulgesundheitsverordnung%29.md) | Verordnung zum Schulgesundheitsgesetz | Schulgesundheitsverordnung | 2000-01-01 | 2019-08-01 ([BL 2019.038](https://bl.clex.ch/api/de/change_documents/file_dictionaries/562/pdf_file)) |
 | [645.13](645.13%20Verordnung%20%C3%BCber%20die%20arbeitsmedizinische%20Untersuchung%20der%20Lernenden.md) | Verordnung über die arbeitsmedizinische Untersuchung der Lernenden |  | 2005-07-01 | 2005-07-01 |
