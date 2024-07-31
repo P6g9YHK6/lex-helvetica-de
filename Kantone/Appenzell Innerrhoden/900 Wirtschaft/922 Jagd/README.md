@@ -11,7 +11,7 @@
 | [922.000](922.000%20Jagdgesetz.md) | Jagdgesetz | JaG | 2004-04-25 | 2011-01-01 |
 | [922.010](922.010%20Verordnung%20zum%20Jagdgesetz%20%28JaV%29.md) | Verordnung zum Jagdgesetz | JaV | 2004-10-25 | 2023-08-01 ([AI 2023-8](https://ai.clex.ch/api/de/change_documents/file_dictionaries/265/pdf_file)) |
 | [922.011](922.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Hege%20des%20Wildes%20%28Hegereglement%29.md) | Standeskommissionsbeschluss über die Hege des Wildes | Hegereglement | 2004-08-16 | 2004-08-16 |
-| [922.101](922.101%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Jagdpr%C3%BCfung.md) | Standeskommissionsbeschluss über die Jagdprüfung |  | 2004-08-16 | 2020-01-01 |
+| [922.101](922.101%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Jagdpr%C3%BCfung.md) | Standeskommissionsbeschluss über die Jagdprüfung |  | 2004-08-16 | 2024-08-01 ([AI 2024-19](https://ai.clex.ch/api/de/change_documents/file_dictionaries/303/pdf_file)) |
 | [922.102](922.102%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Jagd%20%28StKB%20Jagd%29.md) | Standeskommissionsbeschluss über die Jagd | StKB Jagd | 2021-07-15 | 2024-07-15 ([AI 2024-15](https://ai.clex.ch/api/de/change_documents/file_dictionaries/305/pdf_file)) |
 | [922.103](922.103%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Steinwildjagd%20%28StKB%20Steinwild%29.md) | Standeskommissionsbeschluss über die Steinwildjagd | StKB Steinwild | 2022-02-08 | 2024-08-01 ([AI 2024-18](https://ai.clex.ch/api/de/change_documents/file_dictionaries/302/pdf_file)) |
 | [922.201](922.201%20Standeskommissionsbeschluss%20%C3%BCber%20den%20Treffsicherheitsnachweis.md) | Standeskommissionsbeschluss über den Treffsicherheitsnachweis |  | 2015-06-30 | 2015-06-30 |
