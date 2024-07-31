@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 96](https://img.shields.io/badge/Erlasse-96-A3261F)
+![Erlasse: 97](https://img.shields.io/badge/Erlasse-97-A3261F)
 
 ## Erlasse
 
@@ -81,6 +81,7 @@
 | [542o](542o%20Reglement%20%C3%BCber%20den%20Master%20of%20Advanced%20Studies%20in%20Philosophie%20%2B%20Medizin%20an%20der%20Kultur%E2%80%A6.md) | Reglement über den Master of Advanced Studies in Philosophie + Medizin an der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern |  | 2013-02-01 | 2018-08-01 ([LU 2018-033](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2268/pdf_file)) |
 | [542p](542p%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20den%20Dual-Degree-Masterstudiengang%20%C2%ABMaster%20of%20Arts%E2%80%A6.md) | Studien- und Prüfungsordnung für den Dual-Degree-Masterstudiengang «Master of Arts in Politikwissenschaft» |  | 2018-08-01 | 2018-08-01 ([LU 2018-048](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2283/pdf_file)) |
 | [542q](542q%20Reglement%20%C3%BCber%20das%20Weiterbildungsangebot%20%C2%ABCAS%20Leadership%20%26%20Excellence%E2%80%A6%20%28WBR%20UniLU%20CAS%20LEAD%29.md) | Reglement über das Weiterbildungsangebot «CAS Leadership & Excellence in Argumentation + Diskurs (LEAD)» der Universität Luzern | WBR UniLU CAS LEAD | 2021-08-01 | 2024-08-01 ([LU 2024-036](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2854/pdf_file)) |
+| [542r](542r%20Organisationsreglement%20Center%20for%20Climate%20Politics%2C%20Economics%20and%20Law%20-%20C%E2%80%91CPEL%20%28OR%20C-CPEL%29.md) | Organisationsreglement Center for Climate Politics, Economics and Law - C‑CPEL | OR C-CPEL | 2024-08-01 | 2024-08-01 ([LU 2024-040](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2858/pdf_file)) |
 | [543a](543a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20von%20universit%C3%A4ren%20Hochschulen.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 2022-01-01 ([LU 2021-072](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2598/pdf_file)) |
 | [545a](545a%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern |  | 2016-08-01 | 2024-02-01 ([LU 2023-107](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2812/pdf_file)) |
 | [545b](545b%20Promotionsordnung%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Promotionsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern |  | 2016-10-01 | 2016-10-01 ([LU 2016-47](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2085/pdf_file)) |
