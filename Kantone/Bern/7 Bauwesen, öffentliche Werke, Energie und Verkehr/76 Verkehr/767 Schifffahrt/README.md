@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [767.1](767.1%20Gesetz%20%C3%BCber%20die%20Schifffahrt%20und%20die%20Besteuerung%20der%20Schiffe%20%28Schifffahrtsgesetz%29.md) | Gesetz über die Schifffahrt und die Besteuerung der Schiffe | Schifffahrtsgesetz | 2005-07-01 | 2021-04-01 ([BE 21-021](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3837/pdf_file)) |
+| [767.1](767.1%20Gesetz%20%C3%BCber%20die%20Schifffahrt%20und%20die%20Besteuerung%20der%20Schiffe%20%28Schifffahrtsgesetz%29.md) | Gesetz über die Schifffahrt und die Besteuerung der Schiffe | Schifffahrtsgesetz | 2005-07-01 | 2024-08-01 ([BE 24-036](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4635/pdf_file)) |
 | [767.11](767.11%20Dekret%20%C3%BCber%20die%20Beschr%C3%A4nkungen%20der%20Schiffahrt%20%28Schiffahrtsdekret%29.md) | Dekret über die Beschränkungen der Schiffahrt | Schiffahrtsdekret | 1992-01-01 | 1992-01-01 |
 | [767.2](767.2%20Dekret%20%C3%BCber%20die%20Besteuerung%20der%20Schiffe%20%28Schiffssteuerdekret%2C%20SSD%29.md) | Dekret über die Besteuerung der Schiffe | Schiffssteuerdekret, SSD | 1991-01-01 | 2021-04-01 ([BE 21-021](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3837/pdf_file)) |
 | [767.21](767.21%20Verordnung%20%C3%BCber%20die%20Ausnahmen%20in%20der%20Besteuerung%20der%20Schiffe%20%28VABS%29.md) | Verordnung über die Ausnahmen in der Besteuerung der Schiffe | VABS | 1991-01-01 | 2021-04-01 ([BE 21-021](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3837/pdf_file)) |
