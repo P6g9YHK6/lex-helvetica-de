@@ -3,7 +3,7 @@ canton: "BL"
 nr: "645"
 title: "Schulgesundheitsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/645"
-version_date: "2019-08-01"
+version_date: "2024-08-01"
 type: "Gesetz"
 adopted: "2019-01-17"
 in_force_since: "1997-08-11"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Schulgesundheitsgesetz
 
-Vom 17.01.2019 (Stand 01.08.2019)
+Vom 17.01.2019 (Stand 01.08.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -55,7 +55,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die Schulgesundheitskommission wird vom Regierungsrat auf eine Amtsperiode von 4 Jahren gewählt.
 
-<sup>2</sup> Der Kommission gehören mindestens 2 Ärztinnen oder Ärzte, je 1 Vertreterin oder 1 Vertreter eines Schulrats, einer Schulleitung und der Gemeinden sowie je 1 Vertreterin oder 1 Vertreter der für das Gesundheitswesen und der für die Bildung zuständigen Direktion an.
+<sup>2</sup> Der Kommission gehören mindestens 2 Ärztinnen oder Ärzte, 2 Schulleitungsmitglieder sowie je 1 Vertreterin oder 1 Vertreter der für das Gesundheitswesen und der für die Bildung zuständigen Direktion an.
 
 <sup>3</sup> Die Kommission konstituiert sich selbst, wobei der Vorsitz von einer Ärztin oder einem Arzt übernommen wird.
 
@@ -68,21 +68,23 @@ beschliesst:[^preamble-2]
 - c. Abgabe von Empfehlungen an die Schulen;
 - d. Mitwirkung bei der Planung und Durchführung von Erhebungen.
 
-### § 6 Schulleitungen und Schulräte, Aufgaben <a id="art-6"></a>
+### § 6 Schulleitungen und vorgesetzte Stellen, Aufgaben <a id="art-6"></a>
 
 <sup>1</sup> Die Schulleitung trägt die Verantwortung für die Umsetzung der Vorgaben dieses Gesetzes an ihrer Schule.
 
 <sup>2</sup> Sie trifft insbesondere die notwendigen Massnahmen zur Sicherstellung angemessener hygienischer Verhältnisse in den Schulhäusern.
 
-<sup>3</sup> Der Schulrat kontrolliert die Umsetzung und schlägt der Direktion die Schulärztinnen und Schulärzte zur Wahl vor.
+<sup>2<sup>bis</sup></sup> Sie schlägt der Direktion die Schulärztinnen und Schulärzte zur Wahl vor.
 
-<sup>4</sup> In den privaten Heimen und den Privatschulen werden die Aufgaben der Schulleitung und des Schulrats sinngemäss von den entsprechenden Schulleitungen und Organen der Trägerschaft wahrgenommen.
+<sup>3</sup> Die der Schulleitung vorgesetzte Stelle kontrolliert die Umsetzung.
+
+<sup>4</sup> In den privaten Heimen und den Privatschulen werden die Aufgaben der Schulleitung und der vorgesetzten Stelle sinngemäss von den entsprechenden Schulleitungen und Organen der Trägerschaft wahrgenommen.
 
 ### § 7 Schulärztinnen und Schulärzte, Wahl <a id="art-7"></a>
 
 <sup>1</sup> Jede Schule verfügt über mindestens 1 Schulärztin oder 1 Schularzt.
 
-<sup>2</sup> Die Schulärztinnen und Schulärzte werden von der Direktion auf Antrag des Schulrats gewählt.
+<sup>2</sup> Die Schulärztinnen und Schulärzte werden von der Direktion auf Antrag der Schulleitung gewählt.
 
 <sup>3</sup> Wählbar sind Ärztinnen und Ärzte mit Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung im Kanton oder in einem Nachbarkanton.
 
@@ -156,20 +158,26 @@ beschliesst:[^preamble-2]
 
 ## 5 Schlussbestimmungen
 
-### § 15 Rechtspflege <a id="art-15"></a>
-
-<sup>1</sup> Gegen Verfügungen der Schulleitung kann innert 10 Tagen seit ihrer Eröffnung beim Schulrat Beschwerde erhoben werden.
-
-<sup>2</sup> Gegen Verfügungen und Entscheide der Direktion und des Schulrates kann innert 10 Tagen seit ihrer Eröffnung beim Regierungsrat Beschwerde erhoben werden.
+### § 15 … <a id="art-15"></a>
 
 Fundstelle: GS 2019.037
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10212)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/18702)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 17.01.2019 | 01.08.2019 | Erlass | Erstfassung | GS 2019.037 |
+| 15.09.2022 | 01.08.2024 | § 4 Abs. 2 | geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 6 | Titel geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 6 Abs. 2<sup>bis</sup> | eingefügt | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 6 Abs. 3 | geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 6 Abs. 4 | geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 7 Abs. 2 | geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 15 | aufgehoben | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | Anhang 1 | Inhalt geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 4 Abs. 2 | geändert | GS 2023.018 |
+| 15.09.2022 | 01.08.2024 | Anhang 1 | Inhalt geändert | GS 2023.018 |
