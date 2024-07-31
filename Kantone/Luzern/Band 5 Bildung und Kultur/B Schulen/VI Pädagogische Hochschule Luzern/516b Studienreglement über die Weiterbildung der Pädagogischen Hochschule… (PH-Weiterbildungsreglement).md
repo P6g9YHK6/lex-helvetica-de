@@ -4,7 +4,7 @@ nr: "516b"
 title: "Studienreglement über die Weiterbildung der Pädagogischen Hochschule Luzern"
 short: "PH-Weiterbildungsreglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/516b"
-version_date: "2021-08-01"
+version_date: "2024-08-01"
 type: "Reglement"
 adopted: "2013-09-20"
 in_force_since: "2013-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PH-Weiterbildungsreglement)
 
-vom 20.09.2013 (Stand 01.08.2021)
+vom 20.09.2013 (Stand 01.08.2024)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
@@ -165,7 +165,7 @@ beschliesst:
 
 #### Art. 17 Titel <a id="art-17"></a>
 
-<sup>1</sup> Der mit dem Diplom verliehene Titel richtet sich nach dem massgebenden Anerkennungsreglement, nach den massgebenden Richtlinien und Profilen sowie nach dem Titelreglement[^art_17-1] der EDK.
+<sup>1</sup> Der mit dem Diplom verliehene Titel richtet sich nach dem massgebenden Anerkennungsreglement, nach den massgebenden Richtlinien und Profilen sowie nach dem Titelreglement[^art_17-1] der EDK, sofern diese im Folgenden nicht ergänzt werden.
 
 <sup>2</sup> Die verliehenen Titel lauten
 
@@ -173,7 +173,9 @@ beschliesst:
 - b. für ein DAS: «Diploma of Advanced Studies Pädagogische Hochschule Luzern in (Bezeichnung der Richtung)» (Abkürzung: DAS PH Luzern)
 - c. für ein CAS: «Certificate of Advanced Studies Pädagogische Hochschule Luzern in (Bezeichnung der Richtung)» (Abkürzung: CAS PH Luzern)
 
-[^art_17-1]: Reglement über die Benennung der Diplome und der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 ([Erlasssammlung der EDK](http://www.edk.ch) Ziff. 4.2.2.6.).
+<sup>3</sup> Sind an einem Weiterbildungsstudiengang, der nicht von der EDK anerkannt werden muss, andere anerkannte Hochschulen beteiligt und soll ein gemeinsamer Titel verliehen werden, können diese im Titel gemäss Absatz 2 zusätzlich zur PH Luzern genannt werden.
+
+[^art_17-1]: Reglement über die Benennung der Diplome und der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 ([Erlasssammlung der EDK](http://www.edk.ch) Ziff. 4.2.2.6. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.).
 
 ## 3 Weiterbildungskurse
 
@@ -303,3 +305,5 @@ G 2013 468
 | 20.09.2013 | 01.08.2013 | Erlass | Erstfassung | G 2013 468 |
 | 01.06.2021 | 01.08.2021 | Art. 28 Abs. 1 | geändert | G 2021-050 |
 | 01.06.2021 | 01.08.2021 | Art. 28 Abs. 2 | geändert | G 2021-050 |
+| 28.02.2024 | 01.08.2024 | Art. 17 Abs. 1 | geändert | G 2024-005 |
+| 28.02.2024 | 01.08.2024 | Art. 17 Abs. 3 | eingefügt | G 2024-005 |
