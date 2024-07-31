@@ -4,7 +4,7 @@ nr: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 short: "Schulgeldverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/544"
-version_date: "2023-08-01"
+version_date: "2024-08-01"
 type: "Verordnung"
 adopted: "2015-03-03"
 in_force_since: "2006-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2023)
+vom 03.03.2015 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -82,7 +82,7 @@ beschliesst:
   - 1. obligatorischer Instrumental- oder Gesangsunterricht · unentgeltlich
   - 2. freiwilliger Instrumental- oder Gesangsunterricht im Einzelunterricht (in begründeten Ausnahmefällen) · Fr. 900.–
   - 3. freiwilliger Instrumental- oder Gesangsunterricht im Gruppenunterricht · Fr. 450.–
-- c.<sup>bis</sup> Freiwilliger Sprachkurs Niveau B2 · Fr. 200.–
+- c.<sup>bis</sup> Freiwillige Sprachkurse Niveau B2 und Niveau C2 · Fr. 200.–
 - d. Gebühren für Diplomerweiterungsstudien:
   - 1. Studierende der Primar- oder der Sekundarstufe mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton · Fr. 650.–
   - 2. Den übrigen Studierenden der Primar- oder der Sekundarstufe wird nebst der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
@@ -227,9 +227,9 @@ beschliesst:
 
 <sup>1</sup> Das Schulgeld für Lernende in Brückenangeboten beträgt pro Schuljahr:
 
-- a. bei Vollzeitunterricht · Fr. 465.–
-- b. bei einem Unterrichtsanteil von 50 Prozent und mehr · Fr. 350.–
-- c. bei einem Unterrichtsanteil von weniger als 50 Prozent · Fr. 175.–
+- a. ab 8 Schulhalbtagen pro Woche · Fr. 465.–
+- b. bei 4 bis 7 Schulhalbtagen pro Woche · Fr. 350.–
+- c. bei 1 bis 3 Schulhalbtagen pro Woche · Fr. 175.–
 
 ## 2 Prüfungs-, Diplom-, Zeugnis-, Zertifikats- und Bescheinigungsgebühren
 
@@ -249,7 +249,7 @@ beschliesst:
 - b. Pädagogische Hochschule Luzern:
   - 1. Aufnahmeprüfung · Fr. 250.– (im Wiederholungsfall: Fr. 125.–)
   - 2. Bachelor-Abschlussprüfung, Master-Abschlussprüfung Sekundarstufe I · Fr. 400.– (im Wiederholungsfall: Fr. 200.–)
-  - 3. übrige Master-Abschlussprüfungen, Prüfung Erweiterungsdiplom, Diplomprüfung Sekundarstufe II - gymnasiale Bildung · Fr. 200.– (im Wiederholungsfall: Fr. 100.–)
+  - 3. übrige Master-Abschlussprüfungen, Prüfung Erweiterungsdiplom, Diplomprüfung Sekundarstufe II - gymnasiale Bildung, Abschlussprüfungen Berufsbildung · Fr. 200.– (im Wiederholungsfall: Fr. 100.–)
 - c. Gymnasien und Maturitätsschule für Erwachsene:
   - 1. Maturitätsprüfung · Fr. 250.–
   - 2. Diplomprüfung · Fr. 250.–
@@ -432,3 +432,8 @@ G 2015 94
 | 16.05.2023 | 01.08.2023 | § 10 Abs. 1, b., 2. | geändert | G 2023-050 |
 | 16.05.2023 | 01.08.2023 | § 10 Abs. 1, b., 3. | geändert | G 2023-050 |
 | 16.05.2023 | 01.08.2023 | § 10 Abs. 1, d. | aufgehoben | G 2023-050 |
+| 03.05.2024 | 01.08.2024 | § 2 Abs. 3, c.<sup>bis</sup> | geändert | G 2024-021 |
+| 03.05.2024 | 01.08.2024 | § 9 Abs. 1, a. | geändert | G 2024-021 |
+| 03.05.2024 | 01.08.2024 | § 9 Abs. 1, b. | geändert | G 2024-021 |
+| 03.05.2024 | 01.08.2024 | § 9 Abs. 1, c. | geändert | G 2024-021 |
+| 03.05.2024 | 01.08.2024 | § 10 Abs. 1, b., 3. | geändert | G 2024-021 |
