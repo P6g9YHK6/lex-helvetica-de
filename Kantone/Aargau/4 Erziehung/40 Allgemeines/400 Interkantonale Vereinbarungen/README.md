@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [400.700](400.700%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 2022-12-01 ([AG 2025/06-08](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1888/pdf_file)) |
 | [400.710](400.710%20Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%20Maturit%C3%A4tsausweisen%20%28MAR%29.md) | Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen | MAR | 1995-08-01 | 2018-08-01 |
 | [400.720](400.720%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2020-06-25 | 2020-06-25 |
+| [400.740](400.740%20Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4tsanerkennungsreglement%2C%20MAR%29.md) | Reglement der EDK über die Anerkennung von gymnasialen Maturitätszeugnissen | Maturitätsanerkennungsreglement, MAR | 2024-08-01 | 2024-08-01 ([AG 2024/05-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1780/pdf_file)) |
