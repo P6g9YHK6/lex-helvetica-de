@@ -21,7 +21,7 @@
 | [410.442](410.442%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20f%C3%BCr%20h%C3%B6here%20Ausbildung%20in%20Musik.md) | Reglement über die Anerkennung der Diplome für höhere Ausbildung in Musik |  | 1997-09-01 | 1997-09-01 |
 | [410.443](410.443%20Reglement%20f%C3%BCr%20die%20Anerkennung%20der%20Diplome%20der%20h%C3%B6heren%20Fachschulen%20f%C3%BCr%20Soziale%20Arbeit.md) | Reglement für die Anerkennung der Diplome der höheren Fachschulen für Soziale Arbeit |  | 1997-07-01 | 1997-07-01 |
 | [410.444](410.444%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20f%C3%BCr%20Erwachsenenbildner%20und%20Erwachsenenbildnerin.md) | Reglement über die Anerkennung der Diplome für Erwachsenenbildner und Erwachsenenbildnerin |  | 1998-08-01 | 1998-08-01 |
-| [410.5](410.5%20Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%20Maturit%C3%A4tsausweisen%20%28MAR%29.md) | Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen | MAR | 1995-08-01 | 2018-06-21 |
+| [410.5](410.5%20Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4tsanerkennungsreglement%2C%20MAR%29.md) | Reglement der EDK über die Anerkennung von gymnasialen Maturitätszeugnissen | Maturitätsanerkennungsreglement, MAR | 1995-08-01 | 2024-08-01 |
 | [410.6](410.6%20Musikschulgesetz%20%28MuSG%29.md) | Musikschulgesetz | MuSG | 1998-08-01 | 2023-01-01 |
 | [410.61](410.61%20Musikschulverordnung%20%28MuSV%29.md) | Musikschulverordnung | MuSV | 2023-01-01 | 2023-01-01 |
 | [410.8](410.8%20Verordnung%20%C3%BCber%20das%20Sportamt%20und%20die%20Sportkommission.md) | Verordnung über das Sportamt und die Sportkommission |  | 2006-05-01 | 2013-01-01 |
