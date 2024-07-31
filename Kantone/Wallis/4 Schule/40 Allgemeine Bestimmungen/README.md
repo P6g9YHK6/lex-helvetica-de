@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [400.2](400.2%20Gesetz%20%C3%BCber%20das%20Personal%20der%20obligatorischen%20Schulzeit%20und%20der%20allgemeinen%20Mittelschule%E2%80%A6%20%28GPOS%29.md) | Gesetz über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule | GPOS | 2012-09-01 | 2020-01-01 ([VS 2019-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/750/pdf_file)) |
 | [400.20](400.20%20Verordnung%20%C3%BCber%20das%20Personal%20der%20obligatorischen%20Schulzeit%20und%20der%20allgemeinen%20Mittelschule%E2%80%A6%20%28VPOS%29.md) | Verordnung über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule | VPOS | 2012-09-01 | 2022-11-01 ([VS RO/AGS 2022-078](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1887/pdf_file)) |
 | [400.200](400.200%20Reglement%20zur%20Festlegung%20der%20Weisungen%20und%20Richtlinien%20%C3%BCber%20Schulhausbauten%20der%20obligatorischen%E2%80%A6%20%28RSB%29.md) | Reglement zur Festlegung der Weisungen und Richtlinien über Schulhausbauten der obligatorischen Schule | RSB | 2006-01-01 | 2020-09-01 ([VS 2020-076](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/920/pdf_file)) |
+| [400.21](400.21%20Reglement%20%C3%BCber%20die%20Subventionierung%20der%20individuellen%20Weiterbildung%20des%20Lehrpersonals%E2%80%A6%20%28RSubIWL%29.md) | Reglement über die Subventionierung der individuellen Weiterbildung des Lehrpersonals der obligatorischen Schulzeit und der allgemeinbildenden Sekundarstufe II | RSubIWL | 2024-08-01 | 2024-08-01 ([VS RO/AGS 2024-056](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2430/pdf_file)) |
 | [400.300](400.300%20Reglement%20betreffend%20die%20Entsch%C3%A4digung%2C%20die%20Lehrpersonen%20f%C3%BCr%20die%20Nutzung%20ihrer%20Informatikausr%C3%BCstung%E2%80%A6.md) | Reglement betreffend die Entschädigung, die Lehrpersonen für die Nutzung ihrer Informatikausrüstung für berufliche Zwecke gezahlt wird |  | 2021-09-01 | 2021-09-01 ([VS 2021-081](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1492/pdf_file)) |
 | [400.9](400.9%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-05-12 | 1972-05-01 |
 | [400.90](400.90%20Gesetz%20%C3%BCber%20die%20Schulkoordination.md) | Gesetz über die Schulkoordination |  | 1991-09-01 | 2015-08-01 |
