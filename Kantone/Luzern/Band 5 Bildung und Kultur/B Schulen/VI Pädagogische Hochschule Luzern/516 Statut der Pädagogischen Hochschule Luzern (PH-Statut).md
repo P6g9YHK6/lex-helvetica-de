@@ -4,7 +4,7 @@ nr: "516"
 title: "Statut der Pädagogischen Hochschule Luzern"
 short: "PH-Statut"
 link: "https://srl.lu.ch/app/de/texts_of_law/516"
-version_date: "2018-08-01"
+version_date: "2024-08-01"
 type: "Anderes"
 adopted: "2013-09-20"
 in_force_since: "2002-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PH-Statut)
 
-vom 20.09.2013 (Stand 01.08.2018)
+vom 20.09.2013 (Stand 01.08.2024)
 
 Der Rat der Pädagogischen Hochschule Luzern,
 
@@ -117,6 +117,8 @@ beschliesst:
 - g. auf Antrag der Hochschulleitung Angehörige der PH Luzern in wissenschafts- und hochschulpolitische Gremien und Kommissionen zu wählen,
 - h. die Reglemente der PH Luzern und die dazugehörenden Ausführungsbestimmungen zu erlassen. Die Rektorin oder der Rektor kann die Zuständigkeit für den Erlass auf ein anderes Organ übertragen.
 
+<sup>2<sup>bis</sup></sup> Die Rektorin oder der Rektor wird bei ihren Aufgaben durch die Stabsdienste des Rektorats unterstützt. Das Rektorat erbringt überdies zentrale Dienstleistungen für die PH Luzern, welche keinem anderen Organ übertragen sind. Die Rektorin oder der Rektor führt das Rektorat.
+
 <sup>3</sup> Die Rektorin oder der Rektor verfügt über unbeschränkte Ausgabenkompetenzen im operativen Bereich, soweit er diese Kompetenzen nicht auf ein anderes Organ übertragen hat.
 
 <sup>4</sup> Die Rektorin oder der Rektor kann in Absprache mit der Hochschulleitung zur Wahrnehmung bestimmter Aufgaben und zur Bearbeitung besonderer Fragen Kommissionen einsetzen. Sie oder er kann für einzelne Aufgaben ständige Kommissionen schaffen. Die Kommissionen sind für ihre Tätigkeit der Rektorin oder dem Rektor verantwortlich.
@@ -125,7 +127,7 @@ beschliesst:
 
 <sup>1</sup> Die Hochschulleitung setzt sich aus der Rektorin oder dem Rektor, den Leitenden der Leistungsbereiche und der Leiterin oder dem Leiter Verwaltung zusammen.
 
-<sup>2</sup> Die Bereichsleiterinnen oder Bereichsleiter der Leistungsbereiche Ausbildung, Weiterbildung, Forschung und Entwicklung sowie Dienstleistungen sind Prorektorinnen oder Prorektoren der PH Luzern. Die Bereichsleiterin oder der Bereichsleiter der Verwaltung ist Verwaltungsdirektorin oder Verwaltungsdirektor der PH Luzern.
+<sup>2</sup> Die Bereichsleiterinnen oder Bereichsleiter der Leistungsbereiche Ausbildung, Weiterbildung und Dienstleistungen sowie Forschung und Entwicklung sind Prorektorinnen oder Prorektoren der PH Luzern. Die Bereichsleiterin oder der Bereichsleiter der Verwaltung ist Verwaltungsdirektorin oder Verwaltungsdirektor der PH Luzern.
 
 <sup>3</sup> Die Hochschulleitung unterstützt die Rektorin oder den Rektor bei der Führung der PH Luzern. Sie erfüllt insbesondere folgende Aufgaben. Sie
 
@@ -141,7 +143,7 @@ beschliesst:
 
 ### Art. 11 Bereichsleiterin oder Bereichsleiter <a id="art-11"></a>
 
-<sup>1</sup> Die PH Luzern gliedert sich in die Leistungsbereiche Ausbildung, Weiterbildung, Forschung und Entwicklung, Dienstleistungen sowie Verwaltung.
+<sup>1</sup> Die PH Luzern gliedert sich in die Leistungsbereiche Ausbildung, Weiterbildung und Dienstleistungen, Forschung und Entwicklung sowie den Bereich Verwaltung.
 
 <sup>2</sup> Die Bereichsleiterin oder der Bereichsleiter führt die Geschäfte ihres oder seines Bereichs und nimmt alle Aufgaben des Bereichs wahr, die keinem anderen Organ übertragen sind. Sie oder er hat insbesondere
 
@@ -158,7 +160,7 @@ beschliesst:
 
 ### Art. 12 Verwaltungsdirektorin oder Verwaltungsdirektor <a id="art-12"></a>
 
-<sup>1</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor stellt den administrativen und technischen Betrieb der PH Luzern sicher. Sie oder er unterstützt die PH Luzern in der Wahrnehmung ihrer Aufgaben, indem sie oder er zentrale Dienstleistungen in den Bereichen Personal, Finanzen und Controlling, Informatik (ICT), Infrastruktur, Gebäudemanagement sowie Recht erbringt.
+<sup>1</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor stellt den administrativen und technischen Betrieb der PH Luzern sicher. Sie oder er unterstützt die PH Luzern in der Wahrnehmung ihrer Aufgaben, indem sie oder er zentrale Dienstleistungen namentlich in den Bereichen Personal, Finanzen und Controlling, Informatik (ICT), Infrastruktur, Gebäudemanagement sowie Recht erbringt.
 
 ## 3 Angehörige der PH Luzern
 
@@ -186,13 +188,13 @@ beschliesst:
 
 #### Art. 17 Wissenschaftliche Mitarbeiterinnen und Mitarbeiter <a id="art-17"></a>
 
-<sup>1</sup> Wissenschaftliche Mitarbeiterinnen und Mitarbeiter erfüllen in den verschiedenen Leistungsbereichen Aufgaben, welche eine wissenschaftliche Qualifikation erfordern.
+<sup>1</sup> Wissenschaftliche Mitarbeiterinnen und Mitarbeiter erfüllen Aufgaben, welche eine wissenschaftliche Qualifikation erfordern.
 
 <sup>2</sup> Sie können nach Massgabe ihrer Qualifikation Lehraufträge in eigener Verantwortung wahrnehmen und Führungs- und Projektleitungsaufgaben übernehmen.
 
 #### Art. 18 Wissenschaftliche Assistentinnen und Assistenten <a id="art-18"></a>
 
-<sup>1</sup> Wissenschaftliche Assistentinnen und Assistenten wirken in den verschiedenen Leistungsbereichen bei Aufgaben und Projekten mit, welche eine wissenschaftliche Qualifikation erfordern. Das Anstellungsverhältnis ist befristet.
+<sup>1</sup> Wissenschaftliche Assistentinnen und Assistenten wirken bei Aufgaben und Projekten mit, welche eine wissenschaftliche Qualifikation erfordern. Das Anstellungsverhältnis ist befristet.
 
 #### Art. 19 Administrative und technische Mitarbeiterinnen und Mitarbeiter <a id="art-19"></a>
 
@@ -275,3 +277,9 @@ G 2013 443
 | 20.09.2013 | 01.08.2013 | Erlass | Erstfassung | G 2013 443 |
 | 11.06.2018 | 01.08.2018 | Art. 10 Abs. 1 | geändert | G 2018-044 |
 | 11.06.2018 | 01.08.2018 | Art. 10 Abs. 5 | geändert | G 2018-044 |
+| 26.06.2024 | 01.08.2024 | Art. 9 Abs. 2<sup>bis</sup> | eingefügt | G 2024-031 |
+| 26.06.2024 | 01.08.2024 | Art. 10 Abs. 2 | geändert | G 2024-031 |
+| 26.06.2024 | 01.08.2024 | Art. 11 Abs. 1 | geändert | G 2024-031 |
+| 26.06.2024 | 01.08.2024 | Art. 12 Abs. 1 | geändert | G 2024-031 |
+| 26.06.2024 | 01.08.2024 | Art. 17 Abs. 1 | geändert | G 2024-031 |
+| 26.06.2024 | 01.08.2024 | Art. 18 Abs. 1 | geändert | G 2024-031 |
