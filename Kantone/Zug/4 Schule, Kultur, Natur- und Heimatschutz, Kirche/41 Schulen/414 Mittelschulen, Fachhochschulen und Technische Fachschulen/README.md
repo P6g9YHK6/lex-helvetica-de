@@ -2,15 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.11](414.11%20Gesetz%20%C3%BCber%20die%20kantonalen%20Schulen.md) | Gesetz über die kantonalen Schulen |  | 2005-02-26 | 2020-08-01 ([ZG 2020/033](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2759/pdf_file)) |
-| [414.111](414.111%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Zug.md) | Verordnung über die Kantonsschule Zug |  | 2005-05-28 | 2020-08-01 |
-| [414.112](414.112%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Menzingen.md) | Verordnung über die Kantonsschule Menzingen |  | 2005-05-28 | 2020-08-01 |
 | [414.113](414.113%20Verordnung%20%C3%BCber%20die%20kantonalen%20Mittelschulen%20%28KMV%29.md) | Verordnung über die kantonalen Mittelschulen | KMV | 2024-08-01 | 2024-08-01 ([ZG 2024/043](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3110/pdf_file)) |
 | [414.121](414.121%20Reglement%20f%C3%BCr%20den%20Eintritt%20in%20die%20und%20den%20Wechsel%20zwischen%20den%20kantonalen%20Mittelschulen.md) | Reglement für den Eintritt in die und den Wechsel zwischen den kantonalen Mittelschulen |  | 2018-08-01 | 2020-08-01 ([ZG 2020/040](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2766/pdf_file)) |
 | [414.131](414.131%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Zug%20%28PO%20LZG%20KSZ%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Zug | PO LZG KSZ | 2004-08-01 | 2023-08-01 ([ZG 2023/042](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3018/pdf_file)) |
@@ -22,7 +20,6 @@
 | [414.164](414.164%20Absenzenordnung%20f%C3%BCr%20die%20kantonalen%20Gymnasien%2C%20die%20Fachmittelschule%20und%20die%20Wirtschaftsmittelschule%20%28AO%29.md) | Absenzenordnung für die kantonalen Gymnasien, die Fachmittelschule und die Wirtschaftsmittelschule | AO | 2015-08-01 | 2015-08-01 ([ZG 2015/028](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2373/pdf_file)) |
 | [414.17](414.17%20Disziplinarordnung%20f%C3%BCr%20die%20kantonalen%20Gymnasien%2C%20die%20Fachmittelschule%E2%80%A6.md) | Disziplinarordnung für die kantonalen Gymnasien, die Fachmittelschule und die Wirtschaftsmittelschule |  | 2014-08-01 | 2014-08-01 ([ZG 2014/041](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2309/pdf_file)) |
 | [414.185](414.185%20Reglement%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Reglement über die Brückenangebote |  | 2010-05-01 | 2024-06-21 ([ZG 2024/041](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3108/pdf_file)) |
-| [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2018-08-01 |
 | [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2023-08-01 ([ZG 2023/044](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3022/pdf_file)) |
 | [414.192](414.192%20Promotionsordnung%20f%C3%BCr%20die%20Fachmittelschule.md) | Promotionsordnung für die Fachmittelschule |  | 2005-08-01 | 2023-01-01 ([ZG 2022/053](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2957/pdf_file)) |
 | [414.22](414.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-08-01 | 2019-08-01 ([ZG 2021/075](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2899/pdf_file)) |
