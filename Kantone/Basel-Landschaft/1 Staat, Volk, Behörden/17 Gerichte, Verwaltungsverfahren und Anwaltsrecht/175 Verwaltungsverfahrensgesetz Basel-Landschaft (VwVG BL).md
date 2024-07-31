@@ -4,7 +4,7 @@ nr: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 short: "VwVG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/175"
-version_date: "2024-01-01"
+version_date: "2024-08-01"
 type: "Gesetz"
 adopted: "1988-06-13"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VwVG BL)
 
-Vom 13.06.1988 (Stand 01.01.2024)
+Vom 13.06.1988 (Stand 01.08.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -356,7 +356,8 @@ zu schaffen oder zu erhalten.
 
 - a. erstinstanzliche Verfügungen;
 - b. Verfügungen letztinstanzlicher Gemeindebehörden;
-- c. Verfügungen der Schulräte des Kantons und der Einwohnergemeinden;
+- b<sup>bis</sup>. Verfügungen der Schulräte der kommunalen Schulen, sofern sich die Einwohnergemeinde für ein Führungsmodell mit Schulrat entschieden hat
+- c. Verfügungen letztinstanzlicher Schulbehörden der kantonalen Schulen;
 - d. ...
 
 <sup>2</sup> Ist eine Verfügung durch Einsprache anfechtbar, unterliegt erst der Einspracheentscheid der Beschwerde.
@@ -386,13 +387,16 @@ zu schaffen oder zu erhalten.
 - c. Verfügungen kantonaler Kommissionen,
 - d. Verfügungen der Direktionen,
 - e. Verfügungen kantonaler Dienststellen und ihrer Ämter,
-- f. Verfügungen der übrigen Verwaltungsbehörden.
+- f. Verfügungen der übrigen Verwaltungsbehörden,
+- g. Verfügungen der Schulräte der kommunalen Schulen,
+- h. Verfügungen der Schulräte der kantonalen Schulen bei schülerinnen- und schülerbezogenen Entscheiden ausser Schulausschlüssen,
+- i. Verfügungen der Schulleitungen der kantonalen Schulen bei personalrechtlichen Entscheiden und Schulausschlüssen.
 
 <sup>2</sup> Unter Vorbehalt von Abs. 3 sind abweichende Vorschriften in anderen Erlassen, welche die Direktionen als Beschwerdeinstanz vorsehen, unbeachtlich.
 
 <sup>3</sup> Der Regierungsrat kann durch Verordnung seine Entscheidkompetenz für bestimmte Sachgebiete, in denen der Weiterzug an das Kantonsgericht möglich ist, an eine Direktion delegieren, sofern diese nicht erstinstanzlich verfügt hat.
 
-<sup>4</sup> Untere Beschwerdeinstanzen sind die Schulräte des Kantons und der Einwohnergemeinden. Ihre Verfügungen können an den Regierungsrat weitergezogen werden.
+<sup>4</sup> Untere Beschwerdeinstanzen sind die Schulräte der kommunalen Schulen, sofern sich die Einwohnergemeinde für ein Führungsmodell mit Schulrat entschieden hat, sowie die Schulräte bzw. die Schulleitungen der kantonalen Schulen. Verfügen sie als letztinstanzliche Schulbehörde, können ihre Verfügungen an den Regierungsrat weitergezogen werden.
 
 <sup>5</sup> Vorbehalten bleiben abweichende Vorschriften in anderen Erlassen, die Rekurskommissionen oder Verwaltungsbehörden als besondere Beschwerdeinstanzen oder Gerichte als einzige Beschwerdeinstanz vorsehen.
 
@@ -790,7 +794,7 @@ Fundstelle: GS 29.677
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/20970)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/20997)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -851,6 +855,17 @@ Fundstelle: GS 29.677
 | 10.09.2020 | 01.01.2022 | § 19 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.115 |
 | 10.09.2020 | 01.01.2022 | § 19 Abs. 4 | eingefügt | GS 2021.115 |
 | 10.09.2020 | 01.01.2022 | Anhang 1 | Name und Inhalt geändert | GS 2021.115 |
+| 15.09.2022 | 01.08.2024 | § 27 Abs. 1, Bst. c. | geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 29 Abs. 1, Bst. f. | geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 29 Abs. 1, Bst. g. | eingefügt | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 29 Abs. 1, Bst. h. | eingefügt | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 29 Abs. 1, Bst. i. | eingefügt | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 29 Abs. 4 | geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | Anhang 1 | Inhalt geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 27 Abs. 1, Bst. b<sup>bis</sup>. | eingefügt | GS 2023.018 |
+| 15.09.2022 | 01.08.2024 | § 27 Abs. 1, Bst. c. | geändert | GS 2023.018 |
+| 15.09.2022 | 01.08.2024 | § 29 Abs. 4 | geändert | GS 2023.018 |
+| 15.09.2022 | 01.08.2024 | Anhang 1 | Inhalt geändert | GS 2023.018 |
 | 26.01.2023 | 01.01.2024 | § 20a Abs. 5, Bst. i. | geändert | GS 2023.088 |
 | 26.01.2023 | 01.01.2024 | § 20a Abs. 5, Bst. j. | eingefügt | GS 2023.088 |
 | 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
