@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [321.916.3](321.916.3%20Kantonsratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20H%C3%A4user%2007A-07B%20des%20Kantonsspitals%20St.Gallen.md) | Kantonsratsbeschluss über den Neubau der Häuser 07A/07B des Kantonsspitals St.Gallen |  | 2014-12-01 | 2014-12-01 ([SG 2015-027](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1523/pdf_file)) |
 | [321.916.4](321.916.4%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erweiterung%20und%20Erneuerung%20des%20Hauses%2002%20am%20Kantonsspital%20St.Gallen.md) | Kantonsratsbeschluss über die Erweiterung und Erneuerung des Hauses 02 am Kantonsspital St.Gallen |  | 2017-01-31 | 2017-01-31 ([SG 2017-018](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1705/pdf_file)) |
 | [321.916.41](321.916.41%20Kantonsratsbeschluss%20%C3%BCber%20die%20Umsetzung%20der%20Erweiterung%20und%20Erneuerung%20des%20Hauses%2002%20am%E2%80%A6.md) | Kantonsratsbeschluss über die Umsetzung der Erweiterung und Erneuerung des Hauses 02 am Kantonsspital St.Gallen nach Übertragung der Spitalimmobilien |  | 2017-01-01 | 2017-01-01 |
-| [321.916.5](321.916.5%20Kantonsratsbeschluss%20%C3%BCber%20die%20Umwandlung%20von%20Baudarlehen%20des%20Kantonsspitals%20St.Gallen%E2%80%A6.md) | Kantonsratsbeschluss über die Umwandlung von Baudarlehen des Kantonsspitals St.Gallen in Eigenkapital |  | 2023-08-01 | 2023-08-01 |
 | [321.921.7](321.921.7%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20des%20Eigenkapitals%20der%20Spitalregion%20Rheintal%20Werdenberg%E2%80%A6.md) | Kantonsratsbeschluss über die Erhöhung des Eigenkapitals der Spitalregion Rheintal Werdenberg Sarganserland in Form einer Umwandlung von Kontokorrent-Darlehen |  | 2023-08-01 | 2023-08-01 |
 | [321.921.8](321.921.8%20Kantonsratsbeschluss%20%C3%BCber%20die%20Umwandlung%20von%20Baudarlehen%20der%20Spitalregion%20Rheintal%20Werdenberg%E2%80%A6.md) | Kantonsratsbeschluss über die Umwandlung von Baudarlehen der Spitalregion Rheintal Werdenberg Sarganserland in Eigenkapital |  | 2023-08-01 | 2023-08-01 |
 | [321.951.3](321.951.3%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erneuerung%20und%20Erweiterung%20des%20Spitals%20Grabs.md) | Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Grabs |  | 2014-12-01 | 2014-12-01 ([SG 2015-029](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1525/pdf_file)) |
