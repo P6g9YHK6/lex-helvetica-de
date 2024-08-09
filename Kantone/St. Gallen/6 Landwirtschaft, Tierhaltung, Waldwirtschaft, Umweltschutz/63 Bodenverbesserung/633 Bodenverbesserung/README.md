@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -21,5 +21,3 @@
 | [633.410](633.410%20Reglement%20der%20Linthebene-Melioration.md) | Reglement der Linthebene-Melioration |  | 2011-11-03 | 2018-01-01 ([SG 2018-024](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1780/pdf_file)) |
 | [633.81](633.81%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Strassenkorporation%20%C2%ABSuruggen-Flecken-Kellersegg%C2%BB.md) | Interkantonale Vereinbarung über die Strassenkorporation «Suruggen-Flecken-Kellersegg» |  | 1988-09-20 | 1988-09-20 |
 | [633.82](633.82%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Birt-Strassen-Korporation.md) | Interkantonale Vereinbarung über die Birt-Strassen-Korporation |  | 2018-09-25 | 2018-09-25 ([SG 2018-070](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1826/pdf_file)) |
-| [633.920](633.920%20Grossratsbeschluss%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Melioration%20Niederhelfenschwil.md) | Grossratsbeschluss über einen Staatsbeitrag an die Melioration Niederhelfenschwil |  | 1969-01-01 | 1969-01-01 |
-| [633.921](633.921%20Grossratsbeschluss%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Melioration%20Sennwald.md) | Grossratsbeschluss über einen Staatsbeitrag an die Melioration Sennwald |  | 1972-01-24 | 1972-01-24 |
