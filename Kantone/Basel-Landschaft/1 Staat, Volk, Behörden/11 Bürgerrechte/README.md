@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,3 +22,4 @@
 | [113.14](113.14%20Verordnung%20%C3%BCber%20den%20Heimatschein.md) | Verordnung über den Heimatschein |  | 2000-01-01 | 2013-03-01 |
 | [114](114%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20Integrationsbestimmungen%20des%20Bundesgesetzes%E2%80%A6%20%28Integrationsgesetz%29.md) | Gesetz über die Einführung der Integrationsbestimmungen des Bundesgesetzes über die Ausländerinnen und Ausländer | Integrationsgesetz | 2008-01-01 | 2008-01-01 |
 | [114.11](114.11%20Verordnung%20zum%20Integrationsgesetz%20%28Integrationsverordnung%29.md) | Verordnung zum Integrationsgesetz | Integrationsverordnung | 2008-01-01 | 2022-01-01 ([BL 2021.118](https://bl.clex.ch/api/de/change_documents/file_dictionaries/862/pdf_file)) |
+| [116](116%20Gesetz%20%C3%BCber%20die%20fr%C3%BChe%20Sprachf%C3%B6rderung%20%28GfS%29.md) | Gesetz über die frühe Sprachförderung | GfS | 2024-09-01 | 2024-09-01 ([BL 2024.031](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1125/pdf_file)) |
