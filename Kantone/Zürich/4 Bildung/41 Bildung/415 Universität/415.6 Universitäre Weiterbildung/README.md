@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,3 @@
 | [415.638](415.638%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20Executive%20Master%20in%20Art%20Market%20Studies%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Executive Master in Art Market Studies an der Philosophischen Fakultät der Universität Zürich |  | 2011-09-01 | 2015-07-01 |
 | [415.643](415.643%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20und%20DAS%20in%20Entwicklungsp%C3%A4diatrie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS und DAS in Entwicklungspädiatrie an der Medizinischen Fakultät der Universität Zürich |  | 2012-12-01 | 2012-12-01 |
 | [415.644](415.644%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20in%20Organizational%20Health%20Development%20sowie%20CAS%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS in Organizational Health Development sowie CAS, DAS und MAS in Work + Health an der Medizinischen Fakultä t der Universität Zürich und der Faculté de biologie et de médecine der Universität Lausanne |  | 2015-04-01 | 2015-04-01 |
-| [415.648](415.648%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20in%20Oraler%20Implantologie%20sowie%20DAS%20und%20MAS%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS in Oraler Implantologie sowie DAS und MAS in Oraler Implantologie an der Medizinischen Fakultät der Universität Zürich |  | 2017-06-01 | 2018-10-01 |
