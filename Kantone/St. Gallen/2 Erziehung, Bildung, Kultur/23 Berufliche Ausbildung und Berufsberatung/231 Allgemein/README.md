@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [231.1](231.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Berufsbildung%20%28EG-BB%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung | EG-BB | 2004-08-01 | 2020-06-01 ([SG 2020-002](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1964/pdf_file)) |
+| [231.1](231.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Berufsbildung%20%28EG-BB%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung | EG-BB | 2004-08-01 | 2024-09-01 ([SG 2024-025](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2365/pdf_file)) |
 | [231.11](231.11%20Berufsbildungsverordnung%20%28BBV%29.md) | Berufsbildungsverordnung | BBV | 2002-01-01 | 2024-05-01 ([SG 2024-011](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2349/pdf_file)) |
 | [231.12](231.12%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Berufsbildung.md) | Gebührentarif für die Berufsbildung |  | 2008-01-01 | 2024-01-01 ([SG 2023-070](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2320/pdf_file)) |
 | [231.13](231.13%20Vereinbarung%20%C3%BCber%20die%20Organisation%20der%20Lehrabschlusspr%C3%BCfungen%20durch%20den%20Kantonal%20St.Gallischen%E2%80%A6.md) | Vereinbarung über die Organisation der Lehrabschlussprüfungen durch den Kantonal St.Gallischen Gewerbeverband |  | 2005-08-01 | 2005-08-01 |
