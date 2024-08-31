@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -21,5 +21,6 @@
 | [293b](293b%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Schlierbach%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Schlierbach und Büron-Buttisholz-Grosswangen-Knutwil-Mauensee-Nottwil-Sursee-Triengen zu einem Betreibungskreis |  | 2016-09-11 | 2016-09-11 ([LU 2016-37](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2075/pdf_file)) |
 | [296a](296a%20Beschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Pfaffnau%20und%20Roggliswil%20zu%20einem%E2%80%A6.md) | Beschluss über die Vereinigung der Betreibungskreise Pfaffnau und Roggliswil zu einem Betreibungskreis |  | 1997-01-26 | 1997-01-26 |
 | [296e](296e%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Ballwil%20und%20Buchrain-Inwil%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Ballwil und Buchrain-Inwil zu einem Betreibungskreis |  | 2019-12-29 | 2019-12-29 ([LU 2019-073](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2416/pdf_file)) |
-| [297a](297a%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Bildung%20der%20Betreibungskreise%20Hitzkirch%E2%80%A6%20%281998%29.md) | Beschluss über die Genehmigung der Bildung der Betreibungskreise Hitzkirch, Hochdorf-Hohenrain-Römerswil und Aesch-Altwis-Ermensee-Schongau |  | 1998-11-27 | 2008-06-22 ([LU 2008-41](https://srl.lu.ch/api/de/change_documents/file_dictionaries/727/pdf_file)) |
+| [297a](297a%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Bildung%20der%20Betreibungskreise%20Hitzkirch%E2%80%A6.md) | Beschluss über die Genehmigung der Bildung der Betreibungskreise Hitzkirch, Hochdorf-Hohenrain-Römerswil und Aesch-Altwis-Ermensee-Schongau |  | 1998-11-27 | 2024-09-01 ([LU 2024-049](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2868/pdf_file)) |
+| [297e](297e%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Aesch-Ermensee-Schongau%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Aesch-Ermensee-Schongau und Hitzkirch zu einem Betreibungskreis |  | 2024-09-01 | 2024-09-01 ([LU 2024-049](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2868/pdf_file)) |
 | [298e](298e%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Alberswil-Ettiswil%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Alberswil-Ettiswil, Altbüron-Fischbach-Grossdietwil, Gettnau-Hergiswil-Luthern-Willisau, Ufhusen und Zell zu einem Betreibungskreis |  | 2016-09-11 | 2016-09-11 ([LU 2016-33](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2071/pdf_file)) |
