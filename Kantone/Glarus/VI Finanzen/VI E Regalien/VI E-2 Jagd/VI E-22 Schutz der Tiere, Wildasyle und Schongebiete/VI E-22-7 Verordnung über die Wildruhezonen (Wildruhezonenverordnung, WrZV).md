@@ -4,7 +4,7 @@ nr: "VI E/22/7"
 title: "Verordnung über die Wildruhezonen"
 short: "Wildruhezonenverordnung, WrZV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.22.7"
-version_date: "2023-08-01"
+version_date: "2024-09-01"
 type: "Verordnung"
 adopted: "2016-10-25"
 in_force_since: "2017-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Wildruhezonenverordnung, WrZV)
 
-Vom 25.10.2016 (Stand 01.08.2023)
+Vom 25.10.2016 (Stand 01.09.2024)
 
 Der Regierungsrat,
 
@@ -57,8 +57,8 @@ erlässt:
 
 | Wildruhezonen | Zeitraum |
 |---|---|
-| 1–9 | 21. Dezember bis 31. März |
-| 10–17, 33 | 21. Dezember bis 30. April |
+| 1–9, 33 | 21. Dezember bis 31. März |
+| 10–17 | 21. Dezember bis 30. April |
 | 18–27 | 21. Dezember bis 30. Juni |
 | 28, 29 | 1. April bis 30. Juni |
 | 30–32 | 1. September bis 31. Oktober |
@@ -130,7 +130,7 @@ SBE 2016 31/SBE 2017 09
 
 ## Anhänge
 
-- [Anhang 1: Wildruhezonenpläne VI E/22/7](https://gesetze.gl.ch/api/annex_document_dictionaries/384)
+- [Anhang 1: Wildruhezonenpläne VI E/22/7](https://gesetze.gl.ch/api/annex_document_dictionaries/476)
 
 ## Änderungstabelle - Nach Beschluss
 
@@ -140,6 +140,9 @@ SBE 2016 31/SBE 2017 09
 | 27.04.2021 | 01.10.2021 | Art. 3a | eingefügt | SBE 2021 12 |
 | 27.04.2021 | 01.10.2021 | Art. 5 Abs. 5 | eingefügt | SBE 2021 12 |
 | 27.04.2021 | 01.10.2021 | Anhang 1 | Inhalt geändert | SBE 2021 12 |
-| 06.07.2023 | 01.08.2023 | Art. 4 Abs. 1, Tabelle, "10–17, 33" | umbenannt | SBE 2023 30 |
+| 06.07.2023 | 01.08.2023 | Art. 4 Abs. 1, Tabelle, "10–17" | umbenannt | SBE 2023 30 |
 | 06.07.2023 | 01.08.2023 | Art. 6 Abs. 1, d. | geändert | SBE 2023 30 |
 | 06.07.2023 | 01.08.2023 | Anhang 1 | Inhalt geändert | SBE 2023 30 |
+| 13.08.2024 | 01.09.2024 | Art. 4 Abs. 1, Tabelle, "1–9, 33" | umbenannt | SBE 2024 17 |
+| 13.08.2024 | 01.09.2024 | Art. 4 Abs. 1, Tabelle, "10–17" | umbenannt | SBE 2024 17 |
+| 13.08.2024 | 01.09.2024 | Anhang 1 | Inhalt geändert | SBE 2024 17 |
