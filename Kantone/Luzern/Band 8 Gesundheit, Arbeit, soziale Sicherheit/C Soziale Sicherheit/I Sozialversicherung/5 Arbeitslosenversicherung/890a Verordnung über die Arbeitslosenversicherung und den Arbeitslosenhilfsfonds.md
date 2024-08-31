@@ -3,7 +3,7 @@ canton: "LU"
 nr: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 link: "https://srl.lu.ch/app/de/texts_of_law/890a"
-version_date: "2023-01-01"
+version_date: "2024-09-01"
 type: "Verordnung"
 adopted: "2002-11-05"
 in_force_since: "2006-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds
 
-vom 05.11.2002 (Stand 01.01.2023)
+vom 05.11.2002 (Stand 01.09.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -44,13 +44,13 @@ beschliesst:
 
 ### § 2 Arbeitsvermittlungsregionen <a id="art-2"></a>
 
-<sup>1</sup> Der Kanton ist in vier Arbeitsvermittlungsregionen eingeteilt:
+<sup>1</sup> Der Kanton ist in drei Arbeitsvermittlungsregionen eingeteilt:
 
-- a. Arbeitsvermittlungsregion I: bestehend aus der Gemeinde Luzern (exkl. Ortsteil Littau)
-- b. Arbeitsvermittlungsregion II: bestehend aus den Gemeinden Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Ortsteil Littau der Gemeinde Luzern, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Udligenswil, Vitznau, Weggis
+- a.
+- b. Arbeitsvermittlungsregion I: bestehend aus den Gemeinden Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Luzern, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Udligenswil, Vitznau, Weggis
 - c. …
-- d. Arbeitsvermittlungsregion III: bestehend aus den Gemeinden Altishofen, Beromünster, Büron, Dagmersellen, Egolzwil, Eich, Ettiswil, Geuensee, Hildisrieden, Knutwil, Mauensee, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon
-- e. Arbeitsvermittlungsregion IV: bestehend aus den Gemeinden Alberswil, Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt-Marbach, Fischbach, Flühli, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Menznau, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Willisau, Wolhusen, Zell
+- d. Arbeitsvermittlungsregion II: bestehend aus den Gemeinden Altishofen, Beromünster, Büron, Dagmersellen, Egolzwil, Eich, Ettiswil, Geuensee, Hildisrieden, Knutwil, Mauensee, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon
+- e. Arbeitsvermittlungsregion III: bestehend aus den Gemeinden Alberswil, Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt-Marbach, Fischbach, Flühli, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Menznau, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Willisau, Wolhusen, Zell
 
 ### § 3 Regionale Arbeitsvermittlungszentren <a id="art-3"></a>
 
@@ -153,3 +153,8 @@ G 2002 548
 | 28.02.2023 | 01.01.2023 | § 3 Abs. 2, c., 4. | geändert | G 2023-027 |
 | 28.02.2023 | 01.01.2023 | § 3 Abs. 2, c., 5. | geändert | G 2023-027 |
 | 28.02.2023 | 01.01.2023 | § 4 | aufgehoben | G 2023-027 |
+| 02.07.2024 | 01.09.2024 | § 2 Abs. 1 | geändert | G 2024-048 |
+| 02.07.2024 | 01.09.2024 | § 2 Abs. 1, a. | geändert | G 2024-048 |
+| 02.07.2024 | 01.09.2024 | § 2 Abs. 1, b. | geändert | G 2024-048 |
+| 02.07.2024 | 01.09.2024 | § 2 Abs. 1, d. | geändert | G 2024-048 |
+| 02.07.2024 | 01.09.2024 | § 2 Abs. 1, e. | geändert | G 2024-048 |
