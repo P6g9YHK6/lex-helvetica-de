@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [814.1](814.1%20Gesetz%20%C3%BCber%20den%20Umweltschutz%20%28kUSG%29.md) | Gesetz über den Umweltschutz | kUSG | 2006-03-31 | 2022-12-01 ([VS 2022-094](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1923/pdf_file)) |
-| [814.100](814.100%20Ausf%C3%BChrungsreglement%20der%20Bundesverordnung%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28RUVPV%29.md) | Ausführungsreglement der Bundesverordnung über die Umweltverträglichkeitsprüfung | RUVPV | 1997-01-01 | 2019-05-03 ([VS 2019-043](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/624/pdf_file)) |
+| [814.100](814.100%20Reglement%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28RUVP%29.md) | Reglement über die Umweltverträglichkeitsprüfung | RUVP | 1997-01-01 | 2024-09-01 ([VS RO/AGS 2024-075](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2470/pdf_file)) |
 | [814.101](814.101%20Beschluss%20%C3%BCber%20die%20Anwendung%20der%20Bundesverordnung%20%C3%BCber%20den%20Schutz%20vor%20St%C3%B6rf%C3%A4llen.md) | Beschluss über die Anwendung der Bundesverordnung über den Schutz vor Störfällen |  | 2005-09-09 | 2023-04-01 ([VS RO/AGS 2023-026](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2054/pdf_file)) |
 | [814.102](814.102%20Beschluss%20%C3%BCber%20das%20Abfallverbrennen%20im%20Freien.md) | Beschluss über das Abfallverbrennen im Freien |  | 2007-07-06 | 2007-07-06 |
 | [814.103](814.103%20Beschluss%20%C3%BCber%20den%20Wintersmog.md) | Beschluss über den Wintersmog |  | 2006-12-22 | 2006-12-22 |
