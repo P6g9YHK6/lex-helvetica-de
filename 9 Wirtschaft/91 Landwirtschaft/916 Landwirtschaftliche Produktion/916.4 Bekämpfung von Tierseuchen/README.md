@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2024-07-05 ([AS 2024 340](https://fedlex.data.admin.ch/eli/oc/2024/340)) |
+| [916.401.348.2](916.401.348.2%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Blauzungenkrankheit.md) | Verordnung des BLV vom 2. September 2024 über Massnahmen zur Verhinderung der Weiterverbreitung der Blauzungenkrankheit |  | 2024-09-03 | 2024-09-03 ([AS 2024 473](https://fedlex.data.admin.ch/eli/oc/2024/473)) |
 | [916.402](916.402%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Weiter-%20und%20Fortbildung%20der%20Personen%20im%20%C3%B6ffentlichen%20Veterin%C3%A4rwesen.md) | Verordnung vom 16. November 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen |  | 2012-01-01 | 2024-02-01 ([AS 2024 8](https://fedlex.data.admin.ch/eli/oc/2024/8)) |
 | [916.403](916.403%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20der%20Tiergesundheitsdienste%20%28TGDV%29.md) | Verordnung vom 7. Oktober 2020 über die Unterstützung der Tiergesundheitsdienste | TGDV | 2020-12-01 | 2020-12-01 ([AS 2020 4547](https://fedlex.data.admin.ch/eli/oc/2020/802)) |
 | [916.404.1](916.404.1%20Verordnung%20%C3%BCber%20die%20Identitas%20AG%20und%20die%20Tierverkehrsdatenbank%20%28IdTVD-V%29.md) | Verordnung vom 3. November 2021 über die Identitas AG und die Tierverkehrsdatenbank (IdTVD-V) | IdTVD-V | 2022-01-01 | 2024-01-01 ([AS 2021 751](https://fedlex.data.admin.ch/eli/oc/2021/751)) |
