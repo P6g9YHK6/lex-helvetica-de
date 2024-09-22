@@ -4,7 +4,7 @@ nr: "901"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://bl.clex.ch/app/de/texts_of_law/901"
-version_date: "2024-07-01"
+version_date: "2024-09-23"
 type: "Gesetz"
 adopted: "2008-02-21"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GesG)
 
-Vom 21.02.2008 (Stand 01.07.2024)
+Vom 21.02.2008 (Stand 23.09.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -360,7 +360,31 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Der Regierungsrat kann für einzelne Berufe die fachlichen Voraussetzungen für die Erteilung der Bewilligung näher regeln und Bestimmungen über die Berufsausübung und Befugnisse erlassen.
 
-### § 35c Beschränkung der Zulassung von Pflegefachpersonen und Organisationen, die Pflegefachpersonen beschäftigen <a id="art-35c"></a>
+### 3.7 Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
+
+#### § 35a Zulassung <a id="art-35a"></a>
+
+<sup>1</sup> Wer als Leistungserbringer im ambulanten Bereich zulasten der obligatorischen Krankenpflegeversicherung tätig sein will, bedarf einer Zulassung der Direktion und untersteht deren Aufsicht.
+
+<sup>2</sup> Die Voraussetzungen für die Erteilung der Zulassung richten sich nach dem Bundesrecht.
+
+<sup>3</sup> Die Zulassung kann mit Einschränkungen fachlicher, zeitlicher und räumlicher Art oder mit Auflagen oder Bedingungen verbunden werden, soweit dies für die Sicherung einer qualitativ hochstehenden, wirtschaftlichen und zweckmässigen Leistungserbringung erforderlich ist.
+
+<sup>4</sup> Ungenutzte Zulassungen verfallen nach 12 Monaten. Die Direktion entscheidet in begründeten Einzelfällen über Ausnahmen.
+
+<sup>5</sup> Der Regierungsrat regelt die Einzelheiten des Zulassungsverfahrens sowie die Meldepflichten der Inhaberinnen und Inhaber einer Zulassung. Er kann besondere Bestimmungen für Praxisübernahmen erlassen.
+
+#### § 35b Beschränkung der Anzahl Ärztinnen und Ärzte, die im ambulanten Bereich Leistungen erbringen <a id="art-35b"></a>
+
+<sup>1</sup> Der Regierungsrat legt in einem oder mehreren medizinischen Fachgebieten oder in bestimmten Regionen Höchstzahlen für Ärztinnen und Ärzte fest, die im ambulanten Bereich zulasten der obligatorischen Krankenpflegeversicherung Leistungen erbringen. Dabei strebt er eine bedarfsgerechte und wirtschaftliche Versorgung der Bevölkerung an und beachtet die Vorgaben des Bundesrechts.
+
+<sup>2</sup> Er kann die Möglichkeit vorsehen, dass die Direktion in Einzelfällen aufgrund der Versorgungssituation in einem Fachgebiet oder einer Region von den Höchstzahlen abweichen kann.
+
+<sup>3</sup> Er kann einen sofortigen Zulassungsstopp in einem bestimmten Fachgebiet anordnen, sofern die Voraussetzungen gemäss Art. 55a Abs. 6 KVG[^art_35b-1] erfüllt sind.
+
+[^art_35b-1]: [SR 832.10](https://db.clex.ch/link/Bund/832.10/de)
+
+#### § 35c Beschränkung der Zulassung von Pflegefachpersonen und Organisationen, die Pflegefachpersonen beschäftigen <a id="art-35c"></a>
 
 <sup>1</sup> Der Regierungsrat kann einen sofortigen Zulassungsstopp von Pflegefachpersonen und Organisationen, die Pflegefachpersonen beschäftigen, anordnen, sofern die Voraussetzungen gemäss Art. 55b KVG[^art_35c-1] erfüllt sind.
 
@@ -853,7 +877,7 @@ Fundstelle: GS 36.0808
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/21993)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/22560)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -981,5 +1005,9 @@ Fundstelle: GS 36.0808
 | 03.11.2022 | 01.01.2023 | § 75a Abs. 1 | geändert | GS 2023.007 |
 | 03.11.2022 | 01.01.2023 | § 75a Abs. 2<sup>bis</sup> | eingefügt | GS 2023.007 |
 | 03.11.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2023.007 |
+| 11.04.2024 | 23.09.2024 | Titel 3.7 | eingefügt | GS 2024.056 |
+| 11.04.2024 | 23.09.2024 | § 35a | eingefügt | GS 2024.056 |
+| 11.04.2024 | 23.09.2024 | § 35b | eingefügt | GS 2024.056 |
+| 11.04.2024 | 23.09.2024 | Anhang 1 | Inhalt geändert | GS 2024.056 |
 | 27.06.2024 | 01.07.2024 | § 35c | eingefügt | GS 2024.037 |
 | 27.06.2024 | 01.07.2024 | Anhang 1 | Inhalt geändert | GS 2024.037 |
