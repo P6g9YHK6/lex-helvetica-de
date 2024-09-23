@@ -4,7 +4,7 @@ nr: "263"
 title: "Geschäftsordnung für das Kantonsgericht des Kantons Luzern"
 short: "GOKG"
 link: "https://srl.lu.ch/app/de/texts_of_law/263"
-version_date: "2018-04-01"
+version_date: "2024-09-24"
 type: "Anderes"
 adopted: "2013-03-26"
 in_force_since: "2008-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GOKG)
 
-vom 26.03.2013 (Stand 01.04.2018)
+vom 26.03.2013 (Stand 24.09.2024)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -102,7 +102,7 @@ beschliesst:
 
 ### § 5 Präsidentenkonferenz <a id="art-5"></a>
 
-<sup>1</sup> Der Präsident oder die Präsidentin des Kantonsgerichtes bildet zusammen mit den Abteilungs- und Kammerpräsidien die Präsidentenkonferenz. Der Generalsekretär oder die Generalsekretärin wird bei Bedarf zur Beratung beigezogen.
+<sup>1</sup> Der Präsident oder die Präsidentin des Kantonsgerichts bildet zusammen mit dem Vizepräsidium und den Abteilungspräsidien die Präsidentenkonferenz. Der Generalsekretär oder die Generalsekretärin gehört der Präsidentenkonferenz mit beratender Stimme an. Er oder sie kann weitere Mitarbeiterinnen und Mitarbeiter des Generalsekretariats zur Unterstützung beiziehen.
 
 <sup>2</sup> Die Präsidentenkonferenz ist zuständig für
 
@@ -114,7 +114,7 @@ beschliesst:
 
 <sup>3</sup> Im Fall von Absatz 2b entscheiden die Präsidentinnen und Präsidenten der betroffenen Abteilungen nach Massgabe der Rechtsfrage, auf der das Schwergewicht der Entscheidung liegt. Bei Stimmenparität entscheidet der Präsident oder die Präsidentin des Kantonsgerichtes.
 
-<sup>4</sup> Mindestens zwei Präsidentinnen oder Präsidenten einer Abteilung oder einer Kammer können die Einberufung der Präsidentenkonferenz bewirken.
+<sup>4</sup> Mindestens zwei Präsidentinnen oder Präsidenten einer Abteilung können die Einberufung der Präsidentenkonferenz bewirken.
 
 ### § 6 Gesamtgericht: Zuständigkeit <a id="art-6"></a>
 
@@ -509,3 +509,5 @@ G 2013 101
 | 12.03.2018 | 01.04.2018 | § 14 Abs. 1, n. | eingefügt | G 2018-019 |
 | 12.03.2018 | 01.04.2018 | § 15 Abs. 1, e. | geändert | G 2018-019 |
 | 12.03.2018 | 01.04.2018 | § 15 Abs. 1, g. | geändert | G 2018-019 |
+| 24.09.2024 | 24.09.2024 | § 5 Abs. 1 | geändert | G 2024-060 |
+| 24.09.2024 | 24.09.2024 | § 5 Abs. 4 | geändert | G 2024-060 |
