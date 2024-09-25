@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [RiE 786.150](RiE%20786.150%20Geb%C3%BChrenreglement%20f%C3%BCr%20die%20Abfuhr%20und%20Vernichtung%20von%20Hauskehricht%20und%20Sperrgut.md) | Gebührenreglement für die Abfuhr und Vernichtung von Hauskehricht und Sperrgut |  | 2009-07-01 | 2009-07-01 |
 | [RiE 786.180](RiE%20786.180%20Reglement%20%C3%BCber%20die%20Verwendung%20von%20Mehrweggeschirr%20%28Reglement%20Mehrweggeschirr%29.md) | Reglement über die Verwendung von Mehrweggeschirr | Reglement Mehrweggeschirr | 2024-01-01 | 2024-01-01 ([BS RS-BS65-0000000268](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1505/pdf_file)) |
 | [RiE 789.100](RiE%20789.100%20Reglement%20f%C3%BCr%20die%20Naturschutzkommission%20des%20Gemeinderates%20Riehen.md) | Reglement für die Naturschutzkommission des Gemeinderates Riehen |  | 1991-04-18 | 1991-04-18 |
+| [RiE 789.150](RiE%20789.150%20Reglement%20f%C3%BCr%20die%20Kommission%20Lokale%20Agenda%202030%20f%C3%BCr%20nachhaltige%20Entwicklung.md) | Reglement für die Kommission Lokale Agenda 2030 für nachhaltige Entwicklung |  | 2024-09-26 | 2024-09-26 ([BS RS-BS65-0000000321](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1662/pdf_file)) |
 | [RiE 789.300](RiE%20789.300%20Reglement%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Biodiversit%C3%A4t%E2%80%A6%20%28Beitragsreglement%20Landwirtschaft%29.md) | Reglement über die Förderung der Biodiversität und Landschaftsqualität im Landwirtschaftsgebiet | Beitragsreglement Landwirtschaft | 2006-01-01 | 2022-04-18 ([BS RS-BS65-0000000173](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1302/pdf_file)) |
