@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 152](https://img.shields.io/badge/Erlasse-152-A3261F)
+![Erlasse: 151](https://img.shields.io/badge/Erlasse-151-A3261F)
 
 ## Erlasse
 
@@ -18,7 +18,7 @@
 | [790.404](790.404%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAndil%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Andil», Liesberg |  | 2007-01-01 | 2007-01-01 |
 | [790.405](790.405%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABChilpen%C2%BB%2C%20Diegten.md) | Verordnung über das Naturschutzgebiet «Chilpen», Diegten |  | 2007-05-01 | 2007-05-01 |
 | [790.406](790.406%20Regierungsratsverordnung%20%C3%BCber%20den%20Naturschutzweiher%20Brunnmatt%20in%20Bubendorf.md) | Regierungsratsverordnung über den Naturschutzweiher Brunnmatt in Bubendorf |  | 1979-09-18 | 1979-09-18 |
-| [790.407](790.407%20Regierungsratsverordnung%20%C3%BCber%209%20Naturschutzgebiete%20in%20Bretzwil.md) | Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil |  | 1998-08-01 | 1998-08-01 |
+| [790.407](790.407%20Regierungsratsverordnung%20%C3%BCber%209%20Naturschutzgebiete%20in%20Bretzwil.md) | Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil |  | 1998-08-01 | 2024-09-28 |
 | [790.408](790.408%20Regierungsratsverordnung%20%C3%BCber%202%20Naturschutzgebiete%20in%20Buus.md) | Regierungsratsverordnung über 2 Naturschutzgebiete in Buus |  | 1980-04-01 | 1980-04-01 |
 | [790.409](790.409%20Regierungsratsverordnung%20%C3%BCber%20das%20Naturschutzgebiet%20Herzogenmatt%20in%20Binningen.md) | Regierungsratsverordnung über das Naturschutzgebiet Herzogenmatt in Binningen |  | 1981-02-17 | 1981-02-17 |
 | [790.410](790.410%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABTal%C2%BB%2C%20Anwil%20und%20Rothenfluh.md) | Verordnung über das Naturschutzgebiet «Tal», Anwil und Rothenfluh |  | 2007-05-01 | 2007-05-01 |
@@ -56,9 +56,8 @@
 | [790.442](790.442%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSch%C3%B6ntalfluh-Spittelweid%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Schöntalfluh-Spittelweid», Langenbruck |  | 2013-01-01 | 2018-10-01 ([BL 2018.059](https://bl.clex.ch/api/de/change_documents/file_dictionaries/490/pdf_file)) |
 | [790.443](790.443%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWisenberg%C2%BB%2C%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Wisenberg», Häfelfingen |  | 2000-10-01 | 2007-01-01 |
 | [790.444](790.444%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABTeufleten%C2%BB%2C%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Teufleten», Häfelfingen |  | 2007-01-01 | 2007-01-01 |
-| [790.445](790.445%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMuniloch-Aletenfluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Muniloch-Aletenfluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
+| [790.445](790.445%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMuniloch-Aletenfluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Muniloch-Aletenfluh», Lauwil |  | 2007-01-01 | 2024-09-28 |
 | [790.446](790.446%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABDeigsberg%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Deigsberg», Lauwil |  | 2007-01-01 | 2007-01-01 |
-| [790.447](790.447%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABB%C3%BCrtenfluh-Arifluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Bürtenfluh-Arifluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
 | [790.448](790.448%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWischberg%C2%BB%2C%20Ormalingen%20und%20Rothenfluh.md) | Verordnung über das Naturschutzgebiet «Wischberg», Ormalingen und Rothenfluh |  | 2010-04-01 | 2010-04-01 |
 | [790.449](790.449%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABZangenweidli%C2%BB%2C%20Gelterkinden.md) | Verordnung über das Naturschutzgebiet «Zangenweidli», Gelterkinden |  | 2007-01-01 | 2007-01-01 |
 | [790.450](790.450%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABH%C3%A4xenbl%C3%A4tz-Brangboden%C2%BB%2C%20Bretzwil.md) | Verordnung über das Naturschutzgebiet «Häxenblätz-Brangboden», Bretzwil |  | 2007-01-01 | 2015-01-01 ([BL 2014.128](https://bl.clex.ch/api/de/change_documents/file_dictionaries/139/pdf_file)) |
