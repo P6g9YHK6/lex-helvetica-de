@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -37,9 +37,7 @@
 | [817.026.1](817.026.1%20Verordnung%20des%20BLV%20%C3%BCber%20die%20Einfuhr%20von%20Guarkernmehl%20mit%20Ursprung%20oder%20Herkunft%20Indien.md) | Verordnung des BLV vom 14. September 2015 über die Einfuhr von Guarkernmehl mit Ursprung oder Herkunft Indien |  | 2015-10-01 | 2021-02-01 ([AS 2021 42](https://fedlex.data.admin.ch/eli/oc/2021/42)) |
 | [817.032](817.032%20Verordnung%20%C3%BCber%20den%20mehrj%C3%A4hrigen%20nationalen%20Kontrollplan%20f%C3%BCr%20die%20Lebensmittelkette%E2%80%A6%20%28MNKPV%29.md) | Verordnung vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (MNKPV) | MNKPV | 2020-07-01 | 2024-02-01 ([AS 2024 10](https://fedlex.data.admin.ch/eli/oc/2024/10)) |
 | [817.041](817.041%20Verordnung%20des%20BLV%20%C3%BCber%20Einfuhrbeschr%C3%A4nkungen%20f%C3%BCr%20bestimmte%2C%20nicht%20sichere%20Lebensmittel.md) | Verordnung des BLV vom 25. August 2020 über Einfuhrbeschränkungen für bestimmte, nicht sichere Lebensmittel |  | 2020-10-01 | 2021-08-01 ([AS 2021 426](https://fedlex.data.admin.ch/eli/oc/2021/426)) |
-| [817.042](817.042%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Lebensmittelgesetzgebung%20%28LMVV%29.md) | Verordnung vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung (LMVV) | LMVV | 2020-07-01 | 2024-08-01 ([AS 2024 351](https://fedlex.data.admin.ch/eli/oc/2024/351)) |
-| [817.06](817.06%20Verordnung%20%C3%BCber%20Tabakerzeugnisse%20und%20Raucherwaren%20mit%20Tabakersatzstoffen%20%28Tabakverordnung%2C%20TabV%29.md) | Verordnung vom 27. Oktober 2004 über Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen (Tabakverordnung, TabV) | TabV | 2004-11-01 | 2019-09-15 ([AS 2019 2827](https://fedlex.data.admin.ch/eli/oc/2019/518)) |
-| [817.064](817.064%20Verordnung%20des%20EDI%20%C3%BCber%20kombinierte%20Warnhinweise%20auf%20Tabakprodukten.md) | Verordnung des EDI vom 10. Dezember 2007 über kombinierte Warnhinweise auf Tabakprodukten |  | 2008-01-01 | 2008-01-01 ([AS 2007 7111](https://fedlex.data.admin.ch/eli/oc/2007/930)) |
+| [817.042](817.042%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Lebensmittelgesetzgebung%20%28LMVV%29.md) | Verordnung vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung (LMVV) | LMVV | 2020-07-01 | 2024-10-01 ([AS 2024 491](https://fedlex.data.admin.ch/eli/oc/2024/491)) |
 | [817.190](817.190%20Verordnung%20%C3%BCber%20das%20Schlachten%20und%20die%20Fleischkontrolle%20%28VSFK%29.md) | Verordnung vom 16. Dezember 2016 über das Schlachten und die Fleischkontrolle (VSFK) | VSFK | 2017-05-01 | 2024-02-01 ([AS 2023 842](https://fedlex.data.admin.ch/eli/oc/2023/842)) |
 | [817.190.1](817.190.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Hygiene%20beim%20Schlachten%20%28VHyS%29.md) | Verordnung des EDI vom 23. November 2005 über die Hygiene beim Schlachten (VHyS) | VHyS | 2006-01-01 | 2024-02-01 ([AS 2024 1](https://fedlex.data.admin.ch/eli/oc/2024/1)) |
 | [817.45](817.45%20Verordnung%20%C3%BCber%20die%20Lebensmittelkontrolle%20in%20der%20Armee%20%28VLKA%29.md) | Verordnung vom 8. Dezember 1997 über die Lebensmittelkontrolle in der Armee (VLKA) | VLKA | 1998-01-01 | 2014-01-01 ([AS 2013 3041](https://fedlex.data.admin.ch/eli/oc/2013/594)) |
