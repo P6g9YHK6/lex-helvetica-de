@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [160.010](160.010%20Verordnung%20%C3%BCber%20die%20Urnenabstimmungen%20%28VUA%29.md) | Verordnung über die Urnenabstimmungen | VUA | 2005-03-21 | 2018-12-03 |
+| [160.010](160.010%20Verordnung%20%C3%BCber%20die%20Urnenabstimmungen%20%28VUA%29.md) | Verordnung über die Urnenabstimmungen | VUA | 2005-03-21 | 2024-10-01 ([AI 2024-24](https://ai.clex.ch/api/de/change_documents/file_dictionaries/383/pdf_file)) |
 | [160.011](160.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Beitragsleistung%20an%20die%20Kosten%20der%20Bezirke%E2%80%A6.md) | Standeskommissionsbeschluss über die Beitragsleistung an die Kosten der Bezirke für die eidgenössischen Abstimmungen |  | 2003-07-01 | 2003-07-01 |
 | [160.020](160.020%20Verordnung%20%C3%BCber%20ausserordentliche%20Urnenabstimmungen%20%28VaU%29.md) | Verordnung über ausserordentliche Urnenabstimmungen | VaU | 2021-02-08 | 2021-10-25 |
 | [160.110](160.110%20Verordnung%20%C3%BCber%20das%20Initiativverfahren%20%28VIV%29.md) | Verordnung über das Initiativverfahren | VIV | 2018-01-01 | 2021-02-08 |
