@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -12,7 +12,7 @@
 | [711.3](711.3%20Landumlegung/) | Landumlegung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="711.3%20Landumlegung/711.31%20Verordnung%20%C3%BCber%20Baulandumlegung%20und%20Grenzbereinigung.md">711.31</a> Verordnung über Baulandumlegung und Grenzbereinigung</details> |
 | [711.4](711.4%20Erschliessung/) | Erschliessung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="711.4%20Erschliessung/711.41%20Kantonale%20Verordnung%20%C3%BCber%20Grundeigent%C3%BCmerbeitr%C3%A4ge%20und%20-geb%C3%BChren%20%28GBV%29.md">711.41</a> Kantonale Verordnung über Grundeigentümerbeiträge und -gebühren</details> |
 | [711.5](711.5%20Natur-%20und%20Heimatschutz/) | Natur- und Heimatschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="711.5%20Natur-%20und%20Heimatschutz/711.515%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Fossilien%20und%20Mineralien.md">711.515</a> Verordnung über den Schutz von Fossilien und Mineralien</details> |
-| [711.6](711.6%20%C3%96ffentliche%20Bauvorschriften/) | Öffentliche Bauvorschriften | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="711.6%20%C3%96ffentliche%20Bauvorschriften/711.61%20Kantonale%20Bauverordnung%20%28KBV%29.md">711.61</a> Kantonale Bauverordnung<br>📄 <a href="711.6%20%C3%96ffentliche%20Bauvorschriften/711.63%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md">711.63</a> Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB)<br>📄 <a href="711.6%20%C3%96ffentliche%20Bauvorschriften/711.64%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md">711.64</a> Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe</details> |
+| [711.6](711.6%20%C3%96ffentliche%20Bauvorschriften/) | Öffentliche Bauvorschriften | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="711.6%20%C3%96ffentliche%20Bauvorschriften/711.61%20Kantonale%20Bauverordnung%20%28KBV%29.md">711.61</a> Kantonale Bauverordnung<br>📄 <a href="711.6%20%C3%96ffentliche%20Bauvorschriften/711.63%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md">711.63</a> Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB)<br>📄 <a href="711.6%20%C3%96ffentliche%20Bauvorschriften/711.64%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md">711.64</a> Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe<br>📄 <a href="711.6%20%C3%96ffentliche%20Bauvorschriften/711.65%20Verordnung%20%C3%BCber%20das%20elektronische%20Baugesuchsverfahren%20%28V-ElBau%29.md">711.65</a> Verordnung über das elektronische Baugesuchsverfahren</details> |
 
 ## Erlasse
 
