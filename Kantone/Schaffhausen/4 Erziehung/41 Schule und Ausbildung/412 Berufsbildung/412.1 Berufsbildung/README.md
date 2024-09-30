@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -14,12 +14,7 @@
 | [412.103](412.103%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20das%20Schul-%20bzw.%20Studiengeld%E2%80%A6%20%28Schulgeldbeitragsverordnung%29.md) | Verordnung über die Beiträge an das Schul- bzw. Studiengeld für den Besuch ausserkantonaler Schulen und Kurse im Bereich der Berufsbildung | Schulgeldbeitragsverordnung | 1995-08-01 | 2015-01-01 |
 | [412.104](412.104%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung | Berufsfachschulvereinbarung, BFSV | 2002-08-01 | 2007-08-28 |
 | [412.105](412.105%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Mitglieder%20des%20Berufsbildungsrates%20und%20der%20kantonalen%E2%80%A6.md) | Verordnung über die Entschädigung der Mitglieder des Berufsbildungsrates und der kantonalen Kommissionen im Bereich der Berufsbildung |  | 2021-01-01 | 2021-01-01 |
-| [412.106](412.106%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Kosten%20des%20Unterrichtes%E2%80%A6.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung | Landwirtschaftliche Schulgeldvereinbarung | 1998-09-01 | 1998-09-01 |
-| [412.107](412.107%20Beschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Beschluss über den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) |  | 2002-08-01 | 2007-08-28 |
 | [412.108](412.108%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2014-01-01 | 2014-01-01 |
-| [412.109](412.109%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%E2%80%A6%20%28HFSV%29.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) |  | 2014-01-01 | 2014-01-01 |
 | [412.110](412.110%20Beschluss%20betreffend%20die%20%C3%9Cbernahme%20der%20Tr%C3%A4gerschaft%20der%20Gewerblich-Industriellen%20Berufsschule%E2%80%A6.md) | Beschluss betreffend die Übernahme der Trägerschaft der Gewerblich-Industriellen Berufsschule Schaffhausen (GIBS) durch den Kanton Schaffhausen |  | 1985-01-01 | 1985-01-01 |
 | [412.120](412.120%20Beschluss%20betreffend%20die%20Eingliederung%20der%20Berufsschule%20%2BGF%2B%20in%20die%20Gewerblich-Industrielle%E2%80%A6.md) | Beschluss betreffend die Eingliederung der Berufsschule +GF+ in die Gewerblich-Industrielle Berufsschule Schaffhausen |  | 1988-01-01 | 1988-01-01 |
-| [412.160](412.160%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 1993-03-16 | 2005-12-17 |
-| [412.161](412.161%20Beschluss%20%C3%BCber%20die%20%C3%84nderung%20des%20Konkordats%20betreffend%20die%20Schweizerische%20Ingenieurschule%E2%80%A6.md) | Beschluss über die Änderung des Konkordats betreffend die Schweizerische Ingenieurschule für Landwirtschaft |  | 2006-01-01 | 2006-01-01 |
 | [412.190](412.190%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld%20%28IFM%29.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM) |  | 1991-11-13 | 1991-11-13 |
