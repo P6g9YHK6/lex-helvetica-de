@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [811.13](811.13%20Verordnung%20%C3%BCber%20die%20Gesundheitsfachpersonen.md) | Verordnung über die Gesundheitsfachpersonen |  | 2008-01-01 | 2019-06-01 |
 | [811.14](811.14%20Verordnung%20%C3%BCber%20die%20Heimaufsicht%20%28Heimverordnung%29.md) | Verordnung über die Heimaufsicht | Heimverordnung | 2008-01-01 | 2016-09-30 |
 | [811.15](811.15%20Vereinbarung%20%C3%BCber%20die%20Einsetzung%20der%20Ethikkommission%20Ostschweiz%20%28EKOS%29.md) | Vereinbarung über die Einsetzung der Ethikkommission Ostschweiz | EKOS | 2016-06-01 | 2016-06-01 |
+| [811.16](811.16%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Pflegeausbildung%20%28F%C3%B6rderverordnung%20Pflegeausbildung%2C%20F%C3%B6PA%29.md) | Verordnung über die Förderung der Pflegeausbildung | Förderverordnung Pflegeausbildung, FöPA | 2024-10-01 | 2024-10-01 |
