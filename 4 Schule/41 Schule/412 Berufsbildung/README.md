@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 259](https://img.shields.io/badge/Erlasse-259-A3261F)
+![Erlasse: 260](https://img.shields.io/badge/Erlasse-260-A3261F)
 
 ## Erlasse
 
@@ -241,6 +241,7 @@
 | [412.101.222.39](412.101.222.39%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Entwicklerin%20digitales%20Business-Entwickler%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 28. Oktober 2022 über die berufliche Grundbildung Entwicklerin digitales Business / Entwickler digitales Business mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2023-01-01 | 2023-01-01 ([AS 2022 674](https://fedlex.data.admin.ch/eli/oc/2022/674)) |
 | [412.101.222.40](412.101.222.40%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Praktikerin%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 10. Juli 2023 über die berufliche Grundbildung Praktikerin Hotellerie-Hauswirtschaft / Praktiker Hotellerie-Hauswirtschaft mit eidgenössischem Berufsattest (EBA) |  | 2023-10-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.222.41](412.101.222.41%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau%20Hotellerie-Hauswirtschaft-Fachmann%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 6. Juli 2023 über die berufliche Grundbildung Fachfrau Hotellerie-Hauswirtschaft / Fachmann Hotellerie-Hauswirtschaft mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2023-10-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
+| [412.101.222.42](412.101.222.42%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Zweirad-Assistentin%20EBA-Zweirad-Assistent%20EBA.md) | Verordnung des SBFI vom 13. August 2024 über die berufliche Grundbildung Zweirad-Assistentin EBA / Zweirad-Assistent EBA |  | 2024-10-01 | 2024-10-01 ([AS 2024 431](https://fedlex.data.admin.ch/eli/oc/2024/431)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6%20%282006%29.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2014-03-04 ([AS 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.243](412.101.243%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Qualifikationsverfahren%202022%20in%20den%20beruflichen%20Grundbildungen%E2%80%A6.md) | Verordnung des SBFI vom 18. März 2022 über die Qualifikationsverfahren 2022 in den beruflichen Grundbildungen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung Qualifikationsverfahren berufliche Grundbildung 2022) |  | 2022-04-01 | 2022-04-01 ([AS 2022 191](https://fedlex.data.admin.ch/eli/oc/2022/191)) |
 | [412.101.243](412.101.243%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Qualifikationsverfahren%20der%20beruflichen%20Grundbildung%202020%E2%80%A6.md) | Verordnung vom 16. April 2020 über die Durchführung der Qualifikationsverfahren der beruflichen Grundbildung 2020 im Zusammenhang mit dem Coronavirus (COVID-19-Verordnung Qualifikationsverfahren berufliche Grundbildung) |  | 2020-04-17 | 2020-04-17 ([AS 2020 1241](https://fedlex.data.admin.ch/eli/oc/2020/236)) |
