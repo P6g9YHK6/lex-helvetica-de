@@ -3,8 +3,8 @@ sr: "702"
 title: "Bundesgesetz vom 20. März 2015 über Zweitwohnungen (Zweitwohnungsgesetz, ZWG)"
 short: "ZWG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/886"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2015/886/20160101/de"
-version_date: "2016-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2015/886/20241001/de"
+version_date: "2024-10-01"
 type: "Bundesgesetz"
 adopted: "2015-03-20"
 in_force_since: "2016-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Zweitwohnungsgesetz, ZWG)
 
-vom 20. März 2015 (Stand am 1. Januar 2016)
+vom 20. März 2015 (Stand am 1. Oktober 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -23,7 +23,7 @@ gestützt auf die Artikel 75 und 75*b* der Bundesverfassung[^preamble-1], nach E
 
 beschliesst:
 
-[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 [^preamble-2]: [BBl **2014** 2287](https://fedlex.data.admin.ch/eli/fga/2014/409)
 
 ## 1. Kapitel: Allgemeine Bestimmungen
@@ -57,7 +57,7 @@ Dieses Gesetz regelt die Zulässigkeit des Baus neuer Wohnungen sowie der baulic
 
 <sup>4</sup> Eine Zweitwohnung im Sinne dieses Gesetzes ist eine Wohnung, die weder eine Erstwohnung ist noch einer Erstwohnung gleichgestellt ist.
 
-[^art_2-1]: [SR **431.02**](https://fedlex.data.admin.ch/eli/cc/2006/619)
+[^art_2-1]: [SR **431.02**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6950)
 
 ### Art. 3 Aufgaben und Kompetenzen der Kantone <a id="art-3"></a>
 
@@ -170,11 +170,15 @@ Eine altrechtliche Wohnung im Sinne dieses Gesetzes ist eine Wohnung, die am 11.
 
 <sup>1</sup> Altrechtliche Wohnungen sind unter Vorbehalt bestehender oder künftiger Nutzungsbeschränkungen des kantonalen oder kommunalen Rechts in der Art der Wohnnutzung frei.
 
-<sup>2</sup> Solche Wohnungen dürfen im Rahmen der vorbestandenen Hauptnutzfläche erneuert, umgebaut und wieder aufgebaut werden. Werden in diesem Rahmen zusätzliche Wohnungen geschaffen, so können diese bewilligt werden, ohne dass eine Nutzungsbeschränkung nach Artikel 7 Absatz 1 auferlegt werden muss. Die übrigen Voraussetzungen des Bundesrechts und des kantonalen Rechts bleiben vorbehalten.
+<sup>2</sup> Solche Wohnungen dürfen, ohne dass Nutzungsbeschränkungen nach Artikel 7 Absatz 1 auferlegt werden müssen, erneuert, umgebaut sowie abgebrochen und neu aufgebaut werden. Innerhalb der Bauzonen darf dabei die Hauptnutzfläche um maximal 30 Prozent der am 11. März 2012 vorbestehenden Hauptnutzfläche erweitert werden. In diesem Rahmen dürfen zusätzliche Wohnungen und Gebäude geschaffen werden.[^art_11-1]
 
-<sup>3</sup> Altrechtliche Wohnungen dürfen innerhalb der Bauzonen um maximal 30 Prozent der am 11. März 2012 vorbestehenden Hauptnutzfläche erweitert werden, sofern keine zusätzlichen Wohnungen geschaffen werden. Ausserhalb der Bauzonen bleiben Erweiterungen im Rahmen der Vorschriften über das Bauen ausserhalb der Bauzonen zulässig.
+<sup>3</sup> Übersteigt die Erweiterung einer bestehenden Wohnung das Mass von Absatz 2 zweiter Satz, so ist sie zulässig, wenn die Wohnung als Erstwohnung im Sinne von Artikel 7 Absatz 1 Buchstabe a oder als touristisch bewirtschaftete Wohnung im Sinne von Artikel 7 Absatz 1 Buchstabe b in Verbindung mit Artikel 7 Absatz 2 Buchstabe a oder b deklariert wird und die entsprechenden Bewilligungsvoraussetzungen erfüllt sind. Die Baubewilligungsbehörde ordnet in der Baubewilligung eine entsprechende Nutzungsbeschränkung an und weist unmittelbar nach Rechtskraft der Baubewilligung das Grundbuchamt an, die Nutzungsbeschränkung zum betreffenden Grundstück im Grundbuch anzumerken.[^art_11-2]
 
-<sup>4</sup> Übersteigen Erweiterungen das Mass nach Absatz 3, so sind sie zulässig, wenn die Wohnung als Erstwohnung im Sinne von Artikel 7 Absatz 1 Buchstabe a oder als touristisch bewirtschaftete Wohnung im Sinne von Artikel 7 Absatz 1 Buchstabe b in Verbindung mit Artikel 7 Absatz 2 Buchstabe a oder b deklariert wird und die entsprechenden Bewilligungsvoraussetzungen erfüllt sind. Die Baubewilligungsbehörde ordnet in der Baubewilligung eine entsprechende Nutzungsbeschränkung an und weist unmittelbar nach Rechtskraft der Baubewilligung das Grundbuchamt an, die Nutzungsbeschränkung zum betreffenden Grundstück im Grundbuch anzumerken.
+<sup>4</sup> Die übrigen Voraussetzungen des Bundesrechts und des kantonalen Rechts bleiben vorbehalten. Ausserhalb der Bauzonen beurteilt sich die Zulässigkeit von baulichen und nutzungsmässigen Änderungen nach den Bestimmungen der Raumplanungsgesetzgebung.[^art_11-3]
+
+[^art_11-1]: Fassung gemäss Ziff. I des BG vom 15. März 2024, in Kraft seit 1. Okt. 2024 ([AS **2024** 501](https://fedlex.data.admin.ch/eli/oc/2024/501); [BBl **2023** 1480](https://fedlex.data.admin.ch/eli/fga/2023/1480), [2025](https://fedlex.data.admin.ch/eli/fga/2023/2025)).
+[^art_11-2]: Fassung gemäss Ziff. I des BG vom 15. März 2024, in Kraft seit 1. Okt. 2024 ([AS **2024** 501](https://fedlex.data.admin.ch/eli/oc/2024/501); [BBl **2023** 1480](https://fedlex.data.admin.ch/eli/fga/2023/1480), [2025](https://fedlex.data.admin.ch/eli/fga/2023/2025)).
+[^art_11-3]: Fassung gemäss Ziff. I des BG vom 15. März 2024, in Kraft seit 1. Okt. 2024 ([AS **2024** 501](https://fedlex.data.admin.ch/eli/oc/2024/501); [BBl **2023** 1480](https://fedlex.data.admin.ch/eli/fga/2023/1480), [2025](https://fedlex.data.admin.ch/eli/fga/2023/2025)).
 
 #### Art. 12 Missbrauch und unerwünschte Entwicklungen <a id="art-12"></a>
 
@@ -232,7 +236,7 @@ Jeder Kanton bestimmt eine Behörde, die den Vollzug dieses Gesetzes beaufsichti
 
 <sup>4</sup> Erhalten Mitglieder der zuständigen Baubehörden oder deren Mitarbeiterinnen und Mitarbeiter in ihrer amtlichen Tätigkeit Kenntnis von Widerhandlungen, so sind sie verpflichtet, diese unverzüglich der Aufsichtsbehörde nach Artikel 15 zu melden.
 
-[^art_17-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_17-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ### Art. 18 Durchführung der amtlichen Massnahmen bei unrechtmässiger Nutzung <a id="art-18"></a>
 
@@ -254,8 +258,8 @@ Jeder Kanton bestimmt eine Behörde, die den Vollzug dieses Gesetzes beaufsichti
 
 <sup>2</sup> Im Weiteren richten sich die Zuständigkeit, das Verfahren und der Rechtsschutz unter Vorbehalt der Bestimmungen dieses Gesetzes nach dem Raumplanungsgesetz vom 22. Juni 1979[^art_20-2] und den dazugehörigen Ausführungsbestimmungen der Kantone.
 
-[^art_20-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
-[^art_20-2]: [SR **700**](https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573)
+[^art_20-1]: [SR **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)
+[^art_20-2]: [SR **700**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8351)
 
 ## 7. Kapitel: Strafbestimmungen
 
