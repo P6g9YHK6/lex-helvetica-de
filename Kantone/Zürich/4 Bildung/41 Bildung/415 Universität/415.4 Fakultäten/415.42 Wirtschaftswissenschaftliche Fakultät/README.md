@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [415.421](415.421%20Organisationsreglement%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28OrgR%20WWF%29.md) | Organisationsreglement der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich | OrgR WWF | 2000-01-26 | 2021-04-01 |
+| [415.421](415.421%20Organisationsreglement%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28OrgR%20WWF%29.md) | Organisationsreglement der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich | OrgR WWF | 2000-01-26 | 2024-10-01 |
 | [415.423.11](415.423.11%20Rahmenverordnung%20%C3%BCber%20die%20Bachelor-%20und%20Masterstudieng%C3%A4nge%E2%80%A6%20%28RVO%20WWF%29.md) | Rahmenverordnung über die Bachelor- und Masterstudiengänge an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich | RVO WWF | 2004-09-01 | 2022-08-01 |
 | [415.423.13](415.423.13%20Promotionsverordnung%20%C3%BCber%20das%20Doktorat%20in%20Wirtschaftswissenschaften%E2%80%A6.md) | Promotionsverordnung über das Doktorat in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2009-02-01 | 2013-02-01 |
 | [415.423.23](415.423.23%20Promotionsverordnung%20%C3%BCber%20das%20Doktorat%20in%20Informatik%20an%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%E2%80%A6.md) | Promotionsverordnung über das Doktorat in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2009-02-01 | 2012-05-01 |
