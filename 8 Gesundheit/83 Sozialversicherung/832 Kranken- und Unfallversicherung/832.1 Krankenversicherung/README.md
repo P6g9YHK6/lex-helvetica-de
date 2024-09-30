@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [832.10](832.10%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28KVG%29.md) | Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG) | KVG | 1996-01-01 | 2024-07-01 ([AS 2024 212](https://fedlex.data.admin.ch/eli/oc/2024/212)) |
+| [832.10](832.10%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28KVG%29.md) | Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG) | KVG | 1996-01-01 | 2024-10-01 ([AS 2024 458](https://fedlex.data.admin.ch/eli/oc/2024/458)) |
 | [832.102](832.102%20Verordnung%20%C3%BCber%20die%20Krankenversicherung%20%28KVV%29.md) | Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV) | KVV | 1996-01-01 | 2024-07-01 ([AS 2022 838](https://fedlex.data.admin.ch/eli/oc/2022/838)) |
 | [832.102.14](832.102.14%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Datens%C3%A4tze%20f%C3%BCr%20die%20Datenweitergabe%20zwischen%20Leistungserbringern%E2%80%A6.md) | Verordnung des EDI vom 20. November 2012 über die Datensätze für die Datenweitergabe zwischen Leistungserbringern und Versicherern |  | 2013-01-01 | 2023-07-01 ([AS 2023 313](https://fedlex.data.admin.ch/eli/oc/2023/313)) |
 | [832.102.15](832.102.15%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Reserven%20in%20der%20sozialen%20Krankenversicherung%20%28ResV-EDI%29.md) | Verordnung des EDI vom 18. Oktober 2011 über die Reserven in der sozialen Krankenversicherung (ResV-EDI) | ResV-EDI | 2012-01-01 | 2021-01-01 ([AS 2020 5161](https://fedlex.data.admin.ch/eli/oc/2020/894)) |
