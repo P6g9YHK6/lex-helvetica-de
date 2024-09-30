@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [641.811.911](641.811.911%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20kantonalen%20Beh%C3%B6rden%20f%C3%BCr%20den%20Vollzug%E2%80%A6.md) | Verordnung des EFD vom 5. Mai 2000 über die Entschädigung der kantonalen Behörden für den Vollzug der Schwerverkehrsabgabe |  | 2001-01-01 | 2001-01-01 ([AS 2000 2535](https://fedlex.data.admin.ch/eli/oc/2000/403)) |
 | [641.811.912](641.811.912%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Entsch%C3%A4digung%20des%20Bundesamt%20f%C3%BCr%20Zoll%20und%20Grenzsicherheit%20f%C3%BCr%20den%20Vollzug%E2%80%A6%20%282000%29.md) | Verordnung des EFD vom 5. Mai 2000 über die Entschädigung des Bundesamt für Zoll und Grenzsicherheit für den Vollzug der Schwerverkehrsabgabe |  | 2001-01-01 | - |
 | [641.811.912](641.811.912%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Entsch%C3%A4digung%20des%20Bundesamts%20f%C3%BCr%20Zoll%20und%20Grenzsicherheit%E2%80%A6.md) | Verordnung des EFD vom 12. März 2024 über die Entschädigung des Bundesamts für Zoll und Grenzsicherheit für den Vollzug der Schwerverkehrsabgabe |  | 2024-01-01 | 2024-05-01 ([AS 2024 592](https://fedlex.data.admin.ch/eli/oc/2024/592)) |
+| [641.814.2](641.814.2%20Verordnung%20des%20EFD%20%C3%BCber%20die%20H%C3%B6he%20des%20Entgelts%20f%C3%BCr%20Dienstleistungen%20von%20EETS-%20und%20NETS-Anbietern%E2%80%A6.md) | Verordnung des EFD vom 7. August 2024 über die Höhe des Entgelts für Dienstleistungen von EETS- und NETS-Anbietern im Zusammenhang mit der Erhebung der leistungsabhängigen Schwerverkehrsabgabe |  | 2024-10-01 | 2024-10-01 ([AS 2024 455](https://fedlex.data.admin.ch/eli/oc/2024/455)) |
