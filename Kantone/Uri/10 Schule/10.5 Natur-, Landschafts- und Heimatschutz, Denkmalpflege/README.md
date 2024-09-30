@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -27,4 +27,5 @@
 | [10.5126](10.5126%20Reglement%20%C3%BCber%20den%20Schutz%20der%20Aue%20Widen%20und%20weiterer%20Lebensr%C3%A4ume%20entlang%20der%20Furkareuss%E2%80%A6.md) | Reglement über den Schutz der Aue Widen und weiterer Lebensräume entlang der Furkareuss zwischen Realp und Hospental |  | 2024-10-01 | 2024-10-01 |
 | [10.5127](10.5127%20Reglement%20%C3%BCber%20den%20Schutz%20der%20Aue%20R%C3%BCti%20am%20Vordersch%C3%A4chen%20in%20der%20Gemeinde%20Untersch%C3%A4chen.md) | Reglement über den Schutz der Aue Rüti am Vorderschächen in der Gemeinde Unterschächen |  | 2023-05-01 | 2023-05-01 |
 | [10.5131](10.5131%20Reglement%20%C3%BCber%20den%20Schutz%20wildwachsender%20Pilze.md) | Reglement über den Schutz wildwachsender Pilze |  | 1995-04-01 | 2007-05-01 |
+| [10.5134](10.5134%20Reglement%20%C3%BCber%20den%20Schutz%20des%20Amphibienlaichgebiets%20Bodenwald%20in%20der%20Gemeinde%20Attinghausen.md) | Reglement über den Schutz des Amphibienlaichgebiets Bodenwald in der Gemeinde Attinghausen |  | 2024-10-01 | 2024-10-01 |
 | [10.5135](10.5135%20Reglement%20%C3%BCber%20den%20Schutz%20des%20BLN-Objekts%20Scheidn%C3%B6ssli%20und%20angrenzender%20Lebensr%C3%A4ume%20in%20der%20Gemeinde%E2%80%A6.md) | Reglement über den Schutz des BLN-Objekts Scheidnössli und angrenzender Lebensräume in der Gemeinde Erstfeld |  | 2024-07-01 | 2024-07-01 |
