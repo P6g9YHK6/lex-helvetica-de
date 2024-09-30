@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [850.1](850.1%20Gesetz%20%C3%BCber%20die%20Eingliederung%20und%20die%20Sozialhilfe.md) | Gesetz über die Eingliederung und die Sozialhilfe | GES | 2005-01-01 | 2022-01-01 ([VS 2021-157](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1654/pdf_file)) |
 | [850.100](850.100%20Verordnung%20%C3%BCber%20die%20Eingliederung%20und%20die%20Sozialhilfe%20%28VES%29.md) | Verordnung über die Eingliederung und die Sozialhilfe | VES | 2005-01-07 | 2024-10-01 ([VS RO/AGS 2024-110](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2564/pdf_file)) |
+| [850.101](850.101%20Reglement%20%C3%BCber%20die%20Verwendung%20des%20Fonds%20f%C3%BCr%20die%20soziale%20und%20berufliche%20Integration%20%28RFSBI%29.md) | Reglement über die Verwendung des Fonds für die soziale und berufliche Integration | RFSBI | 2024-10-01 | 2024-10-01 ([VS RO/AGS 2024-112](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2570/pdf_file)) |
 | [850.110](850.110%20Beschluss%20%C3%BCber%20die%20Betreuung%20von%20Personen%20aus%20dem%20Asylbereich%20im%20Kanton%20Wallis.md) | Beschluss über die Betreuung von Personen aus dem Asylbereich im Kanton Wallis |  | 2004-04-01 | 2008-01-01 |
 | [850.2](850.2%20Gesetz%20%C3%BCber%20die%20Harmonisierung%20der%20Finanzierung%20der%20Sozialsysteme%20sowie%20der%20Systeme%E2%80%A6%20%28HarmG%29.md) | Gesetz über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung | HarmG | 2005-01-01 | 2015-01-01 |
 | [850.200](850.200%20Reglement%20%C3%BCber%20die%20Harmonisierung%20der%20Finanzierung%20der%20Sozialsysteme%20sowie%20der%20Systeme%E2%80%A6.md) | Reglement über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung |  | 2005-01-01 | 2005-01-01 |
