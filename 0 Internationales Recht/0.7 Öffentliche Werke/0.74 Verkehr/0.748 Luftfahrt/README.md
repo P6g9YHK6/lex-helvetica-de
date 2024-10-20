@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 196](https://img.shields.io/badge/Erlasse-196-A3261F)
+![Erlasse: 197](https://img.shields.io/badge/Erlasse-197-A3261F)
 
 ## Erlasse
 
@@ -66,7 +66,8 @@
 | [0.748.127.192.94](0.748.127.192.94%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kuba%20%C3%BCber%20den%20Luftlinienverkehr%20%282000%29.md) | Abkommen vom 19. Oktober 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kuba über den Luftlinienverkehr (mit Anhang) |  | 2005-11-14 | 2005-11-14 ([AS 2006 2139](https://fedlex.data.admin.ch/eli/oc/2006/346)) |
 | [0.748.127.193.14](0.748.127.193.14%20Vereinbarung%20%C3%BCber%20Luftverkehrslinien%20mit%20D%C3%A4nemark%20%281950%29.md) | Vereinbarung vom 22. Juni 1950 über Luftverkehrslinien zwischen der Schweiz und Dänemark |  | 1951-05-11 | 1997-02-12 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.193.16](0.748.127.193.16%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Dschibuti%20%C3%BCber%20den%20Luftlinienverkehr%20%281999%29.md) | Abkommen vom 25. März 1999 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Dschibuti über den Luftlinienverkehr (mit Anhang) |  | 2000-07-08 | 2000-07-08 ([AS 2002 2698](https://fedlex.data.admin.ch/eli/oc/2002/388)) |
-| [0.748.127.193.18](0.748.127.193.18%20Abkommen%20mit%20der%20Regierung%20der%20Dominikanischen%20Republik%20%28Luftverkehr%29.md) | Abkommen vom 7. Dezember 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der Dominikanischen Republik (Luftverkehr) (mit Anhang) |  | 2006-01-24 | 2006-01-24 ([AS 2006 657](https://fedlex.data.admin.ch/eli/oc/2006/94)) |
+| [0.748.127.193.18](0.748.127.193.18%20Abkommen%20mit%20der%20Regierung%20der%20Dominikanischen%20Republik%20%28Luftverkehr%29%20%282000%29.md) | Abkommen vom 7. Dezember 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der Dominikanischen Republik (Luftverkehr) (mit Anhang) |  | 2006-01-24 | - |
+| [0.748.127.193.18](0.748.127.193.18%20Abkommen%20mit%20der%20Regierung%20der%20Dominikanischen%20Republik%20%C3%BCber%20den%20Luftlinienverkehr%20%282024%29.md) | Abkommen vom 21. Oktober 2024 zwischen dem Schweizerischen Bundesrat und der Regierung der Dominikanischen Republik über den Luftlinienverkehr |  | 2024-10-21 | 2024-10-21 ([AS 2025 81](https://fedlex.data.admin.ch/eli/oc/2025/81)) |
 | [0.748.127.193.21](0.748.127.193.21%20Abkommen%20mit%20der%20Arabischen%20Republik%20%C3%84gypten%20%C3%BCber%20den%20Luftlinienverkehr%20%281995%29.md) | Abkommen vom 30. Juli 1995 zwischen der Schweizerischen Eidgenossenschaft und der Arabischen Republik Ägypten über den Luftlinienverkehr (mit Anhang) |  | 1997-12-23 | 1997-12-23 ([AS 2001 2495](https://fedlex.data.admin.ch/eli/oc/2001/369)) |
 | [0.748.127.193.251](0.748.127.193.251%20Abkommen%20mit%20den%20Vereinigten%20Arabischen%20Emiraten%20%C3%BCber%20den%20Luftlinienverkehr%20zwischen%20ihren%E2%80%A6%20%282017%29.md) | Abkommen vom 7. Dezember 2017 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Arabischen Emiraten über den Luftlinienverkehr zwischen ihren Gebieten und darüber hinaus (mit Anhang) |  | 2017-12-07 | 2023-12-05 ([AS 2025 241](https://fedlex.data.admin.ch/eli/oc/2025/241)) |
 | [0.748.127.193.27](0.748.127.193.27%20Abkommen%20mit%20der%20Republik%20Ecuador%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281974%29.md) | Abkommen vom 6. Mai 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Ecuador über den regelmässigen Luftverkehr |  | 1976-02-23 | 1976-02-23 ([AS 1976 757](https://fedlex.data.admin.ch/eli/oc/1976/757_757_757)) |
