@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [914.12](914.12%20Verordnung%20%C3%BCber%20die%20Berufe%20im%20Gesundheitswesen.md) | Verordnung über die Berufe im Gesundheitswesen |  | 2009-04-01 | 2018-11-01 ([BL 2018.066](https://bl.clex.ch/api/de/change_documents/file_dictionaries/512/pdf_file)) |
 | [915](915%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Ausbildung%20im%20Bereich%20der%20Pflege%20%28EG%20BGFAP%29.md) | Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege | EG BGFAP | 2024-07-01 | 2024-07-01 ([BL 2024.037](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1131/pdf_file)) |
 | [915.11](915.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Ausbildung%20im%20Bereich%E2%80%A6.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege | Verordnung Ausbildungsförderung Pflege, Vo EG BGFAP | 2022-04-01 | 2024-07-01 ([BL 2024.040](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1134/pdf_file)) |
+| [915.111](915.111%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Kantone%20Basel-Stadt%20und%20Basel-Landschaft%20bei%20der%20Gew%C3%A4hrung%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit der Kantone Basel-Stadt und Basel-Landschaft bei der Gewährung von Ausbildungsbeiträgen im Pflegebereich |  | 2024-10-22 | 2024-10-22 ([BL 2026.042](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1301/pdf_file)) |
