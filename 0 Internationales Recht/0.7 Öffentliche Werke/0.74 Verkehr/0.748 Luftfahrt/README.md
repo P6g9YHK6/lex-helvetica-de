@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 197](https://img.shields.io/badge/Erlasse-197-A3261F)
+![Erlasse: 198](https://img.shields.io/badge/Erlasse-198-A3261F)
 
 ## Erlasse
 
@@ -145,6 +145,7 @@
 | [0.748.127.196.67](0.748.127.196.67%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Ruanda%20%C3%BCber%20den%20Luftlinienverkehr%20%282017%29.md) | Abkommen vom 22. Mai 2017 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Ruanda über den Luftlinienverkehr (mit Anhang) |  | 2020-05-26 | 2020-05-26 ([AS 2020 3525](https://fedlex.data.admin.ch/eli/oc/2020/622)) |
 | [0.748.127.196.81](0.748.127.196.81%20Abkommen%20mit%20der%20Republik%20Senegal%20%C3%BCber%20den%20Luftverkehr%20%281963%29.md) | Abkommen vom 23. Januar 1963 zwischen der Schweiz und der Republik Senegal über den Luftverkehr |  | 1964-09-07 | 1983-10-12 ([AS 1963 1126](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.196.83](0.748.127.196.83%20Abkommen%20mit%20der%20Republik%20Seychellen%20%C3%BCber%20den%20Luftlinienverkehr%20%281995%29.md) | Abkommen vom 2. November 1995 zwischen der Schweiz und der Republik Seychellen über den Luftlinienverkehr (mit Anhang) |  | 2004-02-02 | 2004-02-02 ([AS 2005 1909](https://fedlex.data.admin.ch/eli/oc/2005/324)) |
+| [0.748.127.196.85](0.748.127.196.85%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Sierra%20Leone%20%C3%BCber%20den%20Luftlinienverkehr%20%282024%29.md) | Abkommen vom 24. Oktober 2024 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Sierra Leone über den Luftlinienverkehr |  | 2024-10-24 | 2024-10-24 ([AS 2025 86](https://fedlex.data.admin.ch/eli/oc/2025/86)) |
 | [0.748.127.196.89](0.748.127.196.89%20Abkommen%20mit%20der%20Republik%20von%20Singapur%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20zwischen%20ihren%E2%80%A6%20%281969%29.md) | Abkommen vom 28. Februar 1969 zwischen der Schweizerischen Eidgenossenschaft und der Republik von Singapur über den regelmässigen Luftverkehr zwischen ihren Gebieten und darüber hinaus |  | 1971-05-14 | 2005-09-15 ([AS 1971 1632](https://fedlex.data.admin.ch/eli/oc/1971/1632_1632_1632)) |
 | [0.748.127.196.90](0.748.127.196.90%20Abkommen%20mit%20der%20Regierung%20der%20Slowakischen%20Republik%20%C3%BCber%20den%20Luftlinienverkehr%20%281997%29.md) | Abkommen vom 13. November 1997 zwischen dem schweizerischen Bundesrat und der Regierung der Slowakischen Republik über den Luftlinienverkehr (mit Anhang) |  | 1998-06-26 | 1998-06-26 ([AS 2001 1413](https://fedlex.data.admin.ch/eli/oc/2001/202)) |
 | [0.748.127.196.91](0.748.127.196.91%20Abkommen%20mit%20der%20Republik%20Slowenien%20%C3%BCber%20den%20Luftlinienverkehr%20%281992%29.md) | Abkommen vom 4. Dezember 1992 zwischen der Schweizerischen Eidgenossenschaft und der Republik Slowenien über den Luftlinienverkehr (mit Anhang) |  | 1997-03-25 | 1997-03-25 ([AS 2002 2517](https://fedlex.data.admin.ch/eli/oc/2002/340)) |
