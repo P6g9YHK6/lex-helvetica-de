@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [257.110](257.110%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20polizeilichen%20Ermittlungsverfahrens%20bei%20Vergehen%E2%80%A6.md) | Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen |  | 2005-07-01 | 2024-04-01 ([BS RS-BS45-0000000878](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1572/pdf_file)) |
 | [257.113](257.113%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20zur%20Erhebung%20von%20bundesrechtlichen%20Ordnungsbussen.md) | Verordnung über die Zuständigkeiten zur Erhebung von bundesrechtlichen Ordnungsbussen |  | 2020-01-01 | 2020-01-01 ([BS RS-BS45-0000000158](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/792/pdf_file)) |
 | [257.115](257.115%20Verordnung%20%C3%BCber%20das%20kantonale%20Ordnungsbussenverfahren%20%28Kantonale%20Ordnungsbussenverordnung%2C%20KOBV%29.md) | Verordnung über das kantonale Ordnungsbussenverfahren | Kantonale Ordnungsbussenverordnung, KOBV | 2006-01-01 | 2021-09-01 ([BS RS-BS45-0000000500](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1174/pdf_file)) |
+| [257.118](257.118%20Verordnung%20betreffend%20Betteln%20an%20neuralgischen%20und%20besonders%20sensiblen%20%C3%96rtlichkeiten%20%28Bettelverordnung%29.md) | Verordnung betreffend Betteln an neuralgischen und besonders sensiblen Örtlichkeiten | Bettelverordnung | 2024-11-21 | 2024-11-21 ([BS RS-BS45-0000001003](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1682/pdf_file)) |
 | [257.120](257.120%20Verordnung%20%C3%BCber%20die%20Zusammensetzung%2C%20Organisation%20und%20Befugnisse%20der%20Staatsanwaltschaft.md) | Verordnung über die Zusammensetzung, Organisation und Befugnisse der Staatsanwaltschaft |  | 1998-01-01 | 2024-08-29 ([BS RS-BS45-0000000981](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1651/pdf_file)) |
 | [257.135](257.135%20Verordnung%20%C3%BCber%20dauernd%20bestellte%20und%20amtliche%20Sachverst%C3%A4ndige%20im%20Strafverfahren.md) | Verordnung über dauernd bestellte und amtliche Sachverständige im Strafverfahren |  | 2011-01-01 | 2011-01-01 |
 | [257.140](257.140%20Verordnung%20%C3%BCber%20das%20Informatiksystem%20der%20Staatsanwaltschaft.md) | Verordnung über das Informatiksystem der Staatsanwaltschaft |  | 2005-12-22 | 2023-05-01 ([BS RS-BS45-0000000756](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1444/pdf_file)) |
