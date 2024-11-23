@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [101.000](101.000%20Verfassung%20des%20Kantons%20Schaffhausen.md) | Verfassung des Kantons Schaffhausen |  | 2005-01-01 | 2020-02-09 |
+| [101.000](101.000%20Verfassung%20des%20Kantons%20Schaffhausen.md) | Verfassung des Kantons Schaffhausen |  | 2005-01-01 | 2024-11-24 ([SH 2025-33](https://rechtsbuch.sh.ch/api/de/change_documents/file_dictionaries/69/pdf_file)) |
