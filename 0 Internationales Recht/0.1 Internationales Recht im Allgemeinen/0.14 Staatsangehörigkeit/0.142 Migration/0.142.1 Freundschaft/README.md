@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 245](https://img.shields.io/badge/Erlasse-245-A3261F)
+![Erlasse: 246](https://img.shields.io/badge/Erlasse-246-A3261F)
 
 ## Bereiche
 
@@ -111,6 +111,7 @@
 | [0.142.113.329](0.142.113.329%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Spanien%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%28mit%20Prot.%20und%20Anh%C3%A4ngen%29.md) | Abkommen vom 17. November 2003 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Spanien über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Prot. und Anhängen) |  | 2005-01-12 | 2005-01-12 ([AS 2005 737](https://fedlex.data.admin.ch/eli/oc/2005/91)) |
 | [0.142.113.342](0.142.113.342%20Vereinbarung%20mit%20der%20Regierung%20der%20Republik%20Estland%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281998%29.md) | Vereinbarung vom 29. Januar 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Estland über die gegenseitige Aufhebung der Visumpflicht |  | 1998-02-28 | 1998-02-28 ([AS 2000 1921](https://fedlex.data.admin.ch/eli/oc/2000/295)) |
 | [0.142.113.349](0.142.113.349%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Estland%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 29. Januar 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Estland über die Rückübernahme von Personen mit unbefugtem Aufenthalt (Rückübernahmeabkommen) (mit Prot.) |  | 1998-03-01 | 1998-03-01 ([AS 2000 1924](https://fedlex.data.admin.ch/eli/oc/2000/296)) |
+| [0.142.113.367](0.142.113.367%20Abkommen%20mit%20der%20Regierung%20der%20Vereinigten%20Staaten%20von%20Amerika%20%C3%BCber%20den%20Austausch%E2%80%A6%20%282024%29.md) | Abkommen vom 11. Oktober 2024 zwischen dem Schweizerischen Bundesrat und der Regierung der Vereinigten Staaten von Amerika über den Austausch von Praktikantinnen und Praktikanten sowie jungen Berufsleuten |  | 2024-11-30 | 2024-11-30 ([AS 2024 613](https://fedlex.data.admin.ch/eli/oc/2024/613)) |
 | [0.142.113.411](0.142.113.411%20Freundschafts-%20und%20Handelsvertrag%20mit%20%C3%84thiopien%20%28mit%20Schlussprotokoll%29.md) | Freundschafts- und Handelsvertrag vom 24. Mai 1933 zwischen der Schweiz und Äthiopien (mit Schlussprotokoll) |  | 1934-09-21 | 1934-09-21 ([AS 50 624](https://fedlex.data.admin.ch/eli/oc/50/624_644_704)) |
 | [0.142.113.451](0.142.113.451%20Vertrag%20mit%20Finnland%20betreffend%20die%20Behandlung%20der%20Staatsangeh%C3%B6rigen%E2%80%A6%20%28mit%20Zusatzprotokoll%29.md) | Vertrag vom 7. Mai 1935 zwischen der Schweiz und Finnland betreffend die Behandlung der Staatsangehörigen und der Gesellschaften, Genossenschaften und Vereine des anderen Landes (mit Zusatzprotokoll) |  | 1936-01-28 | 1936-01-28 ([AS 52 54](https://fedlex.data.admin.ch/eli/oc/52/54_54_54)) |
 | [0.142.113.457](0.142.113.457%20Vereinbarung%20mit%20Finnland%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281951%29.md) | Vereinbarung vom 7. Dezember 1951 zwischen der Schweiz und Finnland über den Austausch von Stagiaires |  | 1951-12-07 | 1951-12-07 ([AS 1985 1239](https://fedlex.data.admin.ch/eli/oc/1985/1239_1239_1239)) |
