@@ -4,7 +4,7 @@ nr: "252"
 title: "Verordnung des Obergerichtes über die Geschäftsführung der Grundbuchämter und die Einführung des eidgenössischen Grundbuches"
 short: "Kantonale Grundbuchverordnung"
 link: "https://www.lexfind.ch/fe/de/tol/22408"
-version_date: "2016-07-01"
+version_date: "2024-12-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -237,7 +237,7 @@ Bevor die Pfandtitel ausgehändigt werden, sind die Einträge zu revidieren (§�
 
 <sup>2</sup> Begründeten Gesuchen um raschere Aushändigung eines Pfandtitels ist nach Möglichkeit zu entsprechen.[^n15]
 
-<sup>3</sup> . . . [^n13]
+<sup>3</sup> . . . <sup>13</sup>
 
 ###### § 24.[^n13] <a id="art-24"></a>
 
@@ -335,7 +335,7 @@ Vor der Aufnahme eines neuen Gebäudes in das Grundbuch hat sich der Grundbuchve
 
 <sup>1</sup> Das ersuchende Amt stellt die Pfandtitel aus und lässt sie von den andern Grundbuchverwaltern mitunterzeichnen.
 
-<sup>2</sup> . . . [^n13]
+<sup>2</sup> . . . <sup>13</sup>
 
 ###### § 35 a.[^n13] <a id="art-35a"></a>
 
@@ -347,29 +347,43 @@ Vor der Aufnahme eines neuen Gebäudes in das Grundbuch hat sich der Grundbuchve
 
 Der Gemeinderat (Bauamt) am Orte der gelegenen Sache ist die zuständige Behörde zur Ausstellung der amtlichen Bestätigung, dass die zu Sonderrecht ausgeschiedenen Räume einer im Stockwerkeigentum stehenden Baute ganz in sich abgeschlossene Wohnungen oder geschäftlichen oder andern Zwecken dienende Raumeinheiten mit eigenem Zugange seien (Art. 33 b Abs. 2 und 33 c Abs. 3 der eidgenössischen Grundbuchverordnung[^n9].
 
-§§ 35 c und 35 d.[^n20]
-
-§§ 35 e–35 k.[^n27]
-
-## Zweiter Abschnitt: Elektronische Auskunft und Einsichtnahme, elektronischer Datenaustausch[^n25]
+## Zweiter Abschnitt: Elektronischer Datenzugang und elektronischer Datenaustausch[^n30]
 
 ### A. Datenzugang[^n25]
 
-#### I. Grundsatz
+#### I. Öffentlicher Zugang
 
-##### § 35 c.[^n25] <a id="art-35c"></a>
+##### § 35 c.[^n20]<sup>,</sup><sup>29</sup> <a id="art-35c"></a>
 
-Der Kanton kann ein elektronisches System für die Auskunft über Grundbuchdaten betreiben oder die Grundbuchdaten über eine Trägerorganisation im Sinne des Bundesrechts zur Verfügung stellen.
+<sup>1</sup> Die nach GBV[^n9] ohne Interessennachweis zugänglichen Daten des Hauptbuchs werden im Internet zusammen mit der dem Grundbuchamt bekannten Adresse der Eigentümerschaft öffentlich zugänglich gemacht. Davon ausgenommen ist das Geburtsdatum.
+
+<sup>2</sup> Für die Regelung der Zugangsmodalitäten, einschliesslich Sperrung von Nutzenden bei missbräuchlichem Gebrauch, ist das Notariatsinspektorat zuständig. Es kann die Überwachung und Durchsetzung dieser Regeln an eine andere Verwaltungsbehörde oder einen privaten Aufgabenträger delegieren.
+
+<sup>3</sup> Jede Eigentümerin und jeder Eigentümer kann die Sperrung ihrer oder seiner Eigentümerdaten im Internet verlangen.
 
 #### II. Erweiterter Zugang
 
-##### § 35 d.[^n25] <a id="art-35d"></a>
+##### § 35 d.[^n20]<sup>,</sup><sup>29</sup> <a id="art-35d"></a>
 
-<sup>1</sup> Das Notariatsinspektorat entscheidet über die Berechtigung zum erweiterten Zugang im Sinne der GBV.
+<sup>1</sup> Der erweiterte elektronische Zugang im Sinne der GBV kann über eine kantonale Plattform oder unter Beizug eines privaten Aufgabenträgers gewährt werden.
 
-<sup>2</sup> Es schliesst mit Behörden und Privaten, die erstmalig einen Antrag zur Erteilung eines Zugriffsrechtes stellen, eine Vereinbarung ab. Es kann die Befugnis zum Abschluss der Vereinbarungen an die Trägerorganisation delegieren.
+<sup>2</sup> Erweiterten elektronischen Zugang können beantragen:
 
-<sup>3</sup> Die Vereinbarung nennt die Rechtsgrundlagen und regelt in Ergänzung zu den Vorgaben gemäss GBV die organisatorischen Pflichten der zugriffsberechtigten Person und die Folgen der Verletzung sowie die Frage der Gewährleistung.
+a. Behörden des Bundes, der Kantone und der Gemeinden zu den Daten, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen,
+
+b. Urkundspersonen und ihre Hilfspersonen,
+
+c. Nachführungsgeometerinnen und Nachführungsgeometer und ihre Hilfspersonen,
+
+d. Banken, Vorsorgeeinrichtungen, Versicherungen und die weiteren Institutionen im Sinne von Art. 28 Abs. 1 Bst. b und b<sup>bis</sup> GBV,
+
+e. Grundstückeigentümerinnen und Grundstückeigentümer sowie weitere Personen im Sinne von Art. 28 Abs. 1 Bst. d GBV,
+
+f. Immobilienverwalterinnen und Immobilienverwalter im Sinne von Art. 28 Abs. 1 Bst. e GBV.
+
+<sup>3</sup> Für die Einräumung, den definitiven Entzug und die Regelung der Zugangsmodalitäten ist das Notariatsinspektorat zuständig. Es kann diese Befugnisse an eine andere Verwaltungsbehörde oder einen privaten Aufgabenträger delegieren.
+
+<sup>4</sup> Zu den Belegen wird kein elektronischer Zugang gewährt.
 
 ### B. Elektronischer Datenaustausch[^n25]
 
@@ -397,17 +411,19 @@ Der Kanton kann ein elektronisches System für die Auskunft über Grundbuchdaten
 
 #### I. Gebühren
 
-##### § 35 g.[^n25] <a id="art-35g"></a>
+##### § 35 g.[^n20]<sup>,</sup><sup>29</sup> <a id="art-35g"></a>
 
-Die Gebühren für den erweiterten Zugang und die Erstellung von elektronischen Auszügen richten sich nach der Notariatsgebührenverordnung vom 9. März 2009[^n3].
+Die Gebühren für den erweiterten Zugang und die Erstellung von elektronischen Auszügen richten sich nach der Notariatsgebührenverordnung vom 9. März 2009[^n3] und den ergänzenden Weisungen der Finanzdirektion.
 
 #### II. Inkasso
 
-##### § 35 h.[^n25] <a id="art-35h"></a>
+##### § 35 h.[^n20]<sup>,</sup><sup>29</sup> <a id="art-35h"></a>
 
-<sup>1</sup> Das Inkasso der Gebühren kann der Trägerorganisation übertragen werden. Diese sorgt für die elektronische Rechnungsstellung und die Überweisung der Gebührenerträge an die zuständige kantonale Stelle.
+<sup>1</sup> Das Inkasso der Gebühren kann einer Verwaltungsbehörde oder einem privaten Aufgabenträger übertragen werden. Diese oder dieser sorgt für die elektronische Rechnungsstellung und die Überweisung der Gebührenerträge an die zuständige kantonale Stelle.
 
-<sup>2</sup> Das Notariatsinspektorat regelt das Inkasso mit der Trägerorganisation durch Vertrag. Dieser bedarf der Zustimmung der Finanzdirektion.
+<sup>2</sup> Das Notariatsinspektorat regelt die Übertragung des Inkassos durch Vertrag. Dieser bedarf der Zustimmung der Finanzdirektion.
+
+§§ 35 i und 35 k.[^n27]
 
 ## Dritter Abschnitt: Die kantonale Übergangsordnung bis zur Einführung des eidgenössischen Grundbuches[^n26]
 
@@ -845,7 +861,9 @@ Sobald die Bereinigung abgeschlossen ist, für alle Grundstücke die neue Beschr
 
 Aufruf und Fristansetzung
 
-Das Obergericht des Kantons Zürich hat mit Beschluss vom . . . . . . . .￿ﾠ für die politische Gemeinde (das Stadtquartier) . . . . . . . . . . die Einführung des eidgenössischen Grundbuches angeordnet. Die zu diesem Zwecke bereinigten kantonalen Grundprotokolle (Grundregister), die Hilfsbücher, Verzeichnisse und Belege liegen den Beteiligten während eines Monates (d. h. bis zum . . . . . . .) zur Einsicht auf.
+Das Obergericht des Kantons Zürich hat mit Beschluss vom . . . . . . . .￿ﾠ für die politische Gemeinde (das Stadtquartier) . . . . . . . . . . die Einführung des eidgenössischen Grundbuches angeordnet.
+
+Die zu diesem Zwecke bereinigten kantonalen Grundprotokolle (Grundregister), die Hilfsbücher, Verzeichnisse und Belege liegen den Beteiligten während eines Monates (d. h. bis zum . . . . . . .) zur Einsicht auf.
 
 Einwendungen wegen Mangelhaftigkeit oder Unrichtigkeit sind innerhalb der Auflagefrist beim Grundbuchamt schriftlich zu erheben.
 
@@ -855,7 +873,7 @@ Wer an privaten oder öffentlichen Grundstücken dingliche Rechte beansprucht, d
 
 «Vor dem 1. Januar 1912 errichtete Grundpfandrechte ohne Wertpapiercharakter (Kredit-, Bürgschafts-, Frauengutsversicherungsbriefe, Kaufschuldbriefe) werden, wenn der Pfandeigentümer den Untergang des Rechtsverhältnisses glaubhaft gemacht hat und der Berechtigte an Hand des Protokolls nicht festgestellt werden kann, nicht in das Grundbuch aufgenommen, sofern sie innerhalb der Auflagefrist nicht angemeldet werden. Das gleiche gilt für Servituten, deren Berechtigte nicht ausfindig gemacht werden können. Das Verzeichnis der Wegweisungsverfügungen liegt zur Einsicht auf.»
 
-#### III. Erledigung der Anmeldungen und Einwendungen
+#### III. Erledigung der Anmeldungen und Ein
 
 ##### § 92. <a id="art-92"></a>
 
@@ -999,14 +1017,23 @@ Die Ablösung des Papiergrundbuchs erfolgt laufend grundstücksweise mit der Rev
 [^n6]: LS 910.1.
 [^n7]: SR 210.
 [^n8]: SR 211.432.
+
 [^n9]: SR 211.432.1.
+
 [^n10]: SR 272.
+
 [^n11]: Text siehe ZG 6, 742.
+
 [^n12]: Vom Bundesrat genehmigt am 28. April 1958. In Kraft gesetzt auf den 1. Juli 1958.
+
 [^n13]: Aufgehoben durch V vom 8. Dezember 1993 (OS 52, 640).
+
 [^n14]: Eingefügt durch V vom 8. Dezember 1993 (OS 52, 640).
+
 [^n15]: Fassung gemäss V vom 8. Dezember 1993 (OS 52, 640).
+
 [^n16]: Eingefügt durch V vom 6. Dezember 1995 (OS 53, 331). In Kraft seit 1. Januar 1996.
+
 [^n17]: Fassung gemäss V vom 6. Dezember 1995 (OS 53, 331). In Kraft seit 1. Januar 1996.
 
 [^n18]: Eingefügt durch B vom 15. Dezember 2004 (OS 60, 127). In Kraft seit 1. Januar 2005.
@@ -1030,3 +1057,7 @@ Die Ablösung des Papiergrundbuchs erfolgt laufend grundstücksweise mit der Rev
 [^n27]: Aufgehoben durch B vom 2. März 2016 (OS 71, 178; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
 
 [^n28]: Redaktionell berichtigt.
+
+[^n29]: Eingefügt durch B vom 18. September 2024 (OS 79, 401; ABl 2024-09-27). In Kraft seit 1. Dezember 2024.
+
+[^n30]: Fassung gemäss B vom 18. September 2024 (OS 79, 401; ABl 2024-09-27). In Kraft seit 1. Dezember 2024.
