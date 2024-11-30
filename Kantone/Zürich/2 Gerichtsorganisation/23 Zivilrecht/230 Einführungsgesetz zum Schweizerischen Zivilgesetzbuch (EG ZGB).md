@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2023-07-01"
+version_date: "2024-12-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -497,23 +497,21 @@ bei einer zum Betrieb eines Gewerbes oder einer Fabrik dienenden Liegenschaft (F
 
 Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreitet (Art. 679 und 684 ZGB[^n21], geschädigt oder mit Schaden bedroht, so kann er zunächst den Schutz der Polizeibehörde anrufen.
 
-#### II. Pflanzen von Bäumen
+#### II. Pflanzen von Sträuchern und Bäumen[^n85]
 
-##### § 169. <a id="art-169"></a>
+##### § 169.[^n85] <a id="art-169"></a>
 
-<sup>1</sup> Gegen den Willen des Nachbars dürfen Gartenbäume, kleinere Zierbäume, Zwergobstbäume und Sträucher nicht näher als 60 cm an die nachbarliche Grenze gepflanzt werden.
-
-<sup>2</sup> Dieselben müssen überdies bis auf die Entfernung von 4 m von derselben so unter der Schere gehalten werden, dass ihre Höhe nie mehr als das Doppelte ihrer Entfernung beträgt.
+Sträucher dürfen gegen den Willen des Nachbarn nicht näher als 50 cm, gemessen ab der Stockmitte, an die nachbarliche Grenze gepflanzt werden.
 
 ##### § 170. <a id="art-170"></a>
 
-<sup>1</sup> Einzelne Waldbäume und grosse Zierbäume, wie Pappeln, Kastanienbäume und Platanen, ferner Nussbäume dürfen nicht näher als 8 m, Feldobstbäume und kleinere, nicht unter der Schere zu haltende Zierbäume nicht näher als 4 m von der nachbarlichen Grenze gepflanzt werden. Besteht das angrenzende Grundstück aus Rebland, so ist auch für die Bäume der letzteren Art ein Zwischenraum von 8 m zu beobachten.
+<sup>1</sup> Waldbäume und grosse Zierbäume dürfen gegen den Willen des Nachbarn nicht näher als 4 m, Feldobstbäume und kleinere Zierbäume nicht näher als 2 m, gemessen ab der Stammmitte, an die nachbarliche Grenze gepflanzt werden. Besteht das angrenzende Grundstück aus Rebland, ist ein Abstand von 8 m zu beachten.[^n85]
 
 <sup>2</sup> Baumschulpflanzungen dürfen nicht näher als 1 m an die nachbarliche Grenze gesetzt werden. Die in § 173 festgesetzte Verjährung läuft nicht, solange die Baumschule besteht.
 
-##### § 171. <a id="art-171"></a>
+##### § 171.[^n85] <a id="art-171"></a>
 
-Besteht das angrenzende Land aus Waldboden, so dürfen Sträucher und Bäume jeder Art nicht näher als 50 cm an der Grenze stehen und fällt die Pflicht, sie unter der Schere zu halten, weg.
+Besteht das angrenzende Land aus Waldboden, dürfen Sträucher und Bäume nicht näher als 50 cm an der Grenze stehen.
 
 ##### § 172. <a id="art-172"></a>
 
@@ -523,19 +521,21 @@ Besteht das angrenzende Land aus Waldboden, so dürfen Sträucher und Bäume jed
 
 <sup>3</sup> Wird Kulturland in Wald umgewandelt, so ist von benachbartem Kulturland ein Abstand von 8 m, von einer Bauzone ein Abstand von 15 m zu beachten.[^n48]
 
-##### § 173.[^n48] <a id="art-173"></a>
+##### § 173.[^n85] <a id="art-173"></a>
 
-Die Klage auf Beseitigung von Bäumen und Sträuchern, welche näher an der Grenze stehen, als nach den vorstehenden Bestimmungen gestattet ist, steht nur dem Eigentümer des benachbarten Landes zu; sie verjährt
+Die Klage auf Beseitigung von Sträuchern und Bäumen, die näher an der Grenze stehen, als nach den vorstehenden Bestimmungen gestattet ist, steht nur dem Eigentümer des benachbarten Landes zu. Sie verjährt
 
-a. nach fünf Jahren seit der Pflanzung des näher stehenden Baumes oder bei Nachzucht von Wald nach dem Abtrieb des alten Bestandes, b. bei Umwandlung von Kulturland in Wald, wenn die für die Waldbeurteilung massgebenden Waldbäume und -sträucher 20 Jahre alt sind.
+a. nach fünf Jahren seit der Pflanzung des näher stehenden Strauches oder Baumes oder bei Nachzucht von Wald nach dem Abtrieb des alten Bestandes,
 
-##### § 174. <a id="art-174"></a>
+b. bei Umwandlung von Kulturland in Wald, wenn die für die Waldbeurteilung massgebenden Waldbäume und -sträucher 20 Jahre alt sind.
 
-Bäume, welche infolge des früheren Rechts oder der Zulassung des Nachbars näher an der Grenze stehen, werden zwar in ihrem Bestand geschützt; wenn sie aber abgehen, so tritt für die Neupflanzung und für die Nachzucht wieder die Regel ein.
+##### § 174.[^n85] <a id="art-174"></a>
 
-##### § 174<sup>bis</sup>. <a id="art-174bis"></a>
+<sup>1</sup> Sträucher und Bäume, die infolge der Zulassung des Nachbarn oder der Verjährung des Beseitigungsanspruchs näher an der Grenze stehen, sind in ihrem Bestand geschützt.
 
-Gegen das Pflanzen von Bäumen und Sträuchern auf öffentlichen Strassen, Plätzen und Fusswegen kann keine privatrechtliche Einsprache erhoben werden, wenn eine Entfernung von mindestens 5 m von der Verkehrsbaulinie oder der sonstigen Baubegrenzungslinie beobachtet wird. Auf bestehenden derartigen Anlagen dürfen abgehende Bäume und Sträucher auch bei geringerem Abstand durch neue ersetzt werden.
+<sup>2</sup> Ist die Einhaltung des ordentlichen Abstandes nicht möglich, können Bäume nach dem Abgang innerhalb von zwei Jahren an gleicher Stelle ersetzt werden. Als Ersatz ist ein Baum derselben oder einer geringeren Wuchshöhe zulässig.
+
+##### § 174<sup>bis</sup>.[^n86] <a id="art-174bis"></a>
 
 #### III. Tretrecht
 
@@ -551,17 +551,19 @@ Die Ufereigentümer an einem Fluss haben den Schifffahrern zu gestatten, sich de
 
 #### V. Einfriedigung
 
-##### § 177. <a id="art-177"></a>
+##### § 177.[^n85] <a id="art-177"></a>
 
-Grünhecken dürfen gegen den Willen des nachbarlichen Grundeigentümers nicht näher, als die Hälfte ihrer Höhe beträgt, jedenfalls aber nicht näher als 60 cm von der Grenze gehalten werden.
+<sup>1</sup> Grünhecken bis zu einer Höhe von 2 m dürfen gegen den Willen des Nachbarn nicht näher als 50 cm, gemessen ab der Stockmitte, von der nachbarlichen Grenze gepflanzt werden.
+
+<sup>2</sup> Grünhecken, die eine Höhe von 2 m überschreiten, sind gegen den Willen des Nachbarn nur zulässig, wenn der Abstand von der nachbarlichen Grenze um die Hälfte der Höhe, die 2 m übersteigt, vergrössert wird.
 
 ##### § 178. <a id="art-178"></a>
 
 Andere Einfriedigungen, wie sogenannte tote Hecken, Holzwände oder Mauern, welche die Höhe von 150 cm nicht übersteigen, darf der Eigentümer an der Grenze anbringen und daran auch Spaliere ziehen. Wenn die Einfriedigungen aber jene Höhe überschreiten, so kann der Nachbar begehren, dass sie je um die Hälfte der Höhe über 150 cm von der Grenze entfernt werden.
 
-##### § 179. <a id="art-179"></a>
+##### § 179.[^n85] <a id="art-179"></a>
 
-Für das Zuschneiden der Grünhecken und die Reparatur von Grenzmauern darf der Eigentümer, insoweit das Bedürfnis ihn dazu nötigt, den Boden des Nachbars betreten, nachdem er ihn hievon in Kenntnis gesetzt hat. Entsteht dem Nachbar ein Schaden, so ist dafür Ersatz zu leisten.
+Für das Schneiden der Grünhecken, das Zurückschneiden von Sträuchern und Bäumen und die Reparatur von Grenzmauern darf der Eigentümer soweit nötig den Boden des Nachbarn betreten. Er informiert den Nachbarn vorgängig und ist ihm für Schaden ersatzpflichtig.
 
 #### VI. Weitere Beschränkungen
 
@@ -1276,3 +1278,7 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 [^n83]: Fassung gemäss G vom 7. Februar 2022 (OS 77, 311; ABl 2020-09-04). In Kraft seit 1. Juli 2022.
 
 [^n84]: Aufgehoben durch Gesetz über die Nutzung des Untergrundes vom 25. Mai 2020 (OS 78, 228; ABl 2016-12-02). In Kraft seit 1. Juli 2023.
+
+[^n85]: Fassung gemäss G vom 8. April 2024 (OS 79, 420; ABl 2022-09-30). In Kraft seit 1. Dezember 2024.
+
+[^n86]: Aufgehoben durch G vom 8. April 2024 (OS 79, 420; ABl 2022-09-30). In Kraft seit 1. Dezember 2024.
