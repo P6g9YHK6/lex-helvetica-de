@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [414.131.1](414.131.1%20Verordnung%20%C3%BCber%20die%20Milit%C3%A4rakademie%20an%20der%20ETH%20Z%C3%BCrich%20und%20%C3%BCber%20die%20Ausbildung%E2%80%A6%20%28VMILAK%29.md) | Verordnung vom 6. September 2017 über die Militärakademie an der ETH Zürich und über die Ausbildung der Berufsoffiziere (VMILAK) | VMILAK | 2017-10-01 | 2017-10-01 ([AS 2017 4877](https://fedlex.data.admin.ch/eli/oc/2017/532)) |
 | [414.131.52](414.131.52%20Verordnung%20der%20ETH%20Z%C3%BCrich%20%C3%BCber%20die%20Zulassung%20zu%20den%20Studien%E2%80%A6%20%28Zulassungsverordnung%20ETH%20Z%C3%BCrich%29.md) | Verordnung der ETH Zürich vom 30. November 2010 über die Zulassung zu den Studien an der ETH Zürich (Zulassungsverordnung ETH Zürich) |  | 2011-01-01 | 2017-11-01 ([AS 2017 3811](https://fedlex.data.admin.ch/eli/oc/2017/452)) |
 | [414.131.54](414.131.54%20Verordnung%20der%20ETH%20Z%C3%BCrich%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkungen%20f%C3%BCr%20den%20Bachelor-Studiengang%E2%80%A6.md) | Verordnung der ETH Zürich vom 14. November 2017 über die Zulassungsbeschränkungen für den Bachelor-Studiengang Humanmedizin an der ETH Zürich (Zulassungsbeschränkungsverordnung Medizin der ETH Zürich) |  | 2018-01-01 | 2024-02-01 ([AS 2023 612](https://fedlex.data.admin.ch/eli/oc/2023/612)) |
+| [414.131.55](414.131.55%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkung%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Lausanne.md) | Verordnung vom 22. Oktober 2024 über die Zulassungsbeschränkung an der Eidgenössischen Technischen Hochschule Lausanne |  | 2024-12-01 | 2024-12-01 ([AS 2024 633](https://fedlex.data.admin.ch/eli/oc/2024/633)) |
 | [414.131.7](414.131.7%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Bereich%E2%80%A6%20%28Geb%C3%BChrenverordnung%20ETH-Bereich%29.md) | Verordnung des ETH-Rates vom 31. Mai 1995 über die Gebühren im Bereich der Eidgenössischen Technischen Hochschulen (Gebührenverordnung ETH-Bereich) |  | 1995-10-01 | 2023-01-01 ([AS 2022 663](https://fedlex.data.admin.ch/eli/oc/2022/663)) |
 | [414.132.2](414.132.2%20Verordnung%20der%20ETH%20Lausanne%20%C3%BCber%20die%20Kontrolle%20des%20Bachelor%E2%80%A6%20%28Studienkontrollverordnung%20ETHL%29.md) | Verordnung der ETH Lausanne vom 30. Juni 2015 über die Kontrolle des Bachelor- und des Masterstudiums (Studienkontrollverordnung ETHL) |  | 2016-09-01 | 2024-09-01 ([AS 2024 396](https://fedlex.data.admin.ch/eli/oc/2024/396)) |
 | [414.132.3](414.132.3%20Verordnung%20der%20ETH%20Lausanne%20%C3%BCber%20das%20Bachelor-%20und%20das%20Masterstudium%20%28Ausbildungsverordnung%20ETHL%29.md) | Verordnung der ETH Lausanne vom 14. Juni 2004 über das Bachelor- und das Masterstudium (Ausbildungsverordnung ETHL) |  | 2004-10-18 | 2024-09-01 ([AS 2024 397](https://fedlex.data.admin.ch/eli/oc/2024/397)) |
