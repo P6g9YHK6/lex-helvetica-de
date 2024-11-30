@@ -4,7 +4,7 @@ nr: "252"
 title: "Verordnung des Obergerichtes über die Geschäftsführung der Grundbuchämter und die Einführung des eidgenössischen Grundbuches"
 short: "Kantonale Grundbuchverordnung"
 link: "https://www.lexfind.ch/fe/de/tol/22408"
-version_date: "2016-07-01"
+version_date: "2024-12-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -99,7 +99,7 @@ Werden bei den in Kartenform geführten Registern und Verzeichnissen oder bei de
 
 ###### § 7.<sup>26</sup> <a id="art-7"></a>
 
-<sup>1</sup> Im Eigentümerregister werden für die natürlichen Personen die Personendaten gemäss GBV[^art_7-1] sowie die Wohnadresse und die Zustelladresse geführt.
+<sup>1</sup> Im Eigentümerregister werden für die natürlichen Personen die Personendaten gemäss GBV<sup>9</sup> sowie die Wohnadresse und die Zustelladresse geführt.
 
 <sup>2</sup> Zusätzlich können geführt werden:
 
@@ -111,23 +111,17 @@ c. weitere Staatsangehörigkeiten.
 
 <sup>3</sup> Es kann auf gesetzliche oder rechtsgeschäftliche Stellvertretungsverhältnisse hingewiesen werden.
 
-[^art_7-1]: SR 211.432.1.
-
 ##### 2. Gläubigerregister
 
 ###### § 8.<sup>26</sup> <a id="art-8"></a>
 
-Das Gläubigerregister wird gemäss Art. 12 Abs. 2 GBV[^art_8-1] geführt. Die Gesuche um Vormerknahme von Gläubigerrechten sind Teil der Hauptakten.
-
-[^art_8-1]: SR 211.432.1.
+Das Gläubigerregister wird gemäss Art. 12 Abs. 2 GBV<sup>9</sup> geführt. Die Gesuche um Vormerknahme von Gläubigerrechten sind Teil der Hauptakten.
 
 ##### 3. Register der Verzeichnisse
 
 ###### § 9. <a id="art-9"></a>
 
-Das Archivbuch bildet das in der eidgenössischen Grundbuchverordnung[^art_9-1] vorgeschriebene Registerverzeichnis.
-
-[^art_9-1]: SR 211.432.1.
+Das Archivbuch bildet das in der eidgenössischen Grundbuchverordnung<sup>9</sup> vorgeschriebene Registerverzeichnis.
 
 #### III. Kantonale Register und Verzeichnisse
 
@@ -239,11 +233,9 @@ Die öffentlichen Urkunden über die Begründung, Änderung und Aufhebung dingli
 
 ##### 2. Prüfung und Unterzeichnung
 
-###### § 22.[^art_22-1] <a id="art-22"></a>
+###### § 22.<sup>15</sup> <a id="art-22"></a>
 
 Bevor die Pfandtitel ausgehändigt werden, sind die Einträge zu revidieren (§ 6), die Pfandtitel zu prüfen und durch den Grundbuchverwalter zu unterzeichnen. Auf den Titeln ist das Kollationszeichen anzubringen.
-
-[^art_22-1]: Fassung gemäss V vom 8. Dezember 1993 (OS 52, 640).
 
 ##### 3. Fristen
 
@@ -251,26 +243,19 @@ Bevor die Pfandtitel ausgehändigt werden, sind die Einträge zu revidieren (§�
 
 <sup>1</sup> Der Grundbuchverwalter sorgt für ungesäumte Auslieferung der Pfandtitel.
 
-<sup>2</sup> Begründeten Gesuchen um raschere Aushändigung eines Pfandtitels ist nach Möglichkeit zu entsprechen.[^art_23-1]
+<sup>2</sup> Begründeten Gesuchen um raschere Aushändigung eines Pfandtitels ist nach Möglichkeit zu entsprechen.<sup>15</sup>
 
-<sup>3</sup> . . . [^art_23-2]
+<sup>3</sup> . . . <sup>13</sup>
 
-§ 24.[^art_23-3]
-
-[^art_23-1]: Fassung gemäss V vom 8. Dezember 1993 (OS 52, 640).
-[^art_23-2]: Aufgehoben durch V vom 8. Dezember 1993 (OS 52, 640).
-[^art_23-3]: Aufgehoben durch V vom 8. Dezember 1993 (OS 52, 640).
+§ 24.<sup>13</sup>
 
 #### II. Erhöhung
 
 ##### § 25. <a id="art-25"></a>
 
-<sup>1</sup> Bei Schuldbrieferhöhungen sind die §§ 22 und 23 anzuwenden.[^art_25-1]
+<sup>1</sup> Bei Schuldbrieferhöhungen sind die §§ 22 und 23 anzuwenden.<sup>15</sup>
 
-<sup>2</sup> Bei der Abgabe der Grundbuchanmeldung für die Erhöhung eines Schuldbriefs hat dieser dem Grundbuchamt vorzuliegen.[^art_25-2]
-
-[^art_25-1]: Fassung gemäss V vom 8. Dezember 1993 (OS 52, 640).
-[^art_25-2]: Eingefügt durch V vom 6. Dezember 1995 (OS 53, 331). In Kraft seit 1. Januar 1996.
+<sup>2</sup> Bei der Abgabe der Grundbuchanmeldung für die Erhöhung eines Schuldbriefs hat dieser dem Grundbuchamt vorzuliegen.<sup>16</sup>
 
 #### III. Löschung
 
@@ -278,11 +263,9 @@ Bevor die Pfandtitel ausgehändigt werden, sind die Einträge zu revidieren (§�
 
 ###### § 26.<sup>19</sup> <a id="art-26"></a>
 
-<sup>1</sup> Die Entkräftung des Pfandtitels wird nach den Vorschriften der eidgenössischen Grundbuchverordnung[^art_26-1] vorgenommen. Im Löschungsvermerk ist die Ordnungsnummer des Schuldbriefregisters anzugeben.
+<sup>1</sup> Die Entkräftung des Pfandtitels wird nach den Vorschriften der eidgenössischen Grundbuchverordnung<sup>9</sup> vorgenommen. Im Löschungsvermerk ist die Ordnungsnummer des Schuldbriefregisters anzugeben.
 
 <sup>2</sup> Im Schuldbriefregister ist das Datum der Löschung einzutragen.
-
-[^art_26-1]: SR 211.432.1.
 
 ##### 2. Aufbewahrung und Beseitigung
 
@@ -292,13 +275,11 @@ Bevor die Pfandtitel ausgehändigt werden, sind die Einträge zu revidieren (§�
 
 <sup>1</sup> Entkräftete Pfandtitel werden im Rahmen der Nachprüfung gemäss § 6 nach der Kontrolle des Löschungsvermerks im Schuldbriefregister durch die nachprüfende Person vernichtet.<sup>26</sup>
 
-<sup>2</sup> Von Namenschuldbriefen werden jedoch die Bogen mit Übertragungsvermerken bei den Nebenakten aufbewahrt. Verlangt der Grundeigentümer die Aushändigung eines gelöschten Namentitels, der Übertragungsvermerke enthält, ist vom Bogen mit den Übertragungsvermerken eine durch den Grundbuchverwalter unterschriftlich bestätigte Kopie zu den Nebenakten zu legen.[^art_27-1] § 27 a.[^art_27-2]    [^art_27-3] Verlangt der Grundeigentümer die Aushändigung des gelöschten Pfandtitels, so hat er dessen Empfang zu bescheinigen.
+<sup>2</sup> Von Namenschuldbriefen werden jedoch die Bogen mit Übertragungsvermerken bei den Nebenakten aufbewahrt. Verlangt der Grundeigentümer die Aushändigung eines gelöschten Namentitels, der Übertragungsvermerke enthält, ist vom Bogen mit den Übertragungsvermerken eine durch den Grundbuchverwalter unterschriftlich bestätigte Kopie zu den Nebenakten zu legen.<sup>17</sup> § 27 a.<sup>17</sup>    [^art_27-1] Verlangt der Grundeigentümer die Aushändigung des gelöschten Pfandtitels, so hat er dessen Empfang zu bescheinigen.
 
 <sup>2</sup> Bei der Neuausstellung eines Pfandtitels darf der gelöschte Titel weder dem Gläubiger noch dem Grundeigentümer herausgegeben werden.
 
-[^art_27-1]: Fassung gemäss V vom 6. Dezember 1995 (OS 53, 331). In Kraft seit 1. Januar 1996.
-[^art_27-2]: Fassung gemäss V vom 6. Dezember 1995 (OS 53, 331). In Kraft seit 1. Januar 1996.
-[^art_27-3]: OS 40, 306 und GS II, 414. In Kraft seit 1. Juli 1958.
+[^art_27-1]: OS 40, 306 und GS II, 414. In Kraft seit 1. Juli 1958.
 
 ### E. Besondere Rechtsverhältnisse
 
@@ -318,9 +299,7 @@ Von Strafverfolgungs- und Gerichtsbehörden erlassene prozessrechtliche Kanzleis
 
 ##### § 30. <a id="art-30"></a>
 
-Bei der Eintragung von gesetzlichen Pfandrechten des kantonalen Rechtes sind die Bestimmungen der eidgenössischen Grundbuchverordnung[^art_30-1] über die Eintragung der Pfandrechte für Bodenverbesserungen sinngemäss anzuwenden.
-
-[^art_30-1]: SR 211.432.1.
+Bei der Eintragung von gesetzlichen Pfandrechten des kantonalen Rechtes sind die Bestimmungen der eidgenössischen Grundbuchverordnung<sup>9</sup> über die Eintragung der Pfandrechte für Bodenverbesserungen sinngemäss anzuwenden.
 
 #### IV. Aufnahme neuer Gebäude
 
@@ -362,7 +341,7 @@ Vor der Aufnahme eines neuen Gebäudes in das Grundbuch hat sich der Grundbuchve
 
 ##### eigentum. Amtliche Bestätigung über die Abgeschlossenheit der zu Sonderrecht ausgeschiedenen Räume
 
-#### I. Grundsatz
+#### I. Öffentlicher Zugang
 
 #### II. Erweiterter Zugang
 
@@ -378,33 +357,42 @@ Vor der Aufnahme eines neuen Gebäudes in das Grundbuch hat sich der Grundbuchve
 
 <sup>1</sup> Das ersuchende Amt stellt die Pfandtitel aus und lässt sie von den andern Grundbuchverwaltern mitunterzeichnen.
 
-<sup>2</sup> . . . [^art_35-1]
+<sup>2</sup> . . . <sup>13</sup>
 
-§ 35 a.[^art_35-2]
+§ 35 a.<sup>13</sup>
 
-§ 35 b.    Der Gemeinderat (Bauamt) am Orte der gelegenen Sache ist die zuständige Behörde zur Ausstellung der amtlichen Bestätigung, dass die zu Sonderrecht ausgeschiedenen Räume einer im Stockwerkeigentum stehenden Baute ganz in sich abgeschlossene Wohnungen oder geschäftlichen oder andern Zwecken dienende Raumeinheiten mit eigenem Zugange seien (Art. 33 b Abs. 2 und 33 c Abs. 3 der eidgenössischen Grundbuchverordnung[^art_35-3]).
+§ 35 b.    Der Gemeinderat (Bauamt) am Orte der gelegenen Sache ist die zuständige Behörde zur Ausstellung der amtlichen Bestätigung, dass die zu Sonderrecht ausgeschiedenen Räume einer im Stockwerkeigentum stehenden Baute ganz in sich abgeschlossene Wohnungen oder geschäftlichen oder andern Zwecken dienende Raumeinheiten mit eigenem Zugange seien (Art. 33 b Abs. 2 und 33 c Abs. 3 der eidgenössischen Grundbuchverordnung<sup>9</sup>).
 
-§§ 35 c und 35 d.<sup>20</sup>
-
-§§ 35 e–35 k.<sup>27</sup>
-
-[^art_35-1]: Aufgehoben durch V vom 8. Dezember 1993 (OS 52, 640).
-[^art_35-2]: Aufgehoben durch V vom 8. Dezember 1993 (OS 52, 640).
-[^art_35-3]: SR 211.432.1.
-
-## Zweiter Abschnitt: Elektronische Auskunft und Einsichtnahme, elektronischer Datenaustausch<sup>25</sup>
+## Zweiter Abschnitt: Elektronischer Datenzugang und elektronischer Datenaustausch<sup>30</sup>
 
 ### A. Datenzugang<sup>25</sup>
 
-§ 35 c.<sup>25</sup>    Der Kanton kann ein elektronisches System für die Auskunft über Grundbuchdaten betreiben oder die Grundbuchdaten über eine Trägerorganisation im Sinne des Bundesrechts zur Verfügung stellen.
+§ 35 c.<sup>20</sup><sup>,</sup><sup>29</sup>    [^a_datenzugang25-1] Die nach GBV<sup>9</sup> ohne Interessennachweis zugänglichen Daten des Hauptbuchs werden im Internet zusammen mit der dem Grundbuchamt bekannten Adresse der Eigentümerschaft öffentlich zugänglich gemacht. Davon ausgenommen ist das Geburtsdatum.
 
-§ 35 d.<sup>25</sup>    [^a_datenzugang25-1] Das Notariatsinspektorat entscheidet über die Berechtigung zum erweiterten Zugang im Sinne der GBV.
+<sup>2</sup> Für die Regelung der Zugangsmodalitäten, einschliesslich Sperrung von Nutzenden bei missbräuchlichem Gebrauch, ist das Notariatsinspektorat zuständig. Es kann die Überwachung und Durchsetzung dieser Regeln an eine andere Verwaltungsbehörde oder einen privaten Aufgabenträger delegieren.
 
-<sup>2</sup> Es schliesst mit Behörden und Privaten, die erstmalig einen Antrag zur Erteilung eines Zugriffsrechtes stellen, eine Vereinbarung ab. Es kann die Befugnis zum Abschluss der Vereinbarungen an die Trägerorganisation delegieren.
+<sup>3</sup> Jede Eigentümerin und jeder Eigentümer kann die Sperrung ihrer oder seiner Eigentümerdaten im Internet verlangen. § 35 d.<sup>20</sup><sup>,</sup><sup>29</sup>    [^a_datenzugang25-2] Der erweiterte elektronische Zugang im Sinne der GBV kann über eine kantonale Plattform oder unter Beizug eines privaten Aufgabenträgers gewährt werden.
 
-<sup>3</sup> Die Vereinbarung nennt die Rechtsgrundlagen und regelt in Ergänzung zu den Vorgaben gemäss GBV die organisatorischen Pflichten der zugriffsberechtigten Person und die Folgen der Verletzung sowie die Frage der Gewährleistung.
+<sup>2</sup> Erweiterten elektronischen Zugang können beantragen:
+
+a. Behörden des Bundes, der Kantone und der Gemeinden zu den Daten, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen,
+
+b. Urkundspersonen und ihre Hilfspersonen,
+
+c. Nachführungsgeometerinnen und Nachführungsgeometer und ihre Hilfspersonen,
+
+d. Banken, Vorsorgeeinrichtungen, Versicherungen und die weiteren Institutionen im Sinne von Art. 28 Abs. 1 Bst. b und b<sup>bis</sup> GBV,
+
+e. Grundstückeigentümerinnen und Grundstückeigentümer sowie weitere Personen im Sinne von Art. 28 Abs. 1 Bst. d GBV,
+
+f. Immobilienverwalterinnen und Immobilienverwalter im Sinne von Art. 28 Abs. 1 Bst. e GBV.
+
+<sup>3</sup> Für die Einräumung, den definitiven Entzug und die Regelung der Zugangsmodalitäten ist das Notariatsinspektorat zuständig. Es kann diese Befugnisse an eine andere Verwaltungsbehörde oder einen privaten Aufgabenträger delegieren.
+
+<sup>4</sup> Zu den Belegen wird kein elektronischer Zugang gewährt.
 
 [^a_datenzugang25-1]: OS 40, 306 und GS II, 414. In Kraft seit 1. Juli 1958.
+[^a_datenzugang25-2]: OS 40, 306 und GS II, 414. In Kraft seit 1. Juli 1958.
 
 ### B. Elektronischer Datenaustausch<sup>25</sup>
 
@@ -426,9 +414,13 @@ Vor der Aufnahme eines neuen Gebäudes in das Grundbuch hat sich der Grundbuchve
 
 ### D. Gebühren und Inkasso<sup>25</sup>
 
-§ 35 g.<sup>25</sup>    Die Gebühren für den erweiterten Zugang und die Erstellung von elektronischen Auszügen richten sich nach der Notariatsgebührenverordnung vom 9. März 2009[^d_gebühren_und_inkasso25-1]. § 35 h.<sup>25</sup>    [^d_gebühren_und_inkasso25-2] Das Inkasso der Gebühren kann der Trägerorganisation übertragen werden. Diese sorgt für die elektronische Rechnungsstellung und die Überweisung der Gebührenerträge an die zuständige kantonale Stelle.
+§ 35 g.<sup>20</sup><sup>,</sup><sup>29</sup>    Die Gebühren für den erweiterten Zugang und die Erstellung von elektronischen Auszügen richten sich nach der Notariatsgebührenverordnung vom 9. März 2009[^d_gebühren_und_inkasso25-1] und den ergänzenden Weisungen der Finanzdirektion.
 
-<sup>2</sup> Das Notariatsinspektorat regelt das Inkasso mit der Trägerorganisation durch Vertrag. Dieser bedarf der Zustimmung der Finanzdirektion.
+§ 35 h.<sup>20</sup><sup>,</sup><sup>29</sup>    [^d_gebühren_und_inkasso25-2] Das Inkasso der Gebühren kann einer Verwaltungsbehörde oder einem privaten Aufgabenträger übertragen werden. Diese oder dieser sorgt für die elektronische Rechnungsstellung und die Überweisung der Gebührenerträge an die zuständige kantonale Stelle.
+
+<sup>2</sup> Das Notariatsinspektorat regelt die Übertragung des Inkassos durch Vertrag. Dieser bedarf der Zustimmung der Finanzdirektion.
+
+§§ 35 i und 35 k.<sup>27</sup>
 
 [^d_gebühren_und_inkasso25-1]: LS 243.
 [^d_gebühren_und_inkasso25-2]: OS 40, 306 und GS II, 414. In Kraft seit 1. Juli 1958.
@@ -616,7 +608,9 @@ Durch die Einvernahme und den Augenschein wird der Übergang der alten Beschreib
 
 ###### § 58.<sup>22</sup> <a id="art-58"></a>
 
-Das Ergebnis der Einvernahme, die Erklärungen über Fortbestand, Änderung oder Löschung von Einträgen und die Bestätigung, dass keine weiteren eintragungsbedürftigen Rechtsverhältnisse bestehen, werden in einem vom Eigentümer zu unterzeichnenden Protokoll festgehalten. § 58 a.<sup>21</sup>    [^art_58-1] Der Grundbuchverwalter kann von einer mündlichen Einvernahme absehen und die Erklärung des Eigentümers im Sinne von § 58 schriftlich einholen.
+Das Ergebnis der Einvernahme, die Erklärungen über Fortbestand, Änderung oder Löschung von Einträgen und die Bestätigung, dass keine weiteren eintragungsbedürftigen Rechtsverhältnisse bestehen, werden in einem vom Eigentümer zu unterzeichnenden Protokoll festgehalten.
+
+§ 58 a.<sup>21</sup>    [^art_58-1] Der Grundbuchverwalter kann von einer mündlichen Einvernahme absehen und die Erklärung des Eigentümers im Sinne von § 58 schriftlich einholen.
 
 <sup>2</sup> Dabei hat der Grundbuchverwalter den Grundeigentümer mit dem vom Obergericht genehmigten Merkblatt über die rechtlichen Wirkungen der Grundbucheinführung zu unterrichten.
 
@@ -759,12 +753,9 @@ Wird ein altrechtlicher Protokolleintrag von einem Beteiligten als hinfällig be
 
 ###### § 75.<sup>22</sup> <a id="art-75"></a>
 
-<sup>1</sup> Der Grundbuchverwalter führt eine Sühnverhandlung durch, bei der die Art. 201, 202, 203, 204 und 205 Abs. 1 ZPO[^art_75-1] sinngemäss anzuwenden sind. Bleibt sie erfolglos, so leitet er die Streitigkeit mit einem Bericht von Amtes wegen an das Einzelgericht im ordentlichen Verfahren beim Bezirksgericht der gelegenen Sache weiter.
+<sup>1</sup> Der Grundbuchverwalter führt eine Sühnverhandlung durch, bei der die Art. 201, 202, 203, 204 und 205 Abs. 1 ZPO<sup>10</sup> sinngemäss anzuwenden sind. Bleibt sie erfolglos, so leitet er die Streitigkeit mit einem Bericht von Amtes wegen an das Einzelgericht im ordentlichen Verfahren beim Bezirksgericht der gelegenen Sache weiter.
 
-<sup>2</sup> Die Zuweisung der Parteirollen und die Umschreibung des Streitbegehrens hat der Grundbuchverwalter so vorzunehmen, dass auch bei einem Abstand von der Prozessführung ein für das Grundbuch eindeutiges Ergebnis eintritt (Art. 223, 234 ZPO[^art_75-2]).
-
-[^art_75-1]: SR 272.
-[^art_75-2]: SR 272.
+<sup>2</sup> Die Zuweisung der Parteirollen und die Umschreibung des Streitbegehrens hat der Grundbuchverwalter so vorzunehmen, dass auch bei einem Abstand von der Prozessführung ein für das Grundbuch eindeutiges Ergebnis eintritt (Art. 223, 234 ZPO<sup>10</sup>).
 
 ###### c. Bei unauffindbarem Berechtigten
 
@@ -802,9 +793,7 @@ Aufgrund der von allen Beteiligten unterzeichneten Erklärungen oder der richter
 
 <sup>1</sup> Streitfälle über eingetragene oder neu angemeldete Rechte sind bei den beteiligten Grundstücken durch Bemerkungen zu erwähnen.
 
-<sup>2</sup> Bei Handänderungen sind sie dem neuen Eigentümer zur Kenntnis zu bringen mit dem Hinweis, dass er am Prozess als Intervenient teilnehmen könne (Art. 73–77 ZPO[^art_80-1]).<sup>22</sup>
-
-[^art_80-1]: SR 272.
+<sup>2</sup> Bei Handänderungen sind sie dem neuen Eigentümer zur Kenntnis zu bringen mit dem Hinweis, dass er am Prozess als Intervenient teilnehmen könne (Art. 73–77 ZPO<sup>10</sup>).<sup>22</sup>
 
 ##### 10. Verzeichnis der Streitfälle
 
@@ -845,9 +834,7 @@ Sind verpfändete Grundstücke mit Bezug auf Eigentum, Dienstbarkeiten und Grund
 
 <sup>1</sup> Es ist die Neuerrichtung der alten Pfandrechte mit neuem Datum unter Inanspruchnahme der alten Pfandstelle anzustreben und hiefür die Zustimmung der am Rangverhältnis Beteiligten einzuholen.
 
-<sup>2</sup> Andernfalls sind unübersichtliche oder schadhafte Pfandtitel mit altem Datum nach den Vorschriften der eidgenössischen Grundbuchverordnung[^art_85-1] neu auszustellen.
-
-[^art_85-1]: SR 211.432.1.
+<sup>2</sup> Andernfalls sind unübersichtliche oder schadhafte Pfandtitel mit altem Datum nach den Vorschriften der eidgenössischen Grundbuchverordnung<sup>9</sup> neu auszustellen.
 
 ##### 4. Ergänzung der übrigen Pfandtitel
 
@@ -901,7 +888,9 @@ Sobald die Bereinigung abgeschlossen ist, für alle Grundstücke die neue Beschr
 
 Aufruf und Fristansetzung
 
-Das Obergericht des Kantons Zürich hat mit Beschluss vom . . . . . . . .￿ﾠ für die politische Gemeinde (das Stadtquartier) . . . . . . . . . . die Einführung des eidgenössischen Grundbuches angeordnet. Die zu diesem Zwecke bereinigten kantonalen Grundprotokolle (Grundregister), die Hilfsbücher, Verzeichnisse und Belege liegen den Beteiligten während eines Monates (d. h. bis zum . . . . . . .) zur Einsicht auf.
+Das Obergericht des Kantons Zürich hat mit Beschluss vom . . . . . . . .￿ﾠ für die politische Gemeinde (das Stadtquartier) . . . . . . . . . . die Einführung des eidgenössischen Grundbuches angeordnet.
+
+Die zu diesem Zwecke bereinigten kantonalen Grundprotokolle (Grundregister), die Hilfsbücher, Verzeichnisse und Belege liegen den Beteiligten während eines Monates (d. h. bis zum . . . . . . .) zur Einsicht auf.
 
 Einwendungen wegen Mangelhaftigkeit oder Unrichtigkeit sind innerhalb der Auflagefrist beim Grundbuchamt schriftlich zu erheben.
 
@@ -911,7 +900,7 @@ Wer an privaten oder öffentlichen Grundstücken dingliche Rechte beansprucht, d
 
 «Vor dem 1. Januar 1912 errichtete Grundpfandrechte ohne Wertpapiercharakter (Kredit-, Bürgschafts-, Frauengutsversicherungsbriefe, Kaufschuldbriefe) werden, wenn der Pfandeigentümer den Untergang des Rechtsverhältnisses glaubhaft gemacht hat und der Berechtigte an Hand des Protokolls nicht festgestellt werden kann, nicht in das Grundbuch aufgenommen, sofern sie innerhalb der Auflagefrist nicht angemeldet werden. Das gleiche gilt für Servituten, deren Berechtigte nicht ausfindig gemacht werden können. Das Verzeichnis der Wegweisungsverfügungen liegt zur Einsicht auf.»
 
-#### III. Erledigung der Anmeldungen und Einwendungen
+#### III. Erledigung der Anmeldungen und Ein­
 
 ##### § 92. <a id="art-92"></a>
 
@@ -943,9 +932,7 @@ Erfolgen aufgrund des Aufrufes noch Anmeldungen oder Einwendungen, so behandelt 
 
 <sup>2</sup> Vorhandene lose Grundregisterblätter können mit Bewilligung des Obergerichtes, sofern sie keine Einträge aus dem früheren kantonalen Recht enthalten, unter entsprechender Änderung der Bezeichnung als Grundbuchblatt verwendet werden.
 
-§ 94 a.[^art_94-1]    Enthalten die Hauptbuchblätter im gebundenen Grundregister keine Einträge aus dem früheren kantonalen Recht, so können die im gebundenen Hauptbuch enthaltenen Hauptbuchblätter mit Bewilligung des Obergerichts unter entsprechender Änderung der Bezeichnung als Grundbuch verwendet werden.
-
-[^art_94-1]: Eingefügt durch V vom 6. Dezember 1995 (OS 53, 331). In Kraft seit 1. Januar 1996.
+§ 94 a.<sup>16</sup>    Enthalten die Hauptbuchblätter im gebundenen Grundregister keine Einträge aus dem früheren kantonalen Recht, so können die im gebundenen Hauptbuch enthaltenen Hauptbuchblätter mit Bewilligung des Obergerichts unter entsprechender Änderung der Bezeichnung als Grundbuch verwendet werden.
 
 ##### 2. Form und Inhalt
 
@@ -1017,20 +1004,15 @@ Wo das Grundbuch schon eingeführt ist, sind die öffentlichen Grundstücke und 
 
 ##### § 101. <a id="art-101"></a>
 
-Mit dem Inkrafttreten[^art_101-1] dieser Verordnung treten die folgenden Erlasse des Obergerichtes ausser Kraft: . . .[^art_101-2]
-
-[^art_101-1]: Vom Bundesrat genehmigt am 28. April 1958. In Kraft gesetzt auf den 1. Juli 1958.
-[^art_101-2]: Text siehe ZG 6, 742.
+Mit dem Inkrafttreten<sup>12</sup> dieser Verordnung treten die folgenden Erlasse des Obergerichtes ausser Kraft: . . .<sup>11</sup>
 
 #### II. Inkraftsetzung
 
 ##### § 102. <a id="art-102"></a>
 
-Nach Genehmigung durch den Bundesrat (Art. 949 Abs. 2, Art. 953, Art. 962 Abs. 2 ZGB[^art_102-1] und Art. 108 GBV[^art_102-2]) setzt die Verwaltungskommission des Obergerichtes den Tag des Inkrafttretens[^art_102-3] dieser Verordnung fest.
+Nach Genehmigung durch den Bundesrat (Art. 949 Abs. 2, Art. 953, Art. 962 Abs. 2 ZGB[^art_102-1] und Art. 108 GBV<sup>9</sup>) setzt die Verwaltungskommission des Obergerichtes den Tag des Inkrafttretens<sup>12</sup> dieser Verordnung fest.
 
 [^art_102-1]: SR 210.
-[^art_102-2]: SR 211.432.1.
-[^art_102-3]: Vom Bundesrat genehmigt am 28. April 1958. In Kraft gesetzt auf den 1. Juli 1958.
 
 ### Übergangsbestimmungen zur Änderung vom 2. März 2016
 
@@ -1058,6 +1040,24 @@ Die Ablösung des Papiergrundbuchs erfolgt laufend grundstücksweise mit der Rev
 
 §§ 1 und 2 gelten sinngemäss auch für die Überführung der Daten des Grundregisters.
 
+<sup>9</sup> SR 211.432.1.
+
+<sup>10</sup> SR 272.
+
+<sup>11</sup> Text siehe ZG 6, 742.
+
+<sup>12</sup> Vom Bundesrat genehmigt am 28. April 1958. In Kraft gesetzt auf den 1. Juli 1958.
+
+<sup>13</sup> Aufgehoben durch V vom 8. Dezember 1993 (OS 52, 640).
+
+<sup>14</sup> Eingefügt durch V vom 8. Dezember 1993 (OS 52, 640).
+
+<sup>15</sup> Fassung gemäss V vom 8. Dezember 1993 (OS 52, 640).
+
+<sup>16</sup> Eingefügt durch V vom 6. Dezember 1995 (OS 53, 331). In Kraft seit 1. Januar 1996.
+
+<sup>17</sup> Fassung gemäss V vom 6. Dezember 1995 (OS 53, 331). In Kraft seit 1. Januar 1996.
+
 <sup>18</sup> Eingefügt durch B vom 15. Dezember 2004 (OS 60, 127). In Kraft seit 1. Januar 2005.
 
 <sup>19</sup> Fassung gemäss B vom 15. Dezember 2004 (OS 60, 127). In Kraft seit 1. Januar 2005.
@@ -1079,3 +1079,7 @@ Die Ablösung des Papiergrundbuchs erfolgt laufend grundstücksweise mit der Rev
 <sup>27</sup> Aufgehoben durch B vom 2. März 2016 (OS 71, 178; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
 
 <sup>28</sup> Redaktionell berichtigt.
+
+<sup>29</sup> Eingefügt durch B vom 18. September 2024 (OS 79, 401; ABl 2024-09-27). In Kraft seit 1. Dezember 2024.
+
+<sup>30</sup> Fassung gemäss B vom 18. September 2024 (OS 79, 401; ABl 2024-09-27). In Kraft seit 1. Dezember 2024.
