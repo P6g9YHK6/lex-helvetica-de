@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,8 @@
 |---|---|---|---|---|
 | [0.814.01](0.814.01%20Rahmen%C3%BCbereinkommen%20der%20Vereinten%20Nationen%20%C3%BCber%20Klima%C3%A4nderungen%20%281992%29.md) | Rahmenübereinkommen der Vereinten Nationen vom 9. Mai 1992 über Klimaänderungen (mit Anlagen) |  | 1994-03-21 | 2020-05-01 ([AS 1994 1051](https://fedlex.data.admin.ch/eli/oc/1994/1051_1051_1051)) |
 | [0.814.011](0.814.011%20Protokoll%20von%20Kyoto%20zum%20Rahmen%C3%BCbereinkommen%20der%20Vereinten%20Nationen%20%C3%BCber%20Klima%C3%A4nderungen%20%281997%29.md) | Protokoll von Kyoto vom 11. Dezember 1997 zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (mit Anhängen) |  | 2005-02-16 | 2020-12-31 ([AS 2004 5203](https://fedlex.data.admin.ch/eli/oc/2004/801)) |
-| [0.814.011.268](0.814.011.268%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Union%20zur%20Verkn%C3%BCpfung%20ihrer%20jeweiligen%20Systeme%20f%C3%BCr%20den%20Handel%E2%80%A6%20%282017%29.md) | Abkommen vom 23. November 2017 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union zur Verknüpfung ihrer jeweiligen Systeme für den Handel mit Treibhausgasemissionen (mit Anhängen) |  | 2017-11-23 | 2024-04-04 ([AS 2024 137](https://fedlex.data.admin.ch/eli/oc/2024/137)) |
+| [0.814.011.268](0.814.011.268%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Union%20zur%20Verkn%C3%BCpfung%20ihrer%20jeweiligen%20Systeme%20f%C3%BCr%20den%20Handel%E2%80%A6%20%282017%29.md) | Abkommen vom 23. November 2017 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union zur Verknüpfung ihrer jeweiligen Systeme für den Handel mit Treibhausgasemissionen (mit Anhängen) |  | 2017-11-23 | 2024-12-04 ([AS 2025 362](https://fedlex.data.admin.ch/eli/oc/2025/362)) |
+| [0.814.011.268.1](0.814.011.268.1%20Beschluss%20Nr.%201-2024%20des%20eingesetzten%20Gemeinsamen%20Ausschusses%20im%20Hinblick%20auf%20die%20%C3%84nderung%E2%80%A6%20%282024%29.md) | Beschluss Nr. 1/2024 des eingesetzten Gemeinsamen Ausschusses vom 4. Dezember 2024 im Hinblick auf die Änderung des Anhangs II sowie der gemeinsamen Verfahrensvorschriften und der technischen Verknüpfungsstandards |  | 2024-12-04 | 2024-12-04 ([AS 2025 362](https://fedlex.data.admin.ch/eli/oc/2025/362)) |
 | [0.814.012](0.814.012%20%C3%9Cbereinkommen%20von%20Paris%20%28Klima%C3%BCbereinkommen%29.md) | Übereinkommen von Paris vom 12. Dezember 2015 (Klimaübereinkommen) |  | 2017-11-05 | 2024-07-23 ([AS 2024 391](https://fedlex.data.admin.ch/eli/oc/2024/391)) |
 | [0.814.012.124.5](0.814.012.124.5%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20der%20Regierung%20der%20Republik%20Chile%20%282023%29.md) | Durchführungsabkommen vom 9. Dezember 2023 zum Übereinkommen von Paris zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Chile |  | 2024-06-10 | 2024-06-10 ([AS 2024 203](https://fedlex.data.admin.ch/eli/oc/2024/203)) |
 | [0.814.012.131.9](0.814.012.131.9%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20dem%20Commonwealth%20Dominica%20%282021%29.md) | Durchführungsabkommen vom 11. November 2021 zum Übereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und dem Commonwealth Dominica |  | 2022-01-10 | 2022-01-10 ([AS 2022 3](https://fedlex.data.admin.ch/eli/oc/2022/3)) |
