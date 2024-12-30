@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Bereiche
 
@@ -43,5 +43,6 @@
 | [0.351.946.3](0.351.946.3%20Gegenrechtserkl%C3%A4rung%20mit%20Japan%20%C3%BCber%20die%20Rechtshilfe%20in%20Strafsachen%20%281937%29.md) | Gegenrechtserklärung vom 16. April/12. Mai 1937 zwischen der Schweiz und Japan über die Rechtshilfe in Strafsachen |  | 1937-05-12 | 1937-05-12 ([AS 53 639](https://fedlex.data.admin.ch/eli/oc/53/639_635_651)) |
 | [0.351.947.5](0.351.947.5%20Vertrag%20mit%20der%20Republik%20Kosovo%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%282022%29.md) | Vertrag vom 5. April 2022 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kosovo über Rechtshilfe in Strafsachen |  | 2023-08-13 | 2023-08-13 ([AS 2023 396](https://fedlex.data.admin.ch/eli/oc/2023/396)) |
 | [0.351.956.3](0.351.956.3%20Vertrag%20mit%20den%20Vereinigten%20Mexikanischen%20Staaten%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%282005%29.md) | Vertrag vom 11. November 2005 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen Staaten über Rechtshilfe in Strafsachen |  | 2008-09-15 | 2008-09-15 ([AS 2008 4103](https://fedlex.data.admin.ch/eli/oc/2008/575)) |
+| [0.351.962.7](0.351.962.7%20Vertrag%20mit%20der%20Republik%20Panama%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%282023%29.md) | Vertrag vom 3. März 2023 zwischen der Schweizerischen Eidgenossenschaft und der Republik Panama über Rechtshilfe in Strafsachen |  | 2024-12-31 | 2024-12-31 ([AS 2024 630](https://fedlex.data.admin.ch/eli/oc/2024/630)) |
 | [0.351.964.1](0.351.964.1%20Vertrag%20mit%20der%20Republik%20Peru%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%281997%29.md) | Vertrag vom 21. April 1997 zwischen der Schweizerischen Eidgenossenschaft und der Republik Peru über Rechtshilfe in Strafsachen |  | 1998-12-02 | 1998-12-02 ([AS 2000 817](https://fedlex.data.admin.ch/eli/oc/2000/131)) |
 | [0.351.964.5](0.351.964.5%20Vertrag%20mit%20der%20Republik%20der%20Philippinen%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%282002%29.md) | Vertrag vom 9. Juli 2002 zwischen der Schweizerischen Eidgenossenschaft und der Republik der Philippinen über Rechtshilfe in Strafsachen |  | 2005-12-01 | 2005-12-01 ([AS 2006 765](https://fedlex.data.admin.ch/eli/oc/2006/110)) |
