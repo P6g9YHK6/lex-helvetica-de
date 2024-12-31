@@ -16,16 +16,16 @@
 | [813.15](813.15%20Gesetz%20%C3%BCber%20das%20Universit%C3%A4tsspital%20Z%C3%BCrich%20%28USZG%29.md) | Gesetz über das Universitätsspital Zürich | USZG | 2007-01-01 | 2024-01-01 |
 | [813.151](813.151%20Statut%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28USZ-Statut%29.md) | Statut des Universitätsspitals Zürich | USZ-Statut | 2010-04-01 | 2024-01-01 |
 | [813.151.5](813.151.5%20Hausordnung%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28USZ-Hausordnung%29.md) | Hausordnung des Universitätsspitals Zürich | USZ-Hausordnung | 2011-03-01 | 2011-03-01 |
-| [813.152](813.152%20Personalreglement%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28PR-USZ%29.md) | Personalreglement des Universitätsspitals Zürich | PR-USZ | 2009-02-01 | 2023-10-01 |
+| [813.152](813.152%20Personalreglement%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28PR-USZ%29.md) | Personalreglement des Universitätsspitals Zürich | PR-USZ | 2009-02-01 | 2025-01-01 |
 | [813.155](813.155%20Taxordnung%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28TO%20USZ%29.md) | Taxordnung des Universitätsspitals Zürich | TO USZ | 2009-07-01 | 2023-03-01 |
 | [813.155.1](813.155.1%20Vollzugsverordnung%20zur%20Taxordnung%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28VVO%20TO%20USZ%29.md) | Vollzugsverordnung zur Taxordnung des Universitätsspitals Zürich | VVO TO USZ | 2009-07-01 | 2024-08-01 |
 | [813.16](813.16%20Gesetz%20%C3%BCber%20das%20Kantonsspital%20Winterthur%20%28KSWG%29.md) | Gesetz über das Kantonsspital Winterthur | KSWG | 2007-01-01 | 2023-01-01 |
 | [813.161](813.161%20Statut%20%C3%BCber%20das%20Kantonsspital%20Winterthur%20%28KSW-Statut%29.md) | Statut über das Kantonsspital Winterthur | KSW-Statut | 2010-09-01 | 2023-05-01 |
 | [813.161.5](813.161.5%20Hausordnung%20f%C3%BCr%20das%20Kantonsspital%20Winterthur.md) | Hausordnung für das Kantonsspital Winterthur |  | 2011-04-01 | 2011-04-01 |
-| [813.162](813.162%20Personalreglement%20des%20Kantonsspitals%20Winterthur%20%28PR-KSW%29.md) | Personalreglement des Kantonsspitals Winterthur | PR-KSW | 2010-09-01 | 2023-08-01 |
+| [813.162](813.162%20Personalreglement%20des%20Kantonsspitals%20Winterthur%20%28PR-KSW%29.md) | Personalreglement des Kantonsspitals Winterthur | PR-KSW | 2010-09-01 | 2025-01-01 |
 | [813.163](813.163%20Finanzreglement%20des%20Kantonsspitals%20Winterthur%20%28FinReg-KSW%29.md) | Finanzreglement des Kantonsspitals Winterthur | FinReg-KSW | 2010-09-01 | 2010-09-01 |
 | [813.165](813.165%20Taxordnung%20%C3%BCber%20Leistungen%20und%20Geb%C3%BChren%20des%20Kantonsspitals%20Winterthur%20%28TO%20KSW%29.md) | Taxordnung über Leistungen und Gebühren des Kantonsspitals Winterthur | TO KSW | 2008-07-01 | 2023-11-01 |
-| [813.165.1](813.165.1%20Vollzugsverordnung%20zur%20Taxordnung%20des%20Kantonsspitals%20Winterthur%20%28VVO%20TO%20KSW%29.md) | Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur | VVO TO KSW | 2008-07-01 | 2023-11-01 |
+| [813.165.1](813.165.1%20Vollzugsverordnung%20zur%20Taxordnung%20des%20Kantonsspitals%20Winterthur%20%28VVO%20TO%20KSW%29.md) | Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur | VVO TO KSW | 2008-07-01 | 2025-01-01 |
 | [813.17](813.17%20Gesetz%20%C3%BCber%20die%20Psychiatrische%20Universit%C3%A4tsklinik%20Z%C3%BCrich%20%28PUKG%29.md) | Gesetz über die Psychiatrische Universitätsklinik Zürich | PUKG | 2018-01-01 | 2023-01-01 |
 | [813.171](813.171%20Statut%20der%20Psychiatrischen%20Universit%C3%A4tsklinik%20Z%C3%BCrich%20%28PUK-Statut%29.md) | Statut der Psychiatrischen Universitätsklinik Zürich | PUK-Statut | 2019-01-01 | 2019-01-01 |
 | [813.172](813.172%20Personalreglement%20der%20Psychiatrischen%20Universit%C3%A4tsklinik%20Z%C3%BCrich%20%28PR-PUK%29.md) | Personalreglement der Psychiatrischen Universitätsklinik Zürich | PR-PUK | 2023-01-01 | 2023-10-01 |
