@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [923.1](923.1%20Kantonales%20Fischereigesetz%20%28kFG%29.md) | Kantonales Fischereigesetz | kFG | 1999-01-01 | 2018-01-01 |
+| [923.1](923.1%20Kantonales%20Fischereigesetz%20%28kFG%29.md) | Kantonales Fischereigesetz | kFG | 1999-01-01 | 2025-01-01 ([VS RO/AGS 2024-147](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2654/pdf_file)) |
 | [923.100](923.100%20Verordnung%20%C3%BCber%20die%20Fischerei%20%28kVGF%29.md) | Verordnung über die Fischerei | kVGF | 2003-09-01 | 2023-06-01 ([VS RO/AGS 2023-075](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2166/pdf_file)) |
 | [923.150](923.150%20Reglement%20%C3%BCber%20die%20Verwaltung%20und%20Verwendung%20des%20Fischereifonds.md) | Reglement über die Verwaltung und Verwendung des Fischereifonds |  | 2012-06-01 | 2012-06-01 |
 | [923.170](923.170%205-Jahres-Beschluss%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20im%20Wallis%20f%C3%BCr%20die%20Jahre%202024-2028.md) | 5-Jahres-Beschluss über die Ausübung der Fischerei im Wallis für die Jahre 2024-2028 |  | 2019-01-01 | 2024-02-21 ([VS RO/AGS 2024-022](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2356/pdf_file)) |
