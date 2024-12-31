@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -30,6 +30,7 @@
 | [172.240](172.240%20Reglement%20%C3%BCber%20das%20Management%20von%20Konflikten%20und%20Gewalt%20am%20Arbeitsplatz.md) | Reglement über das Management von Konflikten und Gewalt am Arbeitsplatz |  | 2013-01-01 | 2013-01-01 |
 | [172.4](172.4%20Gesetz%20betreffend%20die%20Besoldung%20der%20Angestellten%20des%20Staates%20Wallis.md) | Gesetz betreffend die Besoldung der Angestellten des Staates Wallis |  | 1999-01-01 | 2020-01-01 ([VS 2019-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/750/pdf_file)) |
 | [172.410](172.410%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Angestellten%20des%20Staates%20Wallis%20%28VBes%29.md) | Verordnung über die Besoldung der Angestellten des Staates Wallis | VBes | 2005-08-01 | 2025-01-01 ([VS RO/AGS 2024-132](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2626/pdf_file)) |
+| [172.420](172.420%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Erwerbsausfall%20bei%20Krankheit%20und%20Nichtberufsunfall%E2%80%A6%20%28VEEA%29.md) | Verordnung über die Entschädigung für Erwerbsausfall bei Krankheit und Nichtberufsunfall des Personals des Kantons Wallis | VEEA | 2025-01-01 | 2025-01-01 ([VS RO/AGS 2024-132](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2626/pdf_file)) |
 | [172.431](172.431%20Spesenreglement.md) | Spesenreglement |  | 2005-08-01 | 2018-05-01 ([VS 2018-019](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/406/pdf_file)) |
 | [172.432](172.432%20Reglement%20welches%20die%20verschiedenen%20Spesen-%20und%20Reiseentsch%C3%A4digungen%20f%C3%BCr%20die%20Arbeiter%E2%80%A6.md) | Reglement welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Mobilität festlegt |  | 2005-01-01 | 2020-09-01 ([VS 2020-131](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1038/pdf_file)) |
 | [172.433](172.433%20Beschluss%20%C3%BCber%20die%20Kommissionsentsch%C3%A4digungen.md) | Beschluss über die Kommissionsentschädigungen |  | 1999-07-01 | 2008-01-01 |
