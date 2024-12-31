@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [311.039.6](311.039.6%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Unterst%C3%BCtzung%20der%20Sicherheit%20von%20Minderheiten%20mit%20besonderen%E2%80%A6%20%28VSMS%29.md) | Verordnung vom 9. Oktober 2019 über Massnahmen zur Unterstützung der Sicherheit von Minderheiten mit besonderen Schutzbedürfnissen (VSMS) | VSMS | 2019-11-01 | 2024-10-01 ([AS 2024 451](https://fedlex.data.admin.ch/eli/oc/2024/451)) |
 | [311.039.7](311.039.7%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Verh%C3%BCtung%20und%20Bek%C3%A4mpfung%20von%20Gewalt%20gegen%20Frauen%20und%20h%C3%A4uslicher%E2%80%A6.md) | Verordnung vom 13. November 2019 über Massnahmen zur Verhütung und Bekämpfung von Gewalt gegen Frauen und häuslicher Gewalt (Verordnung gegen Gewalt gegen Frauen und häusliche Gewalt) |  | 2020-01-01 | 2020-01-01 ([AS 2019 3699](https://fedlex.data.admin.ch/eli/oc/2019/672)) |
 | [311.1](311.1%20Bundesgesetz%20%C3%BCber%20das%20Jugendstrafrecht%20%28Jugendstrafgesetz%2C%20JStG%29.md) | Bundesgesetz vom 20. Juni 2003 über das Jugendstrafrecht (Jugendstrafgesetz, JStG) | JStG | 2007-01-01 | 2024-07-01 ([AS 2024 27](https://fedlex.data.admin.ch/eli/oc/2024/27)) |
+| [311.6](311.6%20Bundesgesetz%20%C3%BCber%20das%20Verbot%20der%20Verh%C3%BCllung%20des%20Gesichts%20%28BVVG%29.md) | Bundesgesetz vom 29. September 2023 über das Verbot der Verhüllung des Gesichts (BVVG) | BVVG | 2025-01-01 | 2025-01-01 ([AS 2024 620](https://fedlex.data.admin.ch/eli/oc/2024/620)) |
