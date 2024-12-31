@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,15 +12,12 @@
 | [320.2](320.2%20Gesetz%20%C3%BCber%20den%20Spitalverbund%20%28GSV%29.md) | Gesetz über den Spitalverbund | GSV | 2006-01-01 | 2025-01-01 ([SG 2024-028](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2368/pdf_file)) |
 | [320.20](320.20%20Grossratsbeschluss%20%C3%BCber%20die%20Schaffung%20von%20Spitalverbunden.md) | Grossratsbeschluss über die Schaffung von Spitalverbunden |  | 2003-01-01 | 2004-01-08 |
 | [320.201](320.201%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%9Cbertragung%20der%20Spitalimmobilien.md) | Kantonsratsbeschluss über die Übertragung der Spitalimmobilien |  | 2017-01-01 | 2021-07-15 |
-| [320.202](320.202%20Kantonsratsbeschluss%20%C3%BCber%20die%20Festlegung%20der%20Spitalstandorte.md) | Kantonsratsbeschluss über die Festlegung der Spitalstandorte |  | 2021-04-01 | 2023-01-01 |
 | [320.203](320.203%20Kantonsratsbeschluss%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Beitr%C3%A4gen%20f%C3%BCr%20die%20Notfallversorgung.md) | Kantonsratsbeschluss über die Gewährung von Beiträgen für die Notfallversorgung |  | 2021-07-15 | 2023-01-01 ([SG 2022-046](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2217/pdf_file)) |
 | [320.204](320.204%20Kantonsratsbeschluss%20%C3%BCber%20den%20Ausgleich%20von%20Ertragsausf%C3%A4llen%20der%20Spit%C3%A4ler%20und%20Kliniken%20aufgrund%E2%80%A6.md) | Kantonsratsbeschluss über den Ausgleich von Ertragsausfällen der Spitäler und Kliniken aufgrund der COVID-19-Pandemie |  | 2021-04-01 | 2021-04-01 ([SG 2021-029](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2092/pdf_file)) |
 | [320.22](320.22%20Gesetz%20%C3%BCber%20das%20Zentrum%20f%C3%BCr%20Labormedizin%20%28GZL%29.md) | Gesetz über das Zentrum für Labormedizin | GZL | 2011-01-01 | 2025-01-01 ([SG 2024-028](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2368/pdf_file)) |
 | [320.220](320.220%20Statut%20des%20Zentrums%20f%C3%BCr%20Labormedizin%20%28SZL%29.md) | Statut des Zentrums für Labormedizin | SZL | 2011-01-01 | 2022-06-01 ([SG 2022-002](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2171/pdf_file)) |
 | [320.221](320.221%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%9Cbertragung%20der%20Immobilien%20an%20das%20Zentrum%20f%C3%BCr%20Labormedizin.md) | Kantonsratsbeschluss über die Übertragung der Immobilien an das Zentrum für Labormedizin |  | 2020-01-01 | 2020-01-01 |
 | [320.30](320.30%20Statut%20des%20Spitalverbundes%20%28SSV%29.md) | Statut des Spitalverbundes | SSV | 2006-01-01 | 2025-01-01 ([SG 2024-042](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2385/pdf_file)) |
-| [320.31](320.31%20Taxordnung%20des%20Kantonsspitals%20St.Gallen.md) | Taxordnung des Kantonsspitals St.Gallen |  | 2017-01-01 | 2024-01-01 |
-| [320.32](320.32%20Taxordnung%20der%20Spitalregion%20Rheintal%20Werdenberg%20Sarganserland%2C%20des%20Spitals%20Linth%E2%80%A6.md) | Taxordnung der Spitalregion Rheintal Werdenberg Sarganserland, des Spitals Linth und der Spitalregion Fürstenland Toggenburg |  | 2017-06-01 | 2024-01-01 |
 | [320.5](320.5%20Gesetz%20%C3%BCber%20den%20Psychiatrieverbund%20%28GPV%29.md) | Gesetz über den Psychiatrieverbund | GPV | 2012-01-01 | 2025-01-01 ([SG 2024-028](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2368/pdf_file)) |
 | [320.50](320.50%20Statut%20des%20Psychiatrieverbundes%20%28SPV%29.md) | Statut des Psychiatrieverbundes | SPV | 2012-01-01 | 2023-01-01 |
 | [320.51](320.51%20Taxordnung%20des%20Psychiatrieverbundes.md) | Taxordnung des Psychiatrieverbundes |  | 2016-06-01 | 2023-01-01 ([SG 2023-025](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2274/pdf_file)) |
