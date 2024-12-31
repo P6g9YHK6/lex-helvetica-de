@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [730.1](730.1%20Energiegesetz%20%28kEnG%29.md) | Energiegesetz | kEnG | 2004-07-01 | 2018-01-01 ([VS 2017-003](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/236/pdf_file)) |
+| [730.1](730.1%20Energiegesetz%20%28kEnG%29.md) | Energiegesetz | kEnG | 2004-07-01 | 2025-01-01 ([VS RO/AGS 2024-082](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2546/pdf_file)) |
 | [730.100](730.100%20Energieverordnung%20%28kEnV%29.md) | Energieverordnung | kEnV | 2004-07-01 | 2023-01-01 ([VS RO/AGS 2022-103](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1939/pdf_file)) |
 | [730.101](730.101%20Verordnung%20betreffend%20die%20F%C3%B6rdermassnahmen%20im%20Energiebereich%20%28VF%C3%B6En%29.md) | Verordnung betreffend die Fördermassnahmen im Energiebereich | VFöEn | 2004-11-05 | 2010-01-01 |
 | [730.102](730.102%20Beschluss%20betreffend%20die%20Nutzung%20des%20Grundwassers%2C%20der%20Seen%20oder%20Wasserl%C3%A4ufe%20zur%20Gewinnung%E2%80%A6.md) | Beschluss betreffend die Nutzung des Grundwassers, der Seen oder Wasserläufe zur Gewinnung thermischer Energie |  | 1982-08-01 | 1982-08-01 |
