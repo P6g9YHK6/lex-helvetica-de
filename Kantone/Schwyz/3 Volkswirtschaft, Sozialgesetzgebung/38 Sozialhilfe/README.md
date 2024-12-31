@@ -11,7 +11,7 @@
 | [380.100](380.100%20Gesetz%20%C3%BCber%20die%20Sozialhilfe%20%28ShG%29.md) | Gesetz über die Sozialhilfe | ShG | 2002-01-01 | 2022-01-01 |
 | [380.111](380.111%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Sozialhilfe%20%28Sozialhilfeverordnung%2C%20ShV%29.md) | Vollziehungsverordnung zum Gesetz über die Sozialhilfe | Sozialhilfeverordnung, ShV | 1999-01-01 | 2018-01-01 |
 | [380.200](380.200%20Gesetz%20%C3%BCber%20Inkassohilfe%20und%20Bevorschussung%20von%20Unterhaltsbeitr%C3%A4gen.md) | Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen |  | 1987-01-01 | 2022-01-01 |
-| [380.300](380.300%20Gesetz%20%C3%BCber%20soziale%20Einrichtungen%20%28SEG%29.md) | Gesetz über soziale Einrichtungen | SEG | 2008-01-01 | 2024-06-01 |
+| [380.300](380.300%20Gesetz%20%C3%BCber%20soziale%20Einrichtungen%20%28SEG%29.md) | Gesetz über soziale Einrichtungen | SEG | 2008-01-01 | 2025-01-01 |
 | [380.310](380.310%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%E2%80%A6%20%28IVSE%29.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) |  | 2007-01-01 | 2007-01-01 |
 | [380.311.1](380.311.1%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 2006-01-01 | 2020-06-01 |
 | [380.312](380.312%20Verordnung%20%C3%BCber%20Behinderteneinrichtungen%20%28BehiVO%29.md) | Verordnung über Behinderteneinrichtungen | BehiVO | 2008-01-01 | 2014-01-01 |
