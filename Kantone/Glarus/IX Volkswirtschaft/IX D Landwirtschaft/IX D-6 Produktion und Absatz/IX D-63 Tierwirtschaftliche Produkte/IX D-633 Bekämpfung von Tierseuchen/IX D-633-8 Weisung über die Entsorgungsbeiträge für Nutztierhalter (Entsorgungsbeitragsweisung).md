@@ -4,7 +4,7 @@ nr: "IX D/633/8"
 title: "Weisung über die Entsorgungsbeiträge für Nutztierhalter"
 short: "Entsorgungsbeitragsweisung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.633.8"
-version_date: "2023-01-01"
+version_date: "2025-01-01"
 type: "Anderes"
 adopted: "2014-04-24"
 in_force_since: "2014-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Entsorgungsbeitragsweisung)
 
-Vom 24.04.2014 (Stand 01.01.2023)
+Vom 24.04.2014 (Stand 01.01.2025)
 
 Der Kantonstierarzt,
 
@@ -29,8 +29,8 @@ bestimmt:
 
 <sup>1</sup> Der Tierhalter oder die Tierhalterin respektive der Alpbewirtschafter oder die Alpbewirtschafterin (nachfolgend: Tierhalter) haben pro Tier an die Entsorgungskosten gemäss Artikel 12 der Verordnung zum Tierschutz- und Tierseuchengesetz zu entrichten:
 
-- a. Pferd, Maulesel, Maultier · 5.00 Franken;
-- b. Pony, Kleinpferd, Esel · 2.50 Franken;
+- a. Equiden · 3.50 Franken;
+- b. …
 - c. Rindvieh · 1.70 Franken;
 - d. Schwein (ohne Saugferkel) · 1.00 Franken;
 - e. Schaf oder Ziege · 0.40 Franken;
