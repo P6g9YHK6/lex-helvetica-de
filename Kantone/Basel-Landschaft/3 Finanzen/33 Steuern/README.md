@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [331](331%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern%20%28Steuergesetz%29.md) | Gesetz über die Staats- und Gemeindesteuern | Steuergesetz | 2006-01-01 | 2023-01-01 ([BL 2022.106](https://bl.clex.ch/api/de/change_documents/file_dictionaries/969/pdf_file)) |
 | [331.1](331.1%20Dekret%20zum%20Steuergesetz.md) | Dekret zum Steuergesetz |  | 2002-04-01 | 2011-04-01 |
-| [331.11](331.11%20Verordnung%20zum%20Steuergesetz.md) | Verordnung zum Steuergesetz |  | 2006-01-01 | 2024-01-01 ([BL 2023.078](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1060/pdf_file)) |
+| [331.11](331.11%20Verordnung%20zum%20Steuergesetz.md) | Verordnung zum Steuergesetz |  | 2006-01-01 | 2025-01-01 ([BL 2024.073](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1167/pdf_file)) |
 | [331.13](331.13%20Regierungsratsverordnung%20%C3%BCber%20das%20Verfahren%20f%C3%BCr%20die%20Katasterneusch%C3%A4tzung%201983.md) | Regierungsratsverordnung über das Verfahren für die Katasterneuschätzung 1983 |  | 1982-02-01 | 1982-02-01 |
 | [331.14](331.14%20Verordnung%20%C3%BCber%20die%20Nachbesteuerung%20von%20Bausparkapital.md) | Verordnung über die Nachbesteuerung von Bausparkapital |  | 2013-01-01 | 2013-01-01 |
 | [331.15](331.15%20Regierungsratsbeschluss%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Regierungsratsbeschluss über die pauschale Steueranrechnung |  | 2005-01-01 | 2005-01-01 |
