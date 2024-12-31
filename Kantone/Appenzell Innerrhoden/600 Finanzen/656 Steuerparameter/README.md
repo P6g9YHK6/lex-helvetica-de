@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [656.010](656.010%20Grossratsbeschluss%20zur%20Festsetzung%20der%20Steuerparameter%20f%C3%BCr%20das%20Jahr%202027.md) | Grossratsbeschluss zur Festsetzung der Steuerparameter für das Jahr 2027 |  | 2005-11-21 | 2024-01-01 ([AI 2023-20](https://ai.clex.ch/api/de/change_documents/file_dictionaries/275/pdf_file)) |
+| [656.010](656.010%20Grossratsbeschluss%20zur%20Festsetzung%20der%20Steuerparameter%20f%C3%BCr%20das%20Jahr%202027.md) | Grossratsbeschluss zur Festsetzung der Steuerparameter für das Jahr 2027 |  | 2005-11-21 | 2025-01-01 ([AI 2025-8](https://ai.clex.ch/api/de/change_documents/file_dictionaries/333/pdf_file)) |
