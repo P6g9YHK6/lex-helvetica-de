@@ -8,9 +8,9 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [803.100](803.100%20Enteignungsgesetz%20des%20Kantons%20Graub%C3%BCnden.md) | Enteignungsgesetz des Kantons Graubünden |  | 2005-11-01 | 2024-12-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
+| [803.100](803.100%20Enteignungsgesetz%20des%20Kantons%20Graub%C3%BCnden.md) | Enteignungsgesetz des Kantons Graubünden |  | 2005-11-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
 | [803.110](803.110%20Enteignungsverordnung%20des%20Kantons%20Graub%C3%BCnden%20%28EntV%29.md) | Enteignungsverordnung des Kantons Graubünden | EntV | 2000-03-28 | 2013-01-01 ([GR 2012-042](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2638/pdf_file)) |
-| [803.200](803.200%20Perimetergesetz%20des%20Kantons%20Graub%C3%BCnden.md) | Perimetergesetz des Kantons Graubünden |  | 2005-11-01 | 2018-01-01 ([GR 2017-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3358/pdf_file)) |
+| [803.200](803.200%20Perimetergesetz%20des%20Kantons%20Graub%C3%BCnden.md) | Perimetergesetz des Kantons Graubünden |  | 2005-11-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
 | [803.210](803.210%20Richtlinien%20f%C3%BCr%20die%20von%20der%20Regierung%20gew%C3%A4hlten%20Perimeterkommissionen.md) | Richtlinien für die von der Regierung gewählten Perimeterkommissionen |  | 1981-01-01 | 2008-01-01 |
 | [803.500](803.500%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%E2%80%A6.md) | Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. März 2001 |  | 2004-05-25 | 2004-05-25 ([GR 2004-020](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/979/pdf_file)) |
 | [803.510](803.510%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2004-05-25 | 2004-05-25 |
