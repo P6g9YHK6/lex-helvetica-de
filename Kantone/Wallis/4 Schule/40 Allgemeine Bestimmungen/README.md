@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [400.105](400.105%20Reglement%20%C3%BCber%20die%20amtliche%20Unterzeichnung%20und%20die%20Verwendung%20von%20staatlichen%20Stempeln%20bei%20Diplomen%E2%80%A6.md) | Reglement über die amtliche Unterzeichnung und die Verwendung von staatlichen Stempeln bei Diplomen oder ähnlichen Dokumenten privater Anstalten |  | 1999-01-01 | 1999-01-01 |
 | [400.106](400.106%20Reglement%20%C3%BCber%20die%20Anerkennung%20einer%20privaten%20Sekundar-%20oder%20Mittelschule.md) | Reglement über die Anerkennung einer privaten Sekundar- oder Mittelschule |  | 1965-11-01 | 1965-11-01 |
 | [400.107](400.107%20Reglement%20%C3%BCber%20das%20Schulinspektorat%20der%20obligatorischen%20Schulzeit%20und%20des%20Unterrichts%E2%80%A6.md) | Reglement über das Schulinspektorat der obligatorischen Schulzeit und des Unterrichts der Sekundarstufe II |  | 2005-01-01 | 2015-08-01 |
+| [400.108](400.108%20Reglement%20%C3%BCber%20die%20Hilfen%20f%C3%BCr%20Sprachaustausche%20und%20%E2%80%91aufenthalte%20%28RSAA%29.md) | Reglement über die Hilfen für Sprachaustausche und ‑aufenthalte | RSAA | 2025-01-01 | 2025-01-01 ([VS RO/AGS 2025-038](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2748/pdf_file)) |
 | [400.109](400.109%20Reglement%20betreffend%20den%20Erziehungsrat.md) | Reglement betreffend den Erziehungsrat |  | 1985-12-27 | 2008-08-15 |
 | [400.110](400.110%20Reglement%20%C3%BCber%20die%20Kosten%C3%BCbernahme%20f%C3%BCr%20p%C3%A4dagogische%20Ressourcen%20im%20Zusammenhang%E2%80%A6%20%28RKPR%29.md) | Reglement über die Kostenübernahme für pädagogische Ressourcen im Zusammenhang mit der obligatorischen Schulzeit | RKPR | 2024-08-01 | 2024-08-01 ([VS RO/AGS 2024-113](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2572/pdf_file)) |
 | [400.120](400.120%20Reglement%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20Fahrkosten%20im%20%C3%B6ffentlichen%20Verkehr%20der%20Lernenden%20und%20Sch%C3%BCler%E2%80%A6%20%28R%C3%9CF%C3%96V%29.md) | Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II | RÜFÖV | 2012-09-01 | 2024-07-01 ([VS RO/AGS 2024-099](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2526/pdf_file)) |
