@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [641.5](641.5%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Motorfahrzeuge.md) | Gesetz über die Besteuerung der Motorfahrzeuge |  | 2005-01-01 | 2020-01-01 ([VS 2021-132](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1600/pdf_file)) |
+| [641.5](641.5%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Motorfahrzeuge.md) | Gesetz über die Besteuerung der Motorfahrzeuge |  | 2005-01-01 | 2025-01-01 ([VS RO/AGS 2024-148](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2656/pdf_file)) |
 | [641.52](641.52%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Schiffe.md) | Gesetz über die Besteuerung der Schiffe |  | 1996-01-01 | 1996-01-01 |
 | [641.800](641.800%20Beschluss%20%C3%BCber%20die%20Verwendung%20des%20Kantonsanteils%20an%20der%20leistungsabh%C3%A4ngigen%20Schwerverkehrsabgabe%E2%80%A6.md) | Beschluss über die Verwendung des Kantonsanteils an der leistungsabhängigen Schwerverkehrsabgabe LSVA |  | 2021-01-01 | 2021-01-01 ([VS 2020-028](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/822/pdf_file)) |
 | [642.034](642.034%20Vereinbarung%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Besteuerung%20der%20Erwerbseink%C3%BCnfte%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Besteuerung der Erwerbseinkünfte von Grenzgängern |  | 1986-06-24 | 1986-06-24 |
