@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [161.2](161.2%20Gesetz%20%C3%BCber%20den%20Ablauf%20von%20Fristen%20im%20Gerichts-%20und%20Verwaltungsverfahren.md) | Gesetz über den Ablauf von Fristen im Gerichts- und Verwaltungsverfahren |  | 1964-06-15 | 1964-06-15 |
 | [161.3](161.3%20Verordnung%20%C3%BCber%20die%20Staatsanwaltschaft%20%28VO%20STA%29.md) | Verordnung über die Staatsanwaltschaft | VO STA | 1999-07-01 | 2023-04-07 |
 | [161.4](161.4%20Verordnung%20%C3%BCber%20die%20Schlichtungsbeh%C3%B6rden.md) | Verordnung über die Schlichtungsbehörden |  | 2011-01-01 | 2011-01-01 ([ZG 31/6](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/708/pdf_file)) |
+| [161.5](161.5%20Verordnung%20%C3%BCber%20das%20Zwangsmassnahmengericht%20%28VO%20ZMG%29.md) | Verordnung über das Zwangsmassnahmengericht | VO ZMG | 2025-01-01 | 2025-01-01 ([ZG 2024/071](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3139/pdf_file)) |
 | [161.7](161.7%20Verordnung%20%C3%BCber%20die%20Kosten%20in%20der%20Zivil-%20und%20Strafrechtspflege%20%28Kostenverordnung%20Obergericht%2C%20KoV%20OG%29.md) | Verordnung über die Kosten in der Zivil- und Strafrechtspflege | Kostenverordnung Obergericht, KoV OG | 1996-01-01 | 2022-01-01 ([ZG 2021/066](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2890/pdf_file)) |
 | [161.73](161.73%20Verordnung%20%C3%BCber%20die%20R%C3%BCckzahlung%20von%20Kosten%20in%20Zivil-%20und%20Strafverfahren%20%28R%C3%BCckzahlungsverordnung%29.md) | Verordnung über die Rückzahlung von Kosten in Zivil- und Strafverfahren | Rückzahlungsverordnung | 2006-01-28 | 2012-01-01 |
 | [161.76](161.76%20Verordnung%20%C3%BCber%20die%20Zeichnungs-%20und%20Anweisungsberechtigung%20in%20der%20Zivil-%20und%20Strafrechtspflege.md) | Verordnung über die Zeichnungs- und Anweisungsberechtigung in der Zivil- und Strafrechtspflege |  | 2008-05-01 | 2008-05-01 ([ZG 29/144](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/386/pdf_file)) |
