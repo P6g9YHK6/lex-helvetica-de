@@ -3,7 +3,7 @@ canton: "LU"
 nr: "224"
 title: "Kantonsratsbeschluss über die Grundbuchkreise"
 link: "https://srl.lu.ch/app/de/texts_of_law/224"
-version_date: "2021-01-01"
+version_date: "2025-01-01"
 type: "Anderes"
 adopted: "2014-11-03"
 in_force_since: "2015-06-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonsratsbeschluss über die Grundbuchkreise
 
-vom 03.11.2014 (Stand 01.01.2021)
+vom 03.11.2014 (Stand 01.01.2025)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ## § 2 Grundbuchkreis Luzern Ost <a id="art-2"></a>
 
-<sup>1</sup> Der Grundbuchkreis Luzern Ost umfasst die Gemeinden Aesch, Adligenswil, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Luzern, Malters, Meggen, Meierskappel, Rain, Römerswil, Rothenburg, Root, Schongau, Schwarzenberg, Udligenswil, Vitznau und Weggis.
+<sup>1</sup> Der Grundbuchkreis Luzern Ost umfasst die Gemeinden Aesch, Adligenswil, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Horw, Inwil, Kriens, Luzern, Malters, Meggen, Meierskappel, Rain, Römerswil, Rothenburg, Root, Schongau, Schwarzenberg, Udligenswil, Vitznau und Weggis.
 
 <sup>2</sup> Die Grundbuchverwaltung des Grundbuchkreises hat ihren Sitz im Raum Luzern.
 
