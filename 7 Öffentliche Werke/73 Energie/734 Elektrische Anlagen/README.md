@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [734.73](734.73%20Personensicherheitspr%C3%BCfungen/) | Personensicherheitsprüfungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="734.73%20Personensicherheitspr%C3%BCfungen/734.732.1%20Verordnung%20%C3%BCber%20die%20%C3%9Cberbr%C3%BCckungshilfen%20f%C3%BCr%20Eisen-%2C%20Stahl-%20und%20Aluminiumproduzenten%E2%80%A6.md">734.732.1</a> Verordnung vom 7. März 2025 über die Überbrückungshilfen für Eisen-, Stahl- und Aluminiumproduzenten von strategischer Bedeutung</details> |
 
 ## Erlasse
 
