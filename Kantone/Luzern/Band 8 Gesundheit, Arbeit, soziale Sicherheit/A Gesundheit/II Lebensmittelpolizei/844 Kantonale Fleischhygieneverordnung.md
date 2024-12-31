@@ -3,7 +3,7 @@ canton: "LU"
 nr: "844"
 title: "Kantonale Fleischhygieneverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/844"
-version_date: "2014-01-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "1996-06-21"
 in_force_since: "1996-07-01"
@@ -12,18 +12,18 @@ source_format: "lexwork"
 
 # Kantonale Fleischhygieneverordnung
 
-vom 21.06.1996 (Stand 01.01.2014)
+vom 21.06.1996 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 39 des Lebensmittelgesetzes vom 9. Oktober 1992[^preamble-1], Artikel 44 Absatz 1 der Verordnung über das Schlachten und die Fleischkontrolle vom 23. November 2005[^preamble-2] und Artikel 7 Absatz 1 der Verordnung über die Primärproduktion vom 23. November 2005[^preamble-3],
+gestützt auf Artikel 50 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz) vom 20. Juni 2014[^preamble-1], Artikel 42 der Verordnung über das Schlachten und die Fleischkontrolle vom 16. Dezember 2016[^preamble-2] und Artikel 7 Absatz 1 der Verordnung über die Primärproduktion vom 23. November 2005[^preamble-3],
 
 auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^preamble-1]: SR [817.0](https://db.clex.ch/link/Bund/817.0/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^preamble-2]: SR [817.190](https://db.clex.ch/link/Bund/817.190/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^preamble-1]: SR [817.0](https://db.clex.ch/link/Bund/817.0/de)
+[^preamble-2]: SR [817.190](https://db.clex.ch/link/Bund/817.190/de)
 [^preamble-3]: SR [916.020](https://db.clex.ch/link/Bund/916.020/de)
 
 ## 1 Geltungsbereich
@@ -105,11 +105,13 @@ beschliesst:
 
 ### § 8 Amtliche Fachassistentinnen und Fachassistenten <a id="art-8"></a>
 
-<sup>1</sup> Amtliche Fachassistentinnen und Fachassistenten für die Fleischkontrolle nehmen in den ihnen zugewiesenen Schlachtbetrieben Vollzugsaufgaben im Rahmen der Verordnung über das Schlachten und die Fleischkontrolle vom 23. November 2005 wahr.
+<sup>1</sup> Amtliche Fachassistentinnen und Fachassistenten für die Fleischkontrolle nehmen in den ihnen zugewiesenen Schlachtbetrieben Vollzugsaufgaben im Rahmen der Verordnung über das Schlachten und die Fleischkontrolle vom 16. Dezember 2016[^art_8-1] wahr.
 
 <sup>2</sup> Amtliche Fachassistentinnen und Fachassistenten ausserhalb der Fleischkontrolle erfüllen gemäss den Weisungen des Veterinärdienstes andere Aufgaben wie Kontrollen der Primärproduktion von Lebensmitteln tierischer Herkunft in den Tierbeständen.
 
 <sup>3</sup> Sie stehen unter Aufsicht eines amtlichen Tierarztes oder einer amtlichen Tierärztin.
+
+[^art_8-1]: SR [817.190](https://db.clex.ch/link/Bund/817.190/de)
 
 ### § 9 Status der Kontrollorgane <a id="art-9"></a>
 
@@ -141,11 +143,12 @@ beschliesst:
 
 ### § 15 Gebühren und Auslagen <a id="art-15"></a>
 
-<sup>1</sup> Für gebührenpflichtige Verrichtungen der Kontrollorgane gilt der Gebührenrahmen nach den Artikeln 63 und 64 der Verordnung über das Schlachten und die Fleischkontrolle. Der Stundenansatz beträgt 80 bis 170 Franken.
+<sup>1</sup> Für gebührenpflichtige Verrichtungen der Kontrollorgane gilt der Gebührenrahmen nach den Artikeln 60 und 61 der Verordnung über das Schlachten und die Fleischkontrolle[^art_15-1].
 
-<sup>2</sup> Im Übrigen gelten der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_15-1], soweit das eidgenössische Recht nichts anderes vorsieht.
+<sup>2</sup> Im Übrigen gelten der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_15-2], soweit das eidgenössische Recht nichts anderes vorsieht.
 
-[^art_15-1]: SRL Nr. [681](https://srl.lu.ch/data/681/de)
+[^art_15-1]: SR [817.190](https://db.clex.ch/link/Bund/817.190/de)
+[^art_15-2]: SRL Nr. [681](https://srl.lu.ch/data/681/de)
 
 ### § 16 Vergütung von Proben <a id="art-16"></a>
 
@@ -155,7 +158,7 @@ beschliesst:
 
 ### § 17 Rechtsmittel <a id="art-17"></a>
 
-<sup>1</sup> Gegen Verfügungen der Kontrollorgane der Fleischhygiene kann innerhalb von fünf Tagen Einsprache beim Veterinärdienst erhoben werden.
+<sup>1</sup> Gegen Verfügungen der Kontrollorgane der Fleischhygiene kann innerhalb von zehn Tagen Einsprache beim Veterinärdienst erhoben werden.
 
 <sup>2</sup> Das Rechtsmittelverfahren gegen den Einspracheentscheid bestimmt sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_17-1], soweit das eidgenössische Recht nichts anderes vorsieht.
 
