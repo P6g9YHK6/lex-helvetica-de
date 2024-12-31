@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [173.155](173.155%20Gesch%C3%A4ftsordnung%20des%20Regionalgerichts%20Plessur.md) | Geschäftsordnung des Regionalgerichts Plessur |  | 2025-01-01 | 2025-01-01 ([GR 2025-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37421/pdf_file)) |
 | [173.160](173.160%20Gesch%C3%A4ftsordnung%20des%20Regionalgerichts%20Pr%C3%A4ttigau-Davos.md) | Geschäftsordnung des Regionalgerichts Prättigau/Davos |  | 2025-01-01 | 2025-01-01 ([GR 2025-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37424/pdf_file)) |
 | [173.165](173.165%20Gesch%C3%A4ftsordnung%20des%20Regionalgerichts%20Surselva.md) | Geschäftsordnung des Regionalgerichts Surselva |  | 2025-01-01 | 2025-01-01 ([GR 2025-015](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37427/pdf_file)) |
+| [173.170](173.170%20Gesch%C3%A4ftsordnung%20des%20Regionalgerichts%20Viamala.md) | Geschäftsordnung des Regionalgerichts Viamala |  | 2025-01-01 | 2025-01-01 ([GR 2025-016](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37430/pdf_file)) |
 | [173.180](173.180%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Stabsstelle%20der%20Regionalgerichte%20%28ROStR%29.md) | Reglement über die Organisation der Stabsstelle der Regionalgerichte | ROStR | 2025-01-01 | 2025-01-01 ([GR 2024-049](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37433/pdf_file)) |
 | [173.190](173.190%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20Gesch%C3%A4ftsf%C3%BChrung%E2%80%A6%20%28Schlichtungsbeh%C3%B6rdenverordnung%2C%20SBV%29.md) | Verordnung über die Organisation und Geschäftsführung der Schlichtungsbehörden | Schlichtungsbehördenverordnung, SBV | 2025-01-01 | 2025-01-01 ([GR 2024-033](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37337/pdf_file)) |
 | [173.200](173.200%20Verordnung%20%C3%BCber%20die%20Justizaufsicht%20%28JAV%29.md) | Verordnung über die Justizaufsicht | JAV | 2025-01-01 | 2025-01-01 ([GR 2024-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37340/pdf_file)) |
