@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [825.31](825.31%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%20Krankheiten%20des%20Menschen.md) | Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen |  | 2004-01-01 | 2021-05-15 ([ZG 2021/025](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2847/pdf_file)) |
+| [825.31](825.31%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%20Krankheiten%20des%20Menschen.md) | Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen |  | 2004-01-01 | 2025-01-01 ([ZG 2024/054](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3120/pdf_file)) |
