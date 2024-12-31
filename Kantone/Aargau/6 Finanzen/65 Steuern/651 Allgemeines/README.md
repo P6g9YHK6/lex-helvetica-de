@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [651.313](651.313%20Verordnung%20%C3%BCber%20Verg%C3%BCtungs-%2C%20Ausgleichs-%20und%20Verzugszinsen%20%28Zinsverordnung%29.md) | Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen | Zinsverordnung | 2014-01-01 | 2024-07-01 ([AG 2024/04-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1779/pdf_file)) |
 | [651.712](651.712%20Verordnung%20%C3%BCber%20die%20Quellensteuer%20%28QStV-AG%29.md) | Verordnung über die Quellensteuer | QStV-AG | 2021-01-01 | 2024-01-01 ([AG 2024/10-27](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1835/pdf_file)) |
 | [651.811](651.811%20Verordnung%20%C3%BCber%20die%20Amtshilfe%20der%20Steuerbeh%C3%B6rden%20%28VAS%29.md) | Verordnung über die Amtshilfe der Steuerbehörden | VAS | 2020-01-01 | 2024-05-01 ([AG 2024/03-12](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1775/pdf_file)) |
+| [651.821](651.821%20Verordnung%20%C3%BCber%20elektronische%20Verfahren%20im%20Steuerbereich%20%28VeVSt%29.md) | Verordnung über elektronische Verfahren im Steuerbereich | VeVSt | 2025-01-01 | 2025-01-01 ([AG 2024/10-22](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1830/pdf_file)) |
