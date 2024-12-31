@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [154.100](154.100%20Gesetz%20%C3%BCber%20den%20Finanzausgleich.md) | Gesetz über den Finanzausgleich |  | 2002-01-01 | 2021-01-01 |
-| [154.111](154.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Finanzausgleich%20%28FAV%29.md) | Verordnung zum Gesetz über den Finanzausgleich | FAV | 2002-01-01 | 2021-01-01 |
+| [154.100](154.100%20Gesetz%20%C3%BCber%20den%20Finanzausgleich.md) | Gesetz über den Finanzausgleich |  | 2002-01-01 | 2025-01-01 |
+| [154.111](154.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Finanzausgleich%20%28FAV%29.md) | Verordnung zum Gesetz über den Finanzausgleich | FAV | 2002-01-01 | 2025-01-01 |
