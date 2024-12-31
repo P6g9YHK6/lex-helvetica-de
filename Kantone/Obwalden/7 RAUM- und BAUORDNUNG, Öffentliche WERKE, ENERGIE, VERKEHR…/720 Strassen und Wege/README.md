@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [720.71](720.71%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28VV%20FWG%29.md) | Vollziehungsverordnung zum Bundesgesetz über Fuss- und Wanderwege | VV FWG | 2002-01-01 | 2016-06-01 ([OW OGS 2016, 016 - ABl 2016, 473](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4042/pdf_file)) |
 | [720.711](720.711%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Beitr%C3%A4ge%20an%20Wanderwege.md) | Ausführungsbestimmungen über Beiträge an Wanderwege |  | 1998-10-01 | 2022-01-01 ([OW OGS 2021, 055 - ABl 2021, 1880](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4418/pdf_file)) |
 | [720.715](720.715%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Richtplan%20f%C3%BCr%20das%20Wanderwegnetz%202016.md) | Regierungsratsbeschluss über den kantonalen Richtplan für das Wanderwegnetz 2016 |  | 2017-12-06 | 2017-12-06 ([OW OGS 2017, 065 - ABl 2017, 1978](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4180/pdf_file)) |
+| [720.725](720.725%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20Velowege.md) | Ausführungsbestimmungen zum Bundesgesetz über Velowege |  | 2025-01-01 | 2025-01-01 ([OW OGS 2024, 035 - ABl 2024, 1666](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4538/pdf_file)) |
