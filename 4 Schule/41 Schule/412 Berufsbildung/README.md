@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 258](https://img.shields.io/badge/Erlasse-258-A3261F)
+![Erlasse: 259](https://img.shields.io/badge/Erlasse-259-A3261F)
 
 ## Erlasse
 
@@ -133,6 +133,7 @@
 | [412.101.221.31](412.101.221.31%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Dekorationsn%C3%A4herin-Dekorationsn%C3%A4her%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 31. Mai 2010 über die berufliche Grundbildung Dekorationsnäherin/Dekorationsnäher mit eidgenössischem Berufsattest (EBA) |  | 2011-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.32](412.101.221.32%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Wohntextilgestalterin-Wohntextilgestalter%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 31. Mai 2010 über die berufliche Grundbildung Wohntextilgestalterin/Wohntextilgestalter mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.33](412.101.221.33%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Holzbearbeiterin-Holzbearbeiter%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 23. August 2010 über die berufliche Grundbildung Holzbearbeiterin/Holzbearbeiter mit eidgenössischem Berufsattest (EBA) |  | 2011-01-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
+| [412.101.221.34](412.101.221.34%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Maurerin%20EFZ-Maurer%20EFZ.md) | Verordnung des SBFI vom 5. Juni 2024 über die berufliche Grundbildung Maurerin EFZ / Maurer EFZ |  | 2025-01-01 | 2025-01-01 ([AS 2024 336](https://fedlex.data.admin.ch/eli/oc/2024/336)) |
 | [412.101.221.35](412.101.221.35%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Kaminfegerin-Kaminfeger%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 16. März 2022 über die berufliche Grundbildung Kaminfegerin/Kaminfeger mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2023-01-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.36](412.101.221.36%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Drogistin-Drogist%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 20. September 2010 über die berufliche Grundbildung Drogistin/Drogist mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.37](412.101.221.37%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Maurerin%20EBA-Maurer%20EBA.md) | Verordnung des SBFI vom 5. Juni 2024 über die berufliche Grundbildung Maurerin EBA / Maurer EBA |  | 2025-01-01 | 2025-01-01 ([AS 2024 337](https://fedlex.data.admin.ch/eli/oc/2024/337)) |
