@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [640.010](640.010%20Steuerverordnung%20%28StV%29.md) | Steuerverordnung | StV | 2001-01-01 | 2024-06-01 ([AI 2024-11](https://ai.clex.ch/api/de/change_documents/file_dictionaries/414/pdf_file)) |
 | [640.011](640.011%20Standeskommissionsbeschluss%20zum%20Steuergesetz%20und%20zur%20Steuerverordnung%20%28StKB%20Steuern%29.md) | Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung | StKB Steuern | 2001-01-01 | 2024-06-01 ([AI 2025-16](https://ai.clex.ch/api/de/change_documents/file_dictionaries/344/pdf_file)) |
 | [640.012](640.012%20Standeskommissionsbeschluss%20zur%20vorl%C3%A4ufigen%20Umsetzung%20des%20Bundesgesetzes%E2%80%A6%20%28StKB%20STAF%29.md) | Standeskommissionsbeschluss zur vorläufigen Umsetzung des Bundesgesetzes über die Steuerreform und AHV-Finanzierung | StKB STAF | 2016-01-01 | 2020-01-01 |
+| [640.013](640.013%20Standeskommissionsbeschluss%20zur%20vorl%C3%A4ufigen%20Umsetzung%20des%20Bundesgesetzes%E2%80%A6%20%28StKB%20Leibrenten%29.md) | Standeskommissionsbeschluss zur vorläufigen Umsetzung des Bundesgesetzes über die Besteuerung von Leibrenten und ähnlichen Vorsorgeformen vom 17. Juni 2022 | StKB Leibrenten | 2025-01-01 | 2025-01-01 ([AI 2025-1](https://ai.clex.ch/api/de/change_documents/file_dictionaries/321/pdf_file)) |
