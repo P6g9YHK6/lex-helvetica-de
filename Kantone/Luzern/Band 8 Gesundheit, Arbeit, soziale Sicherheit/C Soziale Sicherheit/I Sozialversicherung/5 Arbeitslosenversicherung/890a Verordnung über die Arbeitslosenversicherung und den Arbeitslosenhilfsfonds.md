@@ -3,7 +3,7 @@ canton: "LU"
 nr: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 link: "https://srl.lu.ch/app/de/texts_of_law/890a"
-version_date: "2024-09-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2002-11-05"
 in_force_since: "2006-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds
 
-vom 05.11.2002 (Stand 01.09.2024)
+vom 05.11.2002 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -47,7 +47,7 @@ beschliesst:
 <sup>1</sup> Der Kanton ist in drei Arbeitsvermittlungsregionen eingeteilt:
 
 - a.
-- b. Arbeitsvermittlungsregion I: bestehend aus den Gemeinden Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Luzern, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Udligenswil, Vitznau, Weggis
+- b. Arbeitsvermittlungsregion I: bestehend aus den Gemeinden Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Horw, Inwil, Kriens, Luzern, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Udligenswil, Vitznau, Weggis
 - c. …
 - d. Arbeitsvermittlungsregion II: bestehend aus den Gemeinden Altishofen, Beromünster, Büron, Dagmersellen, Egolzwil, Eich, Ettiswil, Geuensee, Hildisrieden, Knutwil, Mauensee, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon
 - e. Arbeitsvermittlungsregion III: bestehend aus den Gemeinden Alberswil, Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt-Marbach, Fischbach, Flühli, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Menznau, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Willisau, Wolhusen, Zell
