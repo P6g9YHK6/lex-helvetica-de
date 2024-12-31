@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [170.6](170.6%20Gesetz%20%C3%BCber%20die%20Mediation%20in%20Verwaltungsangelegenheiten%20%28MedG%29.md) | Gesetz über die Mediation in Verwaltungsangelegenheiten | MedG | 2024-01-01 | 2024-01-01 ([VS RO/AGS 2023-112](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2244/pdf_file)) |
 | [170.7](170.7%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Gerichtshofs%2C%20der%20%C3%BCber%20die%20Kompetenzkonflikte%E2%80%A6.md) | Gesetz über die Organisation des Gerichtshofs, der über die Kompetenzkonflikte zwischen der Verwaltungs- und der Gerichtsbehörde zu entscheiden hat |  | 1992-01-01 | 1992-01-01 |
 | [170.8](170.8%20Gesetz%20%C3%BCber%20die%20digitalen%20Dienste%20der%20Beh%C3%B6rden%20%28GDDB%29.md) | Gesetz über die digitalen Dienste der Behörden | GDDB | 2025-01-01 | 2025-01-01 ([VS RO/AGS 2024-125](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2600/pdf_file)) |
+| [170.800](170.800%20Verordnung%20%C3%BCber%20die%20digitalen%20Dienste%20der%20Beh%C3%B6rden%20%28VDDB%29.md) | Verordnung über die digitalen Dienste der Behörden | VDDB | 2025-01-01 | 2025-01-01 ([VS RO/AGS 2024-127](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2604/pdf_file)) |
