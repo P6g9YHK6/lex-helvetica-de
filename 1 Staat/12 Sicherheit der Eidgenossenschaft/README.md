@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,6 @@
 | [121.2](121.2%20Verordnung%20%C3%BCber%20die%20Informations-%20und%20Speichersysteme%20des%20Nachrichtendienstes%20des%20Bundes%20%28VIS-NDB%29.md) | Verordnung vom 16. August 2017 über die Informations- und Speichersysteme des Nachrichtendienstes des Bundes (VIS-NDB) | VIS-NDB | 2017-09-01 | 2024-01-01 ([AS 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
 | [121.3](121.3%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20nachrichtendienstlichen%20T%C3%A4tigkeiten%20%28VAND%29.md) | Verordnung vom 16. August 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten (VAND) | VAND | 2017-09-01 | 2024-01-01 ([AS 2023 746](https://fedlex.data.admin.ch/eli/oc/2023/746)) |
 | [124](124%20Verordnung%20%C3%BCber%20den%20Einsatz%20von%20privaten%20Sicherheitsunternehmen%20f%C3%BCr%20Schutzaufgaben%20durch%E2%80%A6.md) | Verordnung vom 24. Juni 2015 über den Einsatz von privaten Sicherheitsunternehmen für Schutzaufgaben durch Bundesbehörden (Verordnung über den Einsatz von Sicherheitsunternehmen, VES) | VES | 2015-09-01 | 2015-10-20 ([AS 2015 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)) |
-| [125](125%20Verordnung%20%C3%BCber%20das%20Tragen%20ausl%C3%A4ndischer%20Uniformen%20in%20der%20Schweiz%20und%20schweizerischer%E2%80%A6.md) | Verordnung vom 4. November 1970 über das Tragen ausländischer Uniformen in der Schweiz und schweizerischer Militäruniformen im Ausland |  | 1971-01-01 | 2001-10-01 ([AS 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
 | [128](128%20Bundesgesetz%20%C3%BCber%20die%20Informationssicherheit%20beim%20Bund%20%28Informationssicherheitsgesetz%2C%20ISG%29.md) | Bundesgesetz über die Informationssicherheit beim Bund (Informationssicherheitsgesetz, ISG) | ISG | 2022-05-01 | 2024-01-01 ([AS 2021 758](https://fedlex.data.admin.ch/eli/oc/2021/758)) |
 | [128.1](128.1%20Verordnung%20%C3%BCber%20die%20Informationssicherheit%E2%80%A6%20%28Informationssicherheitsverordnung%2C%20ISV%29.md) | Verordnung vom 8. November 2023 über die Informationssicherheit in der Bundesverwaltung und der Armee (Informationssicherheitsverordnung, ISV) | ISV | 2024-01-01 | 2024-07-01 ([AS 2024 224](https://fedlex.data.admin.ch/eli/oc/2024/224)) |
 | [128.31](128.31%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28VPSP%29.md) | Verordnung vom 8. November 2023 über die Personensicherheitsprüfungen (VPSP) | VPSP | 2024-01-01 | 2024-01-01 ([AS 2023 736](https://fedlex.data.admin.ch/eli/oc/2023/736)) |
