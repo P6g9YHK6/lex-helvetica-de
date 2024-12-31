@@ -3,7 +3,7 @@ canton: "LU"
 nr: "881b"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 link: "https://srl.lu.ch/app/de/texts_of_law/881b"
-version_date: "2019-01-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2010-12-03"
 in_force_since: "2011-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen
 
-vom 03.12.2010 (Stand 01.01.2019)
+vom 03.12.2010 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -124,9 +124,9 @@ beschliesst:
 - b. cholesterinarmer Diät,
 - c. Reduktionsdiät.
 
-### § 12 Vorübergehender Aufenthalt in einem Spital oder Pflegeheim <a id="art-12"></a>
+### § 12 Vorübergehender Aufenthalt in einem Spital oder Heim <a id="art-12"></a>
 
-<sup>1</sup> Kosten für ärztlich angeordnete Aufenthalte von weniger als zwei Monaten in einem Spital oder Pflegeheim gemäss Spital- oder Pflegeheimliste eines Kantons werden vergütet.
+<sup>1</sup> Kosten für vorübergehende Aufenthalte von bis zu drei Monaten in einem Spital oder Heim werden vergütet.
 
 <sup>2</sup> Von der Vergütung werden ein angemessener Betrag für den Lebensunterhalt in Form der Beträge für die Verpflegung nach Artikel 11 Absatz 2 der Verordnung über die Alters- und Hinterlassenenversicherung (AHVV) vom 31. Oktober 1947[^art_12-1] sowie allfällige Leistungen Dritter abgezogen.
 
@@ -208,7 +208,7 @@ beschliesst:
 
 <sup>2</sup> Keine Kosten werden vergütet bei
 
-- a. Beschäftigung mit einer Entlöhnung in Geld von über 50 Franken pro Monat,
+- a. Beschäftigung mit einer Entlöhnung in Geld von über 200 Franken pro Monat,
 - b. in Heimen oder Spitälern lebenden Personen nach Artikel 10 Absatz 2 ELG.
 
 ### § 19 Betreutes Wohnen <a id="art-19"></a>
@@ -278,4 +278,4 @@ G 2010 331
 
 ## Anhänge
 
-- [Anhang 1: Liste der Hilfsmittel und Hilfsgeräte gemäss § 21](https://srl.lu.ch/api/annex_document_dictionaries/1706)
+- [Anhang 1: Liste der Hilfsmittel und Hilfsgeräte gemäss § 21](https://srl.lu.ch/api/annex_document_dictionaries/4874)
