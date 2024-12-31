@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [211.53](211.53%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2015-08-01 | 2015-08-01 ([SG 2015-054](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1550/pdf_file)) |
 | [211.530](211.530%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zur%20Harmonisierung%E2%80%A6.md) | Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2013-07-02 | 2013-07-02 ([SG 2015-055](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1551/pdf_file)) |
 | [211.531](211.531%20Interkantonale%20Vereinbarung%20zur%20Harmonisierung%20von%20Ausbildungsbeitr%C3%A4gen.md) | Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2015-08-01 | 2015-08-01 ([SG 2015-056](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1552/pdf_file)) |
+| [211.54](211.54%20Reglement%20%C3%BCber%20den%20Ausbildungsfonds%20f%C3%BCr%20den%20Kanton%20St.Gallen.md) | Reglement über den Ausbildungsfonds für den Kanton St.Gallen |  | 2025-01-01 | 2025-01-01 ([SG 2024-047](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2410/pdf_file)) |
 | [211.6](211.6%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-11-01 | 2001-11-01 |
 | [211.61](211.61%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
 | [211.73](211.73%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Sonderkredit%20f%C3%BCr%20die%20IT-Bildungsoffensive.md) | Kantonsratsbeschluss über einen Sonderkredit für die IT-Bildungsoffensive |  | 2019-02-10 | 2019-02-10 ([SG 2019-032](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1869/pdf_file)) |
