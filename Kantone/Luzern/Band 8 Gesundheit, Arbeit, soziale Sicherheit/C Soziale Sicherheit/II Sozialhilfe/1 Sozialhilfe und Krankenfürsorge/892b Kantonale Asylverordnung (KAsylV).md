@@ -4,7 +4,7 @@ nr: "892b"
 title: "Kantonale Asylverordnung"
 short: "KAsylV"
 link: "https://srl.lu.ch/app/de/texts_of_law/892b"
-version_date: "2024-01-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2015-11-24"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KAsylV)
 
-vom 24.11.2015 (Stand 01.01.2024)
+vom 24.11.2015 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -101,46 +101,46 @@ beschliesst:
 
 | Haushaltgrösse | Betrag pro Person und tatsächlichen Anwesenheitstag |
 |---|---|
-| 1 Person | Fr. 12.50 |
-| 2 Personen | Fr. 12.00 |
-| 3 Personen | Fr. 11.50 |
-| 4 Personen | Fr. 11.00 |
-| 5 Personen | Fr. 11.25 |
-| 6 Personen | Fr. 10.20 |
-| 7 Personen | Fr. 10.15 |
-| 8 Personen | Fr. 10.10 |
-| 9 Personen | Fr. 10.05 |
-| für jede weitere Person | Fr. 10.00 |
+| 1 Person | Fr. 12.90 |
+| 2 Personen | Fr. 12.35 |
+| 3 Personen | Fr. 11.85 |
+| 4 Personen | Fr. 11.60 |
+| 5 Personen | Fr. 11.35 |
+| 6 Personen | Fr. 10.50 |
+| 7 Personen | Fr. 10.45 |
+| 8 Personen | Fr. 10.40 |
+| 9 Personen | Fr. 10.35 |
+| für jede weitere Person | Fr. 10.30 |
 
 <sup>3</sup> Ansätze für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung in individuellen Unterkünften:
 
 | Haushaltgrösse | Betrag pro Person und Tag |
 |---|---|
-| 1 Person | Fr. 14.80 |
-| 2 Personen | Fr. 13.20 |
-| 3 Personen | Fr. 12.20 |
-| 4 Personen | Fr. 11.65 |
-| 5 Personen | Fr. 11.30 |
-| 6 Personen | Fr. 11.00 |
-| 7 Personen | Fr. 10.75 |
-| 8 Personen | Fr. 10.60 |
-| 9 Personen | Fr. 10.45 |
-| für jede weitere Person | Fr. 10.00 |
+| 1 Person | Fr.15.25 |
+| 2 Personen | Fr. 13.60 |
+| 3 Personen | Fr. 12.60 |
+| 4 Personen | Fr. 12.00 |
+| 5 Personen | Fr. 11.65 |
+| 6 Personen | Fr. 11.35 |
+| 7 Personen | Fr. 11.10 |
+| 8 Personen | Fr. 10.95 |
+| 9 Personen | Fr. 10.80 |
+| für jede weitere Person | Fr. 10.30 |
 
 <sup>4</sup> Ansätze für vorläufig aufgenommene Ausländerinnen und Ausländer in individuellen Unterkünften:
 
 | Haushaltsgrösse | Betrag pro Person und Tag |
 |---|---|
-| 1 Person | Fr. 22.40 |
-| 2 Personen | Fr. 18.25 |
-| 3 Personen | Fr. 15.70 |
-| 4 Personen | Fr. 14.20 |
-| 5 Personen | Fr. 13.35 |
-| 6 Personen | Fr. 12.50 |
-| 7 Personen | Fr. 11.90 |
-| 8 Personen | Fr. 11.45 |
-| 9 Personen | Fr. 11.15 |
-| für jede weitere Person | Fr. 10.00 |
+| 1 Person | Fr. 23.05 |
+| 2 Personen | Fr. 18.80 |
+| 3 Personen | Fr. 16.20 |
+| 4 Personen | Fr. 14.65 |
+| 5 Personen | Fr. 13.75 |
+| 6 Personen | Fr. 12.90 |
+| 7 Personen | Fr. 12.25 |
+| 8 Personen | Fr. 11.80 |
+| 9 Personen | Fr. 11.50 |
+| für jede weitere Person | Fr. 10.30 |
 
 ##### § 8 Wohnkosten <a id="art-8"></a>
 
@@ -558,3 +558,33 @@ G 2015 285
 | 21.11.2023 | 01.01.2024 | § 28 Abs. 1 | geändert | G 2023-090 |
 | 21.11.2023 | 01.01.2024 | § 28 Abs. 2 | geändert | G 2023-090 |
 | 21.11.2023 | 01.01.2024 | § 29 Abs. 2 | geändert | G 2023-090 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "1 Person" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
+| 29.11.2024 | 01.01.2025 | § 7 Abs. 4, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | G 2024-092 |
