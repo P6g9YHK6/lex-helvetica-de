@@ -4,7 +4,7 @@ nr: "265"
 title: "Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justiz-Kostenverordnung, JusKV"
 link: "https://srl.lu.ch/app/de/texts_of_law/265"
-version_date: "2022-01-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2013-03-26"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Justiz-Kostenverordnung, JusKV)
 
-vom 26.03.2013 (Stand 01.01.2022)
+vom 26.03.2013 (Stand 01.01.2025)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -289,6 +289,16 @@ beschliesst:
 
 <sup>2</sup> Für die Rechnungsstellung kann keine Gebühr beansprucht werden.
 
+###### § 30a Akontozahlungen bei amtlicher Verteidigung oder unentgeltlicher Rechtsverbeiständung <a id="art-30a"></a>
+
+<sup>1</sup> Die Entschädigung für die amtliche Verteidigung oder die unentgeltliche Rechtsverbeiständung wird am Ende des Verfahrens festgelegt. Hat ein Mandat im Rahmen der amtlichen Verteidigung oder der unentgeltlichen Rechtsverbeiständung eine Dauer von zwölf Monaten überschritten und steht das Verfahren nicht vor dem Abschluss, so können auf Gesuch hin Akontozahlungen gewährt werden.
+
+<sup>2</sup> Die Entscheidung über die Auszahlung von Akontozahlungen obliegt der Verfahrensleitung.
+
+<sup>3</sup> In Ausnahmefällen, insbesondere wenn für die amtliche Verteidigung oder die unentgeltliche Rechtsverbeiständung bereits innerhalb eines kürzeren Zeitraums ein erheblicher Aufwand erforderlich war, kann die Verfahrensleitung auf Gesuch hin unabhängig von der genannten Dauer eine Akontozahlung anordnen.
+
+<sup>4</sup> Eine geleistete Akontozahlung ist zurückzuerstatten, wenn der unentgeltlich vertretenen Partei eine Parteientschädigung zugesprochen wird. Etwas anderes gilt, wenn die Parteientschädigung bei der Gegenpartei nicht oder voraussichtlich nicht einbringlich ist und der Rechtsbeistand durch den Kanton entschädigt wird.
+
 ###### § 31 Verfahren nach der ZPO und nach dem VRG <a id="art-31"></a>
 
 <sup>1</sup> Im Verfahren vor der Schlichtungsbehörde, vor erster Instanz oder vor der einzigen kantonalen Instanz beträgt die ordentliche Gebühr 75 bis 150 Prozent der Gebühr nach den §§ 4–8 und 12–13.
@@ -405,3 +415,4 @@ G 2013 116
 | 23.11.2021 | 01.01.2022 | § 36 Abs. 1, c. | geändert | G 2021-081 |
 | 23.11.2021 | 01.01.2022 | § 36 Abs. 1, c., 1. | eingefügt | G 2021-081 |
 | 23.11.2021 | 01.01.2022 | § 36 Abs. 1, c., 2. | eingefügt | G 2021-081 |
+| 12.11.2024 | 01.01.2025 | § 30a | eingefügt | G 2024-082 |
