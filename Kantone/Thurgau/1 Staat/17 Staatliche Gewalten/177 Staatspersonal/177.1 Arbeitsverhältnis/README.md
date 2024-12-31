@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [177.112](177.112%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Rechtsstellung%20des%20Staatspersonals%20%28RSV%29.md) | Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals | RSV | 2006-01-01 | 2023-01-01 |
+| [177.112](177.112%20Rechtsstellungsverordnung%20%28RSV%29.md) | Rechtsstellungsverordnung | RSV | 2006-01-01 | 2025-01-01 ([TG 38/2024](https://www.rechtsbuch.tg.ch/api/de/change_documents/file_dictionaries/24/pdf_file)) |
