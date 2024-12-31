@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2020-01-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -15,17 +15,18 @@ source_format: "lexwork"
 
 (USV)
 
-vom 15.12.1998 (Stand 01.01.2020)
+vom 15.12.1998 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^preamble-1],
+gestützt auf Artikel 8 des Bundesgesetzes über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall vom 16. Juni 2017[^preamble-1] und § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^preamble-2],
 
 auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^preamble-1]: SRL Nr. [700](https://srl.lu.ch/data/700/de)
+[^preamble-1]: SR [814.71](https://db.clex.ch/link/Bund/814.71/de)
+[^preamble-2]: SRL Nr. [700](https://srl.lu.ch/data/700/de)
 
 ## 1 Allgemeine Zuständigkeitsordnung
 
@@ -165,7 +166,7 @@ beschliesst:
 
 <sup>2</sup> In höheren Lagen sowie in der restlichen Zeit gelten die Bestimmungen des Bundesrechts.
 
-## 4 Lärmschutz
+## 4 Lärm- und Strahlenschutz
 
 ### § 18 Publikumsveranstaltungen mit Schall und Laser <a id="art-18"></a>
 
@@ -185,6 +186,16 @@ beschliesst:
 ### § 19a Lärmsanierung der Eisenbahnen <a id="art-19a"></a>
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden im Rahmen der Lärmsanierung der Eisenbahnen.
+
+### § 19b Solarien <a id="art-19b"></a>
+
+<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz ist zuständig für Kontrollen betreffend den Schutz vor Gefährdungen durch nichtionisierende Strahlung bei der Verwendung von Solarien gemäss Artikel 1 der Verordnung zum Bundesgesetz über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall (V-NISSG) vom 27. Februar 2019[^art_19b-1].
+
+<sup>2</sup> Wer ein Solarium betreibt, hat dies der Dienststelle Lebensmittelkontrolle und Verbraucherschutz zu melden.
+
+<sup>3</sup> Gegen Verfügungen der Dienststelle Lebensmittelkontrolle und Verbraucherschutz kann innerhalb von zehn Tagen schriftlich und begründet Einsprache erhoben werden. Der Einsprache kann die aufschiebende Wirkung entzogen werden.
+
+[^art_19b-1]: SR [814.711](https://db.clex.ch/link/Bund/814.711/de)
 
 ## 5 Abfallbewirtschaftung
 
@@ -491,7 +502,7 @@ G 1998 553
 
 ## Anhänge
 
-- [Anhang 1: Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren](https://srl.lu.ch/api/annex_document_dictionaries/2186)
+- [Anhang 1: Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren](https://srl.lu.ch/api/annex_document_dictionaries/4806)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -544,3 +555,6 @@ G 1998 553
 | 09.01.2018 | 01.02.2018 | § 46 Abs. 4 | eingefügt | G 2018-006 |
 | 20.11.2018 | 01.01.2019 | § 38 Abs. 2 | geändert | G 2018-077 |
 | 15.10.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | G 2019-044 |
+| 15.10.2024 | 01.01.2025 | Ingress | geändert | G 2024-062 |
+| 15.10.2024 | 01.01.2025 | Titel 4 | geändert | G 2024-062 |
+| 15.10.2024 | 01.01.2025 | § 19b | eingefügt | G 2024-062 |
