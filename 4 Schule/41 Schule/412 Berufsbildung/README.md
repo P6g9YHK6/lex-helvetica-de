@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 231](https://img.shields.io/badge/Erlasse-231-A3261F)
+![Erlasse: 230](https://img.shields.io/badge/Erlasse-230-A3261F)
 
 ## Erlasse
 
@@ -32,7 +32,6 @@
 | [412.101.220.29](412.101.220.29%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Verpackungsdruckerin-Verpackungsdrucker%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 11. September 2020 über die berufliche Grundbildung Verpackungsdruckerin/Verpackungsdrucker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2021-01-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.30](412.101.220.30%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Logistikerin%20EBA-Logistiker%20EBA.md) | Verordnung des SBFI vom 15. September 2023 über die berufliche Grundbildung Logistikerin EBA / Logistiker EBA |  | 2024-01-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.31](412.101.220.31%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20der%20Berufe%20mit%20EFZ%20im%20Berufsfeld%20%C2%ABLogistik%C2%BB.md) | Verordnung des SBFI vom 15. September 2023 über die berufliche Grundbildung der Berufe mit EFZ im Berufsfeld «Logistik» |  | 2024-01-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
-| [412.101.220.32](412.101.220.32%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Di%C3%A4tk%C3%B6chin-Di%C3%A4tkoch%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 9. Oktober 2006 über die berufliche Grundbildung Diätköchin/Diätkoch mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2022-01-01 ([AS 2021 362](https://fedlex.data.admin.ch/eli/oc/2021/362)) |
 | [412.101.220.33](412.101.220.33%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 25. Oktober 2006 über die berufliche Grundbildung Motorgerätemechanikerin/Motorgerätemechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.34](412.101.220.34%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 25. Oktober 2006 über die berufliche Grundbildung Landmaschinenmechanikerin/Landmaschinenmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.35](412.101.220.35%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 25. Oktober 2006 über die berufliche Grundbildung Baumaschinenmechanikerin/Baumaschinenmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
