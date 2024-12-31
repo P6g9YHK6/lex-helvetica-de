@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [611.001](611.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Rechnungslegung.md) | Standeskommissionsbeschluss über die Rechnungslegung |  | 2015-01-01 | 2020-01-01 |
+| [611.001](611.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Rechnungslegung.md) | Standeskommissionsbeschluss über die Rechnungslegung |  | 2015-01-01 | 2025-01-01 ([AI 2024-27](https://ai.clex.ch/api/de/change_documents/file_dictionaries/316/pdf_file)) |
