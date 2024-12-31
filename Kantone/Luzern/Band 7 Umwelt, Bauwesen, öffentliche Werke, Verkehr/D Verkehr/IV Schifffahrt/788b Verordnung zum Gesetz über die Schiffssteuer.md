@@ -3,7 +3,7 @@ canton: "LU"
 nr: "788b"
 title: "Verordnung zum Gesetz über die Schiffssteuer"
 link: "https://srl.lu.ch/app/de/texts_of_law/788b"
-version_date: "2003-07-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "1998-03-10"
 in_force_since: "1998-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Gesetz über die Schiffssteuer
 
-vom 10.03.1998 (Stand 01.07.2003)
+vom 10.03.1998 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -74,7 +74,9 @@ beschliesst:
 
 ### § 10 Zahlungsverzug <a id="art-10"></a>
 
-<sup>1</sup> Steuerpflichtigen, welche die Steuerrechnung nicht innert 30 Tagen seit Fälligkeit begleichen, werden nach erfolgloser Mahnung der Schiffsausweis und die Kontrollschilder entzogen oder verweigert.
+<sup>1</sup> Bei Nichteinhaltung der Zahlungsfrist wird die steuerpflichtige Person gemahnt. Nach erfolgloser Mahnung erlässt das Strassenverkehrsamt eine Zahlungsverfügung; die Bearbeitungsgebühr beträgt 50 Franken.
+
+<sup>2</sup> Wird die Steuer nach Zustellung der Zahlungsverfügung nicht entrichtet, werden der Schiffsausweis und die Kontrollschilder entzogen oder verweigert.
 
 ### § 11 Verjährung <a id="art-11"></a>
 
@@ -125,3 +127,5 @@ G 1998 83
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 10.03.1998 | 01.04.1998 | Erlass | Erstfassung | G 1998 83 |
+| 10.12.2024 | 01.01.2025 | § 10 Abs. 1 | geändert | G 2024-097 |
+| 10.12.2024 | 01.01.2025 | § 10 Abs. 2 | eingefügt | G 2024-097 |
