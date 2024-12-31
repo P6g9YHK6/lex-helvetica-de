@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [700.1](700.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2006-01-01 | 2024-12-01 |
 | [700.2](700.2%20Allgemeine%20Bauverordnung%20%28ABV%29.md) | Allgemeine Bauverordnung | ABV | 2004-01-01 | 2024-12-01 |
-| [700.21](700.21%20Besondere%20Bauverordnung%20I%20%28BBV%20I%29.md) | Besondere Bauverordnung I | BBV I | 2005-07-01 | 2024-04-01 |
+| [700.21](700.21%20Besondere%20Bauverordnung%20I%20%28BBV%20I%29.md) | Besondere Bauverordnung I | BBV I | 2005-07-01 | 2025-01-01 |
 | [700.211](700.211%20W%C3%A4rmed%C3%A4mmvorschriften%20%28WDV%29.md) | Wärmedämmvorschriften | WDV | 1997-07-22 | 2022-09-01 |
 | [700.22](700.22%20Besondere%20Bauverordnung%20II%20%28BBV%20II%29.md) | Besondere Bauverordnung II | BBV II | 1997-10-01 | 2017-03-01 |
 | [700.3](700.3%20Sondergebrauchsverordnung%20%28SGV%29.md) | Sondergebrauchsverordnung | SGV | 1996-06-01 | 2019-04-01 |
