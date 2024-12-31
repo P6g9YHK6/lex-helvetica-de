@@ -4,7 +4,7 @@ nr: "645"
 title: "Gesetz über die Handänderungssteuer"
 short: "HStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/645"
-version_date: "2020-01-01"
+version_date: "2025-01-01"
 type: "Gesetz"
 adopted: "1983-06-28"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (HStG)
 
-vom 28.06.1983 (Stand 01.01.2020)
+vom 28.06.1983 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -238,7 +238,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden sind dem Staat für den richtigen Bezug und die rechtzeitige Ablieferung der Steuern verantwortlich. Sie haften unmittelbar für Handlungen und Unterlassungen der damit beauftragten Gemeindeorgane.
 
-<sup>2</sup> Der Kantonsanteil ist von den Gemeinden halbjährlich der Staatskasse zu überweisen. Bei verspäteter Ablieferung wird ein vom Regierungsrat festzulegender Verzugszins erhoben.
+<sup>2</sup> Der am Monatsende bestehende Saldo der Steuerbeträge ist innert 15 Tagen an den Kanton zu überweisen. Bei verspäteter Ablieferung wird ein vom Regierungsrat festgelegter Zins erhoben.
 
 ### § 25 Abrechnung <a id="art-25"></a>
 

@@ -4,7 +4,7 @@ nr: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 short: "EStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/630"
-version_date: "2020-01-01"
+version_date: "2025-01-01"
 type: "Gesetz"
 adopted: "1908-05-27"
 in_force_since: "2002-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EStG)
 
-vom 27.05.1908 (Stand 01.01.2020)
+vom 27.05.1908 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -124,7 +124,9 @@ beschliesst:
 
 <sup>1</sup> Die Erbschaftssteuern, einschliesslich der Bussen, fallen zu 70 Prozent an den Kanton und zu 30 Prozent an die Einwohnergemeinde, welche die Erbschaftssteuern veranlagt (§ 15 Abs. 1).
 
-<sup>2</sup> Es ist den Gemeinden freigestellt, von dem ihnen zufallenden Anteile einen Teil dem Schulfonds zuzuwenden.
+<sup>2</sup> Der am Monatsende bestehende Saldo der Steuerbeträge ist innert 15 Tagen an den Kanton zu überweisen. Bei verspäteter Ablieferung wird ein vom Regierungsrat festgelegter Zins erhoben.
+
+<sup>3</sup> Die Einwohnergemeinde, welche die Veranlagung und den Bezug vornimmt, erhält eine vom Regierungsrat festzulegende Veranlagungs- und Bezugsprovision.
 
 ## § 13 … <a id="art-13"></a>
 

@@ -4,7 +4,7 @@ nr: "647"
 title: "Gesetz über die Grundstückgewinnsteuer"
 short: "GGStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/647"
-version_date: "2020-01-01"
+version_date: "2025-01-01"
 type: "Gesetz"
 adopted: "1961-10-31"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GGStG)
 
-vom 31.10.1961 (Stand 01.01.2020)
+vom 31.10.1961 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -134,7 +134,7 @@ beschliesst:
 
 ### § 12 Anrechnungen zum Erwerbspreis a. Abzüge <a id="art-12"></a>
 
-<sup>1</sup> Vom Erwerbspreis wird abgezogen das Entgelt für Errichtung einer Dienstbarkeit oder Grundlast auf dem Grundstück oder für den Verzicht auf eine Dienstbarkeit oder Grundlast zugunsten des Grundstücks.
+<sup>1</sup> …
 
 ### § 13 b. Zuschläge für Aufwendungen <a id="art-13"></a>
 
@@ -447,7 +447,7 @@ beschliesst:
 
 <sup>1</sup> Die Einwohnergemeinden sind dem Kanton für die rechtzeitige Veranlagung, den richtigen Bezug und die rechtzeitige Ablieferung der Steuern verantwortlich. Sie haften unmittelbar für schuldhafte Handlungen und Unterlassungen der damit beauftragten Gemeindeorgane.
 
-<sup>2</sup> Die eingegangenen Steuerbeträge sind von den Gemeinden auf Jahresende der Staatskasse zu überweisen. Übersteigen die eingegangenen Steuerbeträge insgesamt 50 000 Franken, sind sie innert Monatsfrist zu überweisen. Das Finanzdepartement kann ergänzende Bestimmungen erlassen. Es ist insbesondere befugt, diesen Betrag periodisch der Geldwertveränderung anzupassen.
+<sup>2</sup> Der am Monatsende bestehende Saldo der Steuerbeträge ist innert 15 Tagen an den Kanton zu überweisen. Bei verspäteter Ablieferung wird ein vom Regierungsrat festgelegter Zins erhoben.
 
 <sup>3</sup> Bei verspäteter Ablieferung wird ein Verzugszins erhoben.
 
