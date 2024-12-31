@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [143.12](143.12%20Dienstordnung%20der%20Volkswirtschafts-%20und%20Gesundheitsdirektion.md) | Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion |  | 2002-01-01 | 2023-07-01 ([BL 2023.039](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1021/pdf_file)) |
+| [143.12](143.12%20Dienstordnung%20der%20Volkswirtschafts-%20und%20Gesundheitsdirektion.md) | Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion |  | 2002-01-01 | 2025-01-01 ([BL 2024.074](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1168/pdf_file)) |
 | [143.120](143.120%20Reglement%20zur%20Dienstordnung%20der%20Volkswirtschafts-%20und%20Gesundheitsdirektion%20%28RDO%20VGD%29.md) | Reglement zur Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion | RDO VGD | 2019-03-01 | 2023-05-08 ([BL 2023.030](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1012/pdf_file)) |
 | [143.121](143.121%20Reglement%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20f%C3%BCr%20Ausgabenbewilligungen%20in%20der%20Volkswirtschafts%E2%80%A6.md) | Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Volkswirtschafts- und Gesundheitsdirektion |  | 2018-01-01 | 2024-01-01 ([BL 2023.099](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1081/pdf_file)) |
 | [143.49](143.49%20Verordnung%20%C3%BCber%20das%20Forum%20Gesundheitsf%C3%B6rderung%20Basel-Landschaft.md) | Verordnung über das Forum Gesundheitsförderung Basel-Landschaft |  | 1990-09-01 | 1990-09-01 |
