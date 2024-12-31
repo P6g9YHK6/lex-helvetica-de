@@ -3,8 +3,8 @@ sr: "330"
 title: "Bundesgesetz vom 17. Juni 2016 über das Strafregister-Informationssystem VOSTRA (Strafregistergesetz, StReG)"
 short: "StReG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/600/20240101/de"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/600/20250101/de"
+version_date: "2025-01-01"
 type: "Bundesgesetz"
 adopted: "2016-06-17"
 in_force_since: "2023-01-23"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Strafregistergesetz, StReG)
 
-vom 17. Juni 2016 (Stand am 1. Januar 2024)
+vom 17. Juni 2016 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -760,10 +760,13 @@ Folgende angeschlossene Behörden können durch ein Abrufverfahren in alle im Be
 |---|---|---|
 | - b. die für Entscheide über den Ausschluss vom Schutzdienst zuständigen Stellen der Kantone: |  | für die Prüfung eines Ausschlusses vom Schutzdienst nach dem Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002[^art_47-2]; |
 | - c. die Eidgenössische Finanzmarktaufsicht (FINMA): |  | für die Prüfung der Gewähr für einwandfreie Geschäftstätigkeit von Personen, die nach den Finanzmarktgesetzen eine Bewilligung, eine Anerkennung, eine Zulassung oder eine Registrierung der FINMA benötigen; |
-| - d. die Eidgenössische Revisionsaufsichtsbehörde: |  | für die Erteilung oder den Entzug von Zulassungen, die Erteilung von Verweisen und die Verhängung von Massnahmen gegenüber natürlichen Personen, die für staatlich beaufsichtigte Revisionsunternehmen tätig sind. |
+| - d. die Eidgenössische Revisionsaufsichtsbehörde: |  | für die Erteilung oder den Entzug von Zulassungen, die Erteilung von Verweisen und die Verhängung von Massnahmen gegenüber natürlichen Personen, die für staatlich beaufsichtigte Revisionsunternehmen tätig sind; |
+| - e.[^art_47-3] die Oberaufsichtsbehörde des Bundes über das Handelsregister: |  | für die Prüfung nach Artikel 928*a* Absatz 2<sup>bis</sup> des Obligationenrechts (OR)[^art_47-4]. |
 
 [^art_47-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
 [^art_47-2]: [SR **520.1**](https://fedlex.data.admin.ch/eli/cc/2020/887)
+[^art_47-3]: Eingefügt durch Ziff. I 5 des BG vom 18. März 2022 über die Bekämpfung des missbräuchlichen Konkurses, in Kraft seit 1. Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_47-4]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 #### Art. 48 Online abfragende Behörden mit Zugang zum Behördenauszug 4 <a id="art-48"></a>
 
@@ -1011,6 +1014,15 @@ Die registerführende Stelle meldet der für die Teilung eingezogener Vermögens
 
 [^art_64-1]: [SR **0.351.1**](https://fedlex.data.admin.ch/eli/cc/1967/831_871_866)
 [^art_64-2]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
+
+#### Art. 64*a*[^art_64a-1] Meldung an die Oberaufsichtsbehörde des Bundes über das Handelsregister <a id="art-64a"></a>
+
+<sup>1</sup> Die registerführende Stelle meldet der Oberaufsichtsbehörde des Bundes über das Handelsregister periodisch eine Auflistung aller für die Prüfung nach Artikel 928*a* Absatz 2<sup>bis</sup> OR[^art_64a-2] relevanten, gültigen und in VOSTRA eingetragenen Tätigkeitsverbote von Personen, die in der zentralen Datenbank Personen nach Artikel 928*b* OR erfasst sind.
+
+<sup>2</sup> Die Meldung der Daten nach Absatz 1 erfolgt über eine elektronische Schnittstelle zwischen der zentralen Datenbank Personen und VOSTRA. Die Aufbereitung der Meldungen erfolgt automatisiert und unter Verwendung der Versichertennummer.
+
+[^art_64a-1]: Eingefügt durch Ziff. I 5 des BG vom 18. März 2022 über die Bekämpfung des missbräuchlichen Konkurses, in Kraft seit 1. Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_64a-2]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ## 8. Titel: Automatische Weiterleitung von Daten an VOSTRA
 
