@@ -16,4 +16,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [931.11](931.11%20Waldgesetz%20%28WaGSO%29.md) | Waldgesetz | WaGSO | 1997-07-01 | 2014-01-01 ([SO GS 2013, 39](https://bgs.so.ch/api/de/change_documents/file_dictionaries/958/pdf_file)) |
-| [931.12](931.12%20Waldverordnung%20%28WaVSO%29.md) | Waldverordnung | WaVSO | 1996-07-12 | 2018-01-01 ([SO GS 2017, 46](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1203/pdf_file)) |
+| [931.12](931.12%20Waldverordnung%20%28WaVSO%29.md) | Waldverordnung | WaVSO | 1996-07-12 | 2025-01-01 ([SO GS 2024, 38](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1622/pdf_file)) |
