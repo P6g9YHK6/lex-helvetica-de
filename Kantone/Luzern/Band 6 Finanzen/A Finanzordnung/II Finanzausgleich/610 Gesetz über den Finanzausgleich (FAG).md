@@ -4,7 +4,7 @@ nr: "610"
 title: "Gesetz über den Finanzausgleich"
 short: "FAG"
 link: "https://srl.lu.ch/app/de/texts_of_law/610"
-version_date: "2020-01-01"
+version_date: "2025-01-01"
 type: "Gesetz"
 adopted: "2002-03-05"
 in_force_since: "2002-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FAG)
 
-vom 05.03.2002 (Stand 01.01.2020)
+vom 05.03.2002 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -73,7 +73,8 @@ beschliesst:
 - f. der Gemeindeanteil an der Erbschafts- und Schenkungssteuer ohne Nachkommenserbschaftssteuer,
 - g. der Gemeindeanteil an der Motorfahrzeugsteuer,
 - h. die Konzessionsgebühren,
-- i. die positiven Nettovermögenserträge.
+- i. die positiven Nettovermögenserträge,
+- j. der Gemeindeanteil am Ertrag der Mindestbesteuerung grosser Unternehmensgruppen.
 
 <sup>3</sup> Der mittlere Steuerfuss ist das mit der absoluten Steuerkraft der Gemeinden gewogene arithmetische Mittel der Steuerfüsse der Gemeinden, abzüglich allfälliger Steuerrabatte. Die absolute Steuerkraft ist der Ertrag einer Einheit der ordentlichen Gemeindesteuern.
 
