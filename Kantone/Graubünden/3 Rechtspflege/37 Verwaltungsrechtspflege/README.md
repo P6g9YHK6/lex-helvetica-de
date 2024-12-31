@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [370.100](370.100%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRG | 2007-01-01 | 2024-04-01 ([GR 2024-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37259/pdf_file)) |
+| [370.100](370.100%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRG | 2007-01-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
 | [370.110](370.110%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Barauslagen%20des%20Verwaltungsgerichtes%20%28VG%C3%96%29.md) | Verordnung über die Gebühren und Barauslagen des Verwaltungsgerichtes | VGÖ | 2007-01-01 | 2007-01-01 ([GR 2006-046](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1321/pdf_file)) |
 | [370.120](370.120%20Verordnung%20%C3%BCber%20die%20Kosten%20in%20Verwaltungsverfahren%20%28VKV%29.md) | Verordnung über die Kosten in Verwaltungsverfahren | VKV | 2007-01-01 | 2010-01-01 |
 | [370.130](370.130%20Verordnung%20%C3%BCber%20den%20elektronischen%20Rechtsverkehr%20%28VERV%29.md) | Verordnung über den elektronischen Rechtsverkehr | VERV | 2024-04-01 | 2024-04-01 ([GR 2024-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37256/pdf_file)) |
