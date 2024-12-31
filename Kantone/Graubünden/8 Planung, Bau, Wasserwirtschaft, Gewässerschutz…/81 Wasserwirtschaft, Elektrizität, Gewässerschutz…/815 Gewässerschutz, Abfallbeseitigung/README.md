@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [815.100](815.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%E2%80%A6%20%28Kantonales%20Gew%C3%A4sserschutzgesetz%2C%20KGSchG%29.md) | Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer | Kantonales Gewässerschutzgesetz, KGSchG | 2002-09-01 | 2016-01-01 ([GR 2014-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2938/pdf_file)) |
+| [815.100](815.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%E2%80%A6%20%28Kantonales%20Gew%C3%A4sserschutzgesetz%2C%20KGSchG%29.md) | Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer | Kantonales Gewässerschutzgesetz, KGSchG | 2002-09-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
 | [815.200](815.200%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20der%20Gew%C3%A4sser.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer | Kantonale Gewässerschutzverordnung, KGSchV | 2005-11-01 | 2016-01-01 ([GR 2015-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3040/pdf_file)) |
 | [815.350](815.350%20Geb%C3%BChrenverordnung%20f%C3%BCr%20den%20Umweltschutz.md) | Gebührenverordnung für den Umweltschutz | Gebührenverordnung für den Umwelt- und Gewässerschutz | 2004-01-01 | 2015-01-01 ([GR 2014-042](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2971/pdf_file)) |
 | [815.500](815.500%20Verordnung%20%C3%BCber%20den%20Schadendienst%20%28Schadendienstverordnung%29.md) | Verordnung über den Schadendienst | Schadendienstverordnung | 2005-01-01 | 2005-01-01 |
