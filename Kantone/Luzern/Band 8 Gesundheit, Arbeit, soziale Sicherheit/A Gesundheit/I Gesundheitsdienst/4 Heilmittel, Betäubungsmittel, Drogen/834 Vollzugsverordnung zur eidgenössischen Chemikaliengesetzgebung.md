@@ -3,7 +3,7 @@ canton: "LU"
 nr: "834"
 title: "Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung"
 link: "https://srl.lu.ch/app/de/texts_of_law/834"
-version_date: "2022-01-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung
 
-vom 28.04.2009 (Stand 01.01.2022)
+vom 28.04.2009 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ### § 3 Informationsaustausch <a id="art-3"></a>
 
-<sup>1</sup> Die für den Vollzug der Chemikaliengesetzgebung zuständigen kantonalen Behörden stellen sich die zur Erfüllung ihrer Aufgaben erforderlichen Daten gegenseitig zur Verfügung. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten. Soweit es sich um vertrauliche Daten im Zusammenhang mit der Zusammensetzung von Zubereitungen handelt, gilt Artikel 87 Absatz 4 der Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung) vom 18. Mai 2005[^art_3-1] sinngemäss.
+<sup>1</sup> Die für den Vollzug der Chemikaliengesetzgebung zuständigen kantonalen Behörden stellen sich die zur Erfüllung ihrer Aufgaben erforderlichen Daten gegenseitig zur Verfügung. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten. Soweit es sich um vertrauliche Daten im Zusammenhang mit der Zusammensetzung von Zubereitungen handelt, gilt Artikel 75 Absatz 5 der Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV) vom 5. Juni 2015[^art_3-1] sinngemäss.
 
 [^art_3-1]: SR [813.11](https://db.clex.ch/link/Bund/813.11/de)
 
@@ -67,11 +67,16 @@ beschliesst:
 
 ### § 6 <a id="art-6"></a>
 
-<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz kann für Tätigkeiten aus dem Vollzug der Chemikaliengesetzgebung Gebühren erheben.
+<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz erhebt für Kontrollen, die zu Beanstandungen führen, Gebühren.
 
-<sup>2</sup> Die Höhe der Gebühren richtet sich nach dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_6-1].
+<sup>2</sup> Aufwände bei Kontrollen, die zu Beanstandungen führen, werden mit einem Stundenansatz von 40 bis 85 Aufwandpunkten verrechnet. Der Wert eines Aufwandpunktes beträgt Fr. 2.30.
 
-[^art_6-1]: SRL Nr. [681](https://srl.lu.ch/data/681/de)
+<sup>3</sup> Daneben können insbesondere folgende Gebühren anfallen:
+
+- a. Wegpauschale bei Probenerhebungen und Kontrollen · 20 Aufwandpunkte
+- b. erster beanstandeter Sachverhalt bei Kontrollen · 30 Aufwandpunkte
+- c. jeder weitere beanstandete Sachverhalt · 15 Aufwandpunkte
+- d. Administration (pro Stunde) · 60 Aufwandpunkte
 
 ## 3a Rechtsschutz
 
@@ -107,3 +112,7 @@ G 2009 125
 | 20.11.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | G 2018-079 |
 | 30.11.2021 | 01.01.2022 | Titel 3a | eingefügt | G 2021-085 |
 | 30.11.2021 | 01.01.2022 | § 6a | eingefügt | G 2021-085 |
+| 10.12.2024 | 01.01.2025 | § 3 Abs. 1 | geändert | G 2024-102 |
+| 10.12.2024 | 01.01.2025 | § 6 Abs. 1 | geändert | G 2024-102 |
+| 10.12.2024 | 01.01.2025 | § 6 Abs. 2 | geändert | G 2024-102 |
+| 10.12.2024 | 01.01.2025 | § 6 Abs. 3 | eingefügt | G 2024-102 |
