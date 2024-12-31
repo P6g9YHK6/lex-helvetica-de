@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [173.100](173.100%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Kantonsgerichts%20%28Kantonsgerichtsverordnung%2C%20KGV%29.md) | Verordnung über die Organisation des Kantonsgerichts | Kantonsgerichtsverordnung, KGV | 2009-01-01 | 2017-01-01 |
 | [173.190](173.190%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20Gesch%C3%A4ftsf%C3%BChrung%E2%80%A6%20%28Schlichtungsbeh%C3%B6rdenverordnung%2C%20SBV%29.md) | Verordnung über die Organisation und Geschäftsführung der Schlichtungsbehörden | Schlichtungsbehördenverordnung, SBV | 2025-01-01 | 2025-01-01 ([GR 2024-033](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37337/pdf_file)) |
 | [173.200](173.200%20Verordnung%20%C3%BCber%20die%20Justizaufsicht%20%28JAV%29.md) | Verordnung über die Justizaufsicht | JAV | 2025-01-01 | 2025-01-01 ([GR 2024-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37340/pdf_file)) |
+| [173.210](173.210%20Verordnung%20%C3%BCber%20das%20Finanz-%20und%20Rechnungswesen%20im%20Justizbereich%20%28FRJV%29.md) | Verordnung über das Finanz- und Rechnungswesen im Justizbereich | FRJV | 2025-01-01 | 2025-01-01 ([GR 2024-035](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37343/pdf_file)) |
 | [173.300](173.300%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Verwaltungsgerichtes%20%28VGV%29.md) | Verordnung über die Organisation des Verwaltungsgerichtes | VGV | 2007-01-01 | 2021-01-01 |
 | [173.500](173.500%20Verordnung%20%C3%BCber%20die%20Organisation%2C%20die%20Besoldung%E2%80%A6%20%28Regionalgerichtsverordnung%2C%20RGV%29.md) | Verordnung über die Organisation, die Besoldung und das Rechnungswesen der Regionalgerichte | Regionalgerichtsverordnung, RGV | 2009-01-01 | 2017-01-01 |
 | [173.600](173.600%20Verordnung%20%C3%BCber%20die%20Stellung%2C%20Besoldung%20und%20das%20Rechnungswesen%E2%80%A6%20%28Schlichtungsbeh%C3%B6rdenverordnung%2C%20SBV%29.md) | Verordnung über die Stellung, Besoldung und das Rechnungswesen der Schlichtungsbehörden | Schlichtungsbehördenverordnung, SBV | 2011-01-01 | 2021-01-01 |
