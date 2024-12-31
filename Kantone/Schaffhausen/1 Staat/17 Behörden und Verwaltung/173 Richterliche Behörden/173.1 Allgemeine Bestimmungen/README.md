@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [173.100](173.100%20Gesetz%20%C3%BCber%20den%20Fristenablauf.md) | Gesetz über den Fristenablauf |  | 1965-11-14 | 1965-11-14 |
 | [173.122](173.122%20Verordnung%20des%20Obergerichts%20%C3%BCber%20Entsch%C3%A4digungen%20im%20Gerichtsverfahren%20%28Entsch%C3%A4digungsverordnung%29.md) | Verordnung des Obergerichts über Entschädigungen im Gerichtsverfahren | Entschädigungsverordnung | 1994-11-01 | 2011-01-01 |
-| [173.151](173.151%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Akzessistinnen%20und%20Akzessisten%20%28Akzessistenverordnung%29.md) | Verordnung des Obergerichts über die Akzessistinnen und Akzessisten | Akzessistenverordnung | 2000-01-01 | 2024-03-01 |
+| [173.151](173.151%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Akzessistinnen%20und%20Akzessisten%20%28Akzessistenverordnung%29.md) | Verordnung des Obergerichts über die Akzessistinnen und Akzessisten | Akzessistenverordnung | 2000-01-01 | 2025-01-01 ([SH 2024-15](https://rechtsbuch.sh.ch/api/de/change_documents/file_dictionaries/21/pdf_file)) |
