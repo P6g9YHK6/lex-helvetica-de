@@ -15,4 +15,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [631.1](631.1%20Gesetz%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20%28FILAG%29.md) | Gesetz über den Finanz- und Lastenausgleich | FILAG | 2005-06-01 | 2022-01-01 ([BE 21-102](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4021/pdf_file)) |
-| [631.111](631.111%20Verordnung%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20%28FILAV%29.md) | Verordnung über den Finanz- und Lastenausgleich | FILAV | 2003-01-01 | 2023-03-01 ([BE 23-006](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4343/pdf_file)) |
+| [631.111](631.111%20Verordnung%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20%28FILAV%29.md) | Verordnung über den Finanz- und Lastenausgleich | FILAV | 2003-01-01 | 2025-01-01 ([BE 24-050](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4673/pdf_file)) |
