@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.1](811.1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-11-29 | 2024-03-01 ([SG 2023-054](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2306/pdf_file)) |
+| [811.1](811.1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-11-29 | 2025-01-01 ([SG 2023-054](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2306/pdf_file)) |
 | [811.11](811.11%20Steuerverordnung%20%28StV%29.md) | Steuerverordnung | StV | 2006-01-01 | 2024-01-01 ([SG 2023-079](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2325/pdf_file)) |
 | [811.12](811.12%20Verordnung%20%C3%BCber%20den%20Ausgleich%20der%20Folgen%20der%20kalten%20Progression.md) | Verordnung über den Ausgleich der Folgen der kalten Progression |  | 2024-01-01 | 2025-01-01 ([SG 2024-038](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2379/pdf_file)) |
 | [811.14](811.14%20Regierungsbeschluss%20%C3%BCber%20die%20Ausgleichs-%2C%20Verzugs-%20und%20R%C3%BCckerstattungszinsen%20f%C3%BCr%20Steuerbetr%C3%A4ge.md) | Regierungsbeschluss über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für Steuerbeträge |  | 2003-01-01 | 2025-01-01 ([SG 2024-054](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2386/pdf_file)) |
