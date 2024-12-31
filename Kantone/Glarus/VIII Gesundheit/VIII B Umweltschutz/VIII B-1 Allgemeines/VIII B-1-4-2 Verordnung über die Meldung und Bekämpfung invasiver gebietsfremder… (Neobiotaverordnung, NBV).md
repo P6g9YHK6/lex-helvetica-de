@@ -4,7 +4,7 @@ nr: "VIII B/1/4/2"
 title: "Verordnung über die Meldung und Bekämpfung invasiver gebietsfremder Organismen"
 short: "Neobiotaverordnung, NBV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.1.4.2"
-version_date: "2022-07-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2022-06-14"
 in_force_since: "2022-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Neobiotaverordnung, NBV)
 
-Vom 14.06.2022 (Stand 01.07.2022)
+Vom 14.06.2022 (Stand 01.01.2025)
 
 Der Regierungsrat,
 
@@ -106,9 +106,9 @@ erlässt:
 
 <sup>1</sup> An die Kosten der Bekämpfungsmassnahmen von bekämpfungspflichtigen Vorkommen invasiver gebietsfremder Organismen gemäss Anhang 1 richtet der Kanton folgende Beiträge aus:
 
-- a. 30 Franken pro Arbeitsstunde bei Arbeiten, die von Angestellten von Gemeinden, öffentlichen Werken, Korporationen oder beauftragten Unternehmungen ausgeführt werden;
+- a. 20 Franken pro Arbeitsstunde bei Arbeiten, die von Angestellten von Gemeinden, öffentlichen Werken, Korporationen oder beauftragten Unternehmungen ausgeführt werden;
 - b. 10 Franken pro Arbeitsstunde bei Arbeiten, die im Rahmen von Freiwilligeneinsätzen oder von Privaten geleistet werden;
-- c. 30 Franken pro Arbeitstag bei Arbeiten, die von anderen Personen (z. B. Asylsuchenden) ausgeführt werden.
+- c. 20 Franken pro Arbeitstag bei Arbeiten, die von anderen Personen (z. B. Asylsuchenden) ausgeführt werden.
 
 <sup>2</sup> Für die Bekämpfung von im Anhang aufgeführten Arten ausserhalb der bekämpfungspflichtigen Gebiete können auf vorgängiges Gesuch hin Kantonsbeiträge nach Absatz 1 ausgerichtet werden.
 
@@ -219,3 +219,5 @@ SBE 2022 26
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 14.06.2022 | 01.07.2022 | Erlass | Erstfassung | SBE 2022 26 |
+| 01.10.2024 | 01.01.2025 | Art. 10 Abs. 1, a. | geändert | SBE 2024 28 |
+| 01.10.2024 | 01.01.2025 | Art. 10 Abs. 1, c. | geändert | SBE 2024 28 |
