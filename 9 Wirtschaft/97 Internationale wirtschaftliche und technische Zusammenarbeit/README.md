@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [974.1](974.1%20Bundesgesetz%20%C3%BCber%20die%20Zusammenarbeit%20mit%20den%20Staaten%20Osteuropas%20%282006%29.md) | Bundesgesetz vom 24. März 2006 über die Zusammenarbeit mit den Staaten Osteuropas |  | 2007-06-01 | 2007-06-01 ([AS 2007 2387](https://fedlex.data.admin.ch/eli/oc/2007/332)) |
 | [974.1](974.1%20Bundesgesetz%20%C3%BCber%20die%20Zusammenarbeit%20mit%20den%20Staaten%20Osteuropas.md) | Bundesgesetz vom 30. September 2016 über die Zusammenarbeit mit den Staaten Osteuropas |  | 2017-06-01 | 2022-01-01 ([AS 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
 | [974.11](974.11%20Verordnung%20%C3%BCber%20die%20Zusammenarbeit%20mit%20den%20Staaten%20Osteuropas.md) | Verordnung vom 19. Dezember 2018 über die Zusammenarbeit mit den Staaten Osteuropas |  | 2019-02-01 | 2019-02-01 ([AS 2019 453](https://fedlex.data.admin.ch/eli/oc/2019/80)) |
+| [974.4](974.4%20Bundesgesetz%20%C3%BCber%20die%20Entwicklungsfinanzierungsgesellschaft%20SIFEM%20%28SIFEM-Gesetz%29.md) | Bundesgesetz vom 14. Juni 2024 über die Entwicklungsfinanzierungsgesellschaft SIFEM (SIFEM-Gesetz) |  | 2025-01-01 | 2025-01-01 ([AS 2024 711](https://fedlex.data.admin.ch/eli/oc/2024/711)) |
 | [979.1](979.1%20Bundesgesetz%20%C3%BCber%20die%20Mitwirkung%20der%20Schweiz%20an%20den%20Institutionen%20von%20Bretton%20Woods.md) | Bundesgesetz vom 4. Oktober 1991 über die Mitwirkung der Schweiz an den Institutionen von Bretton Woods |  | 1992-05-29 | 2002-12-01 ([AS 2002 3680](https://fedlex.data.admin.ch/eli/oc/2002/565)) |
