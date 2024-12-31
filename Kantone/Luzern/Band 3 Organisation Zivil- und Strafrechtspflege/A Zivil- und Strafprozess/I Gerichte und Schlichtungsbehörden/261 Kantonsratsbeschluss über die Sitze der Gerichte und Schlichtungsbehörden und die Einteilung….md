@@ -3,7 +3,7 @@ canton: "LU"
 nr: "261"
 title: "Kantonsratsbeschluss über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke"
 link: "https://srl.lu.ch/app/de/texts_of_law/261"
-version_date: "2021-01-01"
+version_date: "2025-01-01"
 type: "Anderes"
 adopted: "2010-05-10"
 in_force_since: "2011-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonsratsbeschluss über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke
 
-vom 10.05.2010 (Stand 01.01.2021)
+vom 10.05.2010 (Stand 01.01.2025)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -51,7 +51,7 @@ beschliesst:
 
 <sup>1</sup> Das Bezirksgericht Hochdorf hat seinen Sitz in Hochdorf.
 
-<sup>2</sup> Der Gerichtsbezirk Hochdorf umfasst die Gemeinden Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Hitzkirch, Hochdorf, Hohenrain, Honau, Inwil, Rain, Römerswil, Rothenburg, Root und Schongau.
+<sup>2</sup> Der Gerichtsbezirk Hochdorf umfasst die Gemeinden Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Hitzkirch, Hochdorf, Hohenrain, Inwil, Rain, Römerswil, Rothenburg, Root und Schongau.
 
 ### § 5 Bezirksgericht Willisau <a id="art-5"></a>
 
