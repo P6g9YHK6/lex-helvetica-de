@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [162.11](162.11%20Organisationsreglement%20des%20Obergerichts%20%28OrR%20OG%29.md) | Organisationsreglement des Obergerichts | OrR OG | 2000-03-27 | 2024-01-01 ([BE 23-108](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4519/pdf_file)) |
+| [162.11](162.11%20Organisationsreglement%20des%20Obergerichts%20%28OrR%20OG%29.md) | Organisationsreglement des Obergerichts | OrR OG | 2000-03-27 | 2025-01-01 ([BE 25-004](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4715/pdf_file)) |
 | [162.111](162.111%20Grossratsbeschluss%20betreffend%20die%20Verl%C3%A4ngerung%20der%20Amtsdauer%20der%20Mitglieder%20und%20Ersatzmitglieder%E2%80%A6.md) | Grossratsbeschluss betreffend die Verlängerung der Amtsdauer der Mitglieder und Ersatzmitglieder des Obergerichtes und Festlegung des Beginns der Amtsdauer auf den 1. Januar |  | 1986-08-25 | 1986-08-25 |
 | [162.112](162.112%20Grossratsbeschluss%20betreffend%20die%20Verl%C3%A4ngerung%20der%20Amtsdauer%20der%20Mitglieder%20und%20Ersatzmitglieder%E2%80%A6.md) | Grossratsbeschluss betreffend die Verlängerung der Amtsdauer der Mitglieder und Ersatzmitglieder des Obergerichts |  | 1999-01-01 | 1999-01-01 |
 | [162.12](162.12%20Aufsichtsreglement%20des%20Obergerichts%20%28AufsR%20OG%29.md) | Aufsichtsreglement des Obergerichts | AufsR OG | 2011-01-01 | 2024-01-01 ([BE 23-108](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4519/pdf_file)) |
