@@ -14,7 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [126.1](126.1%20Gesetz%20%C3%BCber%20das%20Staatspersonal%20%28StPG%29.md) | Gesetz über das Staatspersonal | StPG | 1996-01-01 | 2019-06-01 ([SO GS 2018, 36](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1253/pdf_file)) |
+| [126.1](126.1%20Gesetz%20%C3%BCber%20das%20Staatspersonal%20%28StPG%29.md) | Gesetz über das Staatspersonal | StPG | 1996-01-01 | 2025-01-01 ([SO GS 2024, 8](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1597/pdf_file)) |
 | [126.161](126.161%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20des%20Staatspersonals.md) | Verordnung über die Bearbeitung von Personendaten des Staatspersonals |  | 1995-01-01 | 2023-08-01 ([SO GS 2022, 33](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1544/pdf_file)) |
 | [126.3](126.3%20Gesamtarbeitsvertrag%20%28GAV%29.md) | Gesamtarbeitsvertrag | GAV | 2005-07-01 | 2024-01-01 ([SO GS 2023, 30](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1550/pdf_file)) |
 | [126.31](126.31%20Verordnung%20%C3%BCber%20das%20Personalrecht%20%28Personalrechtsverordnung%3B%20PRV%29.md) | Verordnung über das Personalrecht | Personalrechtsverordnung; PRV | 2007-09-01 | 2023-07-01 ([SO GS 2023, 12](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1548/pdf_file)) |
