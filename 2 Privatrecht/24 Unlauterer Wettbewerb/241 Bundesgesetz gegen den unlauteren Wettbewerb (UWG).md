@@ -3,8 +3,8 @@ sr: "241"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20230901/de"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20250101/de"
+version_date: "2025-01-01"
 type: "Bundesgesetz"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (UWG)
 
-vom 19. Dezember 1986 (Stand am 1. September 2023)
+vom 19. Dezember 1986 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -25,7 +25,7 @@ nach Einsicht in eine Botschaft des Bundesrates vom 18. Mai 1983[^preamble-3],
 
 beschliesst:
 
-[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 [^preamble-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 ([AS **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [BBl **2009** 6151](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 [^preamble-3]: [BBl **1983** II 1009](https://fedlex.data.admin.ch/eli/fga/1983/2_1009_1037_985)
 
@@ -78,9 +78,10 @@ Unlauter und widerrechtlich ist jedes täuschende oder in anderer Weise gegen de
 - t.[^art_3-11] im Rahmen eines Wettbewerbs oder einer Verlosung einen Gewinn verspricht, dessen Einlösung an die Inanspruchnahme einer kostenpflichtigen Mehrwertdienstnummer, die Leistung einer Aufwandsentschädigung, den Kauf einer Ware oder Dienstleistung oder an die Teilnahme an einer Verkaufsveranstaltung, Werbefahrt oder einer weiteren Verlosung gebunden ist;
 - u.[^art_3-12] den Vermerk im Telefonverzeichnis nicht beachtet, dass ein Kunde keine Werbemitteilungen von Personen erhalten möchte, mit denen er in keiner Geschäftsbeziehung steht, und dass seine Daten zu Zwecken der Direktwerbung nicht weitergegeben werden dürfen; Kunden ohne Verzeichniseintrag sind den Kunden mit Verzeichniseintrag und Vermerk gleichgestellt;
 - v.[^art_3-13] Werbeanrufe tätigt, ohne dass eine Rufnummer angezeigt wird, die im Telefonverzeichnis eingetragen ist und zu deren Nutzung er berechtigt ist;
-- w.[^art_3-14] sich auf Informationen stützt, von denen sie oder er aufgrund eines Verstosses gegen die Buchstaben u oder v Kenntnis erhalten hat.
+- w.[^art_3-14] sich auf Informationen stützt, von denen sie oder er aufgrund eines Verstosses gegen die Buchstaben u oder v Kenntnis erhalten hat;
+- x.[^art_3-15] Angaben über sich, seine Waren, Werke oder Leistungen in Bezug auf die verursachte Klimabelastung macht, die nicht durch objektive und überprüfbare Grundlagen belegt werden können.
 
-<sup>2</sup> Absatz 1 Buchstabe s findet keine Anwendung auf die Sprachtelefonie und auf Verträge, die ausschliesslich durch den Austausch von elektronischer Post oder durch vergleichbare individuelle Kommunikation geschlossen werden.[^art_3-15]
+<sup>2</sup> Absatz 1 Buchstabe s findet keine Anwendung auf die Sprachtelefonie und auf Verträge, die ausschliesslich durch den Austausch von elektronischer Post oder durch vergleichbare individuelle Kommunikation geschlossen werden.[^art_3-16]
 
 [^art_3-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Nov. 1995 ([AS **1995** 4086](https://fedlex.data.admin.ch/eli/oc/1995/4086_4086_4086); [BBl **1994** III 442](https://fedlex.data.admin.ch/eli/fga/1994/3_442_449_403)).
 [^art_3-2]: Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [BBl **1999** III 3155](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
@@ -96,7 +97,8 @@ Unlauter und widerrechtlich ist jedes täuschende oder in anderer Weise gegen de
 [^art_3-12]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011 ([AS **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [BBl **2009** 6151](https://fedlex.data.admin.ch/eli/fga/2009/1106)). Fassung gemäss Anhang Ziff. 2 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 ([AS **2020** 6159](https://fedlex.data.admin.ch/eli/oc/2020/1019); [BBl **2017** 6559](https://fedlex.data.admin.ch/eli/fga/2017/1933)).
 [^art_3-13]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 ([AS **2020** 6159](https://fedlex.data.admin.ch/eli/oc/2020/1019); [BBl **2017** 6559](https://fedlex.data.admin.ch/eli/fga/2017/1933)).
 [^art_3-14]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 ([AS **2020** 6159](https://fedlex.data.admin.ch/eli/oc/2020/1019); [BBl **2017** 6559](https://fedlex.data.admin.ch/eli/fga/2017/1933)).
-[^art_3-15]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 ([AS **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [BBl **2009** 6151](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
+[^art_3-15]: Eingefügt durch Anhang Ziff. 1 des BG vom 15. März 2024, in Kraft seit 1. Jan. 2025 ([AS **2024** 376](https://fedlex.data.admin.ch/eli/oc/2024/376); [BBl **2022** 2651](https://fedlex.data.admin.ch/eli/fga/2022/2651)).
+[^art_3-16]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 ([AS **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [BBl **2009** 6151](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 
 #### Art. 3*a*[^art_3a-1] Diskriminierung im Fernhandel <a id="art-3a"></a>
 
@@ -179,7 +181,7 @@ Unlauter handelt insbesondere, wer als Betreiber einer Online-Plattform zur Buch
 <sup>3</sup> Er kann ausserdem nach Massgabe des Obligationenrechts[^art_9-2] auf Schadenersatz und Genugtuung sowie auf Herausgabe eines Gewinnes entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag klagen.
 
 [^art_9-1]: Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_9-2]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_9-2]: [SR **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 #### Art. 10 Klageberechtigung von Kunden und Organisationen sowie des Bundes[^art_10-1] <a id="art-10"></a>
 
@@ -204,7 +206,7 @@ Unlauter handelt insbesondere, wer als Betreiber einer Online-Plattform zur Buch
 [^art_10-2]: Eingefügt durch Ziff. I des BG vom 20. März 1992 ([AS **1992** 1514](https://fedlex.data.admin.ch/eli/oc/1992/1514_1514_1514); BBl **1992** I 355). Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. April 2012 ([AS **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [BBl **2009** 6151](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 [^art_10-3]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 ([AS **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [BBl **2009** 6151](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 [^art_10-4]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 ([AS **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [BBl **2009** 6151](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
-[^art_10-5]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_10-5]: [SR **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
 [^art_10-6]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 ([AS **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [BBl **2009** 6151](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 
 #### Art. 11 Klagen gegen den Geschäftsherrn <a id="art-11"></a>
@@ -277,8 +279,8 @@ Es ist unzulässig, in irreführender Weise:
 
 <sup>4</sup> Die Bestimmungen der Strafprozessordnung vom 5. Oktober 2007[^art_19-2] sowie die Bestimmungen der Kantone über das Verwaltungsverfahren bleiben vorbehalten.[^art_19-3]
 
-[^art_19-1]: [SR **273**](https://fedlex.data.admin.ch/eli/cc/1948/485_473_421)
-[^art_19-2]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_19-1]: [SR **273**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6141)
+[^art_19-2]: [SR **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
 [^art_19-3]: Fassung gemäss Anhang 1 Ziff. II 7 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 ([AS **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124)).
 
 ### Art. 20 Vollzug <a id="art-20"></a>
@@ -313,7 +315,7 @@ Es ist unzulässig, in irreführender Weise:
 
 <sup>3</sup> Handelt es sich beim Datenempfänger um eine internationale Organisation oder ein internationales Gremium, so können sie die Daten auch ohne Gegenrecht bekannt geben.
 
-[^art_22-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_22-1]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_22-2]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 23 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ## 4. Kapitel: Strafbestimmungen
@@ -356,7 +358,7 @@ wird mit Busse bis zu 20 000 Franken bestraft.[^art_24-3]
 
 Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen sind die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^art_26-1] anwendbar.
 
-[^art_26-1]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_26-1]: [SR **313.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6234)
 
 ### Art. 26*a*[^art_26a-1] Widerruf und Sperrung von Domain-Namen und Telefonnummern <a id="art-26a"></a>
 
