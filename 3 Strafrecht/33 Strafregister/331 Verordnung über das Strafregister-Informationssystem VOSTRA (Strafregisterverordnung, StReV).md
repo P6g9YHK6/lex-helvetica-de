@@ -3,8 +3,8 @@ sr: "331"
 title: "Verordnung vom 19. Oktober 2022 über das Strafregister-Informationssystem VOSTRA (Strafregisterverordnung, StReV)"
 short: "StReV"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/698/20240101/de"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/698/20250101/de"
+version_date: "2025-01-01"
 type: "Verordnung des Bundesrates"
 adopted: "2022-10-19"
 in_force_since: "2023-01-23"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Strafregisterverordnung, StReV)
 
-vom 19. Oktober 2022 (Stand am 1. Januar 2024)
+vom 19. Oktober 2022 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -865,6 +865,38 @@ VOSTRA meldet dem SEM über eine elektronische Schnittstelle zum ZEMIS täglich 
 <sup>4</sup> Die zuständige Behörde des Heimatstaats kann angeben, in welcher der Korrespondenzsprachen Deutsch, Französisch oder Italienisch die Meldung erstellt werden soll.
 
 <sup>5</sup> Die registerführende Stelle leitet die Meldung mindestens monatlich manuell an die zuständige Behörde des Heimatstaats weiter.
+
+#### Art. 61*a*[^art_61a-1] Meldung an die Oberaufsichtsbehörde des Bundes über das Handelsregister (Art. 64*a* StReG) <a id="art-61a"></a>
+
+<sup>1</sup> Die zentrale Datenbank Personen nach Artikel 928*b* des Obligationenrechts[^art_61a-2] meldet an VOSTRA über eine elektronische Schnittstelle alle drei Monate eine aktualisierte Liste mit den AHV-Nummern derjenigen Personen, die in diesem Informationssystem mit ihrer AHV-Nummer erfasst sind.
+
+<sup>2</sup> Basierend auf dieser Liste meldet VOSTRA am nächsten Tag folgende Daten über dieselbe Schnittstelle in strukturierter Form an die Oberaufsichtsbehörde des Bundes über das Handelsregister:
+
+  die allgemeinen Angaben zur Kennzeichnung der Meldung:
+  - 1. Titel der Meldung (Anhang 5 Ziff. 1.2),
+  - 2. Beschreibung des Auftrags (Anhang 5 Ziff. 1.3),
+  - 3. Zeitpunkt der Erstellung der Meldung (Anhang 5 Ziff. 1.4),
+  - 4. Empfänger der Meldung (Anhang 5 Ziff. 1.5.1);
+- a.
+  die Angaben, die sich auf ein gültiges Tätigkeitsverbot von relevanten Personen beziehen:
+    personenbezogene Angaben:
+    - – AHV-Nummer (Anhang 1 Ziff. 1.1.1)
+    - – Dossier-ID (Anhang 1 Ziff. 1.4.1),
+  - 1.
+    Angaben zum Grundurteil oder zum nachträglichen Entscheid, in dem das Tätigkeitsverbot angeordnet worden ist:
+    - – Urteilsdatum (Anhang 2 Ziff. 1.1) und Aktenzeichen (Anhang 2 Ziff. 1.3) oder
+    - – Entscheiddatum (Anhang 3 Ziff. 1.1) und Aktenzeichen (Anhang 3 Ziff. 1.3),
+  - 2.
+    Angaben zum Tätigkeitsverbot:
+    - – Bezeichnung des Verbots (Anhang 2 Ziff. 3.1 oder Anhang 3 Ziff. 9.1)
+    - – gültiger Inhalt des Verbots gemäss dem Entscheiddispositiv (Anhang 2 Ziff. 3.4.4.1.2 oder Anhang 3 Ziff. 9.2, 24.2 und 25.2)
+    - – voraussichtliches Enddatum des Verbots (Anhang 2 Ziff. 3.4.4.2.5 oder Anhang 3 Ziff. 9.2)
+    - – Datum und Uhrzeit der Erfassung des Verbots (Anhang 2 Ziff. 1.9.1.1 oder Anhang 3 Ziff. 1.6.1.1).
+  - 3.
+- b.
+
+[^art_61a-1]: Eingefügt durch Anhang der V vom 25. Okt. 2023, in Kraft seit 1. Jan. 2025 ([AS **2023** 634](https://fedlex.data.admin.ch/eli/oc/2023/634)).
+[^art_61a-2]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ## 7. Kapitel: Meldung von Todesfällen an VOSTRA (Art. 66 StReG)
 
