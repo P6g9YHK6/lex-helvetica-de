@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [914.11](914.11%20Verordnung%20%C3%BCber%20die%20sozialen%20Begleitmassnahmen%20in%20der%20Landwirtschaft%20%28SBMV%29.md) | Verordnung vom 26. November 2003 über die sozialen Begleitmassnahmen in der Landwirtschaft (SBMV) | SBMV | 2004-01-01 | 2023-01-01 ([AS 2022 735](https://fedlex.data.admin.ch/eli/oc/2022/735)) |
+| [914.11](914.11%20Verordnung%20%C3%BCber%20die%20sozialen%20Begleitmassnahmen%20in%20der%20Landwirtschaft%20%28SBMV%29.md) | Verordnung vom 26. November 2003 über die sozialen Begleitmassnahmen in der Landwirtschaft (SBMV) | SBMV | 2004-01-01 | 2025-01-01 ([AS 2024 682](https://fedlex.data.admin.ch/eli/oc/2024/682)) |
