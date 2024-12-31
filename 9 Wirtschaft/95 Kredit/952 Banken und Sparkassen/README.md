@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [952.0](952.0%20Bundesgesetz%20%C3%BCber%20die%20Banken%20und%20Sparkassen%20%28Bankengesetz%2C%20BankG%29.md) | Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG) | BankG | 1935-03-01 | 2024-01-01 ([AS 2023 355](https://fedlex.data.admin.ch/eli/oc/2023/355)) |
 | [952.02](952.02%20Verordnung%20%C3%BCber%20die%20Banken%20und%20Sparkassen%20%28Bankenverordnung%2C%20BankV%29.md) | Verordnung vom 30. April 2014 über die Banken und Sparkassen (Bankenverordnung, BankV) | BankV | 2015-01-01 | 2025-01-01 ([AS 2024 13](https://fedlex.data.admin.ch/eli/oc/2024/13)) |
+| [952.022.2](952.022.2%20Verordnung%20der%20FINMA%20%C3%BCber%20die%20Offenlegungspflichten%20der%20Banken%20und%20Wertpapierh%C3%A4user%20%28OffV-FINMA%29.md) | Verordnung der FINMA vom 6. März 2024 über die Offenlegungspflichten der Banken und Wertpapierhäuser (OffV-FINMA) | OffV-FINMA | 2025-01-01 | 2025-01-01 ([AS 2024 138](https://fedlex.data.admin.ch/eli/oc/2024/138)) |
 | [952.024.1](952.024.1%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Finanzmarktaufsicht%20%C3%BCber%20die%20Rechnungslegung%E2%80%A6.md) | Verordnung vom 31. Oktober 2019 der Eidgenössischen Finanzmarktaufsicht über die Rechnungslegung (Rechnungslegungsverordnung-FINMA, RelV-FINMA) | RelV-FINMA | 2020-01-01 | 2020-01-01 ([AS 2019 4589](https://fedlex.data.admin.ch/eli/oc/2019/760)) |
 | [952.03](952.03%20Verordnung%20%C3%BCber%20die%20Eigenmittel%20und%20Risikoverteilung%20der%20Banken%E2%80%A6%20%28Eigenmittelverordnung%2C%20ERV%29.md) | Verordnung vom 1. Juni 2012 über die Eigenmittel und Risikoverteilung der Banken und Wertpapierhäuser (Eigenmittelverordnung, ERV) | ERV | 2013-01-01 | 2025-01-01 ([AS 2024 13](https://fedlex.data.admin.ch/eli/oc/2024/13)) |
 | [952.05](952.05%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Finanzmarktaufsicht%20%C3%BCber%20die%20Insolvenz%20von%20Banken%E2%80%A6%20%282012%29.md) | Verordnung der Eidgenössischen Finanzmarktaufsicht vom 30. August 2012 über die Insolvenz von Banken und Wertpapierhäusern (Bankeninsolvenzverordnung-FINMA, BIV-FINMA) | BIV-FINMA | 2012-11-01 | 2021-01-01 ([AS 2020 5327](https://fedlex.data.admin.ch/eli/oc/2020/922)) |
