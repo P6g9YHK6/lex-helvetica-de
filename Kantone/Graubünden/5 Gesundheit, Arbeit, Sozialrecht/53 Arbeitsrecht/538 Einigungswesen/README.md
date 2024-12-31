@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [538.100](538.100%20Gesetz%20%C3%BCber%20die%20Beilegung%20von%20kollektiven%20Arbeitsstreitigkeiten.md) | Gesetz über die Beilegung von kollektiven Arbeitsstreitigkeiten |  | 1995-02-28 | 2011-01-01 ([GR 2010-046](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2272/pdf_file)) |
+| [538.100](538.100%20Gesetz%20%C3%BCber%20die%20Beilegung%20von%20kollektiven%20Arbeitsstreitigkeiten.md) | Gesetz über die Beilegung von kollektiven Arbeitsstreitigkeiten |  | 1995-02-28 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
