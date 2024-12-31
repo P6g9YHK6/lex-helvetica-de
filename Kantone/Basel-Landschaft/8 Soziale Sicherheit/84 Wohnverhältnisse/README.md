@@ -15,4 +15,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [842](842%20Gesetz%20%C3%BCber%20die%20Wohnbauf%C3%B6rderung%20%28Wohnbauf%C3%B6rderungsgesetz%2C%20WBFG%29.md) | Gesetz über die Wohnbauförderung | Wohnbauförderungsgesetz, WBFG | 1991-01-01 | 2024-01-01 ([BL 2023.042](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1024/pdf_file)) |
-| [842.11](842.11%20Verordnung%20%C3%BCber%20die%20Wohnbauf%C3%B6rderung%20%28Wohnbauf%C3%B6rderungsverordnung%2C%20WBFV%29.md) | Verordnung über die Wohnbauförderung | Wohnbauförderungsverordnung, WBFV | 1998-01-01 | 2024-01-01 ([BL 2023.110](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1092/pdf_file)) |
+| [842.11](842.11%20Verordnung%20%C3%BCber%20die%20Wohnbauf%C3%B6rderung%20%28Wohnbauf%C3%B6rderungsverordnung%2C%20WBFV%29.md) | Verordnung über die Wohnbauförderung | Wohnbauförderungsverordnung, WBFV | 1998-01-01 | 2025-01-01 ([BL 2024.062](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1156/pdf_file)) |
