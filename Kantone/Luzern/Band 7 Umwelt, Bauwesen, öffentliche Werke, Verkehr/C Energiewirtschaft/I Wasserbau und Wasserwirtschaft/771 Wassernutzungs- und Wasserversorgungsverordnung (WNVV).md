@@ -4,7 +4,7 @@ nr: "771"
 title: "Wassernutzungs- und Wasserversorgungsverordnung"
 short: "WNVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/771"
-version_date: "2013-07-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2003-06-10"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (WNVV)
 
-vom 10.06.2003 (Stand 01.07.2013)
+vom 10.06.2003 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -158,7 +158,7 @@ beschliesst:
 
 <sup>2</sup> Die übrigen Wasserkraftwerke entrichten einen Wasserzins von 50 bis 100 Prozent
 
-des bundesrechtlichen Höchstansatzes von 80 Franken pro Kilowatt Bruttoleistung. Innerhalb dieses Rahmens bemisst sich der Wasserzins nach dem Nutzungsumfang, der Nutzungsart und dem Verwendungszweck.
+des bundesrechtlichen Höchstansatzes pro Kilowatt Bruttoleistung. Innerhalb dieses Rahmens bemisst sich der Wasserzins nach dem Nutzungsumfang, der Nutzungsart und dem Verwendungszweck.
 
 #### § 13 Verwaltungsgebühr <a id="art-13"></a>
 
