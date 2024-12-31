@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI E/331/3"
 title: "Ausführungsbestimmungen über die Fischerei im Linthkanal"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.331.3"
-version_date: "2018-01-01"
+version_date: "2025-01-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2010-06-14"
 in_force_since: "1995-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Ausführungsbestimmungen über die Fischerei im Linthkanal
 
-Vom 14.06.2010 (Stand 01.01.2018)
+Vom 14.06.2010 (Stand 01.01.2025)
 
 Die Fischereikommission für den Zürichsee, Linthkanal und Walensee,
 
@@ -63,8 +63,8 @@ beschliesst:
 <sup>1</sup> Für die Fischerei sind folgende Fanggeräte und Hilfsmittel erlaubt:
 
 - a. eine Angelrute;
-- b. höchstens zwei Köder;
-- c. natürliche und künstliche Köder mit maximal zwei Anbissstellen pro Köder (ein Einfach- oder ein Mehrfachhaken gilt als eine Anbissstelle);
+- b. höchstens ein Köder, der am Ende der Montage befestigt sein muss;
+- c. natürliche und künstliche Köder mit höchstens zwei Anbissstellen (ein Einfach- oder ein Mehrfachhaken gilt als eine Anbissstelle);
 - d. tote Köderfische, Köderfisch-Imitationen (Löffel, Spinner, Wobler, Gummifische und in ihrer Wirkung vergleichbare Köder) sind nur in der Zeit vom 1. Februar bis zum 30. September erlaubt;
 - e. Feumer (Kescher) zum Anlanden gefangener Fische;
 - f. Fanggeräte zum Köderfischfang gemäss Artikel 7.
@@ -110,13 +110,13 @@ beschliesst:
 
 ### Art. 11 Fangzahlbeschränkung <a id="art-11"></a>
 
-<sup>1</sup> Fischerinnen und Fischer dürfen an einem Tag höchstens vier Forellen oder Äschen sowie höchstens sechs Felchen fangen.
+<sup>1</sup> Fischereiberechtigte dürfen an einem Tag höchstens eine Forelle und eine Äsche sowie höchstens sechs Felchen entnehmen.
 
 <sup>2</sup> Fischerinnen und Fischer dürfen in einem Kalenderjahr höchstens 100 Edelfische (Forellen, Äschen und Felchen) fangen.
 
 ### Art. 12 Schongebiete <a id="art-12"></a>
 
-<sup>1</sup> Die Fischereikommission kann Schongebiete festlegen. Sie setzt die Fischereiberechtigten in geeigneter Weise darüber in Kenntnis.
+<sup>1</sup> Die Fischereikommission kann Schongebiete festlegen (vgl. Anhang). Sie setzt die Fischereiberechtigten in geeigneter Weise darüber in Kenntnis.
 
 ### Art. 13 Watverbot <a id="art-13"></a>
 
@@ -174,3 +174,7 @@ beschliesst:
 <sup>1</sup> Die Ausführungsbestimmungen sind in den Gesetzessammlungen der Kantone Schwyz, Glarus und St. Gallen zu veröffentlichen.
 
 SBE XI/8 497
+
+## Anhänge
+
+- [Anhang VI E/331/3-A1: Ganzjährige Schongebiete im Linthkanal](https://gesetze.gl.ch/api/annex_document_dictionaries/512)
