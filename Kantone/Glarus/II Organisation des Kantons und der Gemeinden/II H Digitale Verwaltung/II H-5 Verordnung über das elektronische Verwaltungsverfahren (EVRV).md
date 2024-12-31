@@ -4,7 +4,7 @@ nr: "II H/5"
 title: "Verordnung über das elektronische Verwaltungsverfahren"
 short: "EVRV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-H.5"
-version_date: "2024-09-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2024-08-20"
 in_force_since: "2024-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EVRV)
 
-Vom 20.08.2024 (Stand 01.09.2024)
+Vom 20.08.2024 (Stand 01.01.2025)
 
 *Der Regierungsrat,*
 
@@ -209,4 +209,4 @@ SBE 2024 22
 
 ## Anhänge
 
-- [Anhang 1: Vom Regierungsrat anerkannte Zustellplattformen](https://gesetze.gl.ch/api/annex_document_dictionaries/484)
+- [Anhang 1: Vom Regierungsrat anerkannte Zustellplattformen](https://gesetze.gl.ch/api/annex_document_dictionaries/491)
