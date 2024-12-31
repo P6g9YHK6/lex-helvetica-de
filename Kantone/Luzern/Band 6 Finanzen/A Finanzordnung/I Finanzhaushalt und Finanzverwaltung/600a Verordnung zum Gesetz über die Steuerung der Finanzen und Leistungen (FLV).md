@@ -4,7 +4,7 @@ nr: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/600a"
-version_date: "2023-09-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2010-12-17"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FLV)
 
-vom 17.12.2010 (Stand 01.09.2023)
+vom 17.12.2010 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -508,7 +508,7 @@ beschliesst:
 
 ##### § 41 Aktivierungsgrenze <a id="art-41"></a>
 
-<sup>1</sup> Die Aktivierungsgrenze für Sachanlagen beträgt 50 000 Franken, für immaterielle Anlagen 200 000 Franken. Eine tiefere Aktivierungsgrenze ist zulässig, wenn übergeordnetes Recht dies verlangt.
+<sup>1</sup> Die Aktivierungsgrenze für Sachanlagen und immaterielle Anlagen beträgt 50 000 Franken. Eine tiefere Aktivierungsgrenze ist zulässig, wenn übergeordnetes Recht dies verlangt.
 
 <sup>2</sup> Die Aktivierungsgrenze bezieht sich auf ein Anlagegut in Form einer funktionalen Einheit. Ausnahmen regelt das Finanzdepartement in Weisungen.
 
@@ -679,8 +679,8 @@ G 2010 371
 
 ## Anhänge
 
-- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/4312)
-- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/4313)
+- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/5140)
+- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/5141)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -742,3 +742,6 @@ G 2010 371
 | 27.09.2022 | 01.11.2022 | Anhang 1 | Inhalt geändert | G 2022-054 |
 | 23.05.2023 | 01.09.2023 | Anhang 2 | Inhalt geändert | G 2023-061 |
 | 29.08.2023 | 01.09.2023 | § 1 Abs. 3 | geändert | G 2023-079 |
+| 10.12.2024 | 01.01.2025 | § 41 Abs. 1 | geändert | G 2024-098 |
+| 10.12.2024 | 01.01.2025 | Anhang 1 | Inhalt geändert | G 2024-098 |
+| 10.12.2024 | 01.01.2025 | Anhang 2 | Inhalt geändert | G 2024-098 |
