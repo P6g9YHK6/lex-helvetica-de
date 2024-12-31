@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,6 @@
 | [331.2](331.2%20Gesetz%20%C3%BCber%20die%20Pflegefinanzierung%20%28PFG%29.md) | Gesetz über die Pflegefinanzierung | PFG | 2011-01-01 | 2021-04-01 |
 | [331.200](331.200%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Gesetzes%20%C3%BCber%20die%20Pflegefinanzierung.md) | Verordnung über den Vollzug des Gesetzes über die Pflegefinanzierung |  | 2011-01-01 | 2011-01-01 |
 | [331.21](331.21%20Verordnung%20%C3%BCber%20die%20Pflegefinanzierung.md) | Verordnung über die Pflegefinanzierung |  | 2011-01-01 | 2025-01-01 ([SG 2024-068](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2409/pdf_file)) |
-| [331.22](331.22%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Tages-%20und%20Nachtstrukturen.md) | Verordnung über die Zulassung von Tages- und Nachtstrukturen |  | 2011-01-01 | 2011-01-01 |
 | [331.41](331.41%20Regierungsbeschluss%20%C3%BCber%20die%20Spitalliste%20Akutsomatik.md) | Regierungsbeschluss über die Spitalliste Akutsomatik |  | 2014-08-01 | 2024-04-01 ([SG 2024-008](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2371/pdf_file)) |
 | [331.42](331.42%20Regierungsbeschluss%20%C3%BCber%20die%20Spitalliste%20Psychiatrie.md) | Regierungsbeschluss über die Spitalliste Psychiatrie |  | 2003-01-01 | 2023-01-01 ([SG 2022-080](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2265/pdf_file)) |
 | [331.43](331.43%20Regierungsbeschluss%20%C3%BCber%20die%20Spitalliste%20Rehabilitation.md) | Regierungsbeschluss über die Spitalliste Rehabilitation |  | 2015-01-01 | 2024-01-01 ([SG 2023-020](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2283/pdf_file)) |
