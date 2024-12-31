@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [641.421](641.421%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Digitalisierung%20des%20Steuerverfahrens.md) | Ausführungsbestimmungen über die Digitalisierung des Steuerverfahrens |  | 2016-01-01 | 2024-01-01 ([OW OGS 2023, 037 - ABl 2023, 1762](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4497/pdf_file)) |
 | [641.422](641.422%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Steuerstrategieausgleich%202012%20bis%202015.md) | Ausführungsbestimmungen über den Steuerstrategieausgleich 2012 bis 2015 |  | 2003-01-01 | 2012-01-01 ([OW OGS 2011, 069 - ABl 2011, 2023](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/108/pdf_file)) |
 | [641.427](641.427%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20erm%C3%A4ssigte%20Besteuerung%20von%20Gewinnen%20aus%20Patenten%20und%20vergleichbaren%E2%80%A6.md) | Ausführungsbestimmungen über die ermässigte Besteuerung von Gewinnen aus Patenten und vergleichbaren Rechten |  | 2020-01-01 | 2020-01-01 |
+| [641.428](641.428%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20R%C3%BCckstellungen%20f%C3%BCr%20Investitionen%20in%20%C3%B6kologische%20Anlagen.md) | Ausführungsbestimmungen über Rückstellungen für Investitionen in ökologische Anlagen |  | 2025-01-01 | 2025-01-01 ([OW OGS 2024, 043 - ABl 2024, 1838](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4546/pdf_file)) |
 | [641.51](641.51%20Konkordat%20%C3%BCber%20den%20Ausschluss%20von%20Steuerabkommen.md) | Konkordat über den Ausschluss von Steuerabkommen |  | 1959-06-22 | 1959-06-22 ([OW OGS 1962, 015 - LB X, 079](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2876/pdf_file)) |
 | [641.52](641.52%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Obwalden%20und%20Zug%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Obwalden und Zug über die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1985-01-01 | 1985-01-01 ([OW OGS 1986, 096 - LB XIX, 284](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2055/pdf_file)) |
 | [641.53](641.53%20Gegenrechtsvereinbarung%20zwischen%20dem%20Kanton%20Z%C3%BCrich%20und%20dem%20Kanton%20Obwalden%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Kanton Zürich und dem Kanton Obwalden über die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1987-08-25 | 1987-08-25 ([OW OGS 1989, 026 - LB XX, 055](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1840/pdf_file)) |
