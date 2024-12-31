@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2024-03-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BVO)
 
-vom 24.09.2002 (Stand 01.03.2024)
+vom 24.09.2002 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -214,9 +214,9 @@ beschliesst:
 
 <sup>1</sup> Nachtarbeit ist die Arbeit, welche zwischen 20.00 Uhr und 6.00 Uhr geleistet wird. Sonntagsarbeit ist die Arbeit, welche an Sonntagen und den arbeitsfreien Tagen gemäss § 18 Absatz 1b der Personalverordnung geleistet wird.
 
-<sup>2</sup> Die Vergütung für eine Stunde Nachtarbeit beträgt 6 Franken. Zusätzlich wird eine Zeitgutschrift von 10 Minuten pro Nachtstunde gewährt.
+<sup>2</sup> Die Vergütung für eine Stunde Nachtarbeit beträgt 8 Franken. Zusätzlich wird eine Zeitgutschrift von 10 Minuten pro Nachtstunde gewährt.
 
-<sup>3</sup> Die Vergütung für eine Stunde Sonntagsarbeit beträgt 8 Franken.
+<sup>3</sup> Die Vergütung für eine Stunde Sonntagsarbeit beträgt 10 Franken.
 
 <sup>4</sup> Vergütungen für Nacht- und Sonntagsstunden sind kumulierbar.
 
@@ -246,7 +246,7 @@ beschliesst:
 
 <sup>1</sup> Die Angestellten haben nach Massgabe der nachfolgenden Bestimmungen Anspruch auf Ersatz der Spesen, die sie zur Erfüllung ihrer Dienstpflicht notwendigerweise tätigen müssen. Die Spesen werden grundsätzlich aufgrund der tatsächlichen, abgerechneten Auslagen vergütet.
 
-<sup>2</sup> Die Departemente, die Staatskanzlei und die Gerichte können unabhängig von der Person der Stelleninhaberin oder des Stelleninhabers für eine berufliche Tätigkeit durch Weisung einen pauschalen Spesenersatz festlegen. Zuvor ist die Stellungnahme der Dienststelle Personal einzuholen.
+<sup>2</sup> Die Departemente, die Staatskanzlei und die Gerichte können unabhängig von der Person der Stelleninhaberin oder des Stelleninhabers für eine berufliche Tätigkeit durch Weisung einen pauschalen Spesenersatz aufgrund tatsächlich anfallender Auslagen festlegen. Zuvor ist die Stellungnahme der Dienststelle Personal einzuholen. Der pauschale Spesenersatz beträgt höchstens 6'000 Franken pro Jahr. Die Dienststelle Personal erlässt Weisungen dazu.
 
 <sup>3</sup> Die zuständige Behörde kann einer oder einem Angestellten durch Entscheid Spesenersatz zusprechen.
 
@@ -266,7 +266,7 @@ beschliesst:
 
 <sup>2</sup> Die Kosten für die Benützung eines Autos sowie anderer Privatfahrzeuge werden wie folgt ersetzt:
 
-- a) Auto · Fr. –.65/km
+- a) Auto · Fr. –.70/km
 - b) Motorräder bis 125 cm³ · Fr. –.30/km
 - c) Motorräder mit mehr als 125 cm³ · Fr. –.35/km
 - d) Mofas · Fr. –.25/km
@@ -278,7 +278,7 @@ beschliesst:
 
 ### § 25 Ersatz der Kosten für auswärtige Verpflegung <a id="art-25"></a>
 
-<sup>1</sup> Auslagen für Mahlzeiten (Mittagessen, Abendessen) ausserhalb des Arbeits- oder Wohnortes werden mit je maximal 24 Franken ersetzt.
+<sup>1</sup> Auslagen für Mahlzeiten (Mittagessen, Abendessen) ausserhalb des Arbeits- oder Wohnortes werden mit je maximal 27 Franken ersetzt.
 
 <sup>2</sup> Die zuständige Behörde verfügt den Ersatz der belegten höheren Auslagen, wenn die Angestellten glaubhaft machen, dass sie sich am Ort, wo sie sich aufhalten mussten, zum Ansatz gemäss Absatz 1 nicht verpflegen konnten.
 
@@ -408,12 +408,12 @@ G 2002 379
 
 ## Anhänge
 
-- [Anhang 1: Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/5108)
-- [Anhang 2: Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/5109)
-- [Anhang 2a: Einreihung der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des Kantons](https://srl.lu.ch/api/annex_document_dictionaries/5110)
-- [Anhang 3: Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz sowie Stundenlöhne gemäss § 3 der Besoldungsordnung](https://srl.lu.ch/api/annex_document_dictionaries/5111)
+- [Anhang 1: Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/5156)
+- [Anhang 2: Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/5157)
+- [Anhang 2a: Einreihung der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des Kantons](https://srl.lu.ch/api/annex_document_dictionaries/5158)
+- [Anhang 3: Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz sowie Stundenlöhne gemäss § 3 der Besoldungsordnung](https://srl.lu.ch/api/annex_document_dictionaries/5159)
 - [Anhang 4: Ausser Kraft](#)
-- [Anhang 5: Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung](https://srl.lu.ch/api/annex_document_dictionaries/5113)
+- [Anhang 5: Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung](https://srl.lu.ch/api/annex_document_dictionaries/5161)
 - [Anhang 6: Ausser Kraft](#)
 
 ## Änderungstabelle - nach Beschlussdatum
@@ -489,3 +489,8 @@ G 2002 379
 | 12.12.2023 | 01.03.2024 | Titel 8 | geändert | G 2023-099 |
 | 12.12.2023 | 01.03.2024 | § 40a | eingefügt | G 2023-099 |
 | 05.11.2024 | 01.01.2024 | Anhang 3 | Inhalt geändert | G 2024-071 |
+| 10.12.2024 | 01.01.2025 | § 18 Abs. 2 | geändert | G 2024-099 |
+| 10.12.2024 | 01.01.2025 | § 18 Abs. 3 | geändert | G 2024-099 |
+| 10.12.2024 | 01.01.2025 | § 22 Abs. 2 | geändert | G 2024-099 |
+| 10.12.2024 | 01.01.2025 | § 24 Abs. 2, a) | geändert | G 2024-099 |
+| 10.12.2024 | 01.01.2025 | § 25 Abs. 1 | geändert | G 2024-099 |
