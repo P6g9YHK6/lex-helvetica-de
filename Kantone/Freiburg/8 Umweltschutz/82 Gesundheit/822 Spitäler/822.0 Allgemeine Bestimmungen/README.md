@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [822.0.1](822.0.1%20Gesetz%20%C3%BCber%20das%20freiburger%20spital%20%28HFRG%29.md) | Gesetz über das freiburger spital | HFRG | 2003-01-01 | 2019-01-01 ([FR 2018_105](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5305/pdf_file)) |
+| [822.0.1](822.0.1%20Gesetz%20%C3%BCber%20das%20freiburger%20spital%20%28HFRG%29.md) | Gesetz über das freiburger spital | HFRG | 2003-01-01 | 2025-01-01 ([FR 2024_055](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9695/pdf_file)) |
 | [822.0.13](822.0.13%20Verordnung%20%C3%BCber%20eine%20Entsch%C3%A4digung%20f%C3%BCr%20die%20%C3%9Cbernahme%20der%20Spitalverm%C3%B6gen%20durch%20das%20Freiburger%E2%80%A6.md) | Verordnung über eine Entschädigung für die Übernahme der Spitalvermögen durch das Freiburger Spitalnetz |  | 2007-11-01 | 2007-11-01 |
 | [822.0.21](822.0.21%20Verordnung%20%C3%BCber%20die%20Liste%20der%20Spit%C3%A4ler%20und%20Geburtsh%C3%A4user.md) | Verordnung über die Liste der Spitäler und Geburtshäuser |  | 2005-08-01 | 2023-03-01 ([FR 2023_026](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8989/pdf_file)) |
 | [822.0.3](822.0.3%20Gesetz%20%C3%BCber%20die%20Finanzierung%20der%20Spit%C3%A4ler%20und%20Geburtsh%C3%A4user%20%28SFiG%29.md) | Gesetz über die Finanzierung der Spitäler und Geburtshäuser | SFiG | 2012-01-01 | 2023-01-01 ([FR 2022_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8847/pdf_file)) |
