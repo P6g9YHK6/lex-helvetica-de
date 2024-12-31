@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [784.100](784.100%20Gesetz%20%C3%BCber%20die%20Schiffsabgaben.md) | Gesetz über die Schiffsabgaben |  | 1996-01-01 | 2014-01-01 |
-| [784.111](784.111%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Schifffahrt.md) | Gebührenordnung für die Schifffahrt |  | 2004-01-01 | 2023-01-01 |
+| [784.111](784.111%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Schifffahrt.md) | Gebührenordnung für die Schifffahrt |  | 2004-01-01 | 2025-01-01 |
 | [784.210](784.210%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Binnenschifffahrt%20%28EGzBSG%29.md) | Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt | EGzBSG | 1980-01-01 | 2017-04-01 |
 | [784.311](784.311%20Verordnung%20%C3%BCber%20den%20Einsatz%20sowie%20das%20Stationieren%20und%20Anlegen%20von%20Schiffen.md) | Verordnung über den Einsatz sowie das Stationieren und Anlegen von Schiffen |  | 1980-01-01 | 2012-01-01 |
 | [784.312](784.312%20Verordnung%20%C3%BCber%20die%20Schiffsmelde-%20und%20-reinigungspflicht%20%28VSMRP%29.md) | Verordnung über die Schiffsmelde- und -reinigungspflicht | VSMRP | 2024-08-01 | 2024-08-01 |
