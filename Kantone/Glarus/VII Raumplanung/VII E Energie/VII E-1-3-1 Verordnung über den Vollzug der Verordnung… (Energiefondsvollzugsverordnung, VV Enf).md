@@ -4,7 +4,7 @@ nr: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 short: "Energiefondsvollzugsverordnung, VV Enf"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.3.1"
-version_date: "2023-05-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2018-03-06"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Energiefondsvollzugsverordnung, VV Enf)
 
-Vom 06.03.2018 (Stand 01.05.2023)
+Vom 06.03.2018 (Stand 01.01.2025)
 
 Der Regierungsrat,
 
@@ -43,9 +43,11 @@ erlässt:
 
 <sup>3</sup> Bei unvollständig ausgefüllten Gesuchen wird eine Frist zur Nachreichung der fehlenden Unterlagen gewährt. Als Stichtag für die Einreichung gilt der Zeitpunkt der vollständig eingereichten Unterlagen.
 
-<sup>4</sup> Die detaillierten Förderbedingungen sind den spezifischen Gesuchsformularen zu entnehmen. Die modulspezifischen Bestimmungen des durch die Konferenz der kantonalen Energiedirektoren am 21. August 2015 verabschiedeten harmonisierten Fördermodells (HFM 2015) sind verbindlich.
+<sup>4</sup> Die detaillierten Förderbedingungen sind den spezifischen Gesuchsformularen zu entnehmen. Die modulspezifischen Bestimmungen des durch die Konferenz der kantonalen Energiedirektoren am 21. August 2015 verabschiedeten harmonisierten Fördermodells (HFM 2015) sowie von Artikel 54a und Anhang 6a der Energieverordnung[^art_3-1] sind verbindlich.
 
 <sup>5</sup> Für einzelne Förderbereiche (z.B. Fotovoltaik) kann in begründeten Fällen ein vereinfachtes, einstufiges Verfahren gewählt werden.
+
+[^art_3-1]: SR 730.01
 
 ### Art. 4 Anrechenbare Kosten <a id="art-4"></a>
 
@@ -71,6 +73,10 @@ erlässt:
 
 ### Art. 7 … <a id="art-7"></a>
 
+### Art. 7a Gesamtsanierung <a id="art-7a"></a>
+
+<sup>1</sup> Für die Gesamtsanierung (mehr als 90 % aller Aussenflächen Dach und Fassaden) wird ein Bonusbeitrag ausbezahlt.
+
 ### Art. 8 Ersatzneubauten <a id="art-8"></a>
 
 <sup>1</sup> Für Ersatzneubauten, welche die Anforderungen von Artikel 7 und 10 der Verordnung über den Energiefonds erfüllen, wird ein Pauschalbeitrag pro abgebrochenes Gebäude und ein Flächenbeitrag pro Quadratmeter Energiebezugsfläche (bezogen auf die Energiebezugsfläche des abgebrochenen Gebäudes) gewährt.
@@ -89,13 +95,13 @@ erlässt:
 
 ### Art. 11 Ersatz von Heizöl-, Erdgas- oder Elektroheizungen <a id="art-11"></a>
 
-<sup>1</sup> Für den Ersatz von dezentralen ​Elektrospeichern durch Wärmepumpen, Holzfeuerungen oder Anschluss an ein Fernwärmenetz wird ein Förderbeitrag gewährt.
+<sup>1</sup> Für den Ersatz von dezentralen ​elektrischen Widerstandsheizungen durch Wärmepumpen, Holzfeuerungen oder Anschluss an ein Fernwärmenetz wird ein Förderbeitrag gewährt.
 
-<sup>2</sup> Beim Ersatz von dezentralen Elektro-Einzelspeichern durch Wärmepumpen, Holzzentralheizungen oder Anschluss an ein Fernwärmenetz wird an den Einbau des Wärmeverteilsystems ein Förderbeitrag gewährt.
+<sup>2</sup> Beim Ersatz einer bestehenden dezentralen Heizöl-, Erdgas- oder elektrischen Widerstandsheizung ohne hydraulisches Wärmeverteilsystem durch eine mit erneuerbaren Energien betriebene Hauptheizung mit einem hydraulischen Wärmeverteilsystem wird an den Einbau des Wärmeverteilsystems ein Förderbeitrag gewährt.
 
 <sup>3</sup> Für den Ersatz von Heizöl-, Erdgas- oder zentralen Elektroheizungen im Nicht-Wohnbereich durch Wärmepumpen, Holzfeuerungen oder Anschluss an ein Fernwärmenetz wird ein Förderbeitrag gewährt.
 
-<sup>4</sup> Für den Ersatz von Heizöl-, Erdgas- oder zentralen Elektroheizungen in Gebäuden mit überwiegender Wohnnutzung durch Wärmepumpen, Holzfeuerungen oder Anschluss an ein Fernwärmenetz wird ein Förderbeitrag gewährt. Der Fördersatz wird ab dem 1. Januar 2028 reduziert. Massgeblich ist der Zeitpunkt der Eingabe des Baugesuchs.
+<sup>4</sup> Für den Ersatz von Heizöl-, Erdgas- oder zentralen Elektroheizungen in Gebäuden mit überwiegender Wohnnutzung durch Wärmepumpen, Holzfeuerungen oder Anschluss an ein Fernwärmenetz wird ein Förderbeitrag gewährt. Der Fördersatz wird ab dem 1. Januar 2028 reduziert. Massgeblich ist der Zeitpunkt der Eingabe des vollständigen Fördergesuchs.
 
 ### Art. 12 … <a id="art-12"></a>
 
@@ -159,6 +165,6 @@ SBE 2018 04
 
 ## Anhänge
 
-- [Anhang A1: Anhang_A1](https://gesetze.gl.ch/api/annex_document_dictionaries/409)
-- [Anhang A2: Anhang_A2](https://gesetze.gl.ch/api/annex_document_dictionaries/410)
-- [Anhang A3: Anhang_A3](https://gesetze.gl.ch/api/annex_document_dictionaries/411)
+- [Anhang A1: Anhang_A1](https://gesetze.gl.ch/api/annex_document_dictionaries/465)
+- [Anhang A2: Anhang_A2](https://gesetze.gl.ch/api/annex_document_dictionaries/466)
+- [Anhang A3: Anhang_A3](https://gesetze.gl.ch/api/annex_document_dictionaries/467)
