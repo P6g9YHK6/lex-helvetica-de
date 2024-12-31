@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [952.024.1](952.024.1%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Finanzmarktaufsicht%20%C3%BCber%20die%20Rechnungslegung%E2%80%A6.md) | Verordnung vom 31. Oktober 2019 der Eidgenössischen Finanzmarktaufsicht über die Rechnungslegung (Rechnungslegungsverordnung-FINMA, RelV-FINMA) | RelV-FINMA | 2020-01-01 | 2020-01-01 ([AS 2019 4589](https://fedlex.data.admin.ch/eli/oc/2019/760)) |
 | [952.03](952.03%20Verordnung%20%C3%BCber%20die%20Eigenmittel%20und%20Risikoverteilung%20der%20Banken%E2%80%A6%20%28Eigenmittelverordnung%2C%20ERV%29.md) | Verordnung vom 1. Juni 2012 über die Eigenmittel und Risikoverteilung der Banken und Wertpapierhäuser (Eigenmittelverordnung, ERV) | ERV | 2013-01-01 | 2025-01-01 ([AS 2024 13](https://fedlex.data.admin.ch/eli/oc/2024/13)) |
 | [952.031.11](952.031.11%20Verordnung%20der%20FINMA%20%C3%BCber%20das%20Handels-%20und%20das%20Bankenbuch%20sowie%20die%20anrechenbaren%E2%80%A6%20%28HBEV-FINMA%29.md) | Verordnung der FINMA über das Handels- und das Bankenbuch sowie die anrechenbaren Eigenmittel der Banken und Wertpapierhäuser (HBEV-FINMA) | HBEV-FINMA | 2025-01-01 | 2025-01-01 ([AS 2024 139](https://fedlex.data.admin.ch/eli/oc/2024/139)) |
+| [952.033.11](952.033.11%20Verordnung%20der%20FINMA%20%C3%BCber%20die%20Leverage%20Ratio%20und%20die%20operationellen%20Risiken%20der%20Banken%E2%80%A6%20%28LROV-FINMA%29.md) | Verordnung der FINMA vom 6. März 2024 über die Leverage Ratio und die operationellen Risiken der Banken und Wertpapierhäuser (LROV-FINMA) | LROV-FINMA | 2025-01-01 | 2025-01-01 ([AS 2024 140](https://fedlex.data.admin.ch/eli/oc/2024/140)) |
 | [952.033.21](952.033.21%20Verordnung%20der%20FINMA%20%C3%BCber%20die%20Kreditrisiken%20der%20Banken%20und%20Wertpapierh%C3%A4user%20%28KreV-FINMA%29.md) | Verordnung der FINMA vom 6. März 2024 über die Kreditrisiken der Banken und Wertpapierhäuser (KreV-FINMA) | KreV-FINMA | 2025-01-01 | 2025-01-01 ([AS 2024 141](https://fedlex.data.admin.ch/eli/oc/2024/141)) |
 | [952.033.41](952.033.41%20Verordnung%20der%20FINMA%20%C3%BCber%20die%20Marktrisiken%20der%20Banken%20und%20Wertpapierh%C3%A4user%20%28MarV-FINMA%29.md) | Verordnung der FINMA vom 6. März 2024 über die Marktrisiken der Banken und Wertpapierhäuser (MarV-FINMA) | MarV-FINMA | 2025-01-01 | 2025-01-01 ([AS 2024 142](https://fedlex.data.admin.ch/eli/oc/2024/142)) |
 | [952.05](952.05%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Finanzmarktaufsicht%20%C3%BCber%20die%20Insolvenz%20von%20Banken%E2%80%A6.md) | Verordnung der Eidgenössischen Finanzmarktaufsicht über die Insolvenz von Banken und Effektenhändlern (Bankeninsolvenzverordnung-FINMA, BIV-FINMA) | BIV-FINMA | 2012-11-01 | 2021-01-01 ([AS 2020 5327](https://fedlex.data.admin.ch/eli/oc/2020/922)) |
