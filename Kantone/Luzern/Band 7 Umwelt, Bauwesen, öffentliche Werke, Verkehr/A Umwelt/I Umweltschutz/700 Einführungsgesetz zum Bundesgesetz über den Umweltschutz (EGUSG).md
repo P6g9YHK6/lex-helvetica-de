@@ -4,7 +4,7 @@ nr: "700"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 short: "EGUSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/700"
-version_date: "2022-03-01"
+version_date: "2025-01-01"
 type: "Gesetz"
 adopted: "1998-03-30"
 in_force_since: "2002-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EGUSG)
 
-vom 30.03.1998 (Stand 01.03.2022)
+vom 30.03.1998 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -200,7 +200,7 @@ beschliesst:
 
 ### § 19 Aufgaben des Regierungsrates <a id="art-19"></a>
 
-<sup>1</sup> Der Regierungsrat erstellt Mehrjahrespläne für sanierungsbedürftige Strassen oder Strassenabschnitte. Ziel ist, die von Strassenverkehrsanlagen verursachten Lärmimmissionen so zu reduzieren, dass sie den Vorschriften des Umweltschutzrechtes genügen. Die Mehrjahrespläne und das Bauprogramm für die Kantonsstrassen gemäss Strassengesetz vom 21. März 1995[^art_19-1] sind aufeinander abzustimmen.
+<sup>1</sup> Der Regierungsrat erstellt Mehrjahrespläne für sanierungsbedürftige Strassen oder Strassenabschnitte. Ziel ist, die von Strassenverkehrsanlagen verursachten Lärmimmissionen so zu reduzieren, dass sie den Vorschriften des Umweltschutzrechtes genügen. Die Mehrjahrespläne und das Programm Gesamtmobilität gemäss Strassengesetz vom 21. März 1995[^art_19-1] sind aufeinander abzustimmen.
 
 <sup>2</sup> Die Gemeinden melden sanierungsbedürftige Gemeindestrassen oder Abschnitte davon, die in die Mehrjahrespläne aufgenommen werden sollen.
 
