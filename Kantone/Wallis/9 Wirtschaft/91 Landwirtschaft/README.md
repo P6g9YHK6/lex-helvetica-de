@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [910.1](910.1%20Gesetz%20%C3%BCber%20die%20Landwirtschaft%20und%20die%20Entwicklung%20des%20l%C3%A4ndlichen%20Raumes%20%28Landwirtschaftsgesetz%2C%20kLwG%29.md) | Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes | Landwirtschaftsgesetz, kLwG | 1996-01-01 | 2025-01-01 ([VS RO/AGS 2025-008](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2682/pdf_file)) |
 | [910.100](910.100%20Verordnung%20%C3%BCber%20die%20Landwirtschaft%20und%20die%20Entwicklung%20des%20l%C3%A4ndlichen%20Raumes%20%28kVLw%29.md) | Verordnung über die Landwirtschaft und die Entwicklung des ländlichen Raumes | kVLw | 1999-01-01 | 2019-05-01 ([VS 2019-044](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/626/pdf_file)) |
+| [910.102](910.102%20Verordnung%20%C3%BCber%20die%20Modernisierung%2C%20Anpassung%20und%20Aufwertung%20des%20Walliser%20Weinbaugebiets%20%28VMAAW%29.md) | Verordnung über die Modernisierung, Anpassung und Aufwertung des Walliser Weinbaugebiets | VMAAW | 2025-01-01 | 2025-01-01 ([VS RO/AGS 2025-009](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2684/pdf_file)) |
 | [910.103](910.103%20Reglement%20zur%20Festlegung%20des%20Tarifs%20der%20kantonalen%20Leistungen%20in%20Sachen%20Landwirtschaft%20%28RTLSL%29.md) | Reglement zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Landwirtschaft | RTLSL | 2017-02-01 | 2022-05-01 ([VS 2022-031](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1768/pdf_file)) |
 | [910.105](910.105%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20kantonalen%20Rekurskommission%E2%80%A6.md) | Beschluss betreffend die Entschädigungen an die Mitglieder der kantonalen Rekurskommission für den Bereich Landwirtschaft und Landumlegung |  | 2008-01-01 | 2013-06-01 |
 | [910.110](910.110%20Reglement%20%C3%BCber%20die%20Spezialfinanzierung%20f%C3%BCr%20meteorologische%20oder%20phytosanit%C3%A4re%20Risiken%E2%80%A6%20%28RSFRL%29.md) | Reglement über die Spezialfinanzierung für meteorologische oder phytosanitäre Risiken im Bereich der Landwirtschaft | RSFRL | 2024-04-01 | 2024-04-01 ([VS RO/AGS 2024-049](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2414/pdf_file)) |
