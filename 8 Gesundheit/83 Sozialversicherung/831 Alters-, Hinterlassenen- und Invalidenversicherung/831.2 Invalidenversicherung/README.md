@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.20](831.20%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung%20%28IVG%29.md) | Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG) | IVG | 1959-10-15 | 2024-01-01 ([AS 2023 630](https://fedlex.data.admin.ch/eli/oc/2023/630)) |
+| [831.20](831.20%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung%20%28IVG%29.md) | Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG) | IVG | 1959-10-15 | 2025-01-01 ([AS 2024 463](https://fedlex.data.admin.ch/eli/oc/2024/463)) |
 | [831.201](831.201%20Verordnung%20%C3%BCber%20die%20Invalidenversicherung%20%28IVV%29.md) | Verordnung vom 17. Januar 1961 über die Invalidenversicherung (IVV) | IVV | 1961-01-01 | 2024-01-01 ([AS 2023 506](https://fedlex.data.admin.ch/eli/oc/2023/506)) |
 | [831.201.21](831.201.21%20Verordnung%20des%20EDI%20%C3%BCber%20ambulant%20erbrachte%20medizinische%20Pflegeleistungen.md) | Verordnung des EDI vom 3. November 2021 über ambulant erbrachte medizinische Pflegeleistungen |  | 2022-01-01 | 2022-01-01 ([AS 2021 707](https://fedlex.data.admin.ch/eli/oc/2021/707)) |
 | [831.201.26](831.201.26%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Zulassung%20von%20P%C3%A4dakustikern%20und%20P%C3%A4dakustikerinnen.md) | Verordnung des EDI vom 25. Mai 2011 über die Zulassung von Pädakustikern und Pädakustikerinnen |  | 2011-07-01 | 2011-07-01 ([AS 2011 2661](https://fedlex.data.admin.ch/eli/oc/2011/368)) |
