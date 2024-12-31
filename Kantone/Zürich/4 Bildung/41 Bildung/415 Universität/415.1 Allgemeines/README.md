@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [415.11](415.11%20Universit%C3%A4tsgesetz%20%28UniG%29.md) | Universitätsgesetz | UniG | 2006-01-01 | 2024-01-01 |
-| [415.111](415.111%20Universit%C3%A4tsordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28UniO%29.md) | Universitätsordnung der Universität Zürich | UniO | 2006-01-01 | 2024-08-01 |
+| [415.111](415.111%20Universit%C3%A4tsordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28UniO%29.md) | Universitätsordnung der Universität Zürich | UniO | 2006-01-01 | 2025-01-01 |
 | [415.111.1](415.111.1%20Organisationsreglement%20des%20Universit%C3%A4tsrats.md) | Organisationsreglement des Universitätsrats |  | 1998-10-19 | 1998-10-19 |
 | [415.111.2](415.111.2%20Reglement%20f%C3%BCr%20die%20Wahl%20der%20Delegierten%20der%20St%C3%A4nde%20in%20die%20Organe%20und%20weitere%20Gremien%E2%80%A6%20%28Wahlreglement%29.md) | Reglement für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich | Wahlreglement | 2020-04-01 | 2022-01-01 |
 | [415.111.3](415.111.3%20Organisationsreglement%20der%20Erweiterten%20Universit%C3%A4tsleitung%20%28OrgR%20EUL%29.md) | Organisationsreglement der Erweiterten Universitätsleitung | OrgR EUL | 2022-08-01 | 2024-08-01 |
@@ -17,7 +17,7 @@
 | [415.111.411](415.111.411%20Allgemeine%20Hausordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Allgemeine Hausordnung der Universität Zürich |  | 2010-04-01 | 2017-12-01 |
 | [415.111.42](415.111.42%20Verordnung%20%C3%BCber%20die%20Parkanlage%20der%20Universit%C3%A4t%20Z%C3%BCrich-Irchel.md) | Verordnung über die Parkanlage der Universität Zürich-Irchel |  | 1988-01-01 | 1988-01-01 |
 | [415.111.7](415.111.7%20Verordnung%20%C3%BCber%20Organisation%20und%20Verfahren%20der%20Rekurskommission%20der%20Z%C3%BCrcher%20Hochschulen%20%28VoRK%29.md) | Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen | VoRK | 2004-01-01 | 2024-08-01 |
-| [415.112](415.112%20Finanzreglement%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Finanzreglement der Universität Zürich |  | 2001-01-01 | 2021-05-01 |
+| [415.112](415.112%20Finanzreglement%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Finanzreglement der Universität Zürich |  | 2001-01-01 | 2025-01-01 |
 | [415.113](415.113%20Verordnung%20%C3%BCber%20die%20Einwerbung%20und%20Entgegennahme%20von%20Spenden%20und%20Sponsoringbeitr%C3%A4gen%20%28Fundraising%29%E2%80%A6.md) | Verordnung über die Einwerbung und Entgegennahme von Spenden und Sponsoringbeiträgen (Fundraising) der Universität Zürich |  | 2015-06-01 | 2019-02-01 |
 | [415.114](415.114%20Verordnung%20%C3%BCber%20die%20Verleihung%20der%20W%C3%BCrde%20eines%20Ehrendoktorats%20durch%20die%20Erweiterte%E2%80%A6.md) | Verordnung über die Verleihung der Würde eines Ehrendoktorats durch die Erweiterte Universitätsleitung |  | 2018-01-01 | 2018-01-01 |
 | [415.115](415.115%20Evaluationsreglement%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Evaluationsreglement der Universität Zürich |  | 2000-06-01 | 2018-08-01 |
