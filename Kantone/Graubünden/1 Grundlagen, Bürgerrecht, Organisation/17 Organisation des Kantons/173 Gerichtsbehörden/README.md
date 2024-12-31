@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,5 @@
 | [173.400](173.400%20Verordnung%20%C3%BCber%20die%20elektronische%20Stimmabgabe%20und%20Wahl%20in%20den%20Leitungsorganen%20der%20Gerichte%20%28ESWV%29.md) | Verordnung über die elektronische Stimmabgabe und Wahl in den Leitungsorganen der Gerichte | ESWV | 2025-01-01 | 2025-01-01 ([GR 2024-036](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37346/pdf_file)) |
 | [173.500](173.500%20Verordnung%20%C3%BCber%20die%20Organisation%2C%20die%20Besoldung%E2%80%A6%20%28Regionalgerichtsverordnung%2C%20RGV%29.md) | Verordnung über die Organisation, die Besoldung und das Rechnungswesen der Regionalgerichte | Regionalgerichtsverordnung, RGV | 2009-01-01 | 2017-01-01 |
 | [173.510](173.510%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20nebenamtlichen%20Mitglieder%20richterlicher%E2%80%A6%20%28Besoldungsverordnung%2C%20BSV%29.md) | Verordnung über die Besoldung der nebenamtlichen Mitglieder richterlicher Behörden | Besoldungsverordnung, BSV | 2025-01-01 | 2025-01-01 ([GR 2024-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37349/pdf_file)) |
+| [173.520](173.520%20Verordnung%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%20die%20richterlichen%20Beh%C3%B6rden%20%28VI%C3%96%29.md) | Verordnung über die Information der Öffentlichkeit durch die richterlichen Behörden | VIÖ | 2025-01-01 | 2025-01-01 ([GR 2024-038](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37352/pdf_file)) |
 | [173.600](173.600%20Verordnung%20%C3%BCber%20die%20Stellung%2C%20Besoldung%20und%20das%20Rechnungswesen%E2%80%A6%20%28Schlichtungsbeh%C3%B6rdenverordnung%2C%20SBV%29.md) | Verordnung über die Stellung, Besoldung und das Rechnungswesen der Schlichtungsbehörden | Schlichtungsbehördenverordnung, SBV | 2011-01-01 | 2021-01-01 |
