@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [822.201](822.201%20Reglement%20%C3%BCber%20die%20Laden%C3%B6ffnung%20%28RL%C3%96%29.md) | Reglement über die Ladenöffnung | RLÖ | 2002-11-01 | 2024-03-01 ([VS RO/AGS 2024-023](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2358/pdf_file)) |
 | [823.1](823.1%20Ausf%C3%BChrungsgesetz%20zum%20Entsendegesetz%20und%20zum%20Bundesgesetz%20gegen%20die%20Schwarzarbeit%20%28AGEntsGBGSA%29.md) | Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit | AGEntsGBGSA | 2005-05-01 | 2023-03-01 ([VS RO/AGS 2023-023](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2042/pdf_file)) |
 | [823.100](823.100%20Verordnung%20zum%20Ausf%C3%BChrungsgesetz%20zum%20Entsendegesetz%20und%20zum%20Bundesgesetz%20gegen%20die%20Schwarzarbeit.md) | Verordnung zum Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit |  | 2008-01-01 | 2021-05-01 ([VS 2021-039](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1126/pdf_file)) |
+| [823.102](823.102%20Verordnung%20%C3%BCber%20das%20individuelle%20Kontrollinstrument%20%28VIKI%29.md) | Verordnung über das individuelle Kontrollinstrument | VIKI | 2025-01-01 | 2025-01-01 ([VS RO/AGS 2024-134](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2620/pdf_file)) |
