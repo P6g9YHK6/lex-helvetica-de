@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [451.1](451.1%20Polizeigesetz%20%28PG%29.md) | Polizeigesetz | PG | 2006-01-01 | 2020-07-01 ([SG 2020-051](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1992/pdf_file)) |
+| [451.1](451.1%20Polizeigesetz%20%28PG%29.md) | Polizeigesetz | PG | 2006-01-01 | 2025-01-01 ([SG 2024-026](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2366/pdf_file)) |
 | [451.11](451.11%20Polizeiverordnung%20%28PV%29.md) | Polizeiverordnung | PV | 2005-05-01 | 2021-08-01 |
 | [451.12](451.12%20Verordnung%20%C3%BCber%20das%20Informationssystem%20der%20Kantonspolizei.md) | Verordnung über das Informationssystem der Kantonspolizei |  | 1996-03-01 | 2006-07-01 |
 | [451.13](451.13%20Privatdetektivverordnung.md) | Privatdetektivverordnung |  | 1981-01-01 | 2007-10-30 |
