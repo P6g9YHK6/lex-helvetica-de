@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,6 @@
 | [651.133](651.133%20Verordnung%20%C3%BCber%20die%20Anpassung%20des%20Steuergesetzes%20an%20die%20Teuerung%20%28Progressionsverordnung%202023%29.md) | Verordnung über die Anpassung des Steuergesetzes an die Teuerung | Progressionsverordnung 2023 | 2023-01-01 | 2023-01-01 |
 | [651.134](651.134%20Verordnung%20%C3%BCber%20die%20Anpassung%20des%20Steuergesetzes%20an%20die%20Teuerung%20%28Progressionsverordnung%202024%29.md) | Verordnung über die Anpassung des Steuergesetzes an die Teuerung | Progressionsverordnung 2024 | 2024-01-01 | 2024-01-01 |
 | [651.140](651.140%20Dekret%20%C3%BCber%20die%20Anpassung%20der%20Eigenmietwerte%20per%201.%20Januar%202016.md) | Dekret über die Anpassung der Eigenmietwerte per 1. Januar 2016 |  | 2016-01-01 | 2016-01-01 |
-| [651.212](651.212%20Verordnung%20%C3%BCber%20die%20Bewertung%20der%20Grundst%C3%BCcke%20%28VBG%29.md) | Verordnung über die Bewertung der Grundstücke | VBG | 2003-01-01 | 2017-01-01 |
 | [651.217](651.217%20Verordnung%20%C3%BCber%20die%20Bewertung%20der%20Grundst%C3%BCcke%20%28VBG%29.md) | Verordnung über die Bewertung der Grundstücke | VBG | 2025-01-01 | 2025-01-01 ([AG 2024/10-12](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1820/pdf_file)) |
 | [651.271](651.271%20Verordnung%20%C3%BCber%20das%20Nachlassinventar.md) | Verordnung über das Nachlassinventar |  | 2005-09-01 | 2018-01-01 |
 | [651.313](651.313%20Verordnung%20%C3%BCber%20Verg%C3%BCtungs-%2C%20Ausgleichs-%20und%20Verzugszinsen%20%28Zinsverordnung%29.md) | Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen | Zinsverordnung | 2014-01-01 | 2024-07-01 ([AG 2024/04-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1779/pdf_file)) |
