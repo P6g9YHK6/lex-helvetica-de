@@ -2,13 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
-
-## Bereiche
-
-| SR | Bereich | Erlasse |
-|---|---|---|
-| [VIII A](VIII%20A/) | Erlasse ohne SR-Nummer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20A/32%20Pflegepersonal/">VIII A/32</a> Pflegepersonal - Hebammen (1)</details> |
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
