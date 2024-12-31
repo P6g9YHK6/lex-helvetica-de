@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2023-09-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.09.2023)
+vom 06.04.2004 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -223,7 +223,7 @@ beschliesst:
   - 1. …
   - 2. Ebikon: Ebikon, Buchrain, Dierikon
   - 3. Meggen: Meggen, Adligenswil, Meierskappel, Udligenswil
-  - 4. Root: Root, Gisikon, Honau
+  - 4. Root: Root, Gisikon
   - 5. Weggis: Weggis, Greppen, Vitznau
 - c. Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden und Gemeindeteilen:
   - 1. Reussbühl: Ortsteil Littau von Luzern
@@ -420,3 +420,4 @@ G 2004 293
 | 25.04.2023 | 01.09.2023 | § 9 Abs. 1, h., 1. | geändert | G 2023-040 |
 | 25.04.2023 | 01.09.2023 | § 9 Abs. 1, h., 2. | aufgehoben | G 2023-040 |
 | 25.04.2023 | 01.09.2023 | § 9 Abs. 1, h., 3. | aufgehoben | G 2023-040 |
+| 07.01.2025 | 01.01.2025 | § 9 Abs. 1, b., 4. | geändert | G 2025-002 |
