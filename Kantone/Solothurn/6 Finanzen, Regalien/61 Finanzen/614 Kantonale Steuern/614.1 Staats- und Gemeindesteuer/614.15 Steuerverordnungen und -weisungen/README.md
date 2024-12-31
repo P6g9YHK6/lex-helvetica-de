@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -28,3 +28,4 @@
 | [614.159.21](614.159.21%20Steuerverordnung%20Nr.%2021%20-%20Elektronisches%20Einreichen%20der%20Steuererkl%C3%A4rung.md) | Steuerverordnung Nr. 21: Elektronisches Einreichen der Steuererklärung |  | 2020-01-01 | 2020-01-01 ([SO GS 2019, 42](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1296/pdf_file)) |
 | [614.159.22](614.159.22%20Steuerverordnung%20Nr.%2022%20-%20Elektronische%20Zustellung%20von%20Verf%C3%BCgungen%20und%20Rechnungen.md) | Steuerverordnung Nr. 22: Elektronische Zustellung von Verfügungen und Rechnungen |  | 2021-08-01 | 2021-08-01 ([SO GS 2021, 20](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1432/pdf_file)) |
 | [614.159.23](614.159.23%20Steuerverordnung%20Nr.%2023%20-%20Einheitsbezug.md) | Steuerverordnung Nr. 23: Einheitsbezug |  | 2022-09-01 | 2022-09-01 ([SO GS 2022, 26](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1505/pdf_file)) |
+| [614.159.24](614.159.24%20Steuerverordnung%20Nr.%2024%20-%20Algorithmische%20Systeme.md) | Steuerverordnung Nr. 24: Algorithmische Systeme |  | 2025-01-01 | 2025-01-01 ([SO GS 2024, 39](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1623/pdf_file)) |
