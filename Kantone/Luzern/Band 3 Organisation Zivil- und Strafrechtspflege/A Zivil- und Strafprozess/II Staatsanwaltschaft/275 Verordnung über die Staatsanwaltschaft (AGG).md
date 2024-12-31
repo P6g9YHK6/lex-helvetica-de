@@ -4,7 +4,7 @@ nr: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 short: "AGG"
 link: "https://srl.lu.ch/app/de/texts_of_law/275"
-version_date: "2023-04-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2010-12-14"
 in_force_since: "2008-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung über die Staatsanwaltschaft
 
-vom 14.12.2010 (Stand 01.04.2023)
+vom 14.12.2010 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -237,7 +237,7 @@ beschliesst:
 
 ### § A1-2 Abteilung 2 (Sitz Emmen)
 
-<sup>1</sup> Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Malters, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Schwarzenberg, Udligenswil, Vitznau, Weggis.
+<sup>1</sup> Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Horw, Inwil, Kriens, Malters, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Schwarzenberg, Udligenswil, Vitznau, Weggis.
 
 ### § A1-3 Abteilung 3 (Sitz Sursee)
 
@@ -275,3 +275,4 @@ G 2010 350
 | 28.02.2023 | 01.04.2023 | Ingress | geändert | G 2023-026 |
 | 28.02.2023 | 01.04.2023 | § 12 Abs. 1 | geändert | G 2023-026 |
 | 28.02.2023 | 01.04.2023 | § 12 Abs. 3 | geändert | G 2023-026 |
+| 07.01.2025 | 01.01.2025 | § A1-2 Abs. 1 | geändert | G 2025-002 |
