@@ -4,7 +4,7 @@ nr: "II A/6/2"
 title: "Personalverordnung"
 short: "PV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.2"
-version_date: "2024-06-01"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2017-07-06"
 in_force_since: "2007-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PV)
 
-Vom 06.07.2017 (Stand 01.06.2024)
+Vom 06.07.2017 (Stand 01.01.2025)
 
 Der Regierungsrat,
 
@@ -130,7 +130,7 @@ erlässt:
 
 <sup>1</sup> Der jährliche Ferienanspruch der Angestellten beträgt:
 
-- a. bis und mit Alter 49 und für Lernende: · 25 Tage;
+- a. bis und mit Alter 49 und für Lernende: · 26 Tage;
 - b. ab Alter 50 bis und mit Alter 59: · 27 Tage;
 - c. ab Alter 60: · 30 Tage.
 
