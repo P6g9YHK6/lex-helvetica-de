@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [700](700%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Umweltschutz%20%28EGUSG%29.md) | Einführungsgesetz zum Bundesgesetz über den Umweltschutz | EGUSG | 2002-01-01 | 2022-03-01 ([LU 2022-011](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2628/pdf_file)) |
+| [700](700%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Umweltschutz%20%28EGUSG%29.md) | Einführungsgesetz zum Bundesgesetz über den Umweltschutz | EGUSG | 2002-01-01 | 2025-01-01 ([LU 2024-056](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2879/pdf_file)) |
 | [701](701%20Umweltschutzverordnung%20%28USV%29.md) | Umweltschutzverordnung | USV | 2006-01-01 | 2020-01-01 ([LU 2019-044](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2387/pdf_file)) |
 | [702](702%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20der%20Gew%C3%A4sser%20%28EGGSchG%29.md) | Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer | EGGSchG | 2003-07-01 | 2018-02-01 ([LU 2018-005](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2240/pdf_file)) |
 | [703](703%20Vollzugsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%E2%80%A6%20%28Kantonale%20Gew%C3%A4sserschutzverordnung%2C%20KGSchV%29.md) | Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer | Kantonale Gewässerschutzverordnung, KGSchV | 2006-01-01 | 2022-12-01 ([LU 2022-058](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2676/pdf_file)) |
