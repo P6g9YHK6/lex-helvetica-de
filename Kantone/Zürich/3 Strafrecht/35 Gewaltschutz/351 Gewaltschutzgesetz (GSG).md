@@ -4,7 +4,7 @@ nr: "351"
 title: "Gewaltschutzgesetz"
 short: "GSG"
 link: "https://www.lexfind.ch/fe/de/tol/23422"
-version_date: "2024-07-01"
+version_date: "2025-01-01"
 type: "Gesetz"
 in_force_since: "2007-04-01"
 source_format: "pdf"
@@ -27,7 +27,7 @@ beschliesst:
 
 ### Zweck
 
-#### § 1.[^art_1-1] <a id="art-1"></a>
+#### § 1.<sup>10</sup> <a id="art-1"></a>
 
 <sup>1</sup> Das Gesetz bezweckt den Schutz, die Sicherheit und die Unterstützung von Personen, die betroffen sind von
 
@@ -37,11 +37,9 @@ b. Stalking.
 
 <sup>2</sup> Der Kanton fördert vorbeugende Massnahmen zur Verminderung von häuslicher Gewalt und Stalking sowie die Zusammenarbeit der damit befassten Stellen.
 
-[^art_1-1]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 301; ABl 2019-03-22). In Kraft seit 1. Juli 2020.
-
 ### Begriffe
 
-#### § 2.[^art_2-1] <a id="art-2"></a>
+#### § 2.<sup>10</sup> <a id="art-2"></a>
 
 <sup>1</sup> Häusliche Gewalt liegt vor, wenn eine Person in einer bestehenden oder einer aufgelösten familiären oder partnerschaftlichen Beziehung in ihrer körperlichen, sexuellen oder psychischen Integrität verletzt oder gefährdet wird
 
@@ -55,15 +53,13 @@ b. durch mehrmaliges Belästigen, Auflauern oder Nachstellen.
 
 <sup>4</sup> Als gefährdete Person gilt, wer von häuslicher Gewalt oder Stalking betroffen ist.
 
-[^art_2-1]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 301; ABl 2019-03-22). In Kraft seit 1. Juli 2020.
-
 ## B. Anordnung von Schutzmassnahmen
 
 ### Polizeiliche Anordnung; Geltung
 
 #### § 3. <a id="art-3"></a>
 
-<sup>1</sup> Liegt ein Fall von häuslicher Gewalt oder Stalking vor, stellt die Polizei den Sachverhalt fest und ordnet umgehend die zum Schutz der gefährdeten Personen notwendigen Massnahmen an.[^art_3-1]
+<sup>1</sup> Liegt ein Fall von häuslicher Gewalt oder Stalking vor, stellt die Polizei den Sachverhalt fest und ordnet umgehend die zum Schutz der gefährdeten Personen notwendigen Massnahmen an.<sup>10</sup>
 
 <sup>2</sup> Die Polizei kann
 
@@ -73,10 +69,9 @@ b. ihr untersagen, von der Polizei bezeichnete, eng umgrenzte Gebiete zu betrete
 
 c. ihr verbieten, mit den gefährdeten und diesen nahe stehenden Personen in irgendeiner Form Kontakt aufzunehmen.
 
-<sup>3</sup> Die Schutzmassnahmen gelten während 14 Tagen ab Mitteilung an die gefährdende Person. Sie ergehen unter der Strafandrohung gemäss Art. 292 StGB[^art_3-2].
+<sup>3</sup> Die Schutzmassnahmen gelten während 14 Tagen ab Mitteilung an die gefährdende Person. Sie ergehen unter der Strafandrohung gemäss Art. 292 StGB[^art_3-1].
 
-[^art_3-1]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 301; ABl 2019-03-22). In Kraft seit 1. Juli 2020.
-[^art_3-2]: SR 311.0.
+[^art_3-1]: SR 311.0.
 
 ### Mitteilung
 
@@ -120,9 +115,7 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 <sup>1</sup> Die Gesuche um gerichtliche Beurteilung einer polizeilichen Schutzmassnahme und um Verlängerung, Änderung oder Aufhebung einer haftrichterlichen Schutzmassnahme müssen unter Beilage der Verfügung schriftlich begründet werden.
 
-<sup>2</sup> Zuständiges Gericht ist die Haftrichterin oder der Haftrichter am Ort der Begehung der häuslichen Gewalt oder des Stalkings.[^art_8-1]
-
-[^art_8-1]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 301; ABl 2019-03-22). In Kraft seit 1. Juli 2020.
+<sup>2</sup> Zuständiges Gericht ist die Haftrichterin oder der Haftrichter am Ort der Begehung der häuslichen Gewalt oder des Stalkings.<sup>10</sup>
 
 ### Verfahrensgrundsätze
 
@@ -170,11 +163,9 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 #### § 12. <a id="art-12"></a>
 
-<sup>1</sup> Wird das Gesuch um Aufhebung einer Schutzmassnahme gemäss § 5 gutgeheissen, so werden die Verfahrenskosten auf die Staatskasse genommen. In den übrigen Fällen können die Kosten der unterliegenden Partei auferlegt werden, wenn gegen sie Massnahmen nach § 3 Abs. 2 erlassen oder verlängert werden.[^art_12-1]
+<sup>1</sup> Wird das Gesuch um Aufhebung einer Schutzmassnahme gemäss § 5 gutgeheissen, so werden die Verfahrenskosten auf die Staatskasse genommen. In den übrigen Fällen können die Kosten der unterliegenden Partei auferlegt werden, wenn gegen sie Massnahmen nach § 3 Abs. 2 erlassen oder verlängert werden.<sup>10</sup>
 
 <sup>2</sup> Jede Partei hat die Gegenpartei nach Massgabe ihres Unterliegens für Kosten und Umtriebe zu entschädigen.
-
-[^art_12-1]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 301; ABl 2019-03-22). In Kraft seit 1. Juli 2020.
 
 ## D. Gewahrsam
 
@@ -212,37 +203,31 @@ b. dies zur Sicherung des Vollzugs einer Schutzmassnahme notwendig ist.
 
 #### § 15. <a id="art-15"></a>
 
-<sup>1</sup> Leben Minderjährige im Haushalt der gefährdeten oder gefährdenden Person, übermittelt die Polizei bei häuslicher Gewalt die Verfügung, mit der Schutzmassnahmen angeordnet worden sind, sowie allenfalls weitere notwendige Unterlagen der zuständigen Kindes- und Erwachsenenschutzbehörde (KESB) und einer spezialisierten Beratungsstelle für mitbetroffene Minderjährige. Bei Stalking wird die Verfügung an die KESB übermittelt, wenn das Kindeswohl gefährdet erscheint.[^art_15-1]
+<sup>1</sup> Leben Minderjährige im Haushalt der gefährdeten oder gefährdenden Person, übermittelt die Polizei bei häuslicher Gewalt die Verfügung, mit der Schutzmassnahmen angeordnet worden sind, sowie allenfalls weitere notwendige Unterlagen der zuständigen Kindes- und Erwachsenenschutzbehörde (KESB) und einer spezialisierten Beratungsstelle für mitbetroffene Minderjährige. Bei Stalking wird die Verfügung an die KESB übermittelt, wenn das Kindeswohl gefährdet erscheint.<sup>11</sup>
 
 <sup>2</sup> Die Polizei informiert die gefährdete und die gefährdende Person über das weitere Verfahren und die spezialisierten Beratungsstellen. Sie übermittelt die Verfügung, mit der die Schutzmassnahmen angeordnet worden sind, sowie allenfalls weitere notwendige Unterlagen je einer Beratungsstelle für gefährdete und gefährdende Personen.
 
 <sup>3</sup> Die polizeilichen und haftrichterlichen Akten werden der KESB und den Organen der Zivilrechtspflege auf Anfrage zugestellt.
 
-[^art_15-1]: Fassung gemäss G vom 3. Juli 2023 (OS 79, 47; ABl 2022-11-25). In Kraft seit 1. Juli 2024.
-
 ### Beratungsstellen
 
-#### § 16.[^art_16-1] <a id="art-16"></a>
+#### § 16.<sup>11</sup> <a id="art-16"></a>
 
 <sup>1</sup> Der Kanton bezeichnet spezialisierte Beratungsstellen für gefährdete und gefährdende Personen sowie für mitbetroffene Minderjährige und unterstützt die Tätigkeit dieser Organisationen.
 
 <sup>2</sup> Nach Erhalt einer Verfügung gemäss § 15 Abs. 1 und 2 nehmen die Beratungsstellen mit den gefährdeten und den gefährdenden Personen sowie den mitbetroffenen Minderjährigen umgehend Kontakt auf. Wünscht eine Person keine Beratung, werden die von der Polizei übermittelten Unterlagen von den Beratungsstellen vernichtet.
 
-[^art_16-1]: Fassung gemäss G vom 3. Juli 2023 (OS 79, 47; ABl 2022-11-25). In Kraft seit 1. Juli 2024.
-
 ### Interventionsstelle
 
 #### § 17. <a id="art-17"></a>
 
-<sup>1</sup> Die kantonale Interventionsstelle gegen häusliche Gewalt gewährleistet, steuert, koordiniert und überprüft die Zusammenarbeit der mit häuslicher Gewalt und Stalking befassten Behörden und Beratungsstellen.[^art_17-1]
+<sup>1</sup> Die kantonale Interventionsstelle gegen häusliche Gewalt gewährleistet, steuert, koordiniert und überprüft die Zusammenarbeit der mit häuslicher Gewalt und Stalking befassten Behörden und Beratungsstellen.<sup>10</sup>
 
 <sup>2</sup> Die zuständige Direktion des Regierungsrates setzt eine fachübergreifende Arbeitsgruppe ein, welche die Arbeit der Interventionsstelle unterstützt und begleitet.
 
-[^art_17-1]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 301; ABl 2019-03-22). In Kraft seit 1. Juli 2020.
+### Aus- und Weiterbildung, Information sowie Berichterstattung
 
-### Aus- und Weiterbildung
-
-#### § 18.[^art_18-1] <a id="art-18"></a>
+#### § 18.<sup>10</sup> <a id="art-18"></a>
 
 <sup>1</sup> Der Kanton sorgt für die fachliche Aus- und Weiterbildung der mit häuslicher Gewalt und Stalking befassten Behörden und Beratungsstellen.
 
@@ -250,7 +235,9 @@ b. dies zur Sicherung des Vollzugs einer Schutzmassnahme notwendig ist.
 
 <sup>3</sup> Er unterstützt die Tätigkeit entsprechender Organisationen, insbesondere für vorbeugende Massnahmen zur Verminderung der Gewalt.
 
-[^art_18-1]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 301; ABl 2019-03-22). In Kraft seit 1. Juli 2020.
+<sup>4</sup> Er analysiert die Fälle von häuslicher Gewalt und Stalking und erhebt dazu das Alter, das Geschlecht, die Staatsangehörigkeit und die Verständigungssprache der gefährdeten und der gefährdenden Person sowie die Art der Gewalt und die Mitbetroffenheit von Kindern. Er kann weitere Daten erheben.<sup>12</sup>
+
+<sup>5</sup> Er evaluiert gestützt auf die erhobenen Daten die Massnahmen zur Verhütung und Bekämpfung von häuslicher Gewalt und Stalking. Er veröffentlicht die Ergebnisse alle drei Jahre in einem Bericht.<sup>12</sup>
 
 ## F. Schlussbestimmung
 
@@ -260,6 +247,12 @@ b. dies zur Sicherung des Vollzugs einer Schutzmassnahme notwendig ist.
 
 Das Gerichtsverfassungsgesetz vom 13. Juni 1976 wird wie folgt geändert: . . .[^art_19-1]
 
-[^art_19-1]: Text siehe OS 61, 445.
-
 <sup>9</sup> Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+
+<sup>10</sup> Fassung gemäss G vom 13. Januar 2020 (OS 75, 301; ABl 2019-03-22). In Kraft seit 1. Juli 2020.
+
+<sup>11</sup> Fassung gemäss G vom 3. Juli 2023 (OS 79, 47; ABl 2022-11-25). In Kraft seit 1. Juli 2024.
+
+<sup>12</sup> Eingefügt durch G vom 24. Juni 2024 (OS 79, 443; ABl 2023-04-14). In Kraft seit 1. Januar 2025.
+
+[^art_19-1]: Text siehe OS 61, 445.
