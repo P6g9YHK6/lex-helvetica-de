@@ -3,8 +3,8 @@ sr: "272"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230901/de"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20250101/de"
+version_date: "2025-01-01"
 type: "Bundesgesetz"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Zivilprozessordnung, ZPO)
 
-vom 19. Dezember 2008 (Stand am 1. September 2023)
+vom 19. Dezember 2008 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -23,7 +23,7 @@ gestützt auf Artikel 122 Absatz 1 der Bundesverfassung[^preamble-1], nach Einsi
 
 beschliesst:
 
-[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 [^preamble-2]: [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)
 
 ## 1. Teil: Allgemeine Bestimmungen
@@ -43,7 +43,7 @@ Dieses Gesetz regelt das Verfahren vor den kantonalen Instanzen für:
 
 Bestimmungen des Staatsvertragsrechts und die Bestimmungen des Bundesgesetzes vom 18. Dezember 1987[^art_2-1] über das Internationale Privatrecht (IPRG) bleiben vorbehalten.
 
-[^art_2-1]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_2-1]: [SR **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
 
 #### Art. 3 Organisation der Gerichte und der Schlichtungsbehörden <a id="art-3"></a>
 
@@ -68,26 +68,27 @@ Die Organisation der Gerichte und der Schlichtungsbehörden ist Sache der Kanton
 - c. Streitigkeiten über den Gebrauch einer Firma;
 - d. Streitigkeiten nach dem Bundesgesetz vom 19. Dezember 1986[^art_5-1] gegen den unlauteren Wettbewerb, sofern der Streitwert mehr als 30 000 Franken beträgt oder sofern der Bund sein Klagerecht ausübt;
 - e.[^art_5-2] Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 13. Juni 2008[^art_5-3];
-- f. Klagen gegen den Bund;
-- g.[^art_5-4] Streitigkeiten über die Einleitung und Durchführung einer Sonderuntersuchung nach den Artikeln 697*c–*697*h*<sup>bis</sup> des Obligationenrechts (OR)[^art_5-5];
-- h.[^art_5-6] Streitigkeiten nach dem Kollektivanlagengesetz vom 23. Juni 2006[^art_5-7], nach dem Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^art_5-8] und nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^art_5-9];
-- i.[^art_5-10] Streitigkeiten nach dem Wappenschutzgesetz vom 21. Juni 2013[^art_5-11], dem Bundesgesetz vom 25. März 1954[^art_5-12] betreffend den Schutz des Zeichens und des Namens des Roten Kreuzes und dem Bundesgesetz vom 15. Dezember 1961[^art_5-13] zum Schutz von Namen und Zeichen der Organisation der Vereinten Nationen und anderer zwischenstaatlicher Organisationen.
+- f.[^art_5-4] Klagen gegen den Bund, sofern der Streitwert mehr als 30 000 Franken beträgt;
+- g.[^art_5-5] Streitigkeiten über die Einleitung und Durchführung einer Sonderuntersuchung nach den Artikeln 697*c–*697*h*<sup>bis</sup> des Obligationenrechts (OR)[^art_5-6];
+- h.[^art_5-7] Streitigkeiten nach dem Kollektivanlagengesetz vom 23. Juni 2006[^art_5-8], nach dem Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^art_5-9] und nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^art_5-10];
+- i.[^art_5-11] Streitigkeiten nach dem Wappenschutzgesetz vom 21. Juni 2013[^art_5-12], dem Bundesgesetz vom 25. März 1954[^art_5-13] betreffend den Schutz des Zeichens und des Namens des Roten Kreuzes und dem Bundesgesetz vom 15. Dezember 1961[^art_5-14] zum Schutz von Namen und Zeichen der Organisation der Vereinten Nationen und anderer zwischenstaatlicher Organisationen.
 
 <sup>2</sup> Diese Instanz ist auch für die Anordnung vorsorglicher Massnahmen vor Eintritt der Rechtshängigkeit einer Klage zuständig.
 
-[^art_5-1]: [SR **241**](https://fedlex.data.admin.ch/eli/cc/1988/223_223_223)
+[^art_5-1]: [SR **241**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6122)
 [^art_5-2]: Fassung gemäss Anhang 2 Ziff. 1, in Kraft seit 1. Jan. 2022 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [BBl **2007** 5397](https://fedlex.data.admin.ch/eli/fga/2007/761)).
-[^art_5-3]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43)
-[^art_5-4]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_5-5]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
-[^art_5-6]: Fassung gemäss Anhang Ziff. II 4 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 ([AS **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
-[^art_5-7]: [SR **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
-[^art_5-8]: [SR **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
-[^art_5-9]: [SR **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
-[^art_5-10]: Eingefügt durch Anhang 3 Ziff. II 3 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 ([AS **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [BBl **2009** 8533](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
-[^art_5-11]: [SR **232.21**](https://fedlex.data.admin.ch/eli/cc/2015/613)
-[^art_5-12]: [SR **232.22**](https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355)
-[^art_5-13]: [SR **232.23**](https://fedlex.data.admin.ch/eli/cc/1962/455_461_475)
+[^art_5-3]: [SR **732.44**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8560)
+[^art_5-4]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_5-5]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_5-6]: [SR **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
+[^art_5-7]: Fassung gemäss Anhang Ziff. II 4 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 ([AS **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
+[^art_5-8]: [SR **951.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11533)
+[^art_5-9]: [SR **958.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11626)
+[^art_5-10]: [SR **954.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11589)
+[^art_5-11]: Eingefügt durch Anhang 3 Ziff. II 3 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 ([AS **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [BBl **2009** 8533](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
+[^art_5-12]: [SR **232.21**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5987)
+[^art_5-13]: [SR **232.22**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5989)
+[^art_5-14]: [SR **232.23**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5991)
 
 ##### Art. 6 Handelsgericht <a id="art-6"></a>
 
@@ -96,29 +97,49 @@ Die Organisation der Gerichte und der Schlichtungsbehörden ist Sache der Kanton
 <sup>2</sup> Eine Streitigkeit gilt als handelsrechtlich, wenn:
 
 - a. die geschäftliche Tätigkeit mindestens einer Partei betroffen ist;
-- b. gegen den Entscheid die Beschwerde in Zivilsachen an das Bundesgericht offen steht; und
-- c. die Parteien im schweizerischen Handelsregister oder in einem vergleichbaren ausländischen Register eingetragen sind.
+- b.[^art_6-1] der Streitwert mehr als 30 000 Franken beträgt oder es sich um eine nicht vermögensrechtliche Streitigkeit handelt;
+- c.[^art_6-2] die Parteien als Rechtseinheiten im schweizerischen Handelsregister oder in einem vergleichbaren ausländischen Register eingetragen sind; und
+- d.[^art_6-3] es sich nicht um eine Streitigkeit aus dem Arbeitsverhältnis, nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^art_6-4], nach dem Gleichstellungsgesetz vom 24. März 1995[^art_6-5], aus Miete und Pacht von Wohn- und Geschäftsräumen oder aus landwirtschaftlicher Pacht handelt.
 
-<sup>3</sup> Ist nur die beklagte Partei im schweizerischen Handelsregister oder in einem vergleichbaren ausländischen Register eingetragen, sind aber die übrigen Voraussetzungen erfüllt, so hat die klagende Partei die Wahl zwischen dem Handelsgericht und dem ordentlichen Gericht.
+<sup>3</sup> Ist nur die beklagte Partei als Rechtseinheit im schweizerischen Handelsregister oder in einem vergleichbaren ausländischen Register eingetragen, sind aber die übrigen Voraussetzungen erfüllt, so kann die klagende Partei zwischen dem Handelsgericht und dem ordentlichen Gericht wählen.[^art_6-6]
 
 <sup>4</sup> Die Kantone können das Handelsgericht ausserdem zuständig erklären für:
 
 - a. Streitigkeiten nach Artikel 5 Absatz 1;
-- b. Streitigkeiten aus dem Recht der Handelsgesellschaften und Genossenschaften.
+- b. Streitigkeiten aus dem Recht der Handelsgesellschaften und Genossenschaften;
+  Streitigkeiten, bei denen die folgenden Bedingungen erfüllt sind:
+  - 1. Die Streitigkeit betrifft die geschäftliche Tätigkeit mindestens einer Partei.
+  - 2. Der Streitwert beträgt mindestens 100 000 Franken.
+  - 3. Die Parteien stimmen der Zuständigkeit des Handelsgerichts zu.
+  - 4. Im Zeitpunkt dieser Zustimmung hat mindestens eine Partei ihren Wohnsitz, ihren gewöhnlichen Aufenthaltsort oder ihren Sitz im Ausland.
+- c.[^art_6-7]
 
 <sup>5</sup> Das Handelsgericht ist auch für die Anordnung vorsorglicher Massnahmen vor Eintritt der Rechtshängigkeit einer Klage zuständig.
+
+<sup>6</sup> Betreffen Klagen Streitgenossen, die nicht alle als Rechtseinheiten im schweizerischen Handelsregister oder in einem vergleichbaren ausländischen Register eingetragen sind, so ist das Handelsgericht nur zuständig, wenn alle Klagen in seine Zuständigkeit fallen.[^art_6-8]
+
+[^art_6-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-2]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-3]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-4]: [SR **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
+[^art_6-5]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_6-6]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-7]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-8]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 7 Gericht bei Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung <a id="art-7"></a>
 
 Die Kantone können ein Gericht bezeichnen, welches als einzige kantonale Instanz für Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^art_7-1] über die Krankenversicherung zuständig ist.
 
-[^art_7-1]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_7-1]: [SR **832.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10133)
 
 ##### Art. 8 Direkte Klage beim oberen Gericht <a id="art-8"></a>
 
 <sup>1</sup> In vermögensrechtlichen Streitigkeiten kann die klagende Partei mit Zustimmung der beklagten Partei direkt an das obere Gericht gelangen, sofern der Streitwert mindestens 100 000 Franken beträgt.
 
-<sup>2</sup> Dieses Gericht entscheidet als einzige kantonale Instanz.
+<sup>2</sup> Dieses Gericht entscheidet als einzige kantonale Instanz. Es ist auch für die Anordnung vorsorglicher Massnahmen vor Eintritt der Rechtshängigkeit zuständig.[^art_8-1]
+
+[^art_8-1]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### 2. Kapitel: Örtliche Zuständigkeit
 
@@ -136,12 +157,13 @@ Die Kantone können ein Gericht bezeichnen, welches als einzige kantonale Instan
 
 - a. für Klagen gegen eine natürliche Person: das Gericht an deren Wohnsitz;
 - b. für Klagen gegen eine juristische Person und gegen öffentlich-rechtliche Anstalten und Körperschaften sowie gegen Kollektiv- und Kommanditgesellschaften: das Gericht an deren Sitz;
-- c. für Klagen gegen den Bund: das Obergericht des Kantons Bern oder das obere Gericht des Kantons, in dem die klagende Partei ihren Wohnsitz, Sitz oder gewöhnlichen Aufenthalt hat;
+- c.[^art_10-1] für Klagen gegen den Bund: das Gericht in der Stadt Bern oder das Gericht am Wohnsitz, Sitz oder gewöhnlichen Aufenthaltsort der klagenden Partei;
 - d. für Klagen gegen einen Kanton: ein Gericht am Kantonshauptort.
 
-<sup>2</sup> Der Wohnsitz bestimmt sich nach dem Zivilgesetzbuch (ZGB)[^art_10-1]. Artikel 24 ZGB ist nicht anwendbar.
+<sup>2</sup> Der Wohnsitz bestimmt sich nach dem Zivilgesetzbuch (ZGB)[^art_10-2]. Artikel 24 ZGB ist nicht anwendbar.
 
-[^art_10-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_10-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_10-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### Art. 11 Aufenthaltsort <a id="art-11"></a>
 
@@ -204,13 +226,13 @@ Für die folgenden Klagen und Begehren ist das Gericht am Wohnsitz oder Sitz ein
 - d.[^art_20-1] Klagen und Begehren nach dem Datenschutzgesetz vom 25. September 2020[^art_20-2] (DSG).
 
 [^art_20-1]: Fassung gemäss Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_20-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_20-2]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 ###### Art. 21 Todes- und Verschollenerklärung <a id="art-21"></a>
 
 Für Gesuche, die eine Todes- oder eine Verschollenerklärung betreffen (Art. 34–38 ZGB[^art_21-1]), ist das Gericht am letzten bekannten Wohnsitz der verschwundenen Person zwingend zuständig.
 
-[^art_21-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_21-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### Art. 22 Bereinigung des Zivilstandsregisters <a id="art-22"></a>
 
@@ -297,7 +319,7 @@ Für Klagen aus Miete und Pacht unbeweglicher Sachen ist das Gericht am Ort der 
 
 <sup>2</sup> Für Klagen einer stellensuchenden Person sowie einer Arbeitnehmerin oder eines Arbeitnehmers, die sich auf das Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^art_34-1] stützen, ist zusätzlich das Gericht am Ort der Geschäftsniederlassung der vermittelnden oder verleihenden Person, mit welcher der Vertrag abgeschlossen wurde, zuständig.
 
-[^art_34-1]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
+[^art_34-1]: [SR **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
 
 ###### Art. 35 Verzicht auf die gesetzlichen Gerichtsstände <a id="art-35"></a>
 
@@ -326,7 +348,7 @@ Für Schadenersatzklagen wegen ungerechtfertigter vorsorglicher Massnahmen ist d
 
 <sup>2</sup> Für Klagen gegen das nationale Versicherungsbüro (Art. 74 des Strassenverkehrsgesetzes vom 19. Dez. 1958[^art_38-1]; SVG) oder gegen den nationalen Garantiefonds (Art. 76 SVG) ist zusätzlich das Gericht am Ort einer Zweigniederlassung dieser Einrichtungen zuständig.
 
-[^art_38-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+[^art_38-1]: [SR **741.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8613)
 
 ###### Art. 38*a*[^art_38a-1] Nuklearschäden <a id="art-38a"></a>
 
@@ -361,7 +383,7 @@ Für die Beurteilung adhäsionsweise geltend gemachter Zivilansprüche bleibt di
 
 Für Klagen, die sich auf das Fusionsgesetz vom 3. Oktober 2003[^art_42-1] stützen, ist das Gericht am Sitz eines beteiligten Rechtsträgers zuständig.
 
-[^art_42-1]: [SR **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
+[^art_42-1]: [SR **221.301**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5917)
 
 ###### Art. 43 Kraftloserklärung von Wertpapieren und Versicherungspolicen; Zahlungsverbot <a id="art-43"></a>
 
@@ -377,7 +399,7 @@ Für Klagen, die sich auf das Fusionsgesetz vom 3. Oktober 2003[^art_42-1] stüt
 
 Die örtliche Zuständigkeit für die Ermächtigung zur Einberufung der Gläubigerversammlung richtet sich nach Artikel 1165 OR[^art_44-1].
 
-[^art_44-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_44-1]: [SR **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ###### Art. 45 Kollektivanlagen <a id="art-45"></a>
 
@@ -389,7 +411,7 @@ Für Klagen der Anlegerinnen und Anleger sowie der Vertretung der Anlegergemeins
 
 Für Klagen nach dem Bundesgesetz vom 11. April 1889[^art_46-1] über Schuldbetreibung und Konkurs (SchKG) bestimmt sich die örtliche Zuständigkeit nach diesem Kapitel, soweit das SchKG keinen Gerichtsstand vorsieht.
 
-[^art_46-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_46-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 #### 3. Kapitel: Ausstand
 
@@ -412,7 +434,7 @@ Für Klagen nach dem Bundesgesetz vom 11. April 1889[^art_46-1] über Schuldbetr
 - d. bei der Anordnung vorsorglicher Massnahmen;
 - e. beim Eheschutzverfahren.
 
-[^art_47-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_47-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 48 Mitteilungspflicht <a id="art-48"></a>
 
@@ -436,7 +458,9 @@ Die betroffene Gerichtsperson legt einen möglichen Ausstandsgrund rechtzeitig o
 
 <sup>2</sup> Nicht wiederholbare Beweismassnahmen darf das entscheidende Gericht berücksichtigen.
 
-<sup>3</sup> Wird der Ausstandsgrund erst nach Abschluss des Verfahrens entdeckt, so gelten die Bestimmungen über die Revision.
+<sup>3</sup> Wird der Ausstandsgrund erst nach Abschluss des Verfahrens entdeckt und steht kein anderes Rechtsmittel mehr zur Verfügung, so gelten die Bestimmungen über die Revision.[^art_51-1]
+
+[^art_51-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 3. Titel: Verfahrensgrundsätze und Prozessvoraussetzungen
 
@@ -444,13 +468,21 @@ Die betroffene Gerichtsperson legt einen möglichen Ausstandsgrund rechtzeitig o
 
 ##### Art. 52 Handeln nach Treu und Glauben <a id="art-52"></a>
 
-Alle am Verfahren beteiligten Personen haben nach Treu und Glauben zu handeln.
+<sup>1</sup> Alle am Verfahren beteiligten Personen haben nach Treu und Glauben zu handeln.
+
+<sup>2</sup> Unrichtige Rechtsmittelbelehrungen sind gegenüber allen Gerichten insoweit wirksam, als sie zum Vorteil der Partei lauten, die sich darauf beruft.[^art_52-1]
+
+[^art_52-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 53 Rechtliches Gehör <a id="art-53"></a>
 
 <sup>1</sup> Die Parteien haben Anspruch auf rechtliches Gehör.
 
 <sup>2</sup> Insbesondere können sie die Akten einsehen und Kopien anfertigen lassen, soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+
+<sup>3</sup> Sie dürfen zu sämtlichen Eingaben der Gegenpartei Stellung nehmen. Das Gericht setzt ihnen dazu eine Frist von mindestens zehn Tagen an. Nach unbenutztem Ablauf der Frist wird Verzicht angenommen.[^art_53-1]
+
+[^art_53-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 54 Öffentlichkeit des Verfahrens <a id="art-54"></a>
 
@@ -519,13 +551,14 @@ Haben die Parteien über eine schiedsfähige Streitsache eine Schiedsvereinbarun
 
 #### Art. 63 Rechtshängigkeit bei fehlender Zuständigkeit und falscher Verfahrensart <a id="art-63"></a>
 
-<sup>1</sup> Wird eine Eingabe, die mangels Zuständigkeit zurückgezogen oder auf die nicht eingetreten wurde, innert eines Monates seit dem Rückzug oder dem Nichteintretensentscheid bei der zuständigen Schlichtungsbehörde oder beim zuständigen Gericht neu eingereicht, so gilt als Zeitpunkt der Rechtshängigkeit das Datum der ersten Einreichung.
+<sup>1</sup> Wird eine Eingabe, die mangels Zuständigkeit zurückgezogen oder auf die nicht eingetreten wurde, innert eines Monates seit dem Rückzug oder dem Nichteintretensentscheid bei der zuständigen Schlichtungsbehörde oder beim zuständigen Gericht neu eingereicht oder wird sie gemäss Artikel 143 Absatz 1<sup>bis</sup> weitergeleitet, so gilt als Zeitpunkt der Rechtshängigkeit das Datum der ersten Einreichung.[^art_63-1]
 
 <sup>2</sup> Gleiches gilt, wenn eine Klage nicht im richtigen Verfahren eingereicht wurde.
 
-<sup>3</sup> Vorbehalten bleiben die besonderen gesetzlichen Klagefristen nach dem SchKG[^art_63-1].
+<sup>3</sup> Vorbehalten bleiben die besonderen gesetzlichen Klagefristen nach dem SchKG[^art_63-2].
 
-[^art_63-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_63-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_63-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 #### Art. 64 Wirkungen der Rechtshängigkeit <a id="art-64"></a>
 
@@ -576,8 +609,8 @@ Parteifähig ist, wer rechtsfähig ist oder von Bundesrechts wegen als Partei au
 
 <sup>4</sup> Das Gericht kann das persönliche Erscheinen einer vertretenen Partei anordnen.
 
-[^art_68-1]: [SR **935.61**](https://fedlex.data.admin.ch/eli/cc/2002/153)
-[^art_68-2]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_68-1]: [SR **935.61**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11119)
+[^art_68-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 69 Unvermögen der Partei <a id="art-69"></a>
 
@@ -595,13 +628,17 @@ Parteifähig ist, wer rechtsfähig ist oder von Bundesrechts wegen als Partei au
 
 <sup>2</sup> Rechtzeitige Prozesshandlungen eines Streitgenossen wirken auch für säumige Streitgenossen; ausgenommen ist das Ergreifen von Rechtsmitteln.
 
-##### Art. 71 Einfache Streitgenossenschaft <a id="art-71"></a>
+##### Art. 71[^art_71-1] Einfache Streitgenossenschaft <a id="art-71"></a>
 
-<sup>1</sup> Sollen Rechte und Pflichten beurteilt werden, die auf gleichartigen Tatsachen oder Rechtsgründen beruhen, so können mehrere Personen gemeinsam klagen oder beklagt werden.
+<sup>1</sup> Mehrere Personen können gemeinsam klagen oder beklagt werden, sofern:
 
-<sup>2</sup> Die einfache Streitgenossenschaft ist ausgeschlossen, wenn für die einzelnen Klagen nicht die gleiche Verfahrensart anwendbar ist.
+- a. Rechte und Pflichten beurteilt werden sollen, die auf gleichartigen Tatsachen oder Rechtsgründen beruhen;
+- b. für die einzelnen Klagen die gleiche Verfahrensart anwendbar ist; und
+- c. das gleiche Gericht sachlich zuständig ist.
 
-<sup>3</sup> Jeder Streitgenosse kann den Prozess unabhängig von den andern Streitgenossen führen.
+<sup>2</sup> Jeder Streitgenosse kann den Prozess unabhängig von den andern Streitgenossen führen.
+
+[^art_71-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 72 Gemeinsame Vertretung <a id="art-72"></a>
 
@@ -669,21 +706,30 @@ Artikel 77 gilt sinngemäss.
 
 ###### Art. 81 Grundsätze <a id="art-81"></a>
 
-<sup>1</sup> Die streitverkündende Partei kann ihre Ansprüche, die sie im Falle des Unterliegens gegen die streitberufene Person zu haben glaubt, beim Gericht, das mit der Hauptklage befasst ist, geltend machen.
+<sup>1</sup> Die streitverkündende Partei kann Ansprüche, die sie im Falle des Unterliegens gegenüber der streitberufenen Person zu haben glaubt oder die sie von Seiten der streitberufenen Person befürchtet, beim Gericht, das mit der Hauptklage befasst ist, geltend machen, sofern:
+
+- a. die Ansprüche in einem sachlichen Zusammenhang mit der Hauptklage stehen;
+- b. das Gericht dafür sachlich zuständig ist; und
+- c. die Hauptklage und die Ansprüche im ordentlichen Verfahren zu beurteilen sind.[^art_81-1]
 
 <sup>2</sup> Die streitberufene Person kann keine weitere Streitverkündungsklage erheben.
 
-<sup>3</sup> Im vereinfachten und im summarischen Verfahren ist die Streitverkündungsklage unzulässig.
+<sup>3</sup> …[^art_81-2]
+
+[^art_81-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_81-2]: Aufgehoben durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), mit Wirkung seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 82 Verfahren <a id="art-82"></a>
 
-<sup>1</sup> Die Zulassung der Streitverkündungsklage ist mit der Klageantwort oder mit der Replik im Hauptprozess zu beantragen. Die Rechtsbegehren, welche die streitverkündende Partei gegen die streitberufene Person zu stellen gedenkt, sind zu nennen und kurz zu begründen.
+<sup>1</sup> Die Zulassung der Streitverkündungsklage ist mit der Klageantwort oder mit der Replik im Hauptprozess zu beantragen. Die Rechtsbegehren, welche die streitverkündende Partei gegen die streitberufene Person zu stellen gedenkt, sind zu nennen und kurz zu begründen. Sie sind nicht zu beziffern, wenn sie dieselbe Leistung betreffen, zu der die streitverkündende Partei ihrerseits im Hauptverfahren verpflichtet wird.[^art_82-1]
 
 <sup>2</sup> Das Gericht gibt der Gegenpartei sowie der streitberufenen Person Gelegenheit zur Stellungnahme.
 
 <sup>3</sup> Wird die Streitverkündungsklage zugelassen, so bestimmt das Gericht Zeitpunkt und Umfang des betreffenden Schriftenwechsels; Artikel 125 bleibt vorbehalten.
 
 <sup>4</sup> Der Entscheid über die Zulassung der Klage ist mit Beschwerde anfechtbar.
+
+[^art_82-1]: Dritter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### 6. Kapitel: Parteiwechsel
 
@@ -709,7 +755,9 @@ Artikel 77 gilt sinngemäss.
 
 <sup>1</sup> Ist es der klagenden Partei unmöglich oder unzumutbar, ihre Forderung bereits zu Beginn des Prozesses zu beziffern, so kann sie eine unbezifferte Forderungsklage erheben. Sie muss jedoch einen Mindestwert angeben, der als vorläufiger Streitwert gilt.
 
-<sup>2</sup> Die Forderung ist zu beziffern, sobald die klagende Partei nach Abschluss des Beweisverfahrens oder nach Auskunftserteilung durch die beklagte Partei dazu in der Lage ist. Das angerufene Gericht bleibt zuständig, auch wenn der Streitwert die sachliche Zuständigkeit übersteigt.
+<sup>2</sup> Nach Abschluss des Beweisverfahrens oder nach Auskunftserteilung durch die Parteien oder Dritte setzt das Gericht den Parteien eine Frist zur Bezifferung ihrer Klage.[^art_85-1] Das angerufene Gericht bleibt zuständig, auch wenn der Streitwert die sachliche Zuständigkeit übersteigt.
+
+[^art_85-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 86 Teilklage <a id="art-86"></a>
 
@@ -737,10 +785,14 @@ Mit der Feststellungsklage verlangt die klagende Partei die gerichtliche Festste
 
 #### Art. 90 Klagenhäufung <a id="art-90"></a>
 
-Die klagende Partei kann mehrere Ansprüche gegen dieselbe Partei in einer Klage vereinen, sofern:
+<sup>1</sup> Die klagende Partei kann mehrere Ansprüche gegen dieselbe Partei in einer Klage vereinen, sofern:
 
 - a. das gleiche Gericht dafür sachlich zuständig ist; und
 - b. die gleiche Verfahrensart anwendbar ist.
+
+<sup>2</sup> Die Klagenhäufung ist auch zulässig, wenn eine unterschiedliche sachliche Zuständigkeit oder Verfahrensart lediglich auf dem Streitwert beruht. Sind für die einzelnen Ansprüche unterschiedliche Verfahrensarten anwendbar, so werden sie zusammen im ordentlichen Verfahren beurteilt.[^art_90-1]
+
+[^art_90-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 7. Titel: Streitwert
 
@@ -768,6 +820,16 @@ Die klagende Partei kann mehrere Ansprüche gegen dieselbe Partei in einer Klage
 
 <sup>2</sup> Zur Bestimmung der Prozesskosten werden die Streitwerte zusammengerechnet, sofern sich Klage und Widerklage nicht gegenseitig ausschliessen.
 
+<sup>3</sup> Ist die Hauptklage eine Teilklage, werden die Prozesskosten ausschliesslich auf der Grundlage des Streitwerts der Hauptklage berechnet.[^art_94-1]
+
+[^art_94-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+#### Art. 94*a*[^art_94a-1] Verbandsklage <a id="art-94a"></a>
+
+Bei einer Verbandsklage setzt das Gericht den Streitwert entsprechend dem Interesse der einzelnen Angehörigen der betroffenen Personengruppe und der Bedeutung des Falls nach Ermessen fest, sofern sich die Parteien darüber nicht einigen oder ihre Angaben offensichtlich unrichtig sind.
+
+[^art_94a-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
 ### 8. Titel: Prozesskosten und unentgeltliche Rechtspflege
 
 #### 1. Kapitel: Prozesskosten
@@ -793,17 +855,31 @@ Die klagende Partei kann mehrere Ansprüche gegen dieselbe Partei in einer Klage
 - b. die Kosten einer berufsmässigen Vertretung;
 - c. in begründeten Fällen: eine angemessene Umtriebsentschädigung, wenn eine Partei nicht berufsmässig vertreten ist.
 
-##### Art. 96 Tarife <a id="art-96"></a>
+##### Art. 96[^art_96-1] Tarife und Anspruch der Vertretung auf Parteientschädigung <a id="art-96"></a>
 
-Die Kantone setzen die Tarife für die Prozesskosten fest.
+<sup>1</sup> Die Kantone setzen die Tarife für die Prozesskosten fest. Vorbehalten bleibt die Gebührenregelung nach Artikel 16 Absatz 1 SchKG[^art_96-2].
+
+<sup>2</sup> Die Kantone können vorsehen, dass die Anwältin oder der Anwalt einen ausschliesslichen Anspruch auf die Honorare und Auslagen hat, die als Parteientschädigung gewährt werden.
+
+[^art_96-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_96-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 97 Aufklärung über die Prozesskosten <a id="art-97"></a>
 
 Das Gericht klärt die nicht anwaltlich vertretene Partei über die mutmassliche Höhe der Prozesskosten sowie über die unentgeltliche Rechtspflege auf.
 
-##### Art. 98 Kostenvorschuss <a id="art-98"></a>
+##### Art. 98[^art_98-1] Kostenvorschuss <a id="art-98"></a>
 
-Das Gericht kann von der klagenden Partei einen Vorschuss bis zur Höhe der mutmasslichen Gerichtskosten verlangen.
+<sup>1</sup> Das Gericht und die Schlichtungsbehörde können von der klagenden Partei einen Vorschuss von höchstens der Hälfte der mutmasslichen Gerichtskosten verlangen.
+
+<sup>2</sup> Sie können einen Vorschuss bis zur Höhe der gesamten mutmasslichen Gerichtskosten verlangen in:
+
+- a. Verfahren nach Artikel 6 Absatz 4 Buchstabe c und nach Artikel 8;
+- b. Schlichtungsverfahren;
+- c. summarischen Verfahren mit Ausnahme der vorsorglichen Massnahmen nach Artikel 248 Buchstabe d und der familienrechtlichen Streitigkeiten nach den Artikeln 271, 276, 302 und 305;
+- d. Rechtsmittelverfahren.
+
+[^art_98-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 99 Sicherheit für die Parteientschädigung <a id="art-99"></a>
 
@@ -824,7 +900,7 @@ Das Gericht kann von der klagenden Partei einen Vorschuss bis zur Höhe der mutm
 - d.[^art_99-1] im Verfahren wegen einer Streitigkeit nach dem DSG[^art_99-2].
 
 [^art_99-1]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_99-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_99-2]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 ##### Art. 100 Art und Höhe der Sicherheit <a id="art-100"></a>
 
@@ -876,7 +952,9 @@ Entscheide über die Leistung von Vorschüssen und Sicherheiten sind mit Beschwe
 
 <sup>2</sup> Hat keine Partei vollständig obsiegt, so werden die Prozesskosten nach dem Ausgang des Verfahrens verteilt.
 
-<sup>3</sup> Sind am Prozess mehrere Personen als Haupt- oder Nebenparteien beteiligt, so bestimmt das Gericht ihren Anteil an den Prozesskosten. Es kann auf solidarische Haftung erkennen.
+<sup>3</sup> Sind am Prozess mehrere Personen als Haupt- oder Nebenparteien beteiligt, so bestimmt das Gericht ihren Anteil an den Prozesskosten nach Massgabe ihrer Beteiligung. Bei notwendiger Streitgenossenschaft kann es entscheiden, dass sie solidarisch haften.[^art_106-1]
+
+[^art_106-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 107 Verteilung nach Ermessen <a id="art-107"></a>
 
@@ -914,11 +992,14 @@ Der Kostenentscheid ist selbstständig nur mit Beschwerde anfechtbar.
 
 ##### Art. 111 Liquidation der Prozesskosten <a id="art-111"></a>
 
-<sup>1</sup> Die Gerichtskosten werden mit den geleisteten Vorschüssen der Parteien verrechnet. Ein Fehlbetrag wird von der kostenpflichtigen Person nachgefordert.
+<sup>1</sup> Die Gerichtskosten werden in den Fällen der Kostenpflichtigkeit der Partei, die einen Vorschuss geleistet hat, mit den geleisteten Vorschüssen verrechnet. In den übrigen Fällen wird ein Vorschuss zurückerstattet. Ein Fehlbetrag wird bei der kostenpflichtigen Partei nachgefordert.[^art_111-1]
 
-<sup>2</sup> Die kostenpflichtige Partei hat der anderen Partei die geleisteten Vorschüsse zu ersetzen sowie die zugesprochene Parteientschädigung zu bezahlen.
+<sup>2</sup> Die kostenpflichtige Partei hat der anderen Partei die zugesprochene Parteientschädigung zu bezahlen.[^art_111-2]
 
 <sup>3</sup> Vorbehalten bleiben die Bestimmungen über die unentgeltliche Rechtspflege.
+
+[^art_111-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_111-2]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 112 Stundung, Erlass, Verjährung und Verzinsung der Gerichtskosten <a id="art-112"></a>
 
@@ -944,13 +1025,13 @@ Der Kostenentscheid ist selbstständig nur mit Beschwerde anfechtbar.
 - f. aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^art_113-5] über die Krankenversicherung;
 - g.[^art_113-6] nach dem DSG[^art_113-7].
 
-[^art_113-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
-[^art_113-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
-[^art_113-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
-[^art_113-4]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_113-5]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_113-1]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_113-2]: [SR **151.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4926)
+[^art_113-3]: [SR **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
+[^art_113-4]: [SR **822.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9904)
+[^art_113-5]: [SR **832.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10133)
 [^art_113-6]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_113-7]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_113-7]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 ##### Art. 114 Entscheidverfahren <a id="art-114"></a>
 
@@ -964,15 +1045,15 @@ Im Entscheidverfahren werden keine Gerichtskosten gesprochen bei Streitigkeiten:
 - f.[^art_114-6] wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28*b* ZGB[^art_114-7] oder betreffend die elektronische Überwachung nach Artikel 28*c* ZGB;
 - g.[^art_114-8] nach dem DSG[^art_114-9].
 
-[^art_114-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
-[^art_114-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
-[^art_114-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
-[^art_114-4]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_114-5]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_114-1]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_114-2]: [SR **151.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4926)
+[^art_114-3]: [SR **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
+[^art_114-4]: [SR **822.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9904)
+[^art_114-5]: [SR **832.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10133)
 [^art_114-6]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
-[^art_114-7]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_114-7]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_114-8]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_114-9]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_114-9]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 ##### Art. 115 Kostentragungspflicht <a id="art-115"></a>
 
@@ -980,7 +1061,7 @@ Im Entscheidverfahren werden keine Gerichtskosten gesprochen bei Streitigkeiten:
 
 <sup>2</sup> Bei Streitigkeiten nach Artikel 114 Buchstabe f können die Gerichtskosten der unterliegenden Partei auferlegt werden, wenn gegen sie ein Verbot nach Artikel 28*b* ZGB[^art_115-1] oder eine elektronische Überwachung nach Artikel 28*c* ZGB angeordnet wird.[^art_115-2]
 
-[^art_115-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_115-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_115-2]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
 ##### Art. 116 Kostenbefreiung nach kantonalem Recht <a id="art-116"></a>
@@ -1006,9 +1087,11 @@ Eine Person hat Anspruch auf unentgeltliche Rechtspflege, wenn:
 - b. die Befreiung von den Gerichtskosten;
 - c. die gerichtliche Bestellung einer Rechtsbeiständin oder eines Rechtsbeistandes, wenn dies zur Wahrung der Rechte notwendig ist, insbesondere wenn die Gegenpartei anwaltlich vertreten ist; die Rechtsbeiständin oder der Rechtsbeistand kann bereits zur Vorbereitung des Prozesses bestellt werden.
 
-<sup>2</sup> Sie kann ganz oder teilweise gewährt werden.
+<sup>2</sup> Sie kann ganz oder teilweise gewährt werden. Sie kann auch für die vorsorgliche Beweisführung gewährt werden.[^art_118-1]
 
 <sup>3</sup> Sie befreit nicht von der Bezahlung einer Parteientschädigung an die Gegenpartei.
+
+[^art_118-1]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 119 Gesuch und Verfahren <a id="art-119"></a>
 
@@ -1098,7 +1181,14 @@ Zur Vereinfachung des Prozesses kann das Gericht insbesondere:
 
 ###### Art. 129 <a id="art-129"></a>
 
-Das Verfahren wird in der Amtssprache des zuständigen Kantons geführt. Bei mehreren Amtssprachen regeln die Kantone den Gebrauch der Sprachen.
+<sup>1</sup> Das Verfahren wird in der Amtssprache des zuständigen Kantons geführt. Bei mehreren Amtssprachen regeln die Kantone den Gebrauch der Sprachen.
+
+<sup>2</sup> Das kantonale Recht kann vorsehen, dass auf Antrag sämtlicher Parteien folgende Sprachen benutzt werden:
+
+- a. eine andere Landessprache, wobei keine Partei auf die Verfahrenssprache nach Absatz 1 zum Voraus verzichten kann;
+- b. die englische Sprache in internationalen handelsrechtlichen Streitigkeiten nach Artikel 6 Absatz 4 Buchstabe c vor dem Handelsgericht oder dem ordentlichen Gericht.[^art_129-1]
+
+[^art_129-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### 2. Abschnitt: Eingaben der Parteien
 
@@ -1113,7 +1203,7 @@ Das Verfahren wird in der Amtssprache des zuständigen Kantons geführt. Bei meh
 - c. die Voraussetzungen, unter denen bei technischen Problemen die Nachreichung von Dokumenten auf Papier verlangt werden kann.
 
 [^art_130-1]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
-[^art_130-2]: [SR **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_130-2]: [SR **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
 
 ###### Art. 131 Anzahl <a id="art-131"></a>
 
@@ -1136,10 +1226,12 @@ Die Vorladung enthält:
 - a. Name und Adresse der vorgeladenen Person;
 - b. die Prozesssache und die Parteien;
 - c. die Eigenschaft, in welcher die Person vorgeladen wird;
-- d. Ort, Datum und Zeit des geforderten Erscheinens;
+- d.[^art_133-1] Ort, Datum und Zeit des geforderten Erscheinens oder der geforderten Verfügbarkeit beim Einsatz elektronischer Mittel zur Ton- und Bildübertragung;
 - e. die Prozesshandlung, zu der vorgeladen wird;
 - f. die Säumnisfolgen;
 - g. das Datum der Vorladung und die Unterschrift des Gerichts.
+
+[^art_133-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 134 Zeitpunkt <a id="art-134"></a>
 
@@ -1191,7 +1283,7 @@ Ist eine Partei vertreten, so erfolgt die Zustellung an die Vertretung.
 - d. den Zeitpunkt, zu dem die Vorladung, die Verfügung oder der Entscheid als zugestellt gilt.
 
 [^art_139-1]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
-[^art_139-2]: [SR **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_139-2]: [SR **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
 
 ###### Art. 140 Zustellungsdomizil <a id="art-140"></a>
 
@@ -1207,6 +1299,30 @@ Das Gericht kann Parteien mit Wohnsitz oder Sitz im Ausland anweisen, ein Zustel
 
 <sup>2</sup> Die Zustellung gilt am Tag der Publikation als erfolgt.
 
+##### 5. Abschnitt:[^5_abschnitt_einsatz_elektronischer_mitte-1] Einsatz elektronischer Mittel zur Ton- und Bildübertragung
+
+[^5_abschnitt_einsatz_elektronischer_mitte-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+###### Art. 141*a* Grundsätze <a id="art-141a"></a>
+
+<sup>1</sup> Das Gericht kann mündliche Prozesshandlungen auf Antrag oder von Amtes wegen mittels elektronischer Mittel zur Ton- und Bildübertragung, insbesondere mittels Videokonferenz, durchführen oder den am Verfahren beteiligten Personen die Teilnahme mittels solcher Mittel gestatten, sofern das Gesetz nichts anderes bestimmt und sämtliche Parteien damit einverstanden sind.
+
+<sup>2</sup> Sofern dieses Gesetz das persönliche Erscheinen der Parteien verlangt, ist der Einsatz elektronischer Mittel nur zulässig, wenn die Parteien damit einverstanden sind und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+
+<sup>3</sup> Sofern eine Verhandlung nach diesem Gesetz öffentlich ist, gewährt das Gericht auf Antrag hin den Zugang vor Ort. Das Gericht kann den Zugang auch ohne vorherigen Antrag über elektronische Mittel gewähren.
+
+###### Art. 141*b* Voraussetzungen <a id="art-141b"></a>
+
+<sup>1</sup> Für den Einsatz elektronischer Mittel zur Ton- und Bildübertragung müssen folgende Voraussetzungen erfüllt sein:
+
+- a. Die Übertragung von Ton und Bild zwischen sämtlichen an der Prozesshandlung beteiligten Personen erfolgt zeitgleich.
+- b. Bei Zeugeneinvernahmen, Parteibefragungen, Beweisaussagen und persönlichen Anhörungen erfolgt eine Aufzeichnung; bei den übrigen Verhandlungen kann ausnahmsweise auf Antrag oder von Amtes wegen eine Aufzeichnung erfolgen, soweit eine Verhandlung nicht ausschliesslich der freien Erörterung des Streitgegenstandes oder dem Versuch der Einigung dient.
+- c. Der Datenschutz und die Datensicherheit sind gewährleistet.
+
+<sup>2</sup> Mit dem Einverständnis der betroffenen Personen kann ausnahmsweise auf die Übertragung des Bildes verzichtet werden, wenn besondere Dringlichkeit oder andere besondere Umstände des Einzelfalls vorliegen.
+
+<sup>3</sup> Der Bundesrat regelt die technischen Voraussetzungen und die Anforderungen an den Datenschutz und die Datensicherheit.
+
 #### 3. Kapitel: Fristen, Säumnis und Wiederherstellung
 
 ##### 1. Abschnitt: Fristen
@@ -1215,19 +1331,26 @@ Das Gericht kann Parteien mit Wohnsitz oder Sitz im Ausland anweisen, ein Zustel
 
 <sup>1</sup> Fristen, die durch eine Mitteilung oder den Eintritt eines Ereignisses ausgelöst werden, beginnen am folgenden Tag zu laufen.
 
+<sup>1bis</sup> Erfolgt die Zustellung einer Sendung an einem Samstag, einem Sonntag oder einem am Gerichtsort vom Bundesrecht oder vom kantonalen Recht anerkannten Feiertag durch gewöhnliche Post (Art. 138 Abs. 4), so gilt die Mitteilung nach Absatz 1 am nächsten Werktag als erfolgt.[^art_142-1]
+
 <sup>2</sup> Berechnet sich eine Frist nach Monaten, so endet sie im letzten Monat an dem Tag, der dieselbe Zahl trägt wie der Tag, an dem die Frist zu laufen begann. Fehlt der entsprechende Tag, so endet die Frist am letzten Tag des Monats.
 
 <sup>3</sup> Fällt der letzte Tag einer Frist auf einen Samstag, einen Sonntag oder einen am Gerichtsort vom Bundesrecht oder vom kantonalen Recht anerkannten Feiertag, so endet sie am nächsten Werktag.
+
+[^art_142-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 143 Einhaltung <a id="art-143"></a>
 
 <sup>1</sup> Eingaben müssen spätestens am letzten Tag der Frist beim Gericht eingereicht oder zu dessen Handen der Schweizerischen Post oder einer schweizerischen diplomatischen oder konsularischen Vertretung übergeben werden.
 
-<sup>2</sup> Bei elektronischer Einreichung ist für die Wahrung einer Frist der Zeitpunkt massgebend, in dem die Quittung ausgestellt wird, die bestätigt, dass alle Schritte abgeschlossen sind, die auf der Seite der Partei für die Übermittlung notwendig sind.[^art_143-1]
+<sup>1bis</sup> Eingaben, die innert der Frist irrtümlich bei einem unzuständigen schweizerischen Gericht eingereicht werden, gelten als rechtzeitig eingereicht. Ist ein anderes Gericht in der Schweiz zuständig, leitet das unzuständige Gericht die Eingabe von Amtes wegen weiter.[^art_143-1]
+
+<sup>2</sup> Bei elektronischer Einreichung ist für die Wahrung einer Frist der Zeitpunkt massgebend, in dem die Quittung ausgestellt wird, die bestätigt, dass alle Schritte abgeschlossen sind, die auf der Seite der Partei für die Übermittlung notwendig sind.[^art_143-2]
 
 <sup>3</sup> Die Frist für eine Zahlung an das Gericht ist eingehalten, wenn der Betrag spätestens am letzten Tag der Frist zugunsten des Gerichts der Schweizerischen Post übergeben oder einem Post- oder Bankkonto in der Schweiz belastet worden ist.
 
-[^art_143-1]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
+[^art_143-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_143-2]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
 
 ###### Art. 144 Erstreckung <a id="art-144"></a>
 
@@ -1250,9 +1373,10 @@ Das Gericht kann Parteien mit Wohnsitz oder Sitz im Ausland anweisen, ein Zustel
 
 <sup>3</sup> Die Parteien sind auf die Ausnahmen nach Absatz 2 hinzuweisen.
 
-<sup>4</sup> Vorbehalten bleiben die Bestimmungen des SchKG[^art_145-1] über die Betreibungsferien und den Rechtsstillstand.
+<sup>4</sup> Die Bestimmungen dieses Gesetzes über den Stillstand der Fristen sind für alle Klagen nach dem SchKG[^art_145-1], die vor einem Gericht einzureichen sind, anwendbar. Sie sind für die Beschwerde vor der Aufsichtsbehörde nicht anwendbar.[^art_145-2]
 
-[^art_145-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_145-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_145-2]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 146 Wirkungen des Stillstandes <a id="art-146"></a>
 
@@ -1278,9 +1402,11 @@ Das Gericht kann Parteien mit Wohnsitz oder Sitz im Ausland anweisen, ein Zustel
 
 <sup>3</sup> Ist ein Entscheid eröffnet worden, so kann die Wiederherstellung nur innerhalb von sechs Monaten seit Eintritt der Rechtskraft verlangt werden.
 
-###### Art. 149 Verfahren der Wiederherstellung <a id="art-149"></a>
+###### Art. 149[^art_149-1] Verfahren der Wiederherstellung <a id="art-149"></a>
 
-Das Gericht gibt der Gegenpartei Gelegenheit zur Stellungnahme und entscheidet endgültig.
+Das Gericht gibt der Gegenpartei Gelegenheit zur Stellungnahme und entscheidet endgültig, es sei denn, die Verweigerung der Wiederherstellung hat den definitiven Rechtsverlust zur Folge.
+
+[^art_149-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 10. Titel: Beweis
 
@@ -1358,7 +1484,7 @@ Ist eine juristische Person Partei, so werden ihre Organe im Beweisverfahren wie
 <sup>3</sup> Dritte, die zur Mitwirkung verpflichtet sind, haben Anspruch auf eine angemessene Entschädigung.
 
 [^art_160-1]: Fassung gemäss Ziff. I 4 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 ([AS **2013** 847](https://fedlex.data.admin.ch/eli/oc/2013/177); [BBl **2011** 8181](https://fedlex.data.admin.ch/eli/fga/2011/1435)).
-[^art_160-2]: [SR **935.62**](https://fedlex.data.admin.ch/eli/cc/2011/312)
+[^art_160-2]: [SR **935.62**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11120)
 [^art_160-3]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### Art. 161 Aufklärung <a id="art-161"></a>
@@ -1382,7 +1508,7 @@ Verweigert eine Partei oder eine dritte Person die Mitwirkung berechtigterweise,
 
 <sup>2</sup> Die Trägerinnen und Träger anderer gesetzlich geschützter Geheimnisse können die Mitwirkung verweigern, wenn sie glaubhaft machen, dass das Geheimhaltungsinteresse das Interesse an der Wahrheitsfindung überwiegt.
 
-[^art_163-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_163-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ###### Art. 164 Unberechtigte Verweigerung <a id="art-164"></a>
 
@@ -1420,7 +1546,7 @@ Verweigert eine Partei die Mitwirkung unberechtigterweise, so berücksichtigt di
 
 <sup>3</sup> Vorbehalten bleiben die besonderen Bestimmungen des Sozialversicherungsrechts über die Datenbekanntgabe.
 
-[^art_166-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_166-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 [^art_166-2]: Fassung gemäss Anhang 1 Ziff. 5 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2023 ([AS **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232), [750](https://fedlex.data.admin.ch/eli/oc/2022/750); [BBl **2017** 2953](https://fedlex.data.admin.ch/eli/fga/2017/647)).
 [^art_166-3]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -1437,7 +1563,25 @@ Verweigert eine Partei die Mitwirkung unberechtigterweise, so berücksichtigt di
 
 <sup>3</sup> Die dritte Person kann die gerichtliche Anordnung mit Beschwerde anfechten.
 
-[^art_167-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_167-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+
+##### 4. Abschnitt:[^4_abschnitt_verweigerungsrecht_betreffen-1] Verweigerungsrecht betreffend die Tätigkeit eines unternehmensinternen Rechtsdienstes
+
+[^4_abschnitt_verweigerungsrecht_betreffen-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+###### Art. 167*a* <a id="art-167a"></a>
+
+<sup>1</sup> Eine Partei kann die Mitwirkung und die Herausgabe von Unterlagen im Zusammenhang mit der Tätigkeit ihres unternehmensinternen Rechtsdienstes verweigern, wenn:
+
+- a. sie als Rechtseinheit im schweizerischen Handelsregister oder in einem vergleichbaren ausländischen Register eingetragen ist;
+- b. der Rechtsdienst von einer Person geleitet wird, die über ein kantonales Anwaltspatent verfügt oder in ihrem Herkunftsstaat die fachlichen Voraussetzungen für die Ausübung des Anwaltsberufs erfüllt; und
+- c. die betreffende Tätigkeit bei einer Anwältin oder einem Anwalt als berufsspezifisch gelten würde.
+
+<sup>2</sup> Eine dritte Person kann die Mitwirkung und die Herausgabe von Unterlagen im Zusammenhang mit ihrer Tätigkeit in einem unternehmensinternen Rechtsdienst unter den Voraussetzungen nach Absatz 1 verweigern.
+
+<sup>3</sup> Die Parteien und die dritten Personen können Entscheide über die Verweigerung der Mitwirkung nach Absatz 1 und 2 mit Beschwerde anfechten.
+
+<sup>4</sup> Die Kosten für Streitigkeiten über das Verweigerungsrecht nach den Absätzen 1 und 2 werden der Partei oder der dritten Person auferlegt, die sich darauf beruft.
 
 #### 3. Kapitel: Beweismittel
 
@@ -1470,6 +1614,12 @@ Wer nicht Partei ist, kann über Tatsachen Zeugnis ablegen, die er oder sie unmi
 
 <sup>3</sup> Die Befragung kann am Aufenthaltsort der Zeugin oder des Zeugen erfolgen. Die Parteien sind darüber rechtzeitig zu informieren.
 
+###### Art. 170*a*[^art_170a-1] Einvernahme mittels Videokonferenz <a id="art-170a"></a>
+
+Das Gericht kann die Einvernahme einer Zeugin oder eines Zeugen mittels Videokonferenz oder anderen elektronischen Mitteln zur Ton- und Bildübertragung durchführen oder eine Zeugin oder einen Zeugen mittels solcher Mittel befragen, während die übrigen Teilnehmerinnen und Teilnehmer in den Räumlichkeiten des Gerichts anwesend sind, sofern keine überwiegenden öffentlichen oder privaten Interessen, namentlich die Sicherheit der Zeugin oder des Zeugen, entgegenstehen.
+
+[^art_170a-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
 ###### Art. 171 Form der Einvernahme <a id="art-171"></a>
 
 <sup>1</sup> Die Zeugin oder der Zeuge wird vor der Einvernahme zur Wahrheit ermahnt; nach Vollendung des 14. Altersjahres wird die Zeugin oder der Zeuge zudem auf die strafrechtlichen Folgen des falschen Zeugnisses (Art. 307 StGB[^art_171-1]) hingewiesen.
@@ -1480,7 +1630,7 @@ Wer nicht Partei ist, kann über Tatsachen Zeugnis ablegen, die er oder sie unmi
 
 <sup>4</sup> Das Gericht schliesst Zeuginnen und Zeugen von der übrigen Verhandlung aus, solange sie nicht aus dem Zeugenstand entlassen sind.
 
-[^art_171-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_171-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ###### Art. 172 Inhalt der Einvernahme <a id="art-172"></a>
 
@@ -1508,16 +1658,28 @@ Das Gericht kann einer sachverständigen Zeugin oder einem sachverständigen Zeu
 
 <sup>2</sup> Die Aussagen können zusätzlich auf Tonband, auf Video oder mit anderen geeigneten technischen Hilfsmitteln aufgezeichnet werden.
 
-<sup>3</sup> Werden die Aussagen während einer Verhandlung mit technischen Hilfsmitteln nach Absatz 2 aufgezeichnet, so kann das Gericht oder das einvernehmende Gerichtsmitglied darauf verzichten, der Zeugin oder dem Zeugen das Protokoll vorzulesen oder zum Lesen vorzulegen und von der Zeugin oder dem Zeugen unterzeichnen zu lassen. Die Aufzeichnungen werden zu den Akten genommen und zusammen mit dem Protokoll aufbewahrt.[^art_176-2]
+<sup>3</sup> …[^art_176-2]
 
 [^art_176-1]: Fassung gemäss Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)).
-[^art_176-2]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)).
+[^art_176-2]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften) ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)). Aufgehoben durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), mit Wirkung seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+###### Art. 176*a*[^art_176a-1] Protokollierung bei Aufzeichnung <a id="art-176a"></a>
+
+Werden die Aussagen während einer Verhandlung mit technischen Hilfsmitteln aufgezeichnet, so gelten für die Protokollierung folgende Abweichungen:
+
+- a. Das Protokoll kann nachträglich gestützt auf die Aufzeichnung erstellt werden.
+- b. Das Gericht oder das einvernehmende Gerichtsmitglied kann darauf verzichten, der Zeugin oder dem Zeugen das Protokoll vorzulesen oder zum Lesen vorzulegen und es von ihr oder ihm unterzeichnen zu lassen.
+- c. Die Aufzeichnung wird zu den Akten genommen.
+
+[^art_176a-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### 3. Abschnitt: Urkunde
 
-###### Art. 177 Begriff <a id="art-177"></a>
+###### Art. 177[^art_177-1] Begriff <a id="art-177"></a>
 
-Als Urkunden gelten Dokumente wie Schriftstücke, Zeichnungen, Pläne, Fotos, Filme, Tonaufzeichnungen, elektronische Dateien und dergleichen, die geeignet sind, rechtserhebliche Tatsachen zu beweisen.
+Als Urkunden gelten Dokumente, die geeignet sind, rechtserhebliche Tatsachen zu beweisen, wie Schriftstücke, Zeichnungen, Pläne, Fotos, Filme, Tonaufzeichnungen, elektronische Dateien und dergleichen sowie private Gutachten der Parteien.
+
+[^art_177-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 178 Echtheit <a id="art-178"></a>
 
@@ -1565,7 +1727,7 @@ Die Partei, die sich auf eine Urkunde beruft, hat deren Echtheit zu beweisen, so
 
 <sup>3</sup> Die sachverständige Person hat Anspruch auf Entschädigung. Der gerichtliche Entscheid über die Entschädigung ist mit Beschwerde anfechtbar.
 
-[^art_184-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_184-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ###### Art. 185 Auftrag <a id="art-185"></a>
 
@@ -1583,13 +1745,16 @@ Die Partei, die sich auf eine Urkunde beruft, hat deren Echtheit zu beweisen, so
 
 ###### Art. 187 Erstattung des Gutachtens <a id="art-187"></a>
 
-<sup>1</sup> Das Gericht kann mündliche oder schriftliche Erstattung des Gutachtens anordnen. Es kann überdies anordnen, dass die sachverständige Person ihr schriftliches Gutachten in der Verhandlung erläutert.
+<sup>1</sup> Das Gericht kann mündliche oder schriftliche Erstattung des Gutachtens anordnen. Es kann überdies anordnen, dass die sachverständige Person ihr schriftliches Gutachten in der Verhandlung erläutert. Artikel 170*a* gilt sinngemäss.[^art_187-1]
 
-<sup>2</sup> Über ein mündliches Gutachten ist sinngemäss nach Artikel 176 Protokoll zu führen.
+<sup>2</sup> Über ein mündliches Gutachten ist sinngemäss nach den Artikeln 176 und 176*a* Protokoll zu führen.[^art_187-2]
 
 <sup>3</sup> Sind mehrere sachverständige Personen beauftragt, so erstattet jede von ihnen ein Gutachten, sofern das Gericht nichts anderes anordnet.
 
 <sup>4</sup> Das Gericht gibt den Parteien Gelegenheit, eine Erläuterung des Gutachtens oder Ergänzungsfragen zu beantragen.
+
+[^art_187-1]: Dritter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_187-2]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 188 Säumnis und Mängel <a id="art-188"></a>
 
@@ -1631,11 +1796,13 @@ Die Partei, die sich auf eine Urkunde beruft, hat deren Echtheit zu beweisen, so
 
 <sup>2</sup> Die Parteien werden vor der Beweisaussage zur Wahrheit ermahnt und auf die Straffolgen einer Falschaussage hingewiesen (Art. 306 StGB[^art_192-1]).
 
-[^art_192-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_192-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
-###### Art. 193 Protokoll <a id="art-193"></a>
+###### Art. 193[^art_193-1] Protokoll und Durchführung mittels Videokonferenz <a id="art-193"></a>
 
-Für das Protokoll der Parteibefragung und der Beweisaussage gilt Artikel 176 sinngemäss.
+Für die Parteibefragung und die Beweisaussage gelten die Artikel 170*a,* 176 und 176*a* sinngemäss.
+
+[^art_193-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 11. Titel: Rechtshilfe zwischen schweizerischen Gerichten
 
@@ -1645,7 +1812,7 @@ Für das Protokoll der Parteibefragung und der Beweisaussage gilt Artikel 176 si
 
 <sup>2</sup> Sie verkehren direkt miteinander[^art_194-1].
 
-[^art_194-1]: Die örtlich zuständige schweizerische Justizbehörde für Rechtshilfeersuchen kann über folgende Internetseite ermittelt werden: www.elorge.admin.ch
+[^art_194-1]: Die örtlich zuständige schweizerische Justizbehörde für Rechtshilfeersuchen kann über folgende Internetseite ermittelt werden: [www.elorge.admin.ch](https://www.elorge.admin.ch)
 
 #### Art. 195 Direkte Prozesshandlungen in einem andern Kanton <a id="art-195"></a>
 
@@ -1676,10 +1843,10 @@ Das Schlichtungsverfahren entfällt:
 - a. im summarischen Verfahren;
 - a<sup>bis</sup>.[^art_198-1] bei Klagen wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28*b* ZGB[^art_198-2] oder betreffend eine elektronische Überwachung nach Artikel 28*c* ZGB;
 - b. bei Klagen über den Personenstand;
-- b<sup>bis</sup>.[^art_198-3] bei Klagen über den Unterhalt des Kindes und weitere Kinderbelange, wenn vor der Klage ein Elternteil die Kindesschutzbehörde angerufen hat (Art. 298*b* und 298*d* ZGB[^art_198-4]);
+- b<sup>bis</sup>.[^art_198-3] bei Klagen über den Unterhalt von minder- und volljährigen Kindern und weitere Kinderbelange;
 - c. im Scheidungsverfahren;
-- d.[^art_198-5] im Verfahren zur Auflösung und zur Ungültigerklärung der eingetragenen Partnerschaft;
-  bei folgenden Klagen aus dem SchKG[^art_198-6]:
+- d.[^art_198-4] im Verfahren zur Auflösung und zur Ungültigerklärung der eingetragenen Partnerschaft;
+  bei folgenden Klagen aus dem SchKG[^art_198-5]:
   - 1. Aberkennungsklage (Art. 83 Abs. 2 SchKG),
   - 2. Feststellungsklage (Art. 85*a* SchKG),
   - 3. Widerspruchsklage (Art. 106–109 SchKG),
@@ -1689,16 +1856,19 @@ Das Schlichtungsverfahren entfällt:
   - 7. Klage auf Feststellung neuen Vermögens (Art. 265*a* SchKG),
   - 8. Klage auf Rückschaffung von Retentionsgegenständen (Art. 284 SchKG);
 - e.
-- f. bei Streitigkeiten, für die nach den Artikeln 5 und 6 dieses Gesetzes eine einzige kantonale Instanz zuständig ist;
+- f.[^art_198-6] bei Streitigkeiten, für die nach Artikel 7 dieses Gesetzes eine einzige kantonale Instanz zuständig ist;
 - g. bei der Hauptintervention, der Widerklage und der Streitverkündungsklage;
-- h. wenn das Gericht Frist für eine Klage gesetzt hat.
+- h.[^art_198-7] wenn das Gericht eine Frist für eine Klage gesetzt hat sowie bei Klagen, die mit einer solchen Klage vereint werden, sofern die Klagen in einem sachlichen Zusammenhang stehen;
+- i.[^art_198-8] bei Klagen vor dem Bundespatentgericht.
 
 [^art_198-1]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
-[^art_198-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_198-3]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
-[^art_198-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_198-5]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_198-6]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_198-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_198-3]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt) ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)). Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_198-4]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_198-5]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_198-6]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_198-7]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_198-8]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 199 Verzicht auf das Schlichtungsverfahren <a id="art-199"></a>
 
@@ -1710,7 +1880,10 @@ Das Schlichtungsverfahren entfällt:
 - b. der Aufenthaltsort der beklagten Partei unbekannt ist;
 - c. in Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^art_199-1].
 
-[^art_199-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+<sup>3</sup> Bei Streitigkeiten, für die nach den Artikeln 5, 6 und 8 eine einzige kantonale Instanz zuständig ist, kann die klagende Partei die Klage direkt beim Gericht einreichen.[^art_199-2]
+
+[^art_199-1]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_199-2]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 200 Paritätische Schlichtungsbehörden <a id="art-200"></a>
 
@@ -1718,7 +1891,7 @@ Das Schlichtungsverfahren entfällt:
 
 <sup>2</sup> Bei Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^art_200-1] besteht die Schlichtungsbehörde aus einer vorsitzenden Person und einer paritätischen Vertretung der Arbeitgeber- und Arbeitnehmerseite und des öffentlichen und privaten Bereichs; die Geschlechter müssen paritätisch vertreten sein.
 
-[^art_200-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_200-1]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
 
 ##### Art. 201 Aufgaben der Schlichtungsbehörde <a id="art-201"></a>
 
@@ -1736,13 +1909,15 @@ Das Schlichtungsverfahren entfällt:
 
 <sup>3</sup> Die Schlichtungsbehörde stellt der Gegenpartei das Schlichtungsgesuch unverzüglich zu und lädt gleichzeitig die Parteien zur Vermittlung vor.
 
-<sup>4</sup> In den Angelegenheiten nach Artikel 200 kann sie, soweit ein Urteilsvorschlag nach Artikel 210 oder ein Entscheid nach Artikel 212 in Frage kommt, ausnahmsweise einen Schriftenwechsel durchführen.
+<sup>4</sup> In den Angelegenheiten nach Artikel 200 kann sie, soweit ein Entscheidvorschlag[^art_202-1] nach Artikel 210 oder ein Entscheid nach Artikel 212 in Frage kommt, ausnahmsweise einen Schriftenwechsel durchführen.
+
+[^art_202-1]: Ausdruck gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 ##### Art. 203 Verhandlung <a id="art-203"></a>
 
 <sup>1</sup> Die Verhandlung hat innert zwei Monaten seit Eingang des Gesuchs oder nach Abschluss des Schriftenwechsels stattzufinden.
 
-<sup>2</sup> Die Schlichtungsbehörde lässt sich allfällige Urkunden vorlegen und kann einen Augenschein durchführen. Soweit ein Urteilsvorschlag nach Artikel 210 oder ein Entscheid nach Artikel 212 in Frage kommt, kann sie auch die übrigen Beweismittel abnehmen, wenn dies das Verfahren nicht wesentlich verzögert.
+<sup>2</sup> Die Schlichtungsbehörde lässt sich allfällige Urkunden vorlegen und kann einen Augenschein durchführen. Soweit ein Entscheidvorschlag nach Artikel 210 oder ein Entscheid nach Artikel 212 in Frage kommt, kann sie auch die übrigen Beweismittel abnehmen, wenn dies das Verfahren nicht wesentlich verzögert.
 
 <sup>3</sup> Die Verhandlung ist nicht öffentlich. In den Angelegenheiten nach Artikel 200 kann die Schlichtungsbehörde die Öffentlichkeit ganz oder teilweise zulassen, wenn ein öffentliches Interesse besteht.
 
@@ -1750,23 +1925,29 @@ Das Schlichtungsverfahren entfällt:
 
 ##### Art. 204 Persönliches Erscheinen <a id="art-204"></a>
 
-<sup>1</sup> Die Parteien müssen persönlich zur Schlichtungsverhandlung erscheinen.
+<sup>1</sup> Die Parteien müssen persönlich zur Schlichtungsverhandlung erscheinen. Ist eine juristische Person Partei, so muss für sie entweder ein Organ oder eine Person erscheinen, die mit einer kaufmännischen Handlungsvollmacht ausgestattet, zur Prozessführung sowie zum Abschluss eines Vergleichs befugt und mit dem Streitgegenstand vertraut ist.[^art_204-1]
 
-<sup>2</sup> Sie können sich von einer Rechtsbeiständin, einem Rechtsbeistand oder einer Vertrauensperson begleiten lassen.
+<sup>2</sup> Die Parteien können sich von einer Rechtsbeiständin, einem Rechtsbeistand oder einer Vertrauensperson begleiten lassen.[^art_204-2]
 
 <sup>3</sup> Nicht persönlich erscheinen muss und sich vertreten lassen kann, wer:
 
-- a. ausserkantonalen oder ausländischen Wohnsitz hat;
+- a.[^art_204-3] ausserkantonalen oder ausländischen Wohnsitz oder Sitz hat;
 - b. wegen Krankheit, Alter oder anderen wichtigen Gründen verhindert ist;
-- c. in Streitigkeiten nach Artikel 243 als Arbeitgeber beziehungsweise als Versicherer eine angestellte Person oder als Vermieter die Liegenschaftsverwaltung delegiert, sofern diese zum Abschluss eines Vergleichs schriftlich ermächtigt sind.
+- c. in Streitigkeiten nach Artikel 243 als Arbeitgeber beziehungsweise als Versicherer eine angestellte Person oder als Vermieter die Liegenschaftsverwaltung delegiert, sofern diese zum Abschluss eines Vergleichs schriftlich ermächtigt sind;
+- d.[^art_204-4] eine von mehreren klagenden oder beklagten Parteien ist, sofern eine der Parteien anwesend und befugt ist, die anderen klagenden oder beklagten Parteien zu vertreten und einen Vergleich in deren Namen abzuschliessen.
 
 <sup>4</sup> Die Gegenpartei ist über die Vertretung vorgängig zu orientieren.
+
+[^art_204-1]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_204-2]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_204-3]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_204-4]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 205 Vertraulichkeit des Verfahrens <a id="art-205"></a>
 
 <sup>1</sup> Aussagen der Parteien dürfen weder protokolliert noch später im Entscheidverfahren verwendet werden.
 
-<sup>2</sup> Vorbehalten ist die Verwendung der Aussagen im Falle eines Urteilsvorschlages oder Entscheides der Schlichtungsbehörde.
+<sup>2</sup> Vorbehalten ist die Verwendung der Aussagen im Falle eines Entscheidvorschlages oder Entscheides der Schlichtungsbehörde.
 
 ##### Art. 206 Säumnis <a id="art-206"></a>
 
@@ -1775,6 +1956,10 @@ Das Schlichtungsverfahren entfällt:
 <sup>2</sup> Bei Säumnis der beklagten Partei verfährt die Schlichtungsbehörde, wie wenn keine Einigung zu Stande gekommen wäre (Art. 209–212).
 
 <sup>3</sup> Bei Säumnis beider Parteien wird das Verfahren als gegenstandslos abgeschrieben.
+
+<sup>4</sup> Eine säumige Partei kann mit einer Ordnungsbusse bis zu 1000 Franken bestraft werden.[^art_206-1]
+
+[^art_206-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 207 Kosten des Schlichtungsverfahrens <a id="art-207"></a>
 
@@ -1812,40 +1997,48 @@ Das Schlichtungsverfahren entfällt:
 
 <sup>3</sup> Nach Eröffnung berechtigt die Klagebewilligung während dreier Monate zur Einreichung der Klage beim Gericht.
 
-<sup>4</sup> In Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht beträgt die Klagefrist 30 Tage. Vorbehalten bleiben weitere besondere gesetzliche und gerichtliche Klagefristen.
+<sup>4</sup> In Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht beträgt die Klagefrist 30 Tage.[^art_209-1]
 
-#### 4. Kapitel: Urteilsvorschlag und Entscheid
+[^art_209-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
-##### Art. 210 Urteilsvorschlag <a id="art-210"></a>
+#### 4. Kapitel: Entscheidvorschlag und Entscheid
 
-<sup>1</sup> Die Schlichtungsbehörde kann den Parteien einen Urteilsvorschlag unterbreiten in:
+##### Art. 210 Entscheidvorschlag <a id="art-210"></a>
 
-- a. Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^art_210-1];
+<sup>1</sup> Die Schlichtungsbehörde kann den Parteien einen Entscheidvorschlag unterbreiten in:[^art_210-1]
+
+- a. Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^art_210-2];
 - b. Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht, sofern die Hinterlegung von Miet- und Pachtzinsen, der Schutz vor missbräuchlichen Miet- und Pachtzinsen, der Kündigungsschutz oder die Erstreckung des Miet- und Pachtverhältnisses betroffen ist;
-- c. den übrigen vermögensrechtlichen Streitigkeiten bis zu einem Streitwert von 5000 Franken.
+- c.[^art_210-3] den übrigen vermögensrechtlichen Streitigkeiten bis zu einem Streitwert von 10 000 Franken.
 
-<sup>2</sup> Der Urteilsvorschlag kann eine kurze Begründung enthalten; im Übrigen gilt Artikel 238 sinngemäss.
+<sup>2</sup> Der Entscheidvorschlag kann eine kurze Begründung enthalten; im Übrigen gilt Artikel 238 sinngemäss.
 
-[^art_210-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_210-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_210-2]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_210-3]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 211 Wirkungen <a id="art-211"></a>
 
-<sup>1</sup> Der Urteilsvorschlag gilt als angenommen und hat die Wirkungen eines rechtskräftigen Entscheids, wenn ihn keine Partei innert 20 Tagen seit der schriftlichen Eröffnung ablehnt. Die Ablehnung bedarf keiner Begründung.
+<sup>1</sup> Der Entscheidvorschlag gilt als angenommen und hat die Wirkungen eines rechtskräftigen Entscheids, wenn ihn keine Partei innert 20 Tagen seit der schriftlichen Eröffnung ablehnt. Die Ablehnung bedarf keiner Begründung.
 
 <sup>2</sup> Nach Eingang der Ablehnung stellt die Schlichtungsbehörde die Klagebewilligung zu:
 
 - a. in den Angelegenheiten nach Artikel 210 Absatz 1 Buchstabe b: der ablehnenden Partei;
 - b. in den übrigen Fällen: der klagenden Partei.
 
-<sup>3</sup> Wird die Klage in den Angelegenheiten nach Artikel 210 Absatz 1 Buchstabe b nicht rechtzeitig eingereicht, so gilt der Urteilsvorschlag als anerkannt und er hat die Wirkungen eines rechtskräftigen Entscheides.
+<sup>3</sup> Wird die Klage in den Angelegenheiten nach Artikel 210 Absatz 1 Buchstabe b nicht rechtzeitig eingereicht, so gilt der Entscheidvorschlag als anerkannt und er hat die Wirkungen eines rechtskräftigen Entscheides.
 
-<sup>4</sup> Die Parteien sind im Urteilsvorschlag auf die Wirkungen nach den Absätzen 1–3 hinzuweisen.
+<sup>4</sup> Die Parteien sind im Entscheidvorschlag auf die Wirkungen nach den Absätzen 1–3 hinzuweisen.
 
 ##### Art. 212 Entscheid <a id="art-212"></a>
 
 <sup>1</sup> Vermögensrechtliche Streitigkeiten bis zu einem Streitwert von 2000 Franken kann die Schlichtungsbehörde entscheiden, sofern die klagende Partei einen entsprechenden Antrag stellt.
 
 <sup>2</sup> Das Verfahren ist mündlich.
+
+<sup>3</sup> Bei einem Entscheid gemäss Absatz 1 legt die Schlichtungsbehörde die Gerichtskosten und die Parteientschädigung fest.[^art_212-1]
+
+[^art_212-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 2. Titel: Mediation
 
@@ -1946,9 +2139,16 @@ Das ordentliche Verfahren wird mit Einreichung der Klage eingeleitet.
 
 <sup>1</sup> Die beklagte Partei kann in der Klageantwort Widerklage erheben, wenn der geltend gemachte Anspruch nach der gleichen Verfahrensart wie die Hauptklage zu beurteilen ist.
 
+<sup>1bis</sup> Die Widerklage ist auch zulässig und zusammen mit der Hauptklage im ordentlichen Verfahren zu beurteilen, wenn:
+
+- a. der geltend gemachte Anspruch lediglich aufgrund des Streitwerts im vereinfachten Verfahren, die Hauptklage aber im ordentlichen Verfahren zu beurteilen ist; oder
+- b. mit der Widerklage auf Feststellung des Nichtbestehens eines Rechts oder Rechtsverhältnisses geklagt wird, nachdem mit der Hauptklage nur ein Teil eines Anspruchs aus diesem Recht oder Rechtsverhältnis eingeklagt wurde und deshalb lediglich aufgrund des Streitwerts das vereinfachte Verfahren Anwendung findet.[^art_224-1]
+
 <sup>2</sup> Übersteigt der Streitwert der Widerklage die sachliche Zuständigkeit des Gerichts, so hat dieses beide Klagen dem Gericht mit der höheren sachlichen Zuständigkeit zu überweisen.
 
 <sup>3</sup> Wird Widerklage erhoben, so setzt das Gericht der klagenden Partei eine Frist zur schriftlichen Antwort. Widerklage auf Widerklage ist unzulässig.
+
+[^art_224-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 225 Zweiter Schriftenwechsel <a id="art-225"></a>
 
@@ -1984,16 +2184,20 @@ Erfordern es die Verhältnisse, so kann das Gericht einen zweiten Schriftenwechs
 
 ##### Art. 229 Neue Tatsachen und Beweismittel <a id="art-229"></a>
 
-<sup>1</sup> In der Hauptverhandlung werden neue Tatsachen und Beweismittel nur noch berücksichtigt, wenn sie ohne Verzug vorgebracht werden und:
+<sup>1</sup> Hat weder ein zweiter Schriftenwechsel noch eine Instruktionsverhandlung stattgefunden, so können neue Tatsachen und Beweismittel in der Hauptverhandlung im ersten Parteivortrag nach Artikel 228 Absatz 1 unbeschränkt vorgebracht werden.[^art_229-1]
 
-- a.[^art_229-1] erst nach Abschluss des Schriftenwechsels oder nach der letzten Instruktionsverhandlung entstanden sind (echte Noven); oder
-- b. bereits vor Abschluss des Schriftenwechsels oder vor der letzten Instruktionsverhandlung vorhanden waren, aber trotz zumutbarer Sorgfalt nicht vorher vorgebracht werden konnten (unechte Noven).
+<sup>2</sup> In den anderen Fällen können neue Tatsachen und Beweismittel innerhalb einer vom Gericht festgelegten Frist oder, bei Fehlen einer solchen Frist, spätestens bis zum ersten Parteivortrag in der Hauptverhandlung nach Artikel 228 Absatz 1 vorgebracht werden, wenn sie:
 
-<sup>2</sup> Hat weder ein zweiter Schriftenwechsel noch eine Instruktionsverhandlung stattgefunden, so können neue Tatsachen und Beweismittel zu Beginn der Hauptverhandlung unbeschränkt vorgebracht werden.
+- a. erst nach Abschluss des Schriftenwechsels oder nach der letzten Instruktionsverhandlung entstanden sind (echte Noven); oder
+- b. bereits vor Abschluss des Schriftenwechsels oder vor der letzten Instruktionsverhandlung vorhanden waren, aber trotz zumutbarer Sorgfalt nicht vorher vorgebracht werden konnten (unechte Noven).[^art_229-2]
+
+<sup>2bis</sup> Nach den ersten Parteivorträgen werden neue Tatsachen und Beweismittel nach Absatz 2 Buchstaben a und b nur noch berücksichtigt, wenn sie in der vom Gericht festgelegten Frist oder, bei Fehlen einer solchen Frist, spätestens in der nächsten Verhandlung vorgebracht werden.[^art_229-3]
 
 <sup>3</sup> Hat das Gericht den Sachverhalt von Amtes wegen abzuklären, so berücksichtigt es neue Tatsachen und Beweismittel bis zur Urteilsberatung.
 
-[^art_229-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_229-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_229-2]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_229-3]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 230 Klageänderung <a id="art-230"></a>
 
@@ -2069,27 +2273,33 @@ Ein Entscheid enthält:
 - d. das Dispositiv (Urteilsformel);
 - e. die Angabe der Personen und Behörden, denen der Entscheid mitzuteilen ist;
 - f. eine Rechtsmittelbelehrung, sofern die Parteien auf die Rechtsmittel nicht verzichtet haben;
-- g. gegebenenfalls die Entscheidgründe;
+- g.[^art_238-1] gegebenenfalls die wesentlichen Entscheidgründe tatsächlicher und rechtlicher Art;
 - h. die Unterschrift des Gerichts.
+
+[^art_238-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 239 Eröffnung und Begründung <a id="art-239"></a>
 
-<sup>1</sup> Das Gericht kann seinen Entscheid ohne schriftliche Begründung eröffnen:
+<sup>1</sup> Das Gericht eröffnet seinen Entscheid in der Regel ohne schriftliche Begründung:[^art_239-1]
 
 - a. in der Hauptverhandlung durch Übergabe des schriftlichen Dispositivs an die Parteien mit kurzer mündlicher Begründung;
-- b. durch Zustellung des Dispositivs an die Parteien.
+- b.[^art_239-2] durch zeitnahe Zustellung des Dispositivs an die Parteien.
 
 <sup>2</sup> Eine schriftliche Begründung ist nachzuliefern, wenn eine Partei dies innert zehn Tagen seit der Eröffnung des Entscheides verlangt. Wird keine Begründung verlangt, so gilt dies als Verzicht auf die Anfechtung des Entscheides mit Berufung oder Beschwerde.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^art_239-1] über die Eröffnung von Entscheiden, die an das Bundesgericht weitergezogen werden können.
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^art_239-3] über die Eröffnung von Entscheiden, die an das Bundesgericht weitergezogen werden können.
 
-[^art_239-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_239-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_239-2]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_239-3]: [SR **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)
 
 ##### Art. 240 Mitteilung und Veröffentlichung des Entscheides <a id="art-240"></a>
 
 Sieht das Gesetz es vor oder dient es der Vollstreckung, so wird der Entscheid Behörden und betroffenen Dritten mitgeteilt oder veröffentlicht.
 
-#### 6. Kapitel: Beendigung des Verfahrens ohne Entscheid
+#### 6. Kapitel: Beendigung des Verfahrens ohne Sachentscheid[^6_kapitel_beendigung_des_verfahrens_ohne-1]
+
+[^6_kapitel_beendigung_des_verfahrens_ohne-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 241 Vergleich, Klageanerkennung, Klagerückzug <a id="art-241"></a>
 
@@ -2099,9 +2309,11 @@ Sieht das Gesetz es vor oder dient es der Vollstreckung, so wird der Entscheid B
 
 <sup>3</sup> Das Gericht schreibt das Verfahren ab.
 
-##### Art. 242 Gegenstandslosigkeit aus anderen Gründen <a id="art-242"></a>
+##### Art. 242[^art_242-1] Gegenstandslosigkeit aus anderen Gründen <a id="art-242"></a>
 
-Endet das Verfahren aus anderen Gründen ohne Entscheid, so wird es abgeschrieben.
+Endet das Verfahren aus anderen Gründen ohne Sachentscheid, so erlässt das Gericht einen Abschreibungsentscheid.
+
+[^art_242-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 4. Titel: Vereinfachtes Verfahren
 
@@ -2121,13 +2333,13 @@ Endet das Verfahren aus anderen Gründen ohne Entscheid, so wird es abgeschriebe
 <sup>3</sup> Es findet keine Anwendung in Streitigkeiten vor der einzigen kantonalen Instanz nach den Artikeln 5 und 8 und vor dem Handelsgericht nach Artikel 6.
 
 [^art_243-1]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
-[^art_243-2]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_243-2]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
 [^art_243-3]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
-[^art_243-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_243-4]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_243-5]: Fassung gemäss Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_243-6]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_243-7]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_243-8]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_243-6]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
+[^art_243-7]: [SR **822.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9904)
+[^art_243-8]: [SR **832.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10133)
 
 #### Art. 244 Vereinfachte Klage <a id="art-244"></a>
 
@@ -2149,9 +2361,12 @@ Endet das Verfahren aus anderen Gründen ohne Entscheid, so wird es abgeschriebe
 
 #### Art. 245 Vorladung zur Verhandlung und Stellungnahme <a id="art-245"></a>
 
-<sup>1</sup> Enthält die Klage keine Begründung, so stellt das Gericht sie der beklagten Partei zu und lädt die Parteien zugleich zur Verhandlung vor.
+<sup>1</sup> Enthält die Klage keine Begründung, so stellt das Gericht sie der beklagten Partei zu und lädt die Parteien zugleich zur Verhandlung vor. Bei Säumnis einer Partei an der Verhandlung lädt das Gericht unverzüglich noch ein einziges Mal zur Verhandlung vor und weist die Parteien dabei auf die Folgen einer allfälligen weiteren Säumnis ihrerseits hin. Die Verhandlung findet innert 30 Tagen seit der ersten Verhandlung statt.[^art_245-1]
 
-<sup>2</sup> Enthält die Klage eine Begründung, so setzt das Gericht der beklagten Partei zunächst eine Frist zur schriftlichen Stellungnahme.
+<sup>2</sup> Enthält die Klage eine Begründung, so setzt das Gericht der beklagten Partei zunächst eine Frist zur schriftlichen Stellungnahme. Lädt das Gericht die Parteien zur Verhandlung vor, so gilt bei Säumnis Artikel 234 sinngemäss.[^art_245-2]
+
+[^art_245-1]: Zweiter und dritter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_245-2]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 246 Prozessleitende Verfügungen <a id="art-246"></a>
 
@@ -2187,15 +2402,16 @@ Das summarische Verfahren ist anwendbar:
 
 ##### Art. 249 Zivilgesetzbuch <a id="art-249"></a>
 
-Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
+Das summarische Verfahren gilt für folgende Angelegenheiten:[^art_249-1]
 
   Personenrecht:
-  - 1. Fristansetzung zur Genehmigung von Rechtsgeschäften einer minderjährigen Person oder einer Person unter umfassender Beistandschaft (Art. 19*a* ZGB[^art_249-2]),
+  - 1. Fristansetzung zur Genehmigung von Rechtsgeschäften einer minderjährigen Person oder einer Person unter umfassender Beistandschaft (Art. 19*a* ZGB[^art_249-3]),
   - 2. Anspruch auf Gegendarstellung (Art. 28*l* ZGB),
   - 3. Verschollenerklärung (Art. 35–38 ZGB),
-  - 4. Bereinigung einer Eintragung im Zivilstandsregister (Art. 42 ZGB);
-- a.[^art_249-1]
-- b.[^art_249-3] …
+  - 4. Bereinigung einer Eintragung im Zivilstandsregister (Art. 42 ZGB),
+  - 5.[^art_249-4] Massnahmen bei Mängeln in der Organisation eines Vereins (Art. 69*c* ZGB);
+- a.[^art_249-2]
+- b.[^art_249-5] …
   Erbrecht:
   - 1. Entgegennahme eines mündlichen Testamentes (Art. 507 ZGB),
   - 2. Sicherstellung bei Beerbung einer verschollenen Person (Art. 546 ZGB),
@@ -2210,27 +2426,29 @@ Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
   - 6. Fristansetzung zur Sicherstellung bei Nutzniessung und Entzug des Besitzes (Art. 760 und 762 ZGB),
   - 7. Anordnung der Schuldenliquidation des Nutzniessungsvermögens (Art. 766 ZGB),
   - 8. Massnahmen zu Gunsten des Pfandgläubigers zur Sicherung des Grundpfands (Art. 808 Abs. 1 und 2 sowie Art. 809–811 ZGB),
-  - 9.[^art_249-4] Anordnung über die Stellvertretung bei Schuldbrief (Art. 850 Abs. 3 ZGB),
-  - 10.[^art_249-5] Kraftloserklärung von Schuldbrief (Art. 856 und 865 ZGB),
+  - 9.[^art_249-6] Anordnung über die Stellvertretung bei Schuldbrief (Art. 850 Abs. 3 ZGB),
+  - 10.[^art_249-7] Kraftloserklärung von Schuldbrief (Art. 856 und 865 ZGB),
   - 11. Vormerkung von Verfügungsbeschränkungen und vorläufigen Eintragungen im Streitfall (Art. 960 Abs. 1 Ziff. 1, 961 Abs. 1 Ziff. 1 und 966 Abs. 2 ZGB).
 - d.
 
-[^art_249-1]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
-[^art_249-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_249-3]: Aufgehoben durch Anhang 2 Ziff. 3, mit Wirkung seit 1. Jan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
-[^art_249-4]: Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
-[^art_249-5]: Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_249-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_249-2]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_249-3]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_249-4]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_249-5]: Aufgehoben durch Anhang 2 Ziff. 3, mit Wirkung seit 1. Jan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_249-6]: Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_249-7]: Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ##### Art. 250 Obligationenrecht <a id="art-250"></a>
 
-Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
+Das summarische Verfahren gilt für folgende Angelegenheiten:[^art_250-1]
 
   Allgemeiner Teil:
-  - 1. gerichtliche Hinterlegung einer erloschenen Vollmacht (Art. 36 Abs. 1 OR[^art_250-1]),
+  - 1. gerichtliche Hinterlegung einer erloschenen Vollmacht (Art. 36 Abs. 1 OR[^art_250-2]),
   - 2. Ansetzung einer angemessenen Frist zur Sicherstellung (Art. 83 Abs. 2 OR),
   - 3. Hinterlegung und Verkauf der geschuldeten Sache bei Gläubigerverzug (Art. 92 Abs. 2 und 93 Abs. 2 OR),
   - 4. Ermächtigung zur Ersatzvornahme (Art. 98 OR),
-  - 5. Ansetzung einer Frist zur Vertragserfüllung (Art. 107 Abs. 1[^art_250-2] OR),
+  - 5. Ansetzung einer Frist zur Vertragserfüllung (Art. 107 Abs. 1[^art_250-3] OR),
   - 6. Hinterlegung eines streitigen Betrages (Art. 168 Abs. 1 OR);
 - a.
   Einzelne Vertragsverhältnisse:
@@ -2244,22 +2462,23 @@ Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
   - 8. Einstellung der Betreibung gegen den Bürgen bei Leistung von Realsicherheit (Art. 501 Abs. 2 OR),
   - 9. Sicherstellung durch den Hauptschuldner und Befreiung von der Bürgschaft (Art. 506 OR);
 - b.
-  Gesellschaftsrecht und Handelsregister:[^art_250-3]
+  Gesellschaftsrecht und Handelsregister:[^art_250-4]
   - 1. vorläufiger Entzug der Vertretungsbefugnis (Art. 565 Abs. 2, 603 und 767 Abs. 1 OR),
   - 2. Bezeichnung der gemeinsamen Vertretung (Art. 690 Abs. 1, 764 Abs. 2, 792 Ziff. 1 und 847 Abs. 4 OR),
   - 3. Bestimmung, Abberufung und Ersetzung von Liquidatoren (Art. 583 Abs. 2, 619, 740, 741, 770, 826 Abs. 2 und 913 OR),
   - 4. Verkauf zu einem Gesamtübernahmepreis und Art der Veräusserung von Grundstücken (Art. 585 Abs. 3 und 619 OR),
   - 5. Bezeichnung der sachverständigen Person zur Prüfung der Gewinn- und Verlustrechnung und der Bilanz der Kommanditgesellschaft (Art. 600 Abs. 3 OR),
-  - 6.[^art_250-4] Ansetzung einer Frist bei ungenügender Anzahl von Mitgliedern oder bei Fehlen von notwendigen Organen (Art. 731*b*, 819, 908 und 941*a* OR),
-  - 7.[^art_250-5] Anordnung der Auskunftserteilung an Gläubiger sowie an Aktionäre, Gesellschafter einer Gesellschaft mit beschränkter Haftung und Genossenschafter (Art. 697*b*, 802 Abs. 4, 857 Abs. 3 und 958*e* OR),
-  - 8.[^art_250-6] Sonderuntersuchung (Art. 697*c*–697*h*<sup>bis</sup> OR),
-  - 9.[^art_250-7] Einberufung der Generalversammlung, Traktandierung eines Verhandlungsgegenstandes und Aufnahme von Anträgen und kurzen Begründungen in die Einladung der Generalversammlung (Art. 699 Abs. 5, 699*b* Abs. 4, 805 Abs. 5 Ziff. 2 und 3 und 881 Abs. 3 OR),
-  - 10.[^art_250-8] Bezeichnung einer Vertretung der Gesellschaft oder der Genossenschaft bei Anfechtung von Generalversammlungsbeschlüssen durch die Verwaltung (Art. 706*a* Abs. 2, 808*c* und 891 Abs. 1 OR),
-  - 11.[^art_250-9] Ernennung und Abberufung der Revisionsstelle (Art. 731*b*, 819 und 908 OR),
+  - 6.[^art_250-5] Massnahmen bei Mängeln in der Organisation der Gesellschaft oder Genossenschaft (Art. 731*b*, 819 und 908 OR),
+  - 7.[^art_250-6] Anordnung der Auskunftserteilung an Gläubiger sowie an Aktionäre, Gesellschafter einer Gesellschaft mit beschränkter Haftung und Genossenschafter (Art. 697*b*, 802 Abs. 4, 857 Abs. 3 und 958*e* OR),
+  - 8.[^art_250-7] Sonderuntersuchung (Art. 697*c*–697*h*<sup>bis</sup> OR),
+  - 9.[^art_250-8] Einberufung der Generalversammlung, Traktandierung eines Verhandlungsgegenstandes und Aufnahme von Anträgen und kurzen Begründungen in die Einladung der Generalversammlung (Art. 699 Abs. 5, 699*b* Abs. 4, 805 Abs. 5 Ziff. 2 und 3 und 881 Abs. 3 OR),
+  - 10.[^art_250-9] Bezeichnung einer Vertretung der Gesellschaft oder der Genossenschaft bei Anfechtung von Generalversammlungsbeschlüssen durch die Verwaltung (Art. 706*a* Abs. 2, 808*c* und 891 Abs. 1 OR),
+  - 11.[^art_250-10] …
   - 12. Hinterlegung von Forderungsbeiträgen bei der Liquidation (Art. 744, 770, 826 Abs. 2 und 913 OR),
-  - 13.[^art_250-10] Abberufung der Verwaltung und der Revisionsstelle der Genossenschaft (Art. 890 Abs. 2 OR),
-  - 14.[^art_250-11] Wiedereintragung einer gelöschten Rechtseinheit ins Handelsregister (Art. 935 OR),
-  - 15.[^art_250-12] Anordnung zur Auflösung der Gesellschaft und zu ihrer Liquidation nach den Vorschriften über den Konkurs (Art. 731*b*, 819 und 908 OR);
+  - 13.[^art_250-11] Abberufung der Verwaltung und der Revisionsstelle der Genossenschaft (Art. 890 Abs. 2 OR),
+  - 14.[^art_250-12] Wiedereintragung einer gelöschten Rechtseinheit ins Handelsregister (Art. 935 OR),
+  - 15.[^art_250-13] Anordnung zur Auflösung der Gesellschaft und zu ihrer Liquidation nach den Vorschriften über den Konkurs (Art. 731*b*, 819 und 908 OR),
+  - 16.[^art_250-14] Löschung einer Rechtseinheit (Art. 934 Abs. 3 OR);
 - c.
   Wertpapierrecht:
   - 1. Kraftloserklärung von Wertpapieren (Art. 981 OR),
@@ -2268,36 +2487,39 @@ Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
   - 4. Einberufung einer Gläubigerversammlung auf Gesuch der Anleihensgläubiger (Art. 1165 Abs. 3 und 4 OR).
 - d.
 
-[^art_250-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
-[^art_250-2]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
-[^art_250-3]: Fassung gemäss Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
-[^art_250-4]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_250-5]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_250-2]: [SR **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
+[^art_250-3]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – [SR **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)).
+[^art_250-4]: Fassung gemäss Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_250-5]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 [^art_250-6]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_250-7]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_250-8]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_250-9]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_250-10]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_250-11]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
-[^art_250-12]: Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109), [110](https://fedlex.data.admin.ch/eli/oc/2022/110); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-10]: Aufgehoben durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), mit Wirkung seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_250-11]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_250-12]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_250-13]: Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109), [110](https://fedlex.data.admin.ch/eli/oc/2022/110); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-14]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [**2024** 235](https://fedlex.data.admin.ch/eli/oc/2024/235); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 251 Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs <a id="art-251"></a>
 
-Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
+Das summarische Verfahren gilt für folgende Angelegenheiten:[^art_251-1]
 
 - a. Entscheide, die vom Rechtsöffnungs-, Konkurs-, Arrest- und Nachlassgericht getroffen werden;
-- b. Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 Abs. 3 SchKG[^art_251-1]) und des Rechtsvorschlages in der Wechselbetreibung (Art. 181 SchKG);
+- b. Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 Abs. 3 SchKG[^art_251-2]) und des Rechtsvorschlages in der Wechselbetreibung (Art. 181 SchKG);
 - c. Aufhebung oder Einstellung der Betreibung (Art. 85 SchKG);
 - d. Entscheid über das Vorliegen neuen Vermögens (Art. 265*a* Abs. 1–3 SchKG);
 - e. Anordnung der Gütertrennung (Art. 68*b* SchKG).
 
-[^art_251-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_251-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_251-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 251*a*[^art_251a-1] Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht <a id="art-251a"></a>
 
-Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
+<sup>1</sup> Das summarische Verfahren gilt für folgende Angelegenheiten:[^art_251a-2]
 
-- a. Ernennung und Ersetzung von Mitgliedern des Schiedsgerichts (Art. 179 Abs. 2–5 IPRG[^art_251a-2]);
+- a. Ernennung und Ersetzung von Mitgliedern des Schiedsgerichts (Art. 179 Abs. 2–5 IPRG[^art_251a-3]);
 - b. Ablehnung und Abberufung eines Mitglieds des Schiedsgerichts (Art. 180*a* Abs. 2 und Art. 180*b* Abs. 2 IPRG);
 - c. Mitwirkung des staatlichen Gerichts bei der Umsetzung vorsorglicher Massnahmen (Art. 183 Abs. 2 IPRG) und bei der Beweisabnahme (Art. 184 Abs. 2 IPRG);
 - d. sonstige Mitwirkung des staatlichen Gerichts im Schiedsverfahren (Art. 185 IPRG);
@@ -2305,8 +2527,12 @@ Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
 - f. Hinterlegung des Schiedsentscheids und Ausstellung einer Vollstreckbarkeitsbescheinigung (Art. 193 IPRG);
 - g. Anerkennung und Vollstreckung ausländischer Schiedsentscheide (Art. 194 IPRG).
 
+<sup>2</sup> Das kantonale Recht kann vorsehen, dass auf Antrag sämtlicher Parteien die englische Sprache als Verfahrenssprache benutzt wird, wenn für die Schiedsvereinbarung oder Schiedsklausel oder als Verfahrenssprache im Schiedsverfahren die englische Sprache verwendet wird.[^art_251a-4]
+
 [^art_251a-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
-[^art_251a-2]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_251a-2]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_251a-3]: [SR **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
+[^art_251a-4]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### 2. Kapitel: Verfahren und Entscheid
 
@@ -2421,9 +2647,11 @@ Ist die Klage in der Hauptsache noch nicht rechtshängig, so setzt das Gericht d
 
 Gegen periodisch erscheinende Medien darf das Gericht eine vorsorgliche Massnahme nur anordnen, wenn:
 
-- a. die drohende Rechtsverletzung der gesuchstellenden Partei einen besonders schweren Nachteil verursachen kann;
+- a.[^art_266-1] die bestehende oder drohende Rechtsverletzung der gesuchstellenden Partei einen schweren Nachteil verursacht oder verursachen kann;
 - b. offensichtlich kein Rechtfertigungsgrund vorliegt; und
 - c. die Massnahme nicht unverhältnismässig erscheint.
+
+[^art_266-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 267 Vollstreckung <a id="art-267"></a>
 
@@ -2443,9 +2671,9 @@ Vorbehalten bleiben die Bestimmungen:
 - b. des ZGB[^art_269-2] über die erbrechtlichen Sicherungsmassregeln;
 - c. des Patentgesetzes vom 25. Juni 1954[^art_269-3] über die Klage auf Lizenzerteilung.
 
-[^art_269-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_269-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_269-3]: [SR **232.14**](https://fedlex.data.admin.ch/eli/cc/1955/871_893_899)
+[^art_269-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_269-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_269-3]: [SR **232.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5975)
 
 ##### 2. Abschnitt: Schutzschrift
 
@@ -2457,7 +2685,7 @@ Vorbehalten bleiben die Bestimmungen:
 
 <sup>3</sup> Die Schutzschrift ist sechs Monate nach Einreichung nicht mehr zu beachten.
 
-[^art_270-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_270-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_270-2]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ### 6. Titel: Besondere eherechtliche Verfahren
@@ -2478,7 +2706,7 @@ Das summarische Verfahren ist unter Vorbehalt der Artikel 272 und 273 anwendbar 
 - h. die Zustimmung eines Ehegatten zur Ausschlagung oder zur Annahme einer Erbschaft (Art. 230 Abs. 2 ZGB);
 - i. die Anweisung an die Schuldner und die Sicherstellung nachehelichen Unterhalts ausserhalb eines Prozesses über den nachehelichen Unterhalt (Art. 132 ZGB).
 
-[^art_271-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_271-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ##### Art. 272 Untersuchungsgrundsatz <a id="art-272"></a>
 
@@ -2561,8 +2789,8 @@ Die Parteien müssen persönlich zu den Verhandlungen erscheinen, sofern das Ger
 - d.[^art_281-7] die Einrichtungen der beruflichen Vorsorge, die den Ehegatten Renten ausrichten, die Höhe dieser Renten und die zugesprochenen Rentenanteile.
 
 [^art_281-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_281-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_281-3]: [SR **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
+[^art_281-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_281-3]: [SR **831.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10100)
 [^art_281-4]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_281-5]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_281-6]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
@@ -2597,7 +2825,7 @@ Die Parteien müssen persönlich zu den Verhandlungen erscheinen, sofern das Ger
 
 <sup>3</sup> Für streitige Änderungsverfahren gelten die Vorschriften über die Scheidungsklage sinngemäss.
 
-[^art_284-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_284-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_284-2]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ##### 2. Abschnitt: Scheidung auf gemeinsames Begehren
@@ -2626,18 +2854,20 @@ Die gemeinsame Eingabe der Ehegatten enthält:
 Ist die Eingabe vollständig, so lädt das Gericht die Parteien zur Anhörung vor. Diese richtet sich nach den Bestimmungen des ZGB[^art_287-2].
 
 [^art_287-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 ([AS **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [BBl **2008** 1959](https://fedlex.data.admin.ch/eli/fga/2008/445)[1975](https://fedlex.data.admin.ch/eli/fga/2008/447)).
-[^art_287-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_287-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### Art. 288 Fortsetzung des Verfahrens und Entscheid <a id="art-288"></a>
 
 <sup>1</sup> Sind die Voraussetzungen für eine Scheidung auf gemeinsames Begehren erfüllt, so spricht das Gericht die Scheidung aus und genehmigt die Vereinbarung.
 
-<sup>2</sup> Sind Scheidungsfolgen streitig geblieben, so wird das Verfahren in Bezug auf diese kontradiktorisch fortgesetzt.[^art_288-1] Das Gericht kann die Parteirollen verteilen.
+<sup>2</sup> Sind Scheidungsfolgen streitig geblieben, so wird das Verfahren in Bezug auf diese kontradiktorisch fortgesetzt.[^art_288-1] Es gilt das vereinfachte Verfahren.[^art_288-2] Das Gericht kann die Parteirollen verteilen.[^art_288-3]
 
-<sup>3</sup> Sind die Voraussetzungen für eine Scheidung auf gemeinsames Begehren nicht erfüllt, so weist das Gericht das gemeinsame Scheidungsbegehren ab und setzt gleichzeitig jedem Ehegatten eine Frist zur Einreichung einer Scheidungsklage.[^art_288-2] Das Verfahren bleibt während dieser Frist rechtshängig und allfällige vorsorgliche Massnahmen gelten weiter.
+<sup>3</sup> Sind die Voraussetzungen für eine Scheidung auf gemeinsames Begehren nicht erfüllt, so weist das Gericht das gemeinsame Scheidungsbegehren ab und setzt gleichzeitig jedem Ehegatten eine Frist zur Einreichung einer Scheidungsklage.[^art_288-4] Das Verfahren bleibt während dieser Frist rechtshängig und allfällige vorsorgliche Massnahmen gelten weiter.
 
 [^art_288-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 ([AS **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [BBl **2008** 1959](https://fedlex.data.admin.ch/eli/fga/2008/445)[1975](https://fedlex.data.admin.ch/eli/fga/2008/447)).
-[^art_288-2]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 ([AS **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [BBl **2008** 1959](https://fedlex.data.admin.ch/eli/fga/2008/445)[1975](https://fedlex.data.admin.ch/eli/fga/2008/447)).
+[^art_288-2]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_288-3]: Ursprünglich: Zweiter Satz.
+[^art_288-4]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 ([AS **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [BBl **2008** 1959](https://fedlex.data.admin.ch/eli/fga/2008/445)[1975](https://fedlex.data.admin.ch/eli/fga/2008/447)).
 
 ###### Art. 289 Rechtsmittel <a id="art-289"></a>
 
@@ -2650,13 +2880,13 @@ Die Scheidung der Ehe kann nur wegen Willensmängeln mit Berufung angefochten we
 Die Scheidungsklage kann ohne schriftliche Begründung eingereicht werden. Sie enthält:
 
 - a. Namen und Adressen der Ehegatten sowie die Bezeichnung allfälliger Vertreterinnen und Vertreter;
-- b. das Rechtsbegehren, die Ehe sei zu scheiden sowie die Bezeichnung des Scheidungsgrunds (Art. 114 oder 115 ZGB[^art_290-1]);
+- b. das Rechtsbegehren, die Ehe sei zu scheiden, sowie die Bezeichnung des Scheidungsgrunds (Art. 114 oder 115 ZGB[^art_290-1]);
 - c. die Rechtsbegehren hinsichtlich der vermögensrechtlichen Scheidungsfolgen;
 - d. die Rechtsbegehren hinsichtlich der Kinder;
 - e. die erforderlichen Belege;
 - f. das Datum und die Unterschriften.
 
-[^art_290-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_290-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### Art. 291 Einigungsverhandlung <a id="art-291"></a>
 
@@ -2664,7 +2894,9 @@ Die Scheidungsklage kann ohne schriftliche Begründung eingereicht werden. Sie e
 
 <sup>2</sup> Steht der Scheidungsgrund fest, so versucht das Gericht zwischen den Ehegatten eine Einigung über die Scheidungsfolgen herbeizuführen.
 
-<sup>3</sup> Steht der Scheidungsgrund nicht fest oder kommt keine Einigung zustande, so setzt das Gericht der klagenden Partei Frist, eine schriftliche Klagebegründung nachzureichen. Bei Nichteinhalten der Frist wird die Klage als gegenstandslos abgeschrieben.
+<sup>3</sup> Steht der Scheidungsgrund nicht fest oder kommt keine Einigung zustande, so gibt das Gericht der klagenden Partei Gelegenheit zur Klagebegründung oder zur Ergänzung der Begründung. Das Verfahren wird kontradiktorisch fortgesetzt. Es gilt das vereinfachte Verfahren.[^art_291-1]
+
+[^art_291-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 292 Wechsel zur Scheidung auf gemeinsames Begehren <a id="art-292"></a>
 
@@ -2691,9 +2923,11 @@ Die Scheidungsklage kann bis zum Beginn der Urteilsberatung in eine Trennungskla
 
 #### 1. Kapitel: Allgemeine Bestimmungen
 
-##### Art. 295 Grundsatz <a id="art-295"></a>
+##### Art. 295[^art_295-1] Grundsatz <a id="art-295"></a>
 
-Für selbstständige Klagen gilt das vereinfachte Verfahren.
+Für selbstständige Klagen über den Unterhalt von minder- und volljährigen Kindern und weitere Kinderbelange gilt das vereinfachte Verfahren.
+
+[^art_295-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 296 Untersuchungs- und Offizialgrundsatz <a id="art-296"></a>
 
@@ -2713,9 +2947,13 @@ Für selbstständige Klagen gilt das vereinfachte Verfahren.
 
 <sup>1</sup> Das Kind wird durch das Gericht oder durch eine beauftragte Drittperson in geeigneter Weise persönlich angehört, sofern sein Alter oder andere wichtige Gründe nicht dagegen sprechen.
 
+<sup>1bis</sup> Der Einsatz elektronischer Mittel zur Ton- und Bildübertragung ist unzulässig.[^art_298-1]
+
 <sup>2</sup> Im Protokoll der Anhörung werden nur die für den Entscheid wesentlichen Ergebnisse festgehalten. Die Eltern und die Beiständin oder der Beistand werden über diese Ergebnisse informiert.
 
 <sup>3</sup> Das urteilsfähige Kind kann die Verweigerung der Anhörung mit Beschwerde anfechten.
+
+[^art_298-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 299 Anordnung einer Vertretung des Kindes <a id="art-299"></a>
 
@@ -2799,10 +3037,10 @@ Werden im Unterhaltsvertrag oder im Entscheid Unterhaltsbeiträge festgelegt, so
 <sup>2</sup> Die Bestimmungen des Bundesgesetzes vom 21. Dezember 2007[^art_302-5] über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen sind vorbehalten.
 
 [^art_302-1]: Aufgehoben durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), mit Wirkung seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
-[^art_302-2]: [SR **0.211.230.02**](https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694)
-[^art_302-3]: [SR **0.211.230.01**](https://fedlex.data.admin.ch/eli/cc/1983/1681_1681_1681)
-[^art_302-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_302-5]: [SR **211.222.32**](https://fedlex.data.admin.ch/eli/cc/2009/379)
+[^art_302-2]: [SR **0.211.230.02**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/856)
+[^art_302-3]: [SR **0.211.230.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/855)
+[^art_302-4]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_302-5]: [SR **211.222.32**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5742)
 
 #### 3. Kapitel: Unterhalts- und Vaterschaftsklage[^3_kapitel_unterhalts_und_vaterschaftskla-1]
 
@@ -2821,9 +3059,9 @@ Werden im Unterhaltsvertrag oder im Entscheid Unterhaltsbeiträge festgelegt, so
 
 <sup>1</sup> Über die Hinterlegung, die vorläufige Zahlung, die Auszahlung hinterlegter Beiträge und die Rückerstattung vorläufiger Zahlungen entscheidet das für die Beurteilung der Klage zuständige Gericht.
 
-<sup>2</sup> Im Fall einer Unterhaltsklage entscheidet das Gericht auch über die elterliche Sorge sowie die weiteren Kinderbelange.[^art_304-1]
+<sup>2</sup> Im Fall einer Unterhaltsklage entscheidet das Gericht auch über die elterliche Sorge sowie die weiteren Kinderbelange. Steht das Kindesverhältnis fest, haben die Eltern Parteistellung. Das Gericht kann die Parteirollen verteilen.[^art_304-1]
 
-[^art_304-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_304-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt) ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)). Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 8. Titel: Verfahren bei eingetragener Partnerschaft
 
@@ -2831,7 +3069,7 @@ Werden im Unterhaltsvertrag oder im Entscheid Unterhaltsbeiträge festgelegt, so
 
 ##### Art. 305 Geltungsbereich <a id="art-305"></a>
 
-Das summarische Verfahren ist insbesondere anwendbar für:[^art_305-1]
+Das summarische Verfahren ist anwendbar für:[^art_305-1]
 
 - a. die Festsetzung von Geldbeiträgen an den Unterhalt und Anweisung an die Schuldnerin oder den Schuldner (Art. 13 Abs. 2 und 3 des Partnerschaftsgesetzes vom 18. Juni 2004[^art_305-2], PartG);
 - b. die Ermächtigung einer Partnerin oder eines Partners zur Verfügung über die gemeinsame Wohnung (Art. 14 Abs. 2 PartG);
@@ -2842,8 +3080,8 @@ Das summarische Verfahren ist insbesondere anwendbar für:[^art_305-1]
 - g. die Beschränkung der Verfügungsbefugnis einer Partnerin oder eines Partners über bestimmte Vermögenswerte (Art. 22 Abs. 1 PartG);
 - h. die Einräumung von Fristen zur Begleichung von Schulden zwischen den Partnerinnen oder Partnern (Art. 23 Abs. 1 PartG).
 
-[^art_305-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_305-2]: [SR **211.231**](https://fedlex.data.admin.ch/eli/cc/2005/782)
+[^art_305-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_305-2]: [SR **211.231**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5750)
 
 ##### Art. 306 Verfahren <a id="art-306"></a>
 
@@ -2893,7 +3131,7 @@ Die Berufung ist unzulässig:
   - 7.[^art_309-3] Entscheide, die nach SchKG in die Zuständigkeit des Konkurs- oder des Nachlassgerichts fallen.
 - b.
 
-[^art_309-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_309-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_309-2]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 [^art_309-3]: Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
@@ -2925,14 +3163,19 @@ Mit Berufung kann geltend gemacht werden:
 <sup>2</sup> Die Anschlussberufung fällt dahin, wenn:
 
 - a. die Rechtsmittelinstanz nicht auf die Berufung eintritt;
-- b. die Berufung als offensichtlich unbegründet abgewiesen wird;
+- b.[^art_313-1] …
 - c. die Berufung vor Beginn der Urteilsberatung zurückgezogen wird.
+
+[^art_313-1]: Aufgehoben durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), mit Wirkung seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 314 Summarisches Verfahren <a id="art-314"></a>
 
-<sup>1</sup> Gegen einen im summarischen Verfahren ergangenen Entscheid beträgt die Frist zur Einreichung der Berufung und zur Berufungsantwort je zehn Tage.
+<sup>1</sup> Gegen einen im summarischen Verfahren ergangenen Entscheid beträgt die Frist zur Einreichung der Berufung und zur Berufungsantwort je zehn Tage. Die Anschlussberufung ist unzulässig.[^art_314-1]
 
-<sup>2</sup> Die Anschlussberufung ist unzulässig.
+<sup>2</sup> Bei familienrechtlichen Streitigkeiten nach den Artikeln 271, 276, 302 und 305 beträgt die Frist zur Einreichung der Berufung und der Berufungsantwort je 30 Tage. Die Anschlussberufung ist zulässig.[^art_314-2]
+
+[^art_314-1]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_314-2]: Fssung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### 3. Abschnitt: Wirkungen und Verfahren der Berufung
 
@@ -2940,16 +3183,26 @@ Mit Berufung kann geltend gemacht werden:
 
 <sup>1</sup> Die Berufung hemmt die Rechtskraft und die Vollstreckbarkeit des angefochtenen Entscheids im Umfang der Anträge.
 
-<sup>2</sup> Die Rechtsmittelinstanz kann die vorzeitige Vollstreckung bewilligen. Nötigenfalls ordnet sie sichernde Massnahmen oder die Leistung einer Sicherheit an.
-
-<sup>3</sup> Richtet sich die Berufung gegen einen Gestaltungsentscheid, so kann die aufschiebende Wirkung nicht entzogen werden.
-
-<sup>4</sup> Keine aufschiebende Wirkung hat die Berufung gegen Entscheide über:
+<sup>2</sup> Keine aufschiebende Wirkung hat die Berufung gegen Entscheide über:
 
 - a. das Gegendarstellungsrecht;
-- b. vorsorgliche Massnahmen.
+- b. vorsorgliche Massnahmen;
+- c. Anweisungen an die Schuldner;
+- d. die Sicherstellung des Unterhalts.[^art_315-1]
 
-<sup>5</sup> Die Vollstreckung vorsorglicher Massnahmen kann ausnahmsweise aufgeschoben werden, wenn der betroffenen Partei ein nicht leicht wiedergutzumachender Nachteil droht.
+<sup>3</sup> Richtet sich die Berufung gegen einen Gestaltungsentscheid, so hat sie stets aufschiebende Wirkung.[^art_315-2]
+
+<sup>4</sup> Wenn der betroffenen Partei ein nicht leicht wiedergutzumachender Nachteil droht, kann die Rechtsmittelinstanz auf Gesuch:
+
+- a. die vorzeitige Vollstreckbarkeit bewilligen und nötigenfalls sichernde Massnahmen oder die Leistung einer Sicherheit anordnen; oder
+- b. in den Fällen nach Absatz 2 die Vollstreckbarkeit ausnahmsweise aufschieben.[^art_315-3]
+
+<sup>5</sup> Die Rechtsmittelinstanz kann bereits vor der Einreichung der Berufung entscheiden. Die Anordnung fällt ohne Weiteres dahin, wenn keine Begründung des erstinstanzlichen Entscheids verlangt wird oder die Rechtsmittelfrist unbenutzt abläuft.[^art_315-4]
+
+[^art_315-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_315-2]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_315-3]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_315-4]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 316 Verfahren vor der Rechtsmittelinstanz <a id="art-316"></a>
 
@@ -2966,12 +3219,15 @@ Mit Berufung kann geltend gemacht werden:
 - a. ohne Verzug vorgebracht werden; und
 - b. trotz zumutbarer Sorgfalt nicht schon vor erster Instanz vorgebracht werden konnten.
 
+<sup>1bis</sup> Hat die Rechtsmittelinstanz den Sachverhalt von Amtes wegen zu erforschen, so berücksichtigt sie neue Tatsachen und Beweismittel bis zur Urteilsberatung.[^art_317-1]
+
 <sup>2</sup> Eine Klageänderung ist nur noch zulässig, wenn:
 
 - a. die Voraussetzungen nach Artikel 227 Absatz 1 gegeben sind; und
-- b.[^art_317-1] sie auf neuen Tatsachen oder Beweismitteln beruht.
+- b.[^art_317-2] sie auf neuen Tatsachen oder Beweismitteln beruht.
 
-[^art_317-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_317-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_317-2]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
 
 ###### Art. 318 Entscheid <a id="art-318"></a>
 
@@ -2984,9 +3240,11 @@ Mit Berufung kann geltend gemacht werden:
   - 2. der Sachverhalt in wesentlichen Teilen zu vervollständigen ist.
 - c.
 
-<sup>2</sup> Die Rechtsmittelinstanz eröffnet ihren Entscheid mit einer schriftlichen Begründung.
+<sup>2</sup> Für die Eröffnung und Begründung des Entscheides gilt Artikel 239 sinngemäss.[^art_318-1]
 
 <sup>3</sup> Trifft die Rechtsmittelinstanz einen neuen Entscheid, so entscheidet sie auch über die Prozesskosten des erstinstanzlichen Verfahrens.
+
+[^art_318-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### 2. Kapitel: Beschwerde
 
@@ -3012,11 +3270,13 @@ Mit der Beschwerde kann geltend gemacht werden:
 
 <sup>1</sup> Die Beschwerde ist bei der Rechtsmittelinstanz innert 30 Tagen seit der Zustellung des begründeten Entscheides oder seit der nachträglichen Zustellung der Entscheidbegründung (Art. 239) schriftlich und begründet einzureichen.
 
-<sup>2</sup> Wird ein im summarischen Verfahren ergangener Entscheid oder eine prozessleitende Verfügung angefochten, so beträgt die Beschwerdefrist zehn Tage, sofern das Gesetz nichts anderes bestimmt.
+<sup>2</sup> Wird ein im summarischen Verfahren ergangener Entscheid oder werden andere erstinstanzliche Entscheide und prozessleitende Verfügungen angefochten, so beträgt die Beschwerdefrist zehn Tage, sofern das Gesetz nichts anderes bestimmt.[^art_321-1]
 
 <sup>3</sup> Der angefochtene Entscheid oder die angefochtene prozessleitende Verfügung ist beizulegen, soweit die Partei sie in Händen hat.
 
 <sup>4</sup> Gegen Rechtsverzögerung kann jederzeit Beschwerde eingereicht werden.
+
+[^art_321-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 322 Beschwerdeantwort <a id="art-322"></a>
 
@@ -3036,7 +3296,9 @@ Die Rechtsmittelinstanz kann die Vorinstanz um eine Stellungnahme ersuchen.
 
 <sup>1</sup> Die Beschwerde hemmt die Rechtskraft und die Vollstreckbarkeit des angefochtenen Entscheids nicht.
 
-<sup>2</sup> Die Rechtsmittelinstanz kann die Vollstreckung aufschieben. Nötigenfalls ordnet sie sichernde Massnahmen oder die Leistung einer Sicherheit an.
+<sup>2</sup> Die Rechtsmittelinstanz kann auf Gesuch die Vollstreckbarkeit aufschieben, wenn der betroffenen Partei ein nicht leicht wiedergutzumachender Nachteil droht. Die Rechtsmittelinstanz kann bereits vor der Einreichung der Beschwerde entscheiden. Nötigenfalls ordnet sie sichernde Massnahmen oder die Leistung einer Sicherheit an. Die Anordnung fällt ohne Weiteres dahin, wenn keine Begründung des erstinstanzlichen Entscheids verlangt wird oder die Rechtsmittelfrist unbenutzt abläuft.[^art_325-1]
+
+[^art_325-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 326 Neue Anträge, neue Tatsachen und neue Beweismittel <a id="art-326"></a>
 
@@ -3057,7 +3319,9 @@ Die Rechtsmittelinstanz kann die Vorinstanz um eine Stellungnahme ersuchen.
 
 <sup>4</sup> Wird die Beschwerde wegen Rechtsverzögerung gutgeheissen, so kann die Rechtsmittelinstanz der Vorinstanz eine Frist zur Behandlung der Sache setzen.
 
-<sup>5</sup> Die Rechtsmittelinstanz eröffnet ihren Entscheid mit einer schriftlichen Begründung.
+<sup>5</sup> Für die Eröffnung und Begründung des Entscheids gilt Artikel 239 sinngemäss.[^art_327-1]
+
+[^art_327-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 327*a*[^art_327a-1] Vollstreckbarerklärung nach Lugano-Übereinkommen <a id="art-327a"></a>
 
@@ -3068,8 +3332,8 @@ Die Rechtsmittelinstanz kann die Vorinstanz um eine Stellungnahme ersuchen.
 <sup>3</sup> Die Frist für die Beschwerde gegen die Vollstreckbarerklärung richtet sich nach Artikel 43 Absatz 5 des Lugano-Übereinkommens.
 
 [^art_327a-1]: Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
-[^art_327a-2]: [SR **0.275.12**](https://fedlex.data.admin.ch/eli/cc/2010/801)
-[^art_327a-3]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_327a-2]: [SR **0.275.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1256)
+[^art_327a-3]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 #### 3. Kapitel: Revision
 
@@ -3077,18 +3341,22 @@ Die Rechtsmittelinstanz kann die Vorinstanz um eine Stellungnahme ersuchen.
 
 <sup>1</sup> Eine Partei kann beim Gericht, welches als letzte Instanz in der Sache entschieden hat, die Revision des rechtskräftigen Entscheids verlangen, wenn:
 
-- a. sie nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die sie im früheren Verfahren nicht beibringen konnte; ausgeschlossen sind Tatsachen und Beweismittel, die erst nach dem Entscheid entstanden sind;
+- a.[^art_328-1] sie nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die sie im früheren Verfahren trotz gehöriger Aufmerksamkeit nicht beibringen konnte; ausgeschlossen sind Tatsachen und Beweismittel, die erst nach dem Entscheid entstanden sind;
 - b. ein Strafverfahren ergeben hat, dass durch ein Verbrechen oder ein Vergehen zum Nachteil der betreffenden Partei auf den Entscheid eingewirkt wurde; eine Verurteilung durch das Strafgericht ist nicht erforderlich; ist das Strafverfahren nicht durchführbar, so kann der Beweis auf andere Weise erbracht werden;
-- c. geltend gemacht wird, dass die Klageanerkennung, der Klagerückzug oder der gerichtliche Vergleich unwirksam ist.
+- c.[^art_328-2] geltend gemacht wird, dass die Klageanerkennung, der Klagerückzug oder der gerichtliche Vergleich wegen formeller oder materieller Mängel unwirksam ist;
+- d.[^art_328-3] sie einen Ausstandsgrund erst nach Abschluss des Verfahrens entdeckt und kein anderes Rechtsmittel zur Verfügung steht.
 
-<sup>2</sup> Die Revision wegen Verletzung der Europäischen Menschenrechtskonvention vom 4. November 1950[^art_328-1] (EMRK) kann verlangt werden, wenn:
+<sup>2</sup> Die Revision wegen Verletzung der Europäischen Menschenrechtskonvention vom 4. November 1950[^art_328-4] (EMRK) kann verlangt werden, wenn:
 
-- a.[^art_328-2] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil (Art. 44 EMRK) festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat;
+- a.[^art_328-5] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil (Art. 44 EMRK) festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat;
 - b. eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen; und
 - c. die Revision notwendig ist, um die Verletzung zu beseitigen.
 
-[^art_328-1]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
-[^art_328-2]: Fassung gemäss Anhang Ziff. 2 des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 ([AS **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [BBl **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
+[^art_328-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_328-2]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_328-3]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_328-4]: [SR **0.101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/3)
+[^art_328-5]: Fassung gemäss Anhang Ziff. 2 des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 ([AS **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [BBl **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
 
 ##### Art. 329 Revisionsgesuch und Revisionsfristen <a id="art-329"></a>
 
@@ -3104,7 +3372,9 @@ Das Gericht stellt das Revisionsgesuch der Gegenpartei zur Stellungnahme zu, es 
 
 <sup>1</sup> Das Revisionsgesuch hemmt die Rechtskraft und die Vollstreckbarkeit des Entscheids nicht.
 
-<sup>2</sup> Das Gericht kann die Vollstreckung aufschieben. Nötigenfalls ordnet es sichernde Massnahmen oder die Leistung einer Sicherheit an.
+<sup>2</sup> Das Gericht kann die Vollstreckbarkeit aufschieben.[^art_331-1] Nötigenfalls ordnet es sichernde Massnahmen oder die Leistung einer Sicherheit an.
+
+[^art_331-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 332 Entscheid über das Revisionsgesuch <a id="art-332"></a>
 
@@ -3142,17 +3412,22 @@ Der Entscheid über das Revisionsgesuch ist mit Beschwerde anfechtbar.
 
 <sup>3</sup> Die Anerkennung, Vollstreckbarerklärung und Vollstreckung ausländischer Entscheide richten sich nach diesem Kapitel, soweit weder ein Staatsvertrag noch das IPRG[^art_335-2] etwas anderes bestimmen.
 
-[^art_335-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_335-2]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_335-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_335-2]: [SR **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
 
 ##### Art. 336 Vollstreckbarkeit <a id="art-336"></a>
 
 <sup>1</sup> Ein Entscheid ist vollstreckbar, wenn er:
 
-- a. rechtskräftig ist und das Gericht die Vollstreckung nicht aufgeschoben hat (Art. 325 Abs. 2 und 331 Abs. 2); oder
-- b. noch nicht rechtskräftig ist, jedoch die vorzeitige Vollstreckung bewilligt worden ist.
+- a. rechtskräftig ist und das Gericht die Vollstreckbarkeit nicht aufgeschoben hat (Art. 315 Abs. 4, 325 Abs. 2 und 331 Abs. 2); oder
+- b. noch nicht rechtskräftig ist, jedoch die vorzeitige Vollstreckbarkeit bewilligt worden ist.[^art_336-1]
 
 <sup>2</sup> Auf Verlangen bescheinigt das Gericht, das den zu vollstreckenden Entscheid getroffen hat, die Vollstreckbarkeit.
+
+<sup>3</sup> Ein ohne schriftliche Begründung eröffneter Entscheid (Art. 239) ist unter den Voraussetzungen nach Absatz 1 vollstreckbar.[^art_336-2]
+
+[^art_336-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_336-2]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 337 Direkte Vollstreckung <a id="art-337"></a>
 
@@ -3210,8 +3485,8 @@ Der Entscheid über eine bedingte oder eine von einer Gegenleistung abhängige L
 
 <sup>3</sup> Die mit der Vollstreckung betraute Person kann die Hilfe der zuständigen Behörde in Anspruch nehmen.
 
-[^art_343-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_343-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_343-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_343-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_343-3]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Jan. 2022 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
 ##### Art. 344 Abgabe einer Willenserklärung <a id="art-344"></a>
@@ -3257,15 +3532,15 @@ Nicht direkt vollstreckbar sind Urkunden über Leistungen:
 - d. aus dem Arbeitsverhältnis und nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^art_348-3];
 - e. aus Konsumentenverträgen (Art. 32).
 
-[^art_348-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
-[^art_348-2]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_348-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
+[^art_348-1]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_348-2]: [SR **822.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9904)
+[^art_348-3]: [SR **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
 
 ##### Art. 349 Urkunde über eine Geldleistung <a id="art-349"></a>
 
 Die vollstreckbare Urkunde über eine Geldleistung gilt als definitiver Rechtsöffnungstitel nach den Artikeln 80 und 81 SchKG[^art_349-1].
 
-[^art_349-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_349-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 350 Urkunde über eine andere Leistung <a id="art-350"></a>
 
@@ -3293,7 +3568,7 @@ Die gerichtliche Beurteilung der geschuldeten Leistung bleibt in jedem Fall vorb
 
 <sup>2</sup> Die Parteien können die Geltung dieses Teils durch eine Erklärung in der Schiedsvereinbarung oder in einer späteren Übereinkunft ausschliessen und die Anwendung der Bestimmungen des zwölften Kapitels des IPRG vereinbaren. Die Erklärung bedarf der Form gemäss Artikel 358.[^art_353-2]
 
-[^art_353-1]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_353-1]: [SR **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
 [^art_353-2]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 354 Schiedsfähigkeit <a id="art-354"></a>
@@ -3323,9 +3598,10 @@ Gegenstand eines Schiedsverfahrens kann jeder Anspruch sein, über den die Parte
 - b. die Verlängerung der Amtsdauer des Schiedsgerichts;
 - c. die Unterstützung des Schiedsgerichts bei den Verfahrenshandlungen.
 
-<sup>3</sup> Mit Ausnahme von Absatz 1 Buchstabe a entscheidet das zuständige staatliche Gericht im summarischen Verfahren.[^art_356-1]
+<sup>3</sup> Mit Ausnahme von Absatz 1 Buchstabe a entscheidet das zuständige staatliche Gericht im summarischen Verfahren.[^art_356-1] Artikel 251*a* Absatz 2 ist anwendbar.[^art_356-2]
 
 [^art_356-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_356-2]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 2. Titel: Schiedsvereinbarung und Schiedsklausel[^2_titel_schiedsvereinbarung_und_schiedsk-1]
 
@@ -3447,13 +3723,14 @@ Gegenstand eines Schiedsverfahrens kann jeder Anspruch sein, über den die Parte
 
 #### Art. 370 Abberufung <a id="art-370"></a>
 
-<sup>1</sup> Jedes Mitglied des Schiedsgerichts kann durch schriftliche Vereinbarung der Parteien abberufen werden.
+<sup>1</sup> Jedes Mitglied des Schiedsgerichts kann durch Vereinbarung der Parteien abberufen werden. Für die Vereinbarung gilt die für die Schiedsvereinbarung geforderte Form.[^art_370-1]
 
-<sup>2</sup> Ist ein Mitglied des Schiedsgerichts ausser Stande, seine Aufgaben innert nützlicher Frist oder mit gehöriger Sorgfalt zu erfüllen und haben die Parteien nichts anderes vereinbart, so kann auf Antrag einer Partei die von den Parteien bezeichnete Stelle oder, wenn keine solche bezeichnet wurde, das nach Artikel 356 Absatz 2 zuständige staatliche Gericht dieses Mitglied absetzen.[^art_370-1]
+<sup>2</sup> Ist ein Mitglied des Schiedsgerichts ausser Stande, seine Aufgaben innert nützlicher Frist oder mit gehöriger Sorgfalt zu erfüllen und haben die Parteien nichts anderes vereinbart, so kann auf Antrag einer Partei die von den Parteien bezeichnete Stelle oder, wenn keine solche bezeichnet wurde, das nach Artikel 356 Absatz 2 zuständige staatliche Gericht dieses Mitglied absetzen.[^art_370-2]
 
 <sup>3</sup> Für die Anfechtung eines solchen Entscheides gilt Artikel 369 Absatz 5.
 
-[^art_370-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_370-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_370-2]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 371 Ersetzung eines Mitglieds des Schiedsgerichts <a id="art-371"></a>
 
@@ -3474,7 +3751,9 @@ Gegenstand eines Schiedsverfahrens kann jeder Anspruch sein, über den die Parte
 - a. sobald eine Partei das in der Schiedsvereinbarung bezeichnete Schiedsgericht anruft; oder
 - b. wenn die Vereinbarung kein Schiedsgericht bezeichnet: sobald eine Partei das Verfahren zur Bestellung des Schiedsgerichts oder das von den Parteien vereinbarte vorausgehende Schlichtungsverfahren einleitet.
 
-<sup>2</sup> Werden bei einem staatlichen Gericht und einem Schiedsgericht Klagen über denselben Streitgegenstand zwischen denselben Parteien rechtshängig gemacht, setzt das zuletzt angerufene Gericht das Verfahren aus, bis das zuerst angerufene Gericht über seine Zuständigkeit entschieden hat.
+<sup>2</sup> …[^art_372-1]
+
+[^art_372-1]: Aufgehoben durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), mit Wirkung seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 373 Allgemeine Verfahrensregeln <a id="art-373"></a>
 
@@ -3500,13 +3779,15 @@ Gegenstand eines Schiedsverfahrens kann jeder Anspruch sein, über den die Parte
 
 <sup>1</sup> Das staatliche Gericht oder, sofern die Parteien nichts anderes vereinbart haben, das Schiedsgericht kann auf Antrag einer Partei vorsorgliche Massnahmen einschliesslich solcher für die Sicherung von Beweismitteln anordnen.
 
-<sup>2</sup> Unterzieht sich die betroffene Person einer vom Schiedsgericht angeordneten Massnahme nicht freiwillig, so trifft das staatliche Gericht auf Antrag des Schiedsgerichts oder einer Partei die erforderlichen Anordnungen; stellt eine Partei den Antrag, so muss die Zustimmung des Schiedsgerichts eingeholt werden.
+<sup>2</sup> Unterzieht sich die betroffene Partei einer vom Schiedsgericht angeordneten Massnahme nicht freiwillig, so trifft das staatliche Gericht auf Antrag des Schiedsgerichts oder einer Partei die erforderlichen Anordnungen.[^art_374-1]
 
 <sup>3</sup> Ist ein Schaden für die andere Partei zu befürchten, so kann das Schiedsgericht oder das staatliche Gericht die Anordnung vorsorglicher Massnahmen von der Leistung einer Sicherheit abhängig machen.
 
 <sup>4</sup> Die gesuchstellende Partei haftet für den aus einer ungerechtfertigten vorsorglichen Massnahme erwachsenen Schaden. Beweist sie jedoch, dass sie ihr Gesuch in guten Treuen gestellt hat, so kann das Gericht die Ersatzpflicht herabsetzen oder gänzlich von ihr entbinden. Die geschädigte Partei kann den Anspruch im hängigen Schiedsverfahren geltend machen.
 
 <sup>5</sup> Eine geleistete Sicherheit ist freizugeben, wenn feststeht, dass keine Schadenersatzklage erhoben wird; bei Ungewissheit setzt das Schiedsgericht eine Frist zur Klage.
+
+[^art_374-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 375 Beweisabnahme und Mitwirkung des staatlichen Gerichts <a id="art-375"></a>
 
@@ -3626,7 +3907,7 @@ Mit der Eröffnung hat der Schiedsspruch die Wirkung eines rechtskräftigen und 
 
 <sup>2</sup> Für das Verfahren gelten die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^art_389-1], soweit dieses Kapitel nichts anderes bestimmt.
 
-[^art_389-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_389-1]: [SR **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)
 
 ##### Art. 390 Beschwerde an das kantonale Gericht <a id="art-390"></a>
 
@@ -3678,20 +3959,21 @@ Die Rechtsmittelinstanz kann den Schiedsspruch nach Anhörung der Parteien an da
 
 <sup>1</sup> Eine Partei kann beim nach Artikel 356 Absatz 1 zuständigen staatlichen Gericht die Revision eines Schiedsspruchs verlangen, wenn:
 
-- a. sie nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die sie im früheren Verfahren nicht beibringen konnte; ausgeschlossen sind Tatsachen und Beweismittel, die erst nach dem Schiedsspruch entstanden sind;
+- a.[^art_396-1] sie nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die sie im früheren Verfahren trotz gehöriger Aufmerksamkeit nicht beibringen konnte; ausgeschlossen sind Tatsachen und Beweismittel, die erst nach dem Schiedsspruch entstanden sind;
 - b. wenn ein Strafverfahren ergeben hat, dass durch ein Verbrechen oder ein Vergehen zum Nachteil der betreffenden Partei auf den Schiedsspruch eingewirkt wurde; eine Verurteilung durch das Strafgericht ist nicht erforderlich; ist das Strafverfahren nicht durchführbar, so kann der Beweis auf andere Weise erbracht werden;
 - c. geltend gemacht wird, dass die Klageanerkennung, der Klagerückzug oder der schiedsgerichtliche Vergleich unwirksam ist;
-- d.[^art_396-1] ein Ablehnungsgrund gemäss Artikel 367 Absatz 1 Buchstabe c trotz gehöriger Aufmerksamkeit erst nach Abschluss des Schiedsverfahrens entdeckt wurde und kein anderes Rechtsmittel zur Verfügung steht.
+- d.[^art_396-2] ein Ablehnungsgrund gemäss Artikel 367 Absatz 1 Buchstabe c trotz gehöriger Aufmerksamkeit erst nach Abschluss des Schiedsverfahrens entdeckt wurde und kein anderes Rechtsmittel zur Verfügung steht.
 
-<sup>2</sup> Die Revision wegen Verletzung der EMRK[^art_396-2] kann verlangt werden, wenn:
+<sup>2</sup> Die Revision wegen Verletzung der EMRK[^art_396-3] kann verlangt werden, wenn:
 
-- a.[^art_396-3] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil (Art. 44 EMRK) festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat;
+- a.[^art_396-4] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil (Art. 44 EMRK) festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat;
 - b. eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen; und
 - c. die Revision notwendig ist, um die Verletzung zu beseitigen.
 
-[^art_396-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
-[^art_396-2]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
-[^art_396-3]: Fassung gemäss Anhang Ziff. 2 des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 ([AS **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [BBl **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
+[^art_396-1]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_396-2]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_396-3]: [SR **0.101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/3)
+[^art_396-4]: Fassung gemäss Anhang Ziff. 2 des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 ([AS **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [BBl **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
 
 ##### Art. 397 Fristen <a id="art-397"></a>
 
@@ -3719,13 +4001,24 @@ Für das Verfahren gelten die Artikel 330 und 331.
 
 <sup>2</sup> Er stellt für Gerichtsurkunden und Parteieingaben Formulare zur Verfügung. Die Formulare für die Parteieingaben sind so zu gestalten, dass sie auch von einer rechtsunkundigen Partei ausgefüllt werden können.
 
-<sup>3</sup> Er kann den Erlass administrativer und technischer Vorschriften dem Bundesamt für Justiz übertragen.
+<sup>2bis</sup> Der Bundesrat stellt der Öffentlichkeit Informationen zu den Prozesskosten und den Möglichkeiten der unentgeltlichen Rechtspflege sowie der Prozessfinanzierung zur Verfügung.[^art_400-1]
+
+<sup>3</sup> Er kann den Erlass administrativer und technischer Vorschriften sowie die Bereitstellung von Formularen und Informationen dem Bundesamt für Justiz übertragen.[^art_400-2]
+
+[^art_400-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_400-2]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 401 Pilotprojekte <a id="art-401"></a>
 
 <sup>1</sup> Die Kantone können mit Genehmigung des Bundesrates Pilotprojekte durchführen.
 
 <sup>2</sup> Der Bundesrat kann die Zuständigkeit für die Genehmigung dem Bundesamt für Justiz übertragen.
+
+#### Art. 401*a*[^art_401a-1] Statistik und Geschäftszahlen <a id="art-401a"></a>
+
+Bund und Kantone sorgen gemeinsam mit den Gerichten dafür, dass genügend statistische Grundlagen und Geschäftszahlen über die Indikatoren der Anwendung dieses Gesetzes vorliegen, insbesondere Anzahl, Art, Materie, Dauer und Kosten der Verfahren.
+
+[^art_401a-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 2. Titel: Anpassung von Gesetzen
 
@@ -3813,6 +4106,14 @@ Für Verfahren, die bei Inkrafttreten der Änderung vom 14. Dezember 2018 rechts
 
 Für Verfahren, die bei Inkrafttreten der Änderung vom 25. September 2020 hängig sind, gilt das neue Recht.
 
+#### 7. Kapitel:[^7_kapitel_übergangsbestimmung_zur_änderu-1] Übergangsbestimmung zur Änderung vom 17. März 2023
+
+[^7_kapitel_übergangsbestimmung_zur_änderu-1]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+##### Art. 407*f* <a id="art-407f"></a>
+
+Artikel 8 Absatz 2 zweiter Satz, 63 Absatz 1, 118 Absatz 2 zweiter Satz, 141*a*, 141*b*, 143 Absatz 1<sup>bis</sup>, 149, 167*a*, 170*a*, 176 Absatz 3, 176*a*, 177, 187 Absatz 1 dritter Satz und 2, 193, 198 Buchstaben b<sup>bis</sup>, f, h und i, 199 Absatz 3, 206 Absatz 4, 210 Absatz 1 Einleitungssatz und Buchstabe c, 239 Absatz 1, 298 Absatz 1<sup>bis</sup>, 315 Absätze 2−5, 317 Absatz 1<sup>bis</sup>, 318 Absatz 2, 325 Absatz 2, 327 Absatz 5 und 336 Absätze 1 und 3 gelten auch für Verfahren, die bei Inkrafttreten der Änderung vom 17. März 2023 rechtshängig sind.
+
 ### 4. Titel: Referendum und Inkrafttreten
 
 #### Art. 408 <a id="art-408"></a>
@@ -3855,7 +4156,7 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 *Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 2008*[^1_koordination_der_zivilprozessordnung_m-1] *(neues KHG) oder die Zivilprozessordnung vom 19. Dezember 2008 (ZPO) zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die ZPO wie folgt geändert:*
 
-[^1_koordination_der_zivilprozessordnung_m-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43)).
+[^1_koordination_der_zivilprozessordnung_m-1]: [SR **732.44**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8560); in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43)).
 
 …[^1_koordination_der_zivilprozessordnung_m-2]
 
@@ -3865,13 +4166,13 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 *Unabhängig davon, ob das neue KHG*[^2_koordination_von_ziffer_19_des_anhangs-1] *oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Ziffer 19 des Anhangs 1 der ZPO gegenstandslos und das neue KHG wird gemäss Ziffer 20 des Anhangs 1 der ZPO geändert.*
 
-[^2_koordination_von_ziffer_19_des_anhangs-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43)).
+[^2_koordination_von_ziffer_19_des_anhangs-1]: [SR **732.44**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8560); in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43)).
 
 #### 3. Koordination mit der Änderung vom 19. Dezember 2008 des ZGB (Erwachsenenschutz, Personenrecht und Kindesrecht)
 
 *Unabhängig davon, ob die Änderung vom 19. Dezember 2008*[^3_koordination_mit_der_änderung_vom_19_d-1] *des ZGB (Erwachse**nenschutz, Personenrecht und Kindesrecht) oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleich**zei**tigem Inkrafttreten die ZPO wie folgt geändert:*
 
-[^3_koordination_mit_der_änderung_vom_19_d-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^3_koordination_mit_der_änderung_vom_19_d-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 …[^3_koordination_mit_der_änderung_vom_19_d-2]
 
