@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [915.1](915.1%20Verordnung%20%C3%BCber%20die%20landwirtschaftliche%E2%80%A6%20%28Landwirtschaftsberatungsverordnung%29.md) | Verordnung vom 3. November 2021 über die landwirtschaftliche und die bäuerlich-hauswirtschaftliche Beratung (Landwirtschaftsberatungsverordnung) |  | 2022-01-01 | 2022-01-01 ([AS 2021 684](https://fedlex.data.admin.ch/eli/oc/2021/684)) |
-| [915.7](915.7%20Verordnung%20%C3%BCber%20die%20landwirtschaftliche%20Forschung%20%28VLF%29.md) | Verordnung vom 23. Mai 2012 über die landwirtschaftliche Forschung (VLF) | VLF | 2013-01-01 | 2016-01-01 ([AS 2015 4019](https://fedlex.data.admin.ch/eli/oc/2015/673)) |
+| [915.7](915.7%20Verordnung%20%C3%BCber%20die%20landwirtschaftliche%20Forschung%20%28VLF%29.md) | Verordnung vom 6. November 2024 über die landwirtschaftliche Forschung (VLF) | VLF | 2025-01-01 | 2025-01-01 ([AS 2024 652](https://fedlex.data.admin.ch/eli/oc/2024/652)) |
