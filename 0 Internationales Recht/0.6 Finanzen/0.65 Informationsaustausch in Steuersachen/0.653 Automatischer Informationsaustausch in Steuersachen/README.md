@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -23,4 +23,3 @@
 | [0.653.255.4](0.653.255.4%20Briefwechsel%20mit%20Mauritius%20zur%20Anwendbarkeit%20des%20Amtshilfe%C3%BCbereinkommens%20auf%20fr%C3%BChere%E2%80%A6%20%282017%29.md) | Briefwechsel vom 1./28. Dezember 2017 zwischen der Schweiz und Mauritius zur Anwendbarkeit des Amtshilfeübereinkommens auf frühere Besteuerungszeiträume |  | 2018-01-01 | 2018-01-01 ([AS 2018 251](https://fedlex.data.admin.ch/eli/oc/2018/39)) |
 | [0.653.259.8](0.653.259.8%20Briefwechsel%20mit%20Norwegen%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26. Oktober/13. Dezember 2016 zwischen der Schweiz und Norwegen über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 5291](https://fedlex.data.admin.ch/eli/oc/2016/835)) |
 | [0.653.261.4](0.653.261.4%20Briefwechsel%20mit%20Neuseeland%20zur%20Anwendbarkeit%20des%20Amtshilfe%C3%BCbereinkommens%20auf%20fr%C3%BChere%E2%80%A6%20%282017%29.md) | Briefwechsel vom 13./15. Dezember 2017 zwischen der Schweiz und Neuseeland zur Anwendbarkeit des Amtshilfeübereinkommens auf frühere Besteuerungszeiträume |  | 2018-01-01 | 2018-01-01 ([AS 2018 255](https://fedlex.data.admin.ch/eli/oc/2018/40)) |
-| [0.653.268.9](0.653.268.9%20Abkommen%20mit%20der%20Republik%20Singapur%20%C3%BCber%20den%20automatischen%20Informationsaustausch%E2%80%A6%20%282017%29.md) | Abkommen vom 17. Juli 2017 zwischen der Schweizerischen Eidgenossenschaft und der Republik Singapur über den automatischen Informationsaustausch über Finanzkonten zur Förderung der Steuerehrlichkeit bei internationalen Sachverhalten (mit vereinbarter Niederschrift und Anhängen) |  | 2018-01-01 | 2019-08-01 ([AS 2019 2591](https://fedlex.data.admin.ch/eli/oc/2019/481)) |
