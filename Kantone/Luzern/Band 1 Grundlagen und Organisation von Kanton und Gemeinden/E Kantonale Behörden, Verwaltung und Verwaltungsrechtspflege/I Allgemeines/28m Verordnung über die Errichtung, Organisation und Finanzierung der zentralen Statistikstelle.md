@@ -3,7 +3,7 @@ canton: "LU"
 nr: "28m"
 title: "Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle"
 link: "https://srl.lu.ch/app/de/texts_of_law/28m"
-version_date: "2023-12-31"
+version_date: "2025-01-01"
 type: "Verordnung"
 adopted: "2007-06-15"
 in_force_since: "2008-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle
 
-vom 15.06.2007 (Stand 31.12.2023)
+vom 15.06.2007 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -45,6 +45,7 @@ beschliesst:
 - a. die Aufgaben der kantonalen Statistik gemäss § 4 des Statistikgesetzes,
 - b. die Koordination, die Durchführung und die Qualitätskontrolle der Registerharmonisierung und die Führung der kantonalen Register gemäss § 2 des Gesetzes über die Harmonisierung amtlicher Register (Registergesetz) vom 25. Mai 2009[^art_2a-1],
 - c. die Berechnung der Finanzausgleichsleistungen gemäss § 1 Absatz 2 der Verordnung über den Finanzausgleich vom 3. Dezember 2002[^art_2a-2],
+- d. die Berechnung der Verteilung des Gemeindeanteils am Ertrag der Mindestbesteuerung grosser Unternehmensgruppen auf die Einwohnergemeinden.
 
 [^art_2a-1]: SRL Nr. [25](https://srl.lu.ch/data/25/de)
 [^art_2a-2]: SRL Nr. [611](https://srl.lu.ch/data/611/de)
@@ -236,3 +237,4 @@ G 2007 208
 | 27.11.2018 | 01.01.2019 | § 11 Abs. 2 | geändert | G 2018-098 |
 | 27.11.2018 | 01.01.2019 | § 12 Abs. 2 | aufgehoben | G 2018-098 |
 | 19.12.2023 | 31.12.2023 | § 10 Abs. 1 | geändert | G 2023-108 |
+| 12.11.2024 | 01.01.2025 | § 2a Abs. 1, d. | eingefügt | G 2024-075 |
