@@ -2,9 +2,9 @@
 canton: "GL"
 nr: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
-short: "Sozialhilfegesetz"
+short: "Sozialhilfegesetz; SHG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.3"
-version_date: "2023-01-01"
+version_date: "2025-01-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-06-01"
@@ -13,9 +13,9 @@ source_format: "lexwork"
 
 # Gesetz über die öffentliche Sozialhilfe
 
-(Sozialhilfegesetz)
+(Sozialhilfegesetz; SHG)
 
-Vom 07.05.1995 (Stand 01.01.2023)
+Vom 07.05.1995 (Stand 01.01.2025)
 
 Die Landsgemeinde,
 
@@ -51,7 +51,7 @@ beschliesst:
 
 <sup>2</sup> Die Sozialhilfe ist nur so lange zu gewähren, bis die Hilfesuchenden wirtschaftlich und sozial wieder selbstständig sind.
 
-<sup>3</sup> Sie umfasst die Sicherung einer menschenwürdigen Existenz der Hilfe suchenden, unabhängig von den Ursachen der Notlage, von Alter, Geschlecht, Religion oder Staatsangehörigkeit.
+<sup>3</sup> Sie umfasst die Sicherung einer menschenwürdigen Existenz, unabhängig von den Ursachen der Notlage, von Alter, Geschlecht, Religion oder Staatsangehörigkeit.
 
 ### Art. 4 Grundsätze der Hilfeleistung <a id="art-4"></a>
 
@@ -107,7 +107,7 @@ beschliesst:
 
 ### Art. 6c Ansprüche unterstützter Personen <a id="art-6c"></a>
 
-<sup>1</sup> Stehen der unterstützten Person Ansprüche gegenüber Dritten zu, so gelten diese im Umfang der für sie erbrachten Leistungen als an die Gemeinde abgetreten. Artikel 26 Absätze 2–4 gelten sinngemäss.
+<sup>1</sup> Stehen der unterstützten Person Ansprüche gegenüber Dritten zu, so gelten diese im Umfang der für sie erbrachten Leistungen als an den Kanton abgetreten. Artikel 26 Absätze 2–4 gelten sinngemäss.
 
 ### Art. 7–8 … <a id="art-7"></a> <a id="art-8"></a>
 
@@ -121,15 +121,17 @@ beschliesst:
 
 #### Art. 11 Zuständiges Departement <a id="art-11"></a>
 
-<sup>1</sup> Das zuständige Departement übt die Aufsicht über Heime und heimähnliche Einrichtungen aus, insbesondere über Alters-, Pflege- und Behindertenheime. Vorbehalten bleiben die Zuständigkeiten gemäss der Bildungs- und der Gesundheitsgesetzgebung.
+<sup>1</sup> Der Regierungsrat bezeichnet das für die Aufsicht über Heime und heimähnliche Einrichtungen zuständige Departement.
 
-<sup>2</sup> Es beaufsichtigt den Vollzug der Sozialhilfe und ist Beschwerdeinstanz gemäss Artikel 54.
+<sup>2</sup> Das zuständige Departement beaufsichtigt den Vollzug der Sozialhilfe und ist Beschwerdeinstanz gemäss Artikel 54.
 
-#### Art. 12 Stützpunkte, Vollzugsorgane <a id="art-12"></a>
+<sup>3</sup> Vorbehalten bleiben die Zuständigkeiten gemäss der Bildungs-, der Gesundheits- und der Pflege- und Betreuungsgesetzgebung.
 
-<sup>1</sup> In jeder Gemeinde besteht ein Stützpunkt zur Erbringung eines Grundangebots der öffentlichen Sozialhilfe. Das zuständige Departement bestimmt dieses Grundangebot.
+#### Art. 12 Vollzugsorgane <a id="art-12"></a>
 
-<sup>2</sup> Der Regierungsrat bezeichnet die Vollzugsorgane in der Zentralverwaltung und in den Stützpunkten.
+<sup>1</sup> …
+
+<sup>2</sup> Der Regierungsrat bezeichnet die Vollzugsorgane.
 
 #### Art. 13 … <a id="art-13"></a>
 
@@ -159,15 +161,17 @@ beschliesst:
 
 ## 3. Sozialhilfeleistungen
 
-### 3.1. Vorbeugende Massnahmen
+### 3.1. Präventive Massnahmen
 
-#### Art. 17 Vorbeugende Hilfe <a id="art-17"></a>
+#### Art. 17 Präventive Hilfe <a id="art-17"></a>
 
-<sup>1</sup> Die vorbeugende Hilfe dient zur Abwendung sozialer Notlagen sowie zur Bekämpfung der Ursachen derselben.
+<sup>1</sup> Die präventive Hilfe dient zur Abwendung sozialer Notlagen sowie zur Bekämpfung der Ursachen derselben.
 
-<sup>2</sup> Die vorbeugende Hilfe erfolgt durch Information, Beratung oder Schulung, durch allgemeine Öffentlichkeitsarbeit sowie durch Beiträge.
+<sup>2</sup> Die präventive Hilfe erfolgt durch aufsuchende Sozialarbeit in den Gemeinden, Information, Beratung oder Schulung, durch allgemeine Öffentlichkeitsarbeit sowie durch Beiträge.
 
-<sup>3</sup> Der Kanton koordiniert die vorbeugende Hilfe der öffentlichen und privaten Organisationen.
+<sup>3</sup> Der Kanton koordiniert die präventive Hilfe der öffentlichen und privaten Organisationen.
+
+<sup>4</sup> Der Kanton und die Gemeinden fördern präventive Massnahmen im Rahmen ihrer Zuständigkeiten.
 
 #### Art. 18 … <a id="art-18"></a>
 
@@ -177,7 +181,7 @@ beschliesst:
 
 <sup>1</sup> Wer sich in einer Notlage befindet, kann bei der zuständigen Sozialhilfestelle um persönliche Hilfe nachsuchen.
 
-<sup>2</sup> Die zuständige Stelle gewährt die persönliche Hilfe selbst oder vermittelt die Dienstleistungen anderer öffentlicher oder privater Institutionen.
+<sup>2</sup> Diese gewährt die persönliche Hilfe selbst oder vermittelt die Dienstleistungen anderer öffentlicher oder privater Institutionen.
 
 <sup>3</sup> Die persönliche Hilfe ist durch geeignetes Personal zu erbringen. Sie ist in der Regel an kein bestimmtes Verfahren gebunden und kostenlos, sofern keine speziellen Behandlungen und Abklärungen durch Dritte notwendig sind.
 
@@ -233,7 +237,7 @@ beschliesst:
 
 <sup>2</sup> Art und Dauer der Unterbringung, Betreuung und Zugang zum Arbeitsmarkt bestimmen sich aufgrund des Verfahrensstands, des Status sowie des Verhaltens der betreffenden Person.
 
-<sup>3</sup> Die um Sozial- und Nothilfe ansuchenden ausländischen Personen haben insbesondere ihren Mitwirkungspflichten im Asylverfahren nach zukommen und die Anordnungen der zuständigen Behörden zu befolgen.
+<sup>3</sup> Die um Sozial- und Nothilfe ansuchenden ausländischen Personen haben insbesondere ihren Mitwirkungspflichten im Asylverfahren nachzukommen und die Anordnungen der zuständigen Behörden zu befolgen.
 
 <sup>4</sup> Der Regierungsrat erlässt die nötigen Ausführungsvorschriften, namentlich über die Zuständigkeiten, die Platzierung, die Unterbringung und Betreuung, die Gesundheitsversorgung, die Ausbildung und Beschäftigung sowie den Zugang zum Arbeitsmarkt.
 
@@ -311,7 +315,7 @@ beschliesst:
 
 <sup>1</sup> Die Unterstützungspflicht von Verwandten unterstützter Personen richtet sich nach den Bestimmungen des ZGB.
 
-<sup>2</sup> Der Kanton kann den Anspruch auf Unterstützung bei den Verwandten geltend machen. In Bezug auf die ungedeckten Kosten der stationären Betreuung in Alters- und Pflegeheimen steht diese Befugnis der pflichtigen Gemeinde (Art. 6a) zu; die Gemeinden können dem Kanton entsprechende Mandate erteilen. Die Auswirkungen auf die Betroffenen sind jeweils angemessen zu berücksichtigen.
+<sup>2</sup> Der Kanton kann den Anspruch auf Unterstützung bei den Verwandten geltend machen. Die Auswirkungen auf die Betroffenen sind jeweils angemessen zu berücksichtigen.
 
 <sup>3</sup> In Streitfällen ist Klage beim nach Artikel 329 ZGB zuständigen Gericht einzureichen.
 
@@ -327,9 +331,9 @@ beschliesst:
 
 #### Art. 33 Geltendmachung des Anspruchs, Verjährung <a id="art-33"></a>
 
-<sup>1</sup> Rückerstattungen sind mittels anfechtbarer Verfügung geltend zu machen.
+<sup>1</sup> Rückerstattungsforderungen sind mit anfechtbarer Verfügung geltend zu machen.
 
-<sup>2</sup> Rückerstattungsforderungen unterliegen keiner Zinspflicht, ausgenommen bei unrechtmässigem Bezug.
+<sup>2</sup> Sie unterliegen keiner Zinspflicht, ausgenommen bei unrechtmässigem Bezug.
 
 <sup>3</sup> Der Rückerstattungsanspruch erlischt gegenüber der unterstützten Person innert 15 Jahren, gegenüber den Erben innert 20 Jahren seit dem letzten Bezug der Hilfe.
 
@@ -359,7 +363,7 @@ beschliesst:
 
 <sup>2</sup> Diese Stelle leistet auf Gesuch hin bei der Vollstreckung des Unterhaltsanspruches in geeigneter Weise Inkassohilfe (Art. 131 Abs. 1 und 290 ZGB).
 
-<sup>3</sup> Sie richtet auf begründetes Gesuch hin der erziehungsberechtigten Person Vorschüsse für den Unterhalt des Kindes aus, wenn Vater oder Mutter oder beide ihrer Unterhaltspflicht nicht nachkommen (Art. 293 Abs. 2 ZGB).
+<sup>3</sup> Sie richtet auf begründetes Gesuch hin Vorschüsse für den Unterhalt des Kindes aus, wenn Vater oder Mutter oder beide ihrer Unterhaltspflicht nicht nachkommen (Art. 293 Abs. 2 ZGB).
 
 <sup>4</sup> Der Landrat erlässt eine Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen[^art_36-1]. Er regelt insbesondere Gegenstand, Umfang, Voraussetzungen, Verfahren, Kostentragung und Gebührenerhebung.
 
@@ -417,19 +421,19 @@ beschliesst:
 
 #### Art. 40 Wirtschaftliche Hilfe <a id="art-40"></a>
 
-<sup>1</sup> Der Kanton sorgt für rasche und genügende Sozialhilfe für suchtgefährdete und suchtkranke Hilfesuchende und ihre Angehörigen. Er kann mit aussen stehenden Beratungsstellen zusammenarbeiten.
+<sup>1</sup> Der Kanton sorgt für rasche und genügende Sozialhilfe für suchtgefährdete und suchtkranke Hilfesuchende und ihre Angehörigen. Er kann mit aussenstehenden Beratungsstellen zusammenarbeiten.
 
-<sup>2</sup> Der Kanton trägt die Kosten für anerkannte ambulante und stationäre Entzugsbehandlungen, Entzugstherapien und Nachbehandlungen, soweit sie von den Suchterkrankten nicht selber getragen werden können.
+<sup>2</sup> Der Kanton trägt auf Gesuch hin die Kosten für anerkannte ambulante und stationäre Entzugsbehandlungen, Entzugstherapien und Nachbehandlungen, soweit sie von den Suchterkrankten nicht selber getragen werden können.
 
 #### Art. 41 Beratung, Betreuung, Beiträge <a id="art-41"></a>
 
-<sup>1</sup> Der Kanton koordiniert die Tätigkeiten der Suchthilfe mit aussen stehenden Beratungsstellen. Er arbeitet dabei mit anderen Kantonen zusammen.
+<sup>1</sup> Der Kanton koordiniert die Tätigkeiten der Suchthilfe mit aussenstehenden Beratungsstellen. Er arbeitet dabei mit anderen Kantonen zusammen.
 
 <sup>2</sup> Der Kanton betreibt Beratungs- und Betreuungseinrichtungen für Suchterkrankte oder Suchtgefährdete. Er kann diese Aufgaben gemeinnützigen Institutionen übertragen.
 
-<sup>3</sup> Der Kanton kann öffentlichen oder privaten gemeinnützigen Institutionen der Suchthilfe Beiträge gewähren.
+<sup>3</sup> Der Kanton kann öffentlichen oder privaten gemeinnützigen Institutionen der Suchthilfe Beiträge gewähren. Sie können mit Auflagen und Bedingungen verbunden werden.
 
-<sup>4</sup> Beiträge an Heime und heimähnliche Einrichtungen richten sich nach den Artikeln 50 und 51. Die Beiträge können mit Auflagen und Bedingungen verbunden werden.
+<sup>4</sup> …
 
 ## 5. Aus- und Weiterbildung
 
@@ -437,7 +441,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat fördert die Aus- und Weiterbildung der im Bereich der Sozialhilfe Tätigen. Er kann dafür Beiträge gewähren.
 
-<sup>2</sup> Der Regierungsrat erstellt eine Liste der als beitragsberechtigt anerkannten Ausbildungen. Er kann mit ausserkantonalen Ausbildungsinstitutionen Vereinbarungen über Aufnahme und Kostenbeteiligung von Glarner Schülerinnen und Schülern treffen.
+<sup>2</sup> Der Regierungsrat erstellt eine Liste der als beitragsberechtigt anerkannten Ausbildungen. Er kann mit ausserkantonalen Ausbildungsinstitutionen Vereinbarungen über Aufnahme und Kostenbeteiligung von Glarner Studierenden treffen.
 
 ## 6. Heimaufsicht
 
@@ -487,15 +491,13 @@ beschliesst:
 
 <sup>1</sup> Soweit dieses Gesetz keine abweichenden Bestimmungen enthält, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz.
 
-### Art. 53 Gesuch <a id="art-53"></a>
-
-<sup>1</sup> Ein Gesuch ist beim örtlich zuständigen Stützpunkt gemäss Artikel 13 einzureichen.
-
-<sup>2</sup> Jede kantonale oder kommunale Behörde oder Verwaltungsstelle ist verpflichtet, hilfesuchende Personen auf die Möglichkeiten eines Unterstützungsgesuches hinzuweisen.
+### Art. 53 … <a id="art-53"></a>
 
 ### Art. 54 Rechtsschutz <a id="art-54"></a>
 
 <sup>1</sup> Gegen Verfügungen der dem zuständigen Departement nachgeordneten Verwaltungsbehörden kann bei der verfügenden Stelle innert 30 Tagen Einsprache erhoben werden.
+
+<sup>1a</sup> Bei Verfügungen zu Leistungseinstellungen kann die Einspracheinstanz dem Rechtsmittel die aufschiebende Wirkung aus wichtigen Gründen entziehen.
 
 <sup>2</sup> Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz.
 
@@ -696,3 +698,32 @@ SBE VI/1 59
 | 05.09.2021 | 01.01.2023 | Art. 39d Abs. 1 | geändert | SBE 2022 53 |
 | 05.09.2021 | 01.01.2023 | Art. 43 Abs. 1 | geändert | SBE 2022 53 |
 | 05.09.2021 | 01.01.2023 | Art. 51a | aufgehoben | SBE 2022 53 |
+| 05.05.2024 | 01.01.2025 | Erlasstitel | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 3 Abs. 3 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 6c Abs. 1 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 11 Abs. 1 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 11 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 11 Abs. 3 | eingefügt | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 12 | Sachüberschrift geänd. | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 12 Abs. 1 | aufgehoben | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 12 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Titel 3.1. | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 17 | Sachüberschrift geänd. | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 17 Abs. 1 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 17 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 17 Abs. 3 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 17 Abs. 4 | eingefügt | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 19 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 24a Abs. 3 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 31 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 33 Abs. 1 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 33 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 36 Abs. 3 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 40 Abs. 1 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 40 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 41 Abs. 1 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 41 Abs. 3 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 41 Abs. 4 | aufgehoben | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 42 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 53 | aufgehoben | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 54 Abs. 1a | eingefügt | SBE 2024 27 |
