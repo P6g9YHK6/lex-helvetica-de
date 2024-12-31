@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [3.2218](3.2218%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20und%20Kostenbeteiligung%20zwischen%20Kanton%20und%20Gemeinden%E2%80%A6%20%28EKoR%29.md) | Reglement über die Entschädigung und Kostenbeteiligung zwischen Kanton und Gemeinden im Steuerwesen | EKoR | 2015-01-01 | 2019-01-01 |
 | [3.2219](3.2219%20Reglement%20%C3%BCber%20den%20allgemeinen%20Steuerbezug%20und%20das%20Abrechnungsverfahren%20%28Steuerbezugsreglement%2C%20BezR%29.md) | Reglement über den allgemeinen Steuerbezug und das Abrechnungsverfahren | Steuerbezugsreglement, BezR | 2019-01-01 | 2025-01-01 |
 | [3.2225](3.2225%20Reglement%20%C3%BCber%20die%20elektronische%20Einreichung%20der%20Steuererkl%C3%A4rung%20und%20die%20elektronische%20Aufbewahrung%E2%80%A6.md) | Reglement über die elektronische Einreichung der Steuererklärung und die elektronische Aufbewahrung und Archivierung von Steuerakten |  | 2022-01-01 | 2025-01-01 |
+| [3.2227](3.2227%20Reglement%20%C3%BCber%20die%20Sch%C3%A4tzung%2C%20die%20Festlegung%20der%20Eigenmiet%E2%80%A6%20%28Sch%C3%A4tzungsreglement%2C%20Sch%C3%A4R%29.md) | Reglement über die Schätzung, die Festlegung der Eigenmiet- und Steuerwerte sowie das Bewertungsverfahren für nichtlandwirtschaftliche Grundstücke | Schätzungsreglement, SchäR | 2025-01-01 | 2025-01-01 |
