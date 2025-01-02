@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,6 @@
 | [161.4](161.4%20Verordnung%20%C3%BCber%20die%20Schlichtungsbeh%C3%B6rden.md) | Verordnung über die Schlichtungsbehörden |  | 2011-01-01 | 2025-01-03 ([ZG 2025/004](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3156/pdf_file)) |
 | [161.5](161.5%20Verordnung%20%C3%BCber%20das%20Zwangsmassnahmengericht%20%28VO%20ZMG%29.md) | Verordnung über das Zwangsmassnahmengericht | VO ZMG | 2025-01-01 | 2025-01-01 ([ZG 2024/071](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3139/pdf_file)) |
 | [161.7](161.7%20Verordnung%20%C3%BCber%20die%20Kosten%20in%20der%20Zivil-%20und%20Strafrechtspflege%20%28Kostenverordnung%20Obergericht%2C%20KoV%20OG%29.md) | Verordnung über die Kosten in der Zivil- und Strafrechtspflege | Kostenverordnung Obergericht, KoV OG | 1996-01-01 | 2022-01-01 ([ZG 2021/066](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2890/pdf_file)) |
-| [161.73](161.73%20Verordnung%20%C3%BCber%20die%20R%C3%BCckzahlung%20von%20Kosten%20in%20Zivil-%20und%20Strafverfahren%20%28R%C3%BCckzahlungsverordnung%29.md) | Verordnung über die Rückzahlung von Kosten in Zivil- und Strafverfahren | Rückzahlungsverordnung | 2006-01-28 | 2012-01-01 |
 | [161.76](161.76%20Verordnung%20%C3%BCber%20die%20Zeichnungs-%20und%20Anweisungsberechtigung%20in%20der%20Zivil-%20und%20Strafrechtspflege.md) | Verordnung über die Zeichnungs- und Anweisungsberechtigung in der Zivil- und Strafrechtspflege |  | 2008-05-01 | 2008-05-01 ([ZG 29/144](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/386/pdf_file)) |
 | [161.811](161.811%20Kantonsratsbeschluss%20betreffend%20Festsetzung%20der%20Zahl%20der%20Voll%C3%A4mter%20und%20Teil%C3%A4mter%20%28inklusive%E2%80%A6.md) | Kantonsratsbeschluss betreffend Festsetzung der Zahl der Vollämter und Teilämter (inklusive Beschäftigungsgrade) im Obergericht für die Amtsperiode 2025–2030 |  | 2006-04-07 | 2025-01-01 ([ZG 2024/005](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3072/pdf_file)) |
 | [161.812](161.812%20Kantonsratsbeschluss%20betreffend%20Festsetzung%20der%20Zahl%20der%20Mitglieder%20und%20Ersatzmitglieder%20sowie%E2%80%A6.md) | Kantonsratsbeschluss betreffend Festsetzung der Zahl der Mitglieder und Ersatzmitglieder sowie der Zahl der Vollämter und Teilämter (inklusive Beschäftigungsgrade) im Kantonsgericht und im Strafgericht für die Amtsperiode 2025–2030 |  | 2006-03-30 | 2025-01-01 ([ZG 2024/006](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3073/pdf_file)) |
