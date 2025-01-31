@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 107](https://img.shields.io/badge/Erlasse-107-A3261F)
+![Erlasse: 108](https://img.shields.io/badge/Erlasse-108-A3261F)
 
 ## Erlasse
 
@@ -108,6 +108,7 @@
 | [546g](546g%20Promotionsordnung%20der%20Fakult%C3%A4t%20f%C3%BCr%20Gesundheitswissenschaften%20und%20Medizin%20der%20Universit%C3%A4t%E2%80%A6%20%28Dr.%20med.%29.md) | Promotionsordnung der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat in Humanmedizin (Dr. med.) |  | 2022-02-01 | 2024-08-01 ([LU 2024-020](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2834/pdf_file)) |
 | [546h](546h%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20CAS%20%C2%ABRehabilitationsmanagement%C2%BB%20der%20Universit%C3%A4t%20Luzern%E2%80%A6.md) | Reglement über den Zertifikatslehrgang CAS «Rehabilitationsmanagement» der Universität Luzern in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum, der Schweizerischen Unfallversicherungsanstalt und dem Luzerner Kantonsspital |  | 2023-08-01 | 2025-02-01 ([LU 2025-008](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2940/pdf_file)) |
 | [546i](546i%20Organisationsreglement%20f%C3%BCr%20das%20Zentrum%20f%C3%BCr%20Gesundheit%2C%20Politik%E2%80%A6%20%28CHPE%2C%20Organisationsreglement%20CHPE%29.md) | Organisationsreglement für das Zentrum für Gesundheit, Politik und Ökonomie bzw. Center for Health, Policy, and Economics (CHPE) | Organisationsreglement CHPE | 2025-02-01 | 2025-02-01 ([LU 2025-009](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2941/pdf_file)) |
+| [546j](546j%20Organisationsreglement%20f%C3%BCr%20das%20Zentrum%20f%C3%BCr%20Rehabilitation%20in%20globalen%20Gesundheitssystemen.md) | Organisationsreglement für das Zentrum für Rehabilitation in globalen Gesundheitssystemen |  | 2025-02-01 | 2025-02-01 ([LU 2025-013](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2945/pdf_file)) |
 | [546k](546k%20Organisationsreglement%20f%C3%BCr%20das%20Zentrum%20f%C3%BCr%20Hausarztmedizin%20und%20Community%20Care.md) | Organisationsreglement für das Zentrum für Hausarztmedizin und Community Care |  | 2025-02-01 | 2025-02-01 ([LU 2025-010](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2942/pdf_file)) |
 | [546l](546l%20Organisationsreglement%20f%C3%BCr%20das%20Competence%20Center%20for%20Health%20Data%20Science.md) | Organisationsreglement für das Competence Center for Health Data Science |  | 2025-02-01 | 2025-02-01 ([LU 2025-011](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2943/pdf_file)) |
 | [546m](546m%20Organisationsreglement%20f%C3%BCr%20das%20Competence%20Center%20for%20Learning%20Health%20Systems.md) | Organisationsreglement für das Competence Center for Learning Health Systems |  | 2025-02-01 | 2025-02-01 ([LU 2025-012](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2944/pdf_file)) |
