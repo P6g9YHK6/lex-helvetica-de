@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -26,4 +26,3 @@
 | [415.439.4](415.439.4%20Geb%C3%BChrenverordnung%20f%C3%BCr%20das%20Zentrum%20f%C3%BCr%20Reisemedizin%20am%20Institut%20f%C3%BCr%20Epidemiologie%2C%20Biostatistik%E2%80%A6.md) | Gebührenverordnung für das Zentrum für Reisemedizin am Institut für Epidemiologie, Biostatistik und Prävention der Universität Zürich |  | 1994-04-01 | 2020-04-01 |
 | [415.439.5](415.439.5%20Geb%C3%BChrenverordnung%20f%C3%BCr%20das%20Zentrum%20f%C3%BCr%20Zahnmedizin%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Gebührenverordnung für das Zentrum für Zahnmedizin der Universität Zürich |  | 2002-08-01 | 2018-12-01 |
 | [415.439.6](415.439.6%20Geb%C3%BChrenverordnung%20f%C3%BCr%20das%20Psychotherapeutische%20Zentrum%20des%20Psychologischen%20Instituts%E2%80%A6.md) | Gebührenverordnung für das Psychotherapeutische Zentrum des Psychologischen Instituts der Universität Zürich |  | 2011-03-01 | 2025-01-01 |
-| [415.439.7](415.439.7%20Geb%C3%BChrenverordnung%20f%C3%BCr%20das%20Institut%20f%C3%BCr%20Medizinische%20Molekulargenetik%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Gebührenverordnung für das Institut für Medizinische Molekulargenetik der Universität Zürich |  | 2020-03-01 | 2020-03-01 |
