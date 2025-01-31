@@ -4,7 +4,7 @@ nr: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 short: "Kantonale Ergänzungsleistungsverordnung, KELV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.2"
-version_date: "2024-08-01"
+version_date: "2025-02-01"
 type: "Verordnung"
 adopted: "2007-11-27"
 in_force_since: "1990-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Ergänzungsleistungsverordnung, KELV)
 
-Vom 27.11.2007 (Stand 01.08.2024)
+Vom 27.11.2007 (Stand 01.02.2025)
 
 Der Regierungsrat,
 
@@ -40,6 +40,12 @@ verordnet:
 <sup>1</sup> Bei Aufenthalt in einem Alters- und Pflegeheim oder in einer Einrichtung für Menschen mit Behinderung werden als Beiträge pro Jahr für persönliche Auslagen 5448 Franken anerkannt.
 
 <sup>2</sup> Für Kinder und Jugendliche werden die persönlichen Auslagen gemäss Anhang 1 bis maximal 5448 Franken pro Jahr bedarfsgerecht festgesetzt (Nebenkostenbudget).
+
+## 1a. Leistungen bei ambulanter Leistungserbringung
+
+### Art. 2a Begrenzung der Kosten ambulanter Leistungserbringung <a id="art-2a"></a>
+
+<sup>1</sup> Bei ambulanten Leistungserbringungen gelangen höchstens die Ansätze gemäss Anhang 1 zur Anrechnung.
 
 ## 2. Krankheits- und Behinderungskosten
 
@@ -261,20 +267,22 @@ verordnet:
 
 ### Art. A1-1 Stationäre Unterbringung in Alters- und Pflegeheimen
 
-<sup>1</sup> Die maximalen täglichen EL-Beiträge sind:
+<sup>1</sup> …
 
-- a. APG · 135.80 Franken;
-- a1. APGN · 134.00 Franken;
-- a2. APH Salem · 132.00 Franken;
-- a3. AH Schwanden, APH Linthal und APH Elm · 131.00 Franken;
-- a4. Pflegeabteilung Schwanden · 140.00 Franken;
-- a5. Wohngruppen Schwanden · 150.00 Franken;
-- b. Betreuung, nicht kassenpflichtige Leistungen (N-KLV) · 36.00 Franken;
-- c. KLV (Pflege)
-  - 1. Stufe 1 · 4.75 Franken;
-  - 2. Stufe 2 · 22.60 Franken;
-  - 3. ab Stufe 3 · 23.00 Franken.
-  - 4. …
+<sup>1a</sup> Die maximalen täglichen EL-Beiträge sind[^art_a1_1_stationäre_unterbringung_in_alt-1]:
+
+| EL-Maxima in Franken | APGS | APG | Salem | APGN |
+|---|---|---|---|---|
+| Pension | 139.00 | 140.42 | 132.00 | 139.00 |
+| Pension Pflegeabteilung Schwanden | 148.00 |  |  |  |
+| Pension Wohngruppe Schwanden / Demenz | 158.00 |  |  |  |
+| Pension Salem Hospiz |  |  | 157.85 |  |
+| Betreuung | 36.00 | 34.66 | 36.80 | 34.30 |
+| Betreuung Salem Hospiz |  |  | 64.80 |  |
+| Pflege |  |  |  |  |
+| Pflegestufe 1 | 3.54 | 2.84 | 1.85 | 3.58 |
+| Pflegestufe 2 | 18.95 | 16.93 | 14.05 | 19.07 |
+| ab Pflegestufe 3 | 23.00 | 23.00 | 23.00 | 23.00 |
 
 <sup>2</sup> Dabei gilt:
 
@@ -282,18 +290,9 @@ verordnet:
 - 2. Die Beiträge für die Pension und die Betreuungs- und N-KLV werden anhand des Landesindexes der Konsumentenpreise indexiert (100 Punkte, Basis Dezember 2010). Eine Anpassung erfolgt bei einer Veränderung um mehr als fünf Punkte des Standes per Ende Oktober jeweils auf den 1. Januar des Folgejahres.
 - 3. Beiträge an die berechtigten Pflegekosten werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG).
 
-### Art. A1-1a Stationäre Unterbringung im Hospiz
+[^art_a1_1_stationäre_unterbringung_in_alt-1]: Es werden folgende Abkürzungen verwendet: Für die Alters- und Pflegeheime Glarus Süd: APGS, für die Alters- und Pflegeheime Glarus: APG und für die Alters- und Pflegeheime Glarus Nord: APGN.
 
-<sup>1</sup> Die maximalen täglichen EL-Beiträge bei einem Aufenthalt im Hospiz des Alters- und Pflegeheims Salem für die Zeit vom 1. August bis Ende 2024 betragen:
-
-- a. Pension · 157.85 Franken;
-- b. Betreuung, nicht kassenpflichtige Leistungen (N-KLV) · 64.80 Franken;
-- c. KLV (Pflege)
-  - 1. Stufe 1 · 4.75 Franken;
-  - 2. Stufe 2 · 22.60 Franken;
-  - 3. ab Stufe 3 · 23.00 Franken.
-
-<sup>2</sup> Beiträge an die berechtigten Pflegekosten gemäss Artikel A1-1 Absatz 2 Ziffer 3 werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG).
+### Art. A1-1a …
 
 ### Art. A1-2 Betreuung von Kindern und Jugendlichen
 
@@ -314,6 +313,14 @@ verordnet:
 - b. ab dem 12. Altersjahr · max. 454 Franken.
 
 <sup>4</sup> Die Wochenpflege wird pro Tag vergütet. Bei regelmässigem Aufenthalt an fünf Tagen pro Woche erfolgt die Vergütung für 20 Tage. Bei Dauerpflege werden pauschal 30 Tage vergütet.
+
+### Art. A1-3 Ambulante Leistungserbringung
+
+<sup>1</sup> Die EL-Beiträge pro Stunde entsprechen den jeweiligen Restkosten, maximal jedoch:
+
+- a. Pflegeleistungen · 15.35 Franken
+- b. hauswirtschaftliche Leistungen · 41.64 Franken
+- c. Betreuungsleistungen · 38.82 Franken
 
 ## A2.
 
@@ -493,3 +500,9 @@ SBE X/6 414
 | 04.07.2024 | 01.08.2024 | Art. A1-1a Abs. 1 | geändert | SBE 2024 16 |
 | 04.07.2024 | 01.08.2024 | Art. A1-1a Abs. 1, a. | geändert | SBE 2024 16 |
 | 04.07.2024 | 01.08.2024 | Art. A1-1a Abs. 1, b. | geändert | SBE 2024 16 |
+| 07.01.2025 | 01.02.2025 | Titel 1a. | eingefügt | SBE 2025 1 |
+| 07.01.2025 | 01.02.2025 | Art. 2a | eingefügt | SBE 2025 1 |
+| 07.01.2025 | 01.02.2025 | Art. A1-1 Abs. 1 | aufgehoben | SBE 2025 1 |
+| 07.01.2025 | 01.02.2025 | Art. A1-1 Abs. 1a | eingefügt | SBE 2025 1 |
+| 07.01.2025 | 01.02.2025 | Art. A1-1a | aufgehoben | SBE 2025 1 |
+| 07.01.2025 | 01.02.2025 | Art. A1-3 | eingefügt | SBE 2025 1 |
