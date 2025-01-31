@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 104](https://img.shields.io/badge/Erlasse-104-A3261F)
+![Erlasse: 105](https://img.shields.io/badge/Erlasse-105-A3261F)
 
 ## Erlasse
 
@@ -108,6 +108,7 @@
 | [546g](546g%20Promotionsordnung%20der%20Fakult%C3%A4t%20f%C3%BCr%20Gesundheitswissenschaften%20und%20Medizin%20der%20Universit%C3%A4t%E2%80%A6%20%28Dr.%20med.%29.md) | Promotionsordnung der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat in Humanmedizin (Dr. med.) |  | 2022-02-01 | 2024-08-01 ([LU 2024-020](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2834/pdf_file)) |
 | [546h](546h%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20CAS%20%C2%ABRehabilitationsmanagement%C2%BB%20der%20Universit%C3%A4t%20Luzern%E2%80%A6.md) | Reglement über den Zertifikatslehrgang CAS «Rehabilitationsmanagement» der Universität Luzern in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum, der Schweizerischen Unfallversicherungsanstalt und dem Luzerner Kantonsspital |  | 2023-08-01 | 2025-02-01 ([LU 2025-008](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2940/pdf_file)) |
 | [546i](546i%20Organisationsreglement%20f%C3%BCr%20das%20Zentrum%20f%C3%BCr%20Gesundheit%2C%20Politik%E2%80%A6%20%28CHPE%2C%20Organisationsreglement%20CHPE%29.md) | Organisationsreglement für das Zentrum für Gesundheit, Politik und Ökonomie bzw. Center for Health, Policy, and Economics (CHPE) | Organisationsreglement CHPE | 2025-02-01 | 2025-02-01 ([LU 2025-009](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2941/pdf_file)) |
+| [546k](546k%20Organisationsreglement%20f%C3%BCr%20das%20Zentrum%20f%C3%BCr%20Hausarztmedizin%20und%20Community%20Care.md) | Organisationsreglement für das Zentrum für Hausarztmedizin und Community Care |  | 2025-02-01 | 2025-02-01 ([LU 2025-010](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2942/pdf_file)) |
 | [547a](547a%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20f%C3%BCr%20Verhaltenswissenschaften%20und%20Psychologie%E2%80%A6.md) | Studien- und Prüfungsordnung der Fakultät für Verhaltenswissenschaften und Psychologie der Universität Luzern |  | 2023-09-01 | 2024-08-01 ([LU 2024-044](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2864/pdf_file)) |
 | [547b](547b%20Promotionsordnung%20der%20Fakult%C3%A4t%20f%C3%BCr%20Verhaltenswissenschaften%20und%20Psychologie%20der%20Universit%C3%A4t%20Luzern.md) | Promotionsordnung der Fakultät für Verhaltenswissenschaften und Psychologie der Universität Luzern |  | 2024-05-01 | 2024-05-01 ([LU 2024-012](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2827/pdf_file)) |
 | [547c](547c%20Reglement%20zum%20Weiterbildungsangebot%20%C2%ABMaster%20of%20Advanced%20Studies%20%28MAS%29%20in%20Prozessbasierter%E2%80%A6.md) | Reglement zum Weiterbildungsangebot «Master of Advanced Studies (MAS) in Prozessbasierter Psychotherapie» der Universität Luzern |  | 2024-06-01 | 2024-06-01 ([LU 2024-015](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2829/pdf_file)) |
