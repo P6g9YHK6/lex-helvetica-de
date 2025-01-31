@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 102](https://img.shields.io/badge/Erlasse-102-A3261F)
+![Erlasse: 103](https://img.shields.io/badge/Erlasse-103-A3261F)
 
 ## Erlasse
 
@@ -70,6 +70,7 @@
 | [541u](541u%20Reglement%20zum%20Weiterbildungsangebot%20%C2%ABCAS%20Reflective%20Leadership%C2%BB%E2%80%A6%20%28Reglement%20CAS%20ReflLead%29.md) | Reglement zum Weiterbildungsangebot «CAS Reflective Leadership» der Theologischen Fakultät der Universität Luzern | Reglement CAS ReflLead | 2024-08-01 | 2024-08-01 ([LU 2024-017](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2831/pdf_file)) |
 | [541v](541v%20Reglement%20zum%20Weiterbildungsangebot%20%C2%ABCAS%20Leadership%20%26%20Purpose%C2%BB%E2%80%A6%20%28Reglement%20CAS%20LeadPurp%29.md) | Reglement zum Weiterbildungsangebot «CAS Leadership & Purpose» der Theologischen Fakultät der Universität Luzern | Reglement CAS LeadPurp | 2024-08-01 | 2024-08-01 ([LU 2024-018](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2832/pdf_file)) |
 | [541w](541w%20Reglement%20zum%20Weiterbildungsangebot%20%C2%ABMAS%20Leadership%20%26%20Purpose%C2%BB%E2%80%A6%20%28Reglement%20MAS%20LeadPurp%29.md) | Reglement zum Weiterbildungsangebot «MAS Leadership & Purpose» der Theologischen Fakultät der Universität Luzern | Reglement MAS LeadPurp | 2024-08-01 | 2024-08-01 ([LU 2024-016](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2830/pdf_file)) |
+| [541x](541x%20Organisationsreglement%20des%20Instituts%20f%C3%BCr%20Sozialethik%20ISE%20%28Institutsreglement%20ISE%29.md) | Organisationsreglement des Instituts für Sozialethik ISE | Institutsreglement ISE | 2025-02-01 | 2025-02-01 ([LU 2025-006](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2938/pdf_file)) |
 | [541y](541y%20Organisationsreglement%20des%20Religionsp%C3%A4dagogischen%20Instituts%20der%20Theologischen%E2%80%A6%20%28Institutsreglement%20RPI%29.md) | Organisationsreglement des Religionspädagogischen Instituts der Theologischen Fakultät der Universität Luzern | Institutsreglement RPI | 2025-02-01 | 2025-02-01 ([LU 2025-005](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2937/pdf_file)) |
 | [542a](542a%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20die%20Bachelor-%20und%20Masterstufe%20der%20Kultur%E2%80%A6.md) | Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern |  | 2006-10-01 | 2024-08-01 ([LU 2024-019](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2833/pdf_file)) |
 | [542c](542c%20Promotionsordnung%20der%20Kultur-%20und%20Sozialwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern%E2%80%A6.md) | Promotionsordnung der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne |  | 2005-04-01 | 2020-08-01 ([LU 2020-024](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2444/pdf_file)) |
