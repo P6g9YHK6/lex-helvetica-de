@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [172.010.58](172.010.58%20Verordnung%20%C3%BCber%20die%20Koordination%20der%20digitalen%20Transformation%20und%20die%20IKT-Lenkung%E2%80%A6.md) | Verordnung vom 25. November 2020 über die Koordination der digitalen Transformation und die IKT-Lenkung in der Bundesverwaltung (Verordnung über die digitale Transformation und die Informatik, VDTI) | VDTI | 2021-01-01 | 2024-07-01 ([AS 2024 224](https://fedlex.data.admin.ch/eli/oc/2024/224)) |
 | [172.010.59](172.010.59%20Verordnung%20%C3%BCber%20Identit%C3%A4tsverwaltungs-Systeme%20und%20Verzeichnisdienste%20des%20Bundes%20%28IAMV%29.md) | Verordnung vom 19. Oktober 2016 über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV) | IAMV | 2017-01-01 | 2024-01-01 ([AS 2023 738](https://fedlex.data.admin.ch/eli/oc/2023/738)) |
 | [172.010.60](172.010.60%20Verordnung%20%C3%BCber%20das%20Datenbearbeitungssystem%20des%20Sprachdienstes%20EDA.md) | Verordnung vom 20. Juni 2018 über das Datenbearbeitungssystem des Sprachdienstes EDA |  | 2018-08-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
+| [172.010.8](172.010.8%20Verordnung%20%C3%BCber%20die%20Krisenorganisation%20der%20Bundesverwaltung%20%28KOBV%29.md) | Verordnung vom 20. Dezember 2024 über die Krisenorganisation der Bundesverwaltung (KOBV) | KOBV | 2025-02-01 | 2025-02-01 ([AS 2025 6](https://fedlex.data.admin.ch/eli/oc/2025/6)) |
 | [172.018](172.018%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Umweltprogrammen%20und%20-projekten%20von%20globaler%20Bedeutung%E2%80%A6.md) | Verordnung vom 14. August 1991 über die Durchführung von Umweltprogrammen und -projekten von globaler Bedeutung in Entwicklungsländern |  | 1991-08-15 | 2022-01-01 ([AS 2021 807](https://fedlex.data.admin.ch/eli/oc/2021/807)) |
 | [172.019](172.019%20Bundesgesetz%20%C3%BCber%20den%20Einsatz%20elektronischer%20Mittel%20zur%20Erf%C3%BCllung%20von%20Beh%C3%B6rdenaufgaben%20%28EMBAG%29.md) | Bundesgesetz vom 17. März 2023 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben (EMBAG) | EMBAG | 2024-01-01 | 2024-01-01 ([AS 2023 682](https://fedlex.data.admin.ch/eli/oc/2023/682)) |
 | [172.019.1](172.019.1%20Verordnung%20%C3%BCber%20den%20Einsatz%20elektronischer%20Mittel%20zur%20Erf%C3%BCllung%20von%20Beh%C3%B6rdenaufgaben%20%28EMBAV%29.md) | Verordnung vom 22. November 2023 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben (EMBAV) | EMBAV | 2024-01-01 | 2024-01-01 ([AS 2023 754](https://fedlex.data.admin.ch/eli/oc/2023/754)) |
