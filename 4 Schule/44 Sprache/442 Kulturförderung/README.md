@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [442.125](442.125%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202012%C2%962015%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20von%20Organisationen%E2%80%A6%20%282011%29.md) | Verordnung des EDI vom 29. November 2011 über das Förderungskonzept 20122015 für die Unterstützung von Organisationen kulturell tätiger Laien |  | 2012-01-01 | 2012-01-01 ([AS 2011 6167](https://fedlex.data.admin.ch/eli/oc/2011/860)) |
 | [442.125](442.125%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20von%20Organisationen%E2%80%A6%20%282015%29.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 2016 für die Unterstützung von Organisationen kulturell tätiger Laien |  | 2016-01-01 | 2016-01-01 ([AS 2015 5609](https://fedlex.data.admin.ch/eli/oc/2015/875)) |
 | [442.125](442.125%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20von%20Organisationen%20kulturell%E2%80%A6%20%282016%29.md) | Verordnung des EDI vom 5. Juli 2016 über das Förderungskonzept für die Unterstützung von Organisationen kulturell tätiger Laien |  | 2016-09-01 | 2020-07-15 ([AS 2020 2597](https://fedlex.data.admin.ch/eli/oc/2020/476)) |
+| [442.125.2](442.125.2%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20zur%20Bewahrung%20des%20immateriellen%20Kulturerbes.md) | Verordnung des EDI vom 23. Dezember 2024 über das Förderungskonzept zur Bewahrung des immateriellen Kulturerbes |  | 2025-02-01 | 2025-02-01 ([AS 2025 14](https://fedlex.data.admin.ch/eli/oc/2025/14)) |
 | [442.126](442.126%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202012%C2%962015%20zur%20Bek%C3%A4mpfung%20des%20Illettrismus%20%282011%29.md) | Verordnung des EDI vom 29. November 2011 über das Förderungskonzept 20122015 zur Bekämpfung des Illettrismus |  | 2012-01-01 | 2012-01-01 ([AS 2011 6171](https://fedlex.data.admin.ch/eli/oc/2011/861)) |
 | [442.126](442.126%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%20zur%20Bek%C3%A4mpfung%20des%20Illettrismus.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 2016 zur Bekämpfung des Illettrismus |  | 2016-01-01 | 2016-01-01 ([AS 2015 5613](https://fedlex.data.admin.ch/eli/oc/2015/876)) |
 | [442.127](442.127%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202012%C2%962015%20f%C3%BCr%20die%20Lesef%C3%B6rderung%20%282011%29.md) | Verordnung des EDI vom 29. November 2011 über das Förderungskonzept 20122015 für die Leseförderung |  | 2012-01-01 | 2012-01-01 ([AS 2011 6175](https://fedlex.data.admin.ch/eli/oc/2011/862)) |
