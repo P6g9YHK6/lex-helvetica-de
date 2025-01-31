@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [442.123](442.123%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20f%C3%BCr%20Schweizer%20Preise%2C%20Schweizer%20Grand%20Prix%20und%20Ank%C3%A4ufe.md) | Verordnung des EDI vom 6. Mai 2016 über das Förderungskonzept für Schweizer Preise, Schweizer Grand Prix und Ankäufe |  | 2016-06-01 | 2021-01-01 ([AS 2020 5225](https://fedlex.data.admin.ch/eli/oc/2020/907)) |
 | [442.124](442.124%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20von%20Organisationen%E2%80%A6.md) | Verordnung des EDI vom 5. Juli 2016 über das Förderungskonzept für die Unterstützung von Organisationen professioneller Kulturschaffender |  | 2016-09-01 | 2020-04-15 ([AS 2020 1169](https://fedlex.data.admin.ch/eli/oc/2020/214)) |
 | [442.125](442.125%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20von%20Organisationen%20kulturell%E2%80%A6.md) | Verordnung des EDI vom 5. Juli 2016 über das Förderungskonzept für die Unterstützung von Organisationen kulturell tätiger Laien |  | 2016-09-01 | 2020-07-15 ([AS 2020 2597](https://fedlex.data.admin.ch/eli/oc/2020/476)) |
+| [442.125.2](442.125.2%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20zur%20Bewahrung%20des%20immateriellen%20Kulturerbes.md) | Verordnung des EDI vom 23. Dezember 2024 über das Förderungskonzept zur Bewahrung des immateriellen Kulturerbes |  | 2025-02-01 | 2025-02-01 ([AS 2025 14](https://fedlex.data.admin.ch/eli/oc/2025/14)) |
 | [442.127](442.127%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20f%C3%BCr%20die%20Lesef%C3%B6rderung.md) | Verordnung des EDI vom 5. Juli 2016 über das Förderungskonzept für die Leseförderung |  | 2016-09-01 | 2020-07-15 ([AS 2020 2599](https://fedlex.data.admin.ch/eli/oc/2020/477)) |
 | [442.128](442.128%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20kultureller%20Anl%C3%A4sse%20und%20Projekte.md) | Verordnung des EDI vom 29. Oktober 2020 über das Förderungskonzept für die Unterstützung kultureller Anlässe und Projekte |  | 2021-01-01 | 2021-01-01 ([AS 2020 5933](https://fedlex.data.admin.ch/eli/oc/2020/997)) |
 | [442.129](442.129%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20zur%20Verlagsf%C3%B6rderung.md) | Verordnung des EDI vom 13. März 2020 über das Förderungskonzept zur Verlagsförderung |  | 2020-04-15 | 2020-04-15 ([AS 2020 1171](https://fedlex.data.admin.ch/eli/oc/2020/215)) |
