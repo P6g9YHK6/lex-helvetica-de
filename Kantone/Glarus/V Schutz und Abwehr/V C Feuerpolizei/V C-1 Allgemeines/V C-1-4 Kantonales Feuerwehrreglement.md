@@ -3,7 +3,7 @@ canton: "GL"
 nr: "V C/1/4"
 title: "Kantonales Feuerwehrreglement"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-C.1.4"
-version_date: "2014-01-01"
+version_date: "2025-02-01"
 type: "Reglement"
 adopted: "2013-11-05"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonales Feuerwehrreglement
 
-Vom 05.11.2013 (Stand 01.01.2014)
+Vom 05.11.2013 (Stand 01.02.2025)
 
 Der Verwaltungsrat der Glarnersach,
 
@@ -135,38 +135,42 @@ erlässt:
 <sup>1</sup> Verrechenbare Einsatzkosten richten sich nach folgenden Ansätzen, wobei angebrochene Stunden voll verrechnet werden (alle Beträge in Fr.):
 
 - a. Personal
-  - 1. Einsatz und Retablierung · pro Stunde 65.–
-- b. Einsatzmittel
-  - 1. Einsatzfahrzeuge bis 3,5 t · Grundgebühr 50.–
-  - 1.1. pro Stunde 25.–
-  - 2. Einsatzfahrzeuge 3,5 bis 8,5 t · Grundgebühr 100.–
-  - 2.1. pro Stunde 50.–
-  - 3. Einsatzfahrzeuge über 8,5 t · Grundgebühr 300.–
-  - 3.1. pro Stunde 150.–
-  - 4. Hubretter · Grundgebühr 500.–
-  - 4.1. pro Stunde 250.–
-  - 5. Motorspritze · Grundgebühr 30.–
-  - 5.1. pro Stunde 20.–
-  - 6. Heuwehrgerät · Grundgebühr 30.–
-  - 6.1. pro Stunde 20.–
-- c. Ausrüstung
-  - 1. Pressluft-Atemschutzgerät · pro Stunde 15.–
-  - 2. Langzeit-Atemschutzgerät · pro Stunde 40.–
-  - 3. Hochleistungslüfter · pro Stunde 20.–
-  - 4. mobiles Notstromaggregat · pro Stunde 20.–
-  - 5. Tauchpumpe · pro Stunde 20.–
-  - 6. hydraulische Werkzeuge · Grundgebühr 50.–
-  - 6.1. pro Stunde 30.–
-  - 7. Feuerwehrschläuche (inkl. Waschen, Trocknen, Prüfen)
-  - 7.1. Nennweite 100 mm · je Schlauch 16.–
-  - 7.2. Nennweite 75 mm · je Schlauch 14.–
-  - 7.3. Nennweite 40 oder 55 mm · je Schlauch 11.–
+  - 1. Einsatz · pro Stunde 70.–
+  - 2. Reinigung / Retablierung · pro Stunde 70.–
+  - 3. Verpflegung · nach Aufwand
+- b. Einsatzfahrzeuge
+  - 1. Fahrzeuge bis 3,5 t · Grundgebühr 100.–
+  - 1.1. zusätzlich pro Stunde 50.–
+  - 2. Fahrzeuge 3,5 bis 7,5 t · Grundgebühr 150.–
+  - 2.1. zusätzlich pro Stunde 80.–
+  - 3. Fahrzeuge über 7,5 t · Grundgebühr 300.–
+  - 3.1. zusätzlich pro Stunde 150.–
+  - 4. Autodrehleiter / Hubretter · Grundgebühr 550.–
+  - 4.1. zusätzlich pro Stunde 300.–
+  - 5.–6.1. …
+  - 7. Drittfahrzeuge, -maschinen und Geräte wie Helikopter, Transportfahrzeuge, Saugwagen, Bagger, Bau- und Reinigungsmaschinen usw. · nach Aufwand
+- c. Geräte und Ausrüstung
+  - 1. Kleingeräte (inkl. Reinigung, Retablierung) wie Pressluftatmer, Tauchpumpen, Wassersauger, Seilzugapparat, Kettensäge, Handwerkzeug, Wassersperre, Trennschleifer, Scheinwerfer einzeln, Absperrmaterial, Rauchgeräte inkl. Rauchmittel, Sichtschutzwand, Wasserbecken, Messgeräte usw. · pro Einsatz 60.–
+  - 2. Geräte (inkl. Reinigung, Retablierung) wie hydraulisches Rettungsgerät, Motorspritzen, Lüfter, Heuwehrgerät, Beleuchtungsmaterial, Einsatzzelt, Materialanhänger, Schlauchanhänger, Beleuchtungsmodule, Stromaggregat, Schmutzwasserpumpe, Wasserlüfter, Wasserbecken ab 3000 l, Beaver, Streuanhänger, Hochdrucklöschanlage usw. · pro Einsatz 120.–
+  - 3.–6.1. …
+  - 7. Schlauchmaterial, Standardeinsatz mit Ersteinsatzelement · pauschal 150.–
+  - 7.0 Nennweite 150 mm · oder einzeln pro Stück 30.–
+  - 7.1. Nennweite 110 mm · oder einzeln pro Stück 20.–
+  - 7.2. Nennweite 75 mm · oder einzeln pro Stück 16.–
+  - 7.3. Nennweite 40–55 mm · oder einzeln pro Stück 12.–
+  - 7.4 Nennweite 25 mm · oder einzeln pro Stück 10.–
+  - 8. Waldbrand- und Wassertransportmaterial · nach Aufwand
 - d. Verbrauchsmaterial
-  - 1. Pioniermaterial (Bretter, Pfähle usw.) · nach Aufwand
-- e. Täuschungs- und Fehlalarme (z.B. Brandmelde- oder Sprinkleranlagen)
-  - 1. 1. Fehlalarm pro Kalenderjahr · gratis
-  - 2. 2. Fehlalarm pro Kalenderjahr · pauschal 500.–
-  - 3. weitere Fehlalarme pro Kalenderjahr · je zusätzlich 300.–
+  - 1. Plastik, Ölbinder, Bauholz, Feuerlöscher · nach Aufwand
+  - 2. speziell für den Einsatz beschafftes Material · nach Aufwand
+  - 3. Füllung Atemluftflasche · pro Flasche 10.–
+- d1. spezielle Verrechnung von Dienstleistungen
+  - 1. Personenrettung aus Liftanlagen · gemäss obigen Ansätzen
+  - 2. Tragehilfe für Partnerorganisation · gemäss obigen Ansätzen
+- e. Brandmelde-, Sprinkler- und Gaslöschanlagen, ausgerückte Feuerwehr zu Täuschungs- und Fehlalarm ohne Intervention
+  - 1. erster Alarm einer neu installierten und angemeldeten Anlage · ohne Verrechnung
+  - 2. jeder weitere Alarm · 1500.–
+  - 3. …
 
 SBE 2013 43
 
@@ -175,3 +179,43 @@ SBE 2013 43
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 05.11.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2013 43 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, a., 1. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, a., 2. | eingefügt | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, a., 3. | eingefügt | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, b. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, b., 1. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, b., 1.1. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, b., 2. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, b., 2.1. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, b., 3. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, b., 3.1. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, b., 4. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, b., 4.1. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, b., 5. | aufgehoben | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, b., 5.1. | aufgehoben | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, b., 6. | aufgehoben | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, b., 6.1. | aufgehoben | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, b., 7. | eingefügt | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c., 1. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c., 2. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c., 3. | aufgehoben | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c., 4. | aufgehoben | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c., 5. | aufgehoben | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c., 6. | aufgehoben | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c., 6.1. | aufgehoben | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c., 7. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c., 7.0 | eingefügt | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c., 7.1. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c., 7.2. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c., 7.3. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c., 7.4 | eingefügt | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, c., 8. | eingefügt | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, d., 1. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, d., 2. | eingefügt | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, d., 3. | eingefügt | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, d1. | eingefügt | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, e. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, e., 1. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, e., 2. | geändert | SBE 2024 47 |
+| 13.12.2024 | 01.02.2025 | Art. 15 Abs. 1, e., 3. | aufgehoben | SBE 2024 47 |
