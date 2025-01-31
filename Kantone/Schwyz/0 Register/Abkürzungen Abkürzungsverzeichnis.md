@@ -3,7 +3,7 @@ canton: "SZ"
 nr: "Abkürzungen"
 title: "Abkürzungsverzeichnis"
 link: "https://www.lexfind.ch/fe/de/tol/32679"
-version_date: "2023-02-01"
+version_date: "2025-02-01"
 type: "Anderes"
 in_force_since: "2020-02-01"
 source_format: "pdf"
@@ -42,6 +42,7 @@ source_format: "pdf"
 | DSV |  | Denkmalschutzverordnung |
 | EGzBGS |  | Einführungsgesetz zum Bundesgesetz über die Geldspiele |
 | EGzBSG |  | Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt |
+| EGzFGA |  | Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege |
 | EGzGSchG |  | Einführungsgesetz zum Gewässerschutzgesetz |
 | EGzNSG |  | Einführungsgesetz zum Nationalstrassengesetz |
 | EGzOR |  | Einführungsgesetz zum Schweizerischen Obligationenrecht |
@@ -57,6 +58,7 @@ source_format: "pdf"
 | EnV |  | Energieverordnung |
 | EntG |  | Enteignungsgesetz |
 | EntV |  | Verordnung zum Enteignungsgesetz |
+| FAV |  | Verordnung zum Gesetz über den Finanzausgleich |
 | FHG |  | Gesetz über den kantonalen Finanzhaushalt |
 | FHG-BG |  | Finanzhaushaltsgesetz für die Bezirke und Gemeinden |
 | FHV |  | Verordnung über den kantonalen Finanzhaushalt |
@@ -74,9 +76,11 @@ source_format: "pdf"
 | GGStV |  | Grundstückgewinnsteuerverordnung |
 | GOG |  | Gesetz über die Organisation der Gemeinden und Bezirke (Gemeindeorganisationsgesetz) |
 | GOKR |  | Geschäftsordnung des Kantonsrates |
+| GORR |  | Geschäftsordnung des Regierungsrates |
 | GöV |  | Gesetz über die Förderung des öffentlichen Verkehrs |
 | GSK |  | Gesamtschweizerisches Geldspielkonkordat |
 | GSV |  | Geldspielverordnung |
+| HöVV |  | Vollzugsverordnung zur Verordnung über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich |
 | HSG |  | Hochschulgesetz |
 | HSMV |  | Haft-, Straf- und Massnahmenvollzugsverordnung |
 | HuG |  | Gesetz über das Halten von Hunden |
@@ -84,9 +88,9 @@ source_format: "pdf"
 | IFM |  | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld |
 | IFSV |  | Interkantonale Fachschulvereinbarung |
 | Ik-GBV |  | Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik |
-| IKTV |  | Verordnung über die Informations- und Kommunikations-Technologie |
 | IPHV |  | Konkordat über Errichtung und Betrieb einer inter-kantonalen Polizeischule Hitzkirch |
 | IRV |  | Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung) |
+| ITV |  | Verordnung über die Informationstechnologie (IT- Verordnung) |
 | IUV |  | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung) |
 | IVHSM |  | Interkantonale Vereinbarung über die hochspezialisierte Medizin |
 | IVöB |  | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen |
@@ -105,10 +109,12 @@ source_format: "pdf"
 | KGeoiG |  | Kantonales Geoinformationsgesetz |
 | KGeoiV |  | Verordnung zum kantonalen Geoinformationsgesetz |
 | KGIG |  | Kantonales Gleichstellungsgesetz |
+| KiBeG |  | Kinderbetreuungsgesetz |
+| KiBeV |  | Kinderbetreuungsverordnung |
 | KLMG |  | Kantonales Lebensmittelgesetz |
 | KOBG |  | Kantonales Ordnungsbussengesetz |
 | KOBV |  | Vollzugsverordnung zum kantonalen Ordnungsbussengesetz |
-| KÖREBKV |  | Verordnung über den Kataster der öffentlichrechtlichen Eigentumsbeschränkungen |
+| KÖREBKV |  | Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen |
 | KQStV |  | Quellensteuerverordnung |
 | KRV-USA |  | Verordnung über die Rückerstattung des zusätzlichen Steuerrückbehalts der Vereinigten Staaten von Amerika |
 | KRWG |  | Kantonsratswahlgesetz |
@@ -117,6 +123,7 @@ source_format: "pdf"
 | KVAV |  | Verordnung über die amtliche Vermessung |
 | KVStA |  | Kantonale Verordnung über die Anrechnung ausländischer Quellensteuern |
 | KVStV |  | Kantonale Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer |
+| KVWG |  | Kantonales Gesetz über Velowege |
 | KWaG |  | Kantonales Waldgesetz |
 | KWRG |  | Wasserrechtsgesetz |
 | KWRV |  | Vollzugsverordnung zum Wasserrechtsgesetz |
@@ -128,13 +135,15 @@ source_format: "pdf"
 | MESP |  | Verordnung zur Mitfinanzierung von Entwicklungsschwerpunkten |
 | MfzAG |  | Gesetz über die Motorfahrzeugabgaben |
 | MigG |  | Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz) |
-| MigV |  | Vollzugsverordnung zum Kantonalen Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz |
+| MigV |  | Verordnung zum Migrationsgesetz (Migrationsverordnung) |
 | MSG |  | Mittelschulgesetz |
 | MSV |  | Mittelschulverordnung |
+| MuSG |  | Musikschulgesetz |
+| MuSV |  | Musikschulverordnung |
 | ÖDSG |  | Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz |
 | ÖDSV |  | Verordnung zum Öffentlichkeits- und Datenschutzgesetz |
 | PBG |  | Planungs- und Baugesetz |
-| PBV |  | Planungs- und Bauverordnung (PBV) |
+| PBV |  | Planungs- und Bauverordnung |
 | PG |  | Personal- und Besoldungsgesetz (Personalgesetz) |
 | PGL |  | Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule |
 | PKG |  | Gesetz über die Pensionskasse des Kantons Schwyz (Pensionskassengesetz) |
@@ -165,16 +174,16 @@ source_format: "pdf"
 | VOSta |  | Verordnung über die Organisation der Staatsanwaltschaft |
 | VRP |  | Verwaltungsrechtspflegegesetz |
 | VSG |  | Volksschulgesetz |
+| VSMRP |  | Verordnung über die Schiffsmelde- und -reinigungspflicht |
 | VSV |  | Volksschulverordnung |
 | VVAG |  | Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei |
 | VVDBG |  | Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer |
 | VVStG |  | Vollzugsverordnung zum Steuergesetz |
+| VVzEGzFGA |  | Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege |
 | VVzKWaG |  | Vollzugsverordnung zum kantonalen Waldgesetz |
 | VVzWPEG |  | Vollzugsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe |
 | VVzUSG |  | Vollzugsverordnung zum Einführungsgesetz zum Umweltschutzgesetz |
 | WAG |  | Wahl- und Abstimmungsgesetz |
 | WAV |  | Wahl- und Abstimmungsverordnung |
 | WBV |  | Verordnung über den Weinbau |
-| WFV |  | Interkantonale Vereinbarung über die kantonalen |
-
-Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen (Weiterbildungsfinanzierungsvereinbarung)
+| WFV |  | Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen (Weiterbildungsfinanzierungsvereinbarung) |
