@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IX E/2/3"
 title: "Dienstinstruktion für die Revierförster"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-E.2.3"
-version_date: "2016-01-01"
+version_date: "2025-02-01"
 type: "Anderes"
 adopted: "2010-11-30"
 in_force_since: "1997-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Dienstinstruktion für die Revierförster
 
-Vom 30.11.2010 (Stand 01.01.2016)
+Vom 30.11.2010 (Stand 01.02.2025)
 
 Der Regierungsrat,
 
@@ -54,7 +54,7 @@ beschliesst:
 
 ### Art. 6 Abgeltung <a id="art-6"></a>
 
-<sup>1</sup> Der Kanton entschädigt den Gemeinden die von den Revierförstern in seinem Auftrag geleisteten Dienstpflichten und hoheitlichen Aufgaben gemäss einer vom Departement Bau und Umwelt zu erlassenden Weisung zur Förderung der Waldbewirtschaftung.
+<sup>1</sup> Der Kanton entschädigt den Gemeinden die von den Revierförstern in seinem Auftrag geleisteten Dienstpflichten und hoheitlichen Aufgaben gemäss den vom Departement Bau und Umwelt zu erlassenden Weisungen zur Förderung der naturnahen Waldbewirtschaftung und zum Schutz vor Naturgefahren.
 
 ### Art. 7 … <a id="art-7"></a>
 
@@ -125,7 +125,7 @@ beschliesst:
 <sup>1</sup>
 
 - a. Beizug und Mitarbeit bei der Projektierung, Projektleitung, Ausführung und Kontrolle von Subventionsprojekten
-- b. Kontrolle des Zustands und Unterhalts von forstlichen Bauwerken und Meldung festgestellter Mängel oder Schäden an den Werkeigentümer und die Abteilung Wald und Naturgefahren
+- b. Periodische Beobachtung des Zustands der Schutzbauten gemäss Schutzbautenkataster sowie Kontrolle der übrigen forstlichen Bauwerke und Meldung festgestellter Mängel oder Schäden an den Werkeigentümer und die Abteilung Wald und Naturgefahren
 - c. Mitwirken bei der Erstellung und Nachführung des Schutzbautenkatasters
 - d. Meldung von Verstössen gegen die Waldgesetzgebung oder gegen einschlägige amtliche Verfügungen an die Abteilung Wald und Naturgefahren und den Waldeigentümer
 
@@ -191,3 +191,5 @@ SBE XI/8 493
 | 22.09.2015 | 01.01.2016 | Art. A1-6 Abs. 1, b. | geändert | SBE 2015 41 |
 | 22.09.2015 | 01.01.2016 | Art. A1-6 Abs. 1, c. | geändert | SBE 2015 41 |
 | 22.09.2015 | 01.01.2016 | Art. A1-6 Abs. 1, d. | geändert | SBE 2015 41 |
+| 17.12.2024 | 01.02.2025 | Art. 6 Abs. 1 | geändert | SBE 2024 45 |
+| 17.12.2024 | 01.02.2025 | Art. A1-6 Abs. 1, b. | geändert | SBE 2024 45 |
