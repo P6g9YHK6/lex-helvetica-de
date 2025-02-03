@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2025-01-24"
+version_date: "2025-02-04"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 24.01.2025)
+vom 04.07.2017 (Stand 04.02.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -71,6 +71,7 @@ beschliesst:
 | Altishofen | 23. Januar 2024 | 12. November 2024 |
 | Rickenbach | 26. Juni 2024 | 10. Dezember 2024 |
 | Werthenstein | 30. Oktober 2023 | 24. Januar 2025 |
+| Meggen | 9. Juni 2024 | 4. Februar 2025 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
