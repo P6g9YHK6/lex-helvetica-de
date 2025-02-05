@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 121](https://img.shields.io/badge/Erlasse-121-A3261F)
+![Erlasse: 122](https://img.shields.io/badge/Erlasse-122-A3261F)
 
 ## Erlasse
 
@@ -120,6 +120,7 @@
 | [731.150.240](731.150.240%20Bebauungsplan%20240%20-%20Basel%20St.%20Jakobs-Strasse-G%C3%BCterbahnhof%20Wolf%20%28Areal%20Wolf%2C%20BP%20240%29.md) | Bebauungsplan 240: Basel St. Jakobs-Strasse / Güterbahnhof Wolf (Areal Wolf) | BP 240 | 2023-05-11 | 2023-05-11 ([BS RS-BS40-0000000618](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1446/pdf_file)) |
 | [731.150.241](731.150.241%20Bebauungsplan%20241%20-%20Basel%20Innerer%20Egliseeweg%2C%20Riehenstrasse%E2%80%A6%20%28Areal%20zur%20Eiche%2C%20BP%20241%29.md) | Bebauungsplan 241: Basel Innerer Egliseeweg, Riehenstrasse, Säckingerstrasse, Laufenburgerstrasse (Areal zur Eiche) | BP 241 | 2024-02-08 | 2024-02-08 ([BS RS-BS40-0000000706](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1545/pdf_file)) |
 | [731.150.243](731.150.243%20Bebauungsplan%20243%20-%20Basel%E2%80%A6%20%28Areal%20Lindenhof%2C%20Lonza%2C%20BP%20243%29.md) | Bebauungsplan 243: Basel Münchensteinerstrasse / Nauenstrasse / Lindenhofstrasse (Areal Lindenhof, Lonza) | BP 243 | 2024-07-04 | 2024-07-04 ([BS RS-BS40-0000000791](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1660/pdf_file)) |
+| [731.150.244](731.150.244%20Bebauungsplan%20244%20-%20Basel%20Areal%20Tennisclub%20Old%20Boys%2C%20Sch%C3%BCtzenmatte%20West%20%28BP%20244%29.md) | Bebauungsplan 244: Basel Areal Tennisclub Old Boys, Schützenmatte West | BP 244 | 2025-02-06 | 2025-02-06 ([BS RS-BS40-0000000857](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1741/pdf_file)) |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
 | [731.150.207.2A](731.150.207.2A%20Bebauungsplan%20207.2A%20-%20Stadtrandentwicklung%20Am%E2%80%A6%20%28Gebiet%20M%C3%BCnchensteinerstrasse%2C%20Walkeweg%2C%20BP%20207.2A%29.md) | Bebauungsplan 207.2A: Stadtrandentwicklung Am Walkeweg (Gebiet Münchensteinerstrasse, Walkeweg) | BP 207.2A | 2020-08-20 | 2020-08-20 ([BS RS-BS40-0000000197](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/914/pdf_file)) |
