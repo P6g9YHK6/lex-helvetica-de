@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.171](916.171%20Verordnung%20%C3%BCber%20das%20Inverkehrbringen%20von%20D%C3%BCngern%20%28D%C3%BCngerverordnung%2C%20D%C3%BCV%29.md) | Verordnung vom 1. November 2023 über das Inverkehrbringen von Düngern (Düngerverordnung, DüV) | DüV | 2024-01-01 | 2025-01-01 ([AS 2024 655](https://fedlex.data.admin.ch/eli/oc/2024/655)) |
+| [916.171](916.171%20Verordnung%20%C3%BCber%20das%20Inverkehrbringen%20von%20D%C3%BCngern%20%28D%C3%BCngerverordnung%2C%20D%C3%BCV%29.md) | Verordnung vom 1. November 2023 über das Inverkehrbringen von Düngern (Düngerverordnung, DüV) | DüV | 2024-01-01 | 2025-02-07 ([AS 2025 91](https://fedlex.data.admin.ch/eli/oc/2025/91)) |
