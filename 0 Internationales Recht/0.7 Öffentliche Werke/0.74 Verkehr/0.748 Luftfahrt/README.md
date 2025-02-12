@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 199](https://img.shields.io/badge/Erlasse-199-A3261F)
+![Erlasse: 200](https://img.shields.io/badge/Erlasse-200-A3261F)
 
 ## Erlasse
 
@@ -158,6 +158,7 @@
 | [0.748.127.197.43](0.748.127.197.43%20Abkommen%20mit%20der%20Tschechischen%20Republik%20%C3%BCber%20den%20Luftverkehr%20%281996%29.md) | Abkommen vom 17. Juli 1996 zwischen der Schweizerischen Eidgenossenschaft und der Tschechischen Republik über den Luftverkehr (mit Anhang) |  | 1997-04-04 | 1997-04-04 ([AS 2000 2267](https://fedlex.data.admin.ch/eli/oc/2000/359)) |
 | [0.748.127.197.45](0.748.127.197.45%20Abkommen%20mit%20der%20Regierung%20des%20K%C3%B6nigreichs%20Thailand%20%C3%BCber%20den%20Luftverkehr%20zwischen%20ihren%20Gebieten%E2%80%A6%20%282010%29.md) | Abkommen vom 18. Januar 2010 zwischen dem Schweizerischen Bundesrat und der Regierung des Königreichs Thailand über den Luftverkehr zwischen ihren Gebieten und darüber hinaus (mit Anhang) |  | 2010-02-03 | 2010-02-03 ([AS 2010 849](https://fedlex.data.admin.ch/eli/oc/2010/134)) |
 | [0.748.127.197.49](0.748.127.197.49%20Abkommen%20mit%20der%20Togolesischen%20Republik%20%C3%BCber%20den%20Luftverkehr%20%281980%29.md) | Abkommen vom 3. Dezember 1980 zwischen der Schweizerischen Eidgenossenschaft und der Togolesischen Republik über den Luftverkehr (mit Anhang) |  | 1983-04-12 | 1983-04-12 ([AS 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
+| [0.748.127.197.49](0.748.127.197.49%20Abkommen%20mit%20die%20Regierung%20der%20Togolesischen%20Republik%20%C3%BCber%20den%20Luftlinienverkehr%20%282023%29.md) | Abkommen vom 4. Dezember 2023 zwischen dem Schweizerischen Bundesrat und die Regierung der Togolesischen Republik über den Luftlinienverkehr |  | 2025-02-13 | 2025-02-13 ([AS 2025 259](https://fedlex.data.admin.ch/eli/oc/2025/259)) |
 | [0.748.127.197.54](0.748.127.197.54%20Abkommen%20mit%20Trinidad%20und%20Tobago%20%C3%BCber%20Luftverkehrslinien%20%281971%29.md) | Abkommen vom 15. Dezember 1971 zwischen der Schweizerischen Eidgenossenschaft und Trinidad und Tobago über Luftverkehrslinien |  | 1974-01-14 | 1974-01-14 ([AS 1974 417](https://fedlex.data.admin.ch/eli/oc/1974/417_417_417)) |
 | [0.748.127.197.58](0.748.127.197.58%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20Tunesien%20%281960%29.md) | Abkommen vom 21. Mai 1960 über den Luftverkehr zwischen der Schweiz und Tunesien |  | 1962-11-22 | 1962-11-22 ([AS 1961 885](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.127.197.63](0.748.127.197.63%20Provisorische%20Vereinbarung%20betreffend%20Luftverkehrslinien%20mit%20der%20T%C3%BCrkei%20%281949%29.md) | Provisorische Vereinbarung vom 16. Februar 1949 betreffend Luftverkehrslinien zwischen der Schweiz und der Türkei (mit Anhang) |  | 1949-06-16 | 1998-02-04 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
