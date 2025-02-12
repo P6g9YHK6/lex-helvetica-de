@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 122](https://img.shields.io/badge/Erlasse-122-A3261F)
+![Erlasse: 123](https://img.shields.io/badge/Erlasse-123-A3261F)
 
 ## Erlasse
 
@@ -126,6 +126,7 @@
 | [731.150.207.2A](731.150.207.2A%20Bebauungsplan%20207.2A%20-%20Stadtrandentwicklung%20Am%E2%80%A6%20%28Gebiet%20M%C3%BCnchensteinerstrasse%2C%20Walkeweg%2C%20BP%20207.2A%29.md) | Bebauungsplan 207.2A: Stadtrandentwicklung Am Walkeweg (Gebiet Münchensteinerstrasse, Walkeweg) | BP 207.2A | 2020-08-20 | 2020-08-20 ([BS RS-BS40-0000000197](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/914/pdf_file)) |
 | [731.150.207.2B](731.150.207.2B%20Bebauungsplan%20207.2B%20-%20Basel%20Walkeweg-M%C3%BCnchensteinerstrasse%20%28Areal%20Walkeweg%2C%20BP%20207.2B%29.md) | Bebauungsplan 207.2B: Basel Walkeweg / Münchensteinerstrasse (Areal Walkeweg) | BP 207.2B | 2020-12-24 | 2020-12-24 ([BS RS-BS45-0000000344](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1011/pdf_file)) |
 | [731.150.214.A](731.150.214.A%20Bebauungsplan%20214.A%20-%20Basel%20Nauenstrasse-Gartenstrasse-Heumattstrasse%20%28Areal%20BIZ%2C%20BP%20214.A%29.md) | Bebauungsplan 214.A: Basel Nauenstrasse / Gartenstrasse / Heumattstrasse (Areal BIZ) | BP 214.A | 2015-04-26 | 2015-04-26 |
+| [731.150.214.B](731.150.214.B%20Bebauungsplan%20214.B%20-%20Basel%E2%80%A6%20%28Areal%20BIZ%2C%20BP%20214.B%29.md) | Bebauungsplan 214.B: Basel Nauenstrasse / Gartenstrasse / Heumattstrasse / Centralbahnstrasse (Areal BIZ) | BP 214.B | 2025-02-13 | 2025-02-13 |
 | [731.150.221.A](731.150.221.A%20Bebauungsplan%20221.A%20-%20Basel%20Areal%20Felix%E2%80%A6%20%28BP%20221.A%29.md) | Bebauungsplan 221.A: Basel Areal Felix Platter / Luzernerring / Burgfelderstrasse / Ensisheimerstrasse / Hegenheimerstrasse | BP 221.A | 2016-12-08 | 2016-12-08 |
 | [731.150.221.B](731.150.221.B%20Bebauungsplan%20221.B%20-%20Basel%20Bereich%E2%80%A6%20%28BP%20221.B%29.md) | Bebauungsplan 221.B: Basel Bereich Luzernerring / Burgfelderstrasse / Ensisheimerstrasse / Hegenheimerstrasse (Areal Westfeld, ehemaliges Areal Felix Platter) | BP 221.B | 2018-11-29 | 2018-11-29 |
 | [731.150.226.A](731.150.226.A%20Bebauungsplan%20226.A%20-%20Basel%20Bereich%20Lysb%C3%BCchelstrasse%2C%20Els%C3%A4sserstrasse%20%28Areal%20VoltaNord%2C%20BP%20226.A%29.md) | Bebauungsplan 226.A: Basel Bereich Lysbüchelstrasse, Elsässerstrasse (Areal VoltaNord) | BP 226.A | 2018-12-03 | 2018-12-03 ([BS 2018-059](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/607/pdf_file)) |
