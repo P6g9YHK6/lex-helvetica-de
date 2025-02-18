@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -25,7 +25,6 @@
 | [946.231.143.6](946.231.143.6%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Islamischen%20Republik%20Iran%20%282015%29.md) | Verordnung vom 11. November 2015 über Massnahmen gegenüber der Islamischen Republik Iran |  | 2016-01-17 | 2025-01-18 ([AS 2025 41](https://fedlex.data.admin.ch/eli/oc/2025/41)) |
 | [946.231.148.9](946.231.148.9%20Verordnung%20%C3%BCber%20Massnahmen%20betreffend%20Libanon.md) | Verordnung vom 1. November 2006 über Massnahmen betreffend Libanon |  | 2006-11-02 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.149.82](946.231.149.82%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Libyen.md) | Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen |  | 2011-03-31 | 2024-08-16 ([AS 2024 423](https://fedlex.data.admin.ch/eli/oc/2024/423)) |
-| [946.231.154.1](946.231.154.1%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Republik%20Mali.md) | Verordnung vom 22. November 2017 über Massnahmen gegenüber der Republik Mali |  | 2017-11-22 | 2023-06-01 ([AS 2023 236](https://fedlex.data.admin.ch/eli/oc/2023/236)) |
 | [946.231.156.5](946.231.156.5%20Verordnung%20%C3%BCber%20Massnahmen%20betreffend%20Moldau.md) | Verordnung vom 28. Juni 2023 über Massnahmen betreffend Moldau |  | 2023-06-28 | 2024-11-08 ([AS 2024 619](https://fedlex.data.admin.ch/eli/oc/2024/619)) |
 | [946.231.157.5](946.231.157.5%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Myanmar.md) | Verordnung vom 17. Oktober 2018 über Massnahmen gegenüber Myanmar |  | 2018-10-17 | 2024-11-12 ([AS 2024 629](https://fedlex.data.admin.ch/eli/oc/2024/629)) |
 | [946.231.158.5](946.231.158.5%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Nicaragua.md) | Verordnung vom 24. Juni 2020 über Massnahmen gegenüber Nicaragua |  | 2020-06-24 | 2024-10-23 ([AS 2024 589](https://fedlex.data.admin.ch/eli/oc/2024/589)) |
