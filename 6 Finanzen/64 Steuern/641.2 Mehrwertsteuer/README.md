@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [641.20](641.20%20Bundesgesetz%20%C3%BCber%20die%20Mehrwertsteuer%20%28Mehrwertsteuergesetz%2C%20MWSTG%29.md) | Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG) | MWSTG | 2010-01-01 | 2025-01-01 ([AS 2024 438](https://fedlex.data.admin.ch/eli/oc/2024/438)) |
+| [641.20](641.20%20Bundesgesetz%20%C3%BCber%20die%20Mehrwertsteuer%20%28Mehrwertsteuergesetz%2C%20MWSTG%29.md) | Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG) | MWSTG | 2010-01-01 | 2025-02-27 ([AS 2025 135](https://fedlex.data.admin.ch/eli/oc/2025/135)) |
 | [641.201](641.201%20Mehrwertsteuerverordnung%20%28MWSTV%29.md) | Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV) | MWSTV | 2010-01-01 | 2025-01-01 ([AS 2024 485](https://fedlex.data.admin.ch/eli/oc/2024/485)) |
 | [641.202.2](641.202.2%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Steuerbefreiung%20von%20Inlandlieferungen%20von%20Gegenst%C3%A4nden%20zwecks%20Ausfuhr%E2%80%A6.md) | Verordnung des EFD vom 24. März 2011 über die Steuerbefreiung von Inlandlieferungen von Gegenständen zwecks Ausfuhr im Reiseverkehr |  | 2011-05-01 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [641.202.62](641.202.62%20Verordnung%20der%20ESTV%20%C3%BCber%20die%20H%C3%B6he%20der%20Saldosteuers%C3%A4tze%20nach%20Branchen%20und%20T%C3%A4tigkeiten.md) | Verordnung der ESTV vom 5. September 2024 über die Höhe der Saldosteuersätze nach Branchen und Tätigkeiten |  | 2025-01-01 | 2025-01-01 ([AS 2024 500](https://fedlex.data.admin.ch/eli/oc/2024/500)) |
