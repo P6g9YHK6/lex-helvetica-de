@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
+![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
 
 ## Bereiche
 
@@ -43,6 +43,7 @@
 | [439.38](439.38%20Gesetz%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20Schulen%E2%80%A6.md) | Gesetz betreffend den Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2008-08-01 | 2013-08-01 |
 | [439.51](439.51%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%E2%80%A6%20%28IKOLAB%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Vereinbarung zwischen den Kantonen Bern und Jura zur Errichtung der interjurassischen Kommission für land- und hauswirtschaftliche Berufsbildung (IKOLAB) |  | 2007-01-01 | 2007-01-01 |
 | [439.52](439.52%20Regierungsratsbeschluss%20betreffend%20den%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%E2%80%A6%20%28MIKT%29.md) | Regierungsratsbeschluss betreffend den Vertrag zwischen den Kantonen Bern und Jura über das interjurassische Zentrum für Medien und Informations- und Kommunikationstechnologien (MIKT) |  | 2007-03-01 | 2007-03-01 |
+| [439.54](439.54%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20f%C3%BCr%20schulische%E2%80%A6.md) | Regierungsratsbeschluss betreffend den Beitritt zur interkantonalen Vereinbarung für schulische Angebote in Spitälern |  | 2025-03-01 | 2025-03-01 ([BE 25-012](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4741/pdf_file)) |
 | [439.12-1](439.12-1%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20%C3%BCber%20die%20Sekundarschule%20La%20Courtine%20in%20Bellelay.md) | Vertrag zwischen den Kantonen Bern und Jura über die Sekundarschule La Courtine in Bellelay |  | 2002-01-01 | 2002-01-01 |
 | [439.121-1](439.121-1%20Convention%20entre%20le%20Canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20concernant%20les%20%C3%A9colages%20li%C3%A9s%E2%80%A6.md) | Convention entre le Canton de Berne et la République et Canton du Jura concernant les écolages liés aux fréquentations scolaires transfrontalières dans le cadre de la scolarité obligatoire |  | 2016-08-01 | 2022-08-01 ([BE 21-068](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3943/pdf_file)) |
 | [439.13-1](439.13-1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1988-11-22 | 1988-11-22 |
