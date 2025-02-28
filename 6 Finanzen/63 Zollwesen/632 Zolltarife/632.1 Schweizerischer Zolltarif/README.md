@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [632.10](632.10%20Zolltarifgesetz%20%28ZTG%29.md) | Zolltarifgesetz  vom 9. Oktober 1986 (ZTG) | ZTG | 1988-01-01 | 2024-01-01 ([AS 2022 119](https://fedlex.data.admin.ch/eli/oc/2022/119)) |
+| [632.10](632.10%20Zolltarifgesetz%20%28ZTG%29.md) | Zolltarifgesetz  vom 9. Oktober 1986 (ZTG) | ZTG | 1988-01-01 | 2025-03-01 ([AS 2025 42](https://fedlex.data.admin.ch/eli/oc/2025/42)) |
 | [632.102.1](632.102.1%20Verordnung%20%C3%BCber%20die%20vor%C3%BCbergehende%20Aussetzung%20von%20Zollans%C3%A4tzen%20f%C3%BCr%20textile%20Vor%E2%80%A6.md) | Verordnung vom 1. Mai 2019 über die vorübergehende Aussetzung von Zollansätzen für textile Vor- und Zwischenmaterialien |  | 2019-07-01 | 2022-01-01 ([AS 2021 445](https://fedlex.data.admin.ch/eli/oc/2021/445)) |
 | [632.103.1](632.103.1%20Verordnung%20%C3%BCber%20die%20vor%C3%BCbergehende%20Aussetzung%20von%20Zollans%C3%A4tzen%20f%C3%BCr%20medizinische%20G%C3%BCter.md) | Verordnung über die vorübergehende Aussetzung von Zollansätzen für medizinische Güter |  | 2020-04-10 | 2020-04-10 ([AS 2020 1197](https://fedlex.data.admin.ch/eli/oc/2020/224)) |
 | [632.104](632.104%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20der%20im%20Rahmen%20der%20WTO%20vereinbarten%20Zollans%C3%A4tze%20des%20Generaltarifs.md) | Verordnung vom 7. Dezember 1998 über die Inkraftsetzung der im Rahmen der WTO vereinbarten Zollansätze des Generaltarifs |  | 1999-01-01 | 2002-01-01 ([AS 2001 2409](https://fedlex.data.admin.ch/eli/oc/2001/347)) |
