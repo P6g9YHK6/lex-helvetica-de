@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [0.424.14](0.424.14%20Briefwechsel%20mit%20der%20Europ%C3%A4ischen%20Atomgemeinschaft%20%C3%BCber%20den%20Einbezug%20der%20Schweiz%E2%80%A6%20%281986%29.md) | Briefwechsel vom 6. November 1986 zwischen der Schweiz und der Europäischen Atomgemeinschaft über den Einbezug der Schweiz in das Zusammenarbeitsabkommen zwischen Euratom und den Vereinigten Staaten von Amerika |  | 1986-11-06 | 1986-11-06 ([AS 1987 885](https://fedlex.data.admin.ch/eli/oc/1987/885_885_885)) |
 | [0.424.17](0.424.17%20Kooperationsabkommen%20mit%20der%20Europ%C3%A4ischen%20Atomgemeinschaft%20%C3%BCber%20Strahlenschutz%20%281994%29.md) | Kooperationsabkommen vom 31. Mai 1994 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Atomgemeinschaft über Strahlenschutz (mit Anhang) |  | 1994-07-29 | 1994-07-29 ([AS 1995 4827](https://fedlex.data.admin.ch/eli/oc/1995/4827_4827_4836)) |
 | [0.424.21](0.424.21%20Rahmen%C3%BCbereinkommen%20%C3%BCber%20die%20internationale%20Zusammenarbeit%20in%20der%20Forschung%20und%20Entwicklung%E2%80%A6%20%282005%29.md) | Rahmenübereinkommen vom 28. Februar 2005 über die internationale Zusammenarbeit in der Forschung und Entwicklung von Kernenergiesystemen der vierten Generation (mit Anhang) |  | 2005-08-24 | 2015-08-27 ([AS 2017 641](https://fedlex.data.admin.ch/eli/oc/2017/110)) |
+| [0.424.21](0.424.21%20Rahmen%C3%BCbereinkommen%20%C3%BCber%20die%20internationale%20Zusammenarbeit%20in%20der%20Forschung%20und%20Entwicklung%E2%80%A6%20%282025%29.md) | Rahmenübereinkommen vom 29. Januar 2025 über die internationale Zusammenarbeit in der Forschung und Entwicklung von Kernenergiesystemen der vierten Generation |  | 2025-03-01 | 2025-03-01 ([AS 2025 162](https://fedlex.data.admin.ch/eli/oc/2025/162)) |
