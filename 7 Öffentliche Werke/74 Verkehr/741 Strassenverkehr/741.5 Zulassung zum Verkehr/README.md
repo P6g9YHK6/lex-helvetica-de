@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [741.522](741.522%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Fahrlehrern%20und%20Fahrlehrerinnen%20und%20ihre%E2%80%A6%20%28Fahrlehrerverordnung%2C%20FV%29.md) | Verordnung vom 28. September 2007 über die Zulassung von Fahrlehrern und Fahrlehrerinnen und ihre Berufsausübung (Fahrlehrerverordnung, FV) | FV | 2008-01-01 | 2023-04-01 ([AS 2022 408](https://fedlex.data.admin.ch/eli/oc/2022/408)) |
 | [741.57](741.57%20Verordnung%20%C3%BCber%20das%20Informationssystem%20Strassenverkehrsunf%C3%A4lle%20%28ISUV%29.md) | Verordnung vom 30. November 2018 über das Informationssystem Strassenverkehrsunfälle (ISUV) | ISUV | 2019-01-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [741.58](741.58%20Verordnung%20%C3%BCber%20das%20Informationssystem%20Verkehrszulassung%20%28IVZV%29.md) | Verordnung vom 30. November 2018 über das Informationssystem Verkehrszulassung (IVZV) | IVZV | 2019-01-01 | 2023-10-01 ([AS 2023 474](https://fedlex.data.admin.ch/eli/oc/2023/474)) |
+| [741.59](741.59%20Verordnung%20%C3%BCber%20das%20automatisierte%20Fahren%20%28VAF%29.md) | Verordnung vom 13. Dezember 2024 über das automatisierte Fahren (VAF) | VAF | 2025-03-01 | 2025-03-01 ([AS 2025 127](https://fedlex.data.admin.ch/eli/oc/2025/127)) |
