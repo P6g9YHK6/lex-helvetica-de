@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [611.11](611.11%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20%28Planungs-%20und%20Bauverordnung%2C%20PBV%29.md) | Verordnung zum Planungs- und Baugesetz | Planungs- und Bauverordnung, PBV | 2002-01-01 | 2024-10-01 ([NW 2024-024](https://gesetze.nw.ch/api/de/change_documents/file_dictionaries/159/pdf_file)) |
 | [611.111](611.111%20Regierungsratsbeschluss%20%C3%BCber%20das%20Inkrafttreten%20der%20Planungs-%20und%20Baugesetzgebung.md) | Regierungsratsbeschluss über das Inkrafttreten der Planungs- und Baugesetzgebung |  | 2015-01-01 | 2025-01-01 ([NW 2024-036](https://gesetze.nw.ch/api/de/change_documents/file_dictionaries/172/pdf_file)) |
 | [611.112](611.112%20Regierungsratsbeschluss%20betreffend%20die%20Fristverl%C3%A4ngerung%20zur%20Inkraftsetzung%20der%20Zonenpl%C3%A4ne%20sowie%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Fristverlängerung zur Inkraftsetzung der Zonenpläne sowie Bau- und Zonenreglemente der Gemeinden |  | 2024-10-01 | 2025-01-08 ([NW 2025-001](https://gesetze.nw.ch/api/de/change_documents/file_dictionaries/188/pdf_file)) |
+| [611.113](611.113%20Regierungsratsbeschluss%20zur%20Anwendbarkeit%20des%20Gew%C3%A4sserraumabstands.md) | Regierungsratsbeschluss zur Anwendbarkeit des Gewässerraumabstands |  | 2025-03-01 | 2025-03-01 ([NW 2025-007](https://gesetze.nw.ch/api/de/change_documents/file_dictionaries/196/pdf_file)) |
 | [611.12](611.12%20Verordnung%20%C3%BCber%20Aussen-%20und%20Strassenreklamen%20%28Reklamenverordnung%2C%20ReklV%29.md) | Verordnung über Aussen- und Strassenreklamen | Reklamenverordnung, ReklV | 2006-01-01 | 2018-10-01 |
 | [611.19](611.19%20Richtplan%20des%20Kantons%20Nidwalden.md) | Richtplan des Kantons Nidwalden |  | 2002-04-17 | 2009-04-01 |
 | [611.190.1](611.190.1%20Entwicklungskonzept%20Nidwalden%20siehe%20811.11.md) | Entwicklungskonzept Nidwalden siehe 811.11 |  | 2016-11-25 | 2016-11-25 |
