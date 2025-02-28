@@ -3,16 +3,16 @@ canton: "GL"
 nr: "III B/6/4"
 title: "Verordnung über die Führung des Grundbuchs mittels Informatik"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.6.4"
-version_date: "2020-10-01"
+version_date: "2025-03-01"
 type: "Verordnung"
 adopted: "2000-10-31"
 in_force_since: "2001-02-20"
 source_format: "lexwork"
 ---
 
-# Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung
+# Verordnung über die Führung des Grundbuchs mittels Informatik
 
-Vom 31.10.2000 (Stand 01.10.2020)
+Vom 31.10.2000 (Stand 01.03.2025)
 
 Der Regierungsrat,
 
@@ -24,11 +24,11 @@ beschliesst:
 
 ## Art. 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Diese Verordnung regelt die Führung des Grundbuchs mit elektronischer Datenverarbeitung im Rahmen der bundesrechtlichen Bestimmungen.
+<sup>1</sup> Diese Verordnung regelt die Führung des Grundbuchs mittels Informatik im Rahmen der bundesrechtlichen Bestimmungen.
 
 ## Art. 2 Datensicherheit und Datenschutz <a id="art-2"></a>
 
-<sup>1</sup> Das Grundbuchamt stellt die Daten des EDV-Grundbuchs durch geeignete technische Vorkehren sicher und schützt sie vor Zerstörung sowie vor unberechtigtem Zugriff.
+<sup>1</sup> Das Grundbuchamt stellt die Daten des informatisierten Grundbuchs durch geeignete technische Vorkehren sicher und schützt sie vor Zerstörung sowie vor unberechtigtem Zugriff.
 
 <sup>2</sup> Der Regierungsrat erlässt ein Konzept über Datensicherheit und Datenschutz.
 
@@ -61,17 +61,25 @@ beschliesst:
 
 <sup>1</sup> Im Hauptbuch darf nebst den bundesrechtlich vorgesehenen Personendaten auch der Allianzname geführt werden. Weitere Personendaten, die aus den Anmeldungsbelegen hervorgehen, dürfen in einem Hilfsregister elektronisch gespeichert werden.
 
+## Art. 4a Datenbearbeitung <a id="art-4a"></a>
+
+<sup>1</sup> Die Verknüpfung der Software des Grundbuches mit der kantonalen Datenplattform der Einwohnerregister zur Erfassung und Aktualisierung der Daten mittels automatischem Zugriffs- und Abgleichverfahren ist zulässig.
+
+<sup>2</sup> Der automatische Zugriff und Abgleich umfasst die Personendaten der Merkmalsgruppen 1–4 und 6 gemäss Anhang 1 der Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz[^art_4a-1].
+
+[^art_4a-1]: GS [I C/21/3](https://gesetze.gl.ch/data/I-C.21.3/de)
+
 ## Art. 5 Aufnahme von Grundstücken <a id="art-5"></a>
 
-<sup>1</sup> Miteigentumsanteile von Ehegatten sowie Autoabstellplätze im Miteigentum und dergleichen können ohne Verselbstständigung der Anteile ins EDV-Grundbuch aufgenommen werden.
+<sup>1</sup> Miteigentumsanteile von Ehegatten sowie Autoabstellplätze im Miteigentum und dergleichen können ohne Verselbstständigung der Anteile ins informatisierte Grundbuch aufgenommen werden.
 
 ## Art. 6 Dienstbarkeiten <a id="art-6"></a>
 
-<sup>1</sup> Bei der Übernahme der Daten von Dienstbarkeiten ins EDV-Grundbuch werden die Stichwörter den Bedürfnissen der elektronischen Datenverarbeitung angepasst.
+<sup>1</sup> Bei der Übernahme der Daten von Dienstbarkeiten ins informatisierte Grundbuch werden die Stichwörter den Bedürfnissen der elektronischen Datenverarbeitung angepasst.
 
-## Art. 7 Übergang zum EDV-Grundbuch <a id="art-7"></a>
+## Art. 7 Übergang zum informatisierten Grundbuch <a id="art-7"></a>
 
-<sup>1</sup> Der Regierungsrat bewilligt dem Grundbuchamt die Führung des Grundbuchs mit elektronischer Datenverarbeitung, wenn das vom Kanton gewählte EDV-Programm Gewähr für fachgerechte Anwendung des EDV-Grundbuchs sowie Datensicherheit und Datenschutz bietet.
+<sup>1</sup> Der Regierungsrat bewilligt dem Grundbuchamt die Führung des Grundbuchs mittels Informatik, wenn die vom Kanton gewählte Software Gewähr für fachgerechte Anwendung des informatisierten Grundbuchs sowie Datensicherheit und Datenschutz bietet.
 
 ## Art. 8 Inkrafttreten <a id="art-8"></a>
 
