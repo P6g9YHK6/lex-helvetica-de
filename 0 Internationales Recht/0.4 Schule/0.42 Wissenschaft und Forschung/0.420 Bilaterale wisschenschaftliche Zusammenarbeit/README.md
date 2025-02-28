@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [0.420.513.111](0.420.513.111%20Bilaterales%20Abkommen%20%C3%BCber%20Eurostars-2%20mit%20dem%20Eureka-Sekretariat%20%282017%29.md) | Bilaterales Abkommen vom 5. September 2017 über Eurostars-2 zwischen dem Schweizerischen Bundesrat und dem Eureka-Sekretariat (mit Anhängen) |  | 2017-09-05 | 2019-01-01 ([AS 2019 457](https://fedlex.data.admin.ch/eli/oc/2019/81)) |
 | [0.420.513.12](0.420.513.12%20Abkommen%20zwischen%20dem%20Bundesamt%20f%C3%BCr%20Berufsbildung%20und%20Technologie%20BBT%2C%20im%20Namen%E2%80%A6%20%282010%29.md) | Abkommen vom 24. November 2010 zwischen dem Bundesamt für Berufsbildung und Technologie BBT, im Namen des Schweizerischen Bundesrats und der AAL International Association (Teilnahme der Schweiz am Programm für Forschung und Entwicklung AAL) (mit Anhängen) |  | 2010-11-24 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.420.513.121](0.420.513.121%20Abkommen%20mit%20der%20AAL%20International%20Association%20%282017%29.md) | Abkommen vom 7. September 2017 zwischen dem Schweizerischen Bundesrat und der AAL International Association (mit Anhängen) |  | 2017-09-07 | 2019-01-01 ([AS 2019 459](https://fedlex.data.admin.ch/eli/oc/2019/82)) |
+| [0.420.514.1](0.420.514.1%20Vereinbarung%20mit%20der%20Regierung%20des%20F%C3%BCrstentums%20Liechtenstein%20%C3%BCber%20die%20F%C3%B6rderung%E2%80%A6%20%282025%29.md) | Vereinbarung vom 18. Februar 2025 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die Förderung wissenschaftsbasierter Innovation |  | 2025-03-01 | 2025-03-01 ([AS 2025 161](https://fedlex.data.admin.ch/eli/oc/2025/161)) |
 | [0.420.514.26](0.420.514.26%20Abkommen%20%C3%BCber%20die%20terminologische%20Zusammenarbeit%2C%20in%20Form%20eines%20Briefwechsels%E2%80%A6%20%281987%29.md) | Abkommen vom 13. November 1987 über die terminologische Zusammenarbeit, in Form eines Briefwechsels zwischen der Schweizerischen Eidgenossenschaft  und der Europäischen Wirtschaftsgemeinschaft, der Europäischen Gemeinschaft für Kohle und Stahl und der Europäischen Atomgemeinschaft (mit Anhängen) |  | 1987-12-23 | 1987-12-23 ([AS 1988 914](https://fedlex.data.admin.ch/eli/oc/1988/914_914_914)) |
 | [0.420.518](0.420.518%20Rahmenabkommen%20%C3%BCber%20wissenschaftlich-technische%20Zusammenarbeit%20mit%20den%20Europ%C3%A4ischen%E2%80%A6%20%281986%29.md) | Rahmenabkommen vom 8. Januar 1986 über wissenschaftlich-technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und den Europäischen Gemeinschaften |  | 1987-07-17 | 1987-07-17 ([AS 1986 183](https://fedlex.data.admin.ch/eli/oc/1986/183_183_183)) |
 | [0.420.518.0](0.420.518.0%20Abkommen%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%20einerseits%20und%20der%20Europ%C3%A4ischen%20Union%E2%80%A6%20%282025%29.md) | Abkommen vom 10. November 2025 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Union und der Europäischen Atomgemeinschaft andererseits über die Teilnahme der Schweizerischen Eidgenossenschaft an Programmen der Union |  | 2025-01-01 | 2025-01-01 ([AS 2025 873](https://fedlex.data.admin.ch/eli/oc/2025/873)) |
