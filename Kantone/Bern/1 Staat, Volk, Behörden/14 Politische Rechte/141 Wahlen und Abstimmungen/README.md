@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [141.112](141.112%20Verordnung%20%C3%BCber%20die%20politischen%20Rechte%20%28PRV%29.md) | Verordnung über die politischen Rechte | PRV | 2006-01-01 | 2022-03-01 ([BE 22-010](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4097/pdf_file)) |
 | [141.113](141.113%20Verordnung%20%C3%BCber%20das%20Stimmregister.md) | Verordnung über das Stimmregister |  | 2003-01-01 | 2024-02-01 ([BE 24-009](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4583/pdf_file)) |
 | [141.114](141.114%20Verordnung%20%C3%BCber%20die%20elektronische%20Stimmabgabe%20von%20Auslandschweizerinnen%20und%20Auslandschweizern%20%28ESASV%29.md) | Verordnung über die elektronische Stimmabgabe von Auslandschweizerinnen und Auslandschweizern | ESASV | 2011-01-01 | 2021-03-01 ([BE 21-006](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3813/pdf_file)) |
+| [141.115](141.115%20Verordnung%20%C3%BCber%20die%20Transparenz%20bei%20der%20Finanzierung%20von%20Wahl-%20und%20Abstimmungskampagnen%20%28TWAV%29.md) | Verordnung über die Transparenz bei der Finanzierung von Wahl- und Abstimmungskampagnen | TWAV | 2025-03-30 | 2025-03-30 ([BE 25-035](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4773/pdf_file)) |
 | [141.221](141.221%20Regierungsratsbeschluss%20betreffend%20die%20Nummerierung%20der%20Listen%20bei%20Nationalratswahlen.md) | Regierungsratsbeschluss betreffend die Nummerierung der Listen bei Nationalratswahlen |  | 1987-08-12 | 1987-08-12 |
