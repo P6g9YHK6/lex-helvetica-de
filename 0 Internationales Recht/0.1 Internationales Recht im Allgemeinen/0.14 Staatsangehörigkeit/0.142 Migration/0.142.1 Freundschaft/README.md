@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 247](https://img.shields.io/badge/Erlasse-247-A3261F)
+![Erlasse: 248](https://img.shields.io/badge/Erlasse-248-A3261F)
 
 ## Bereiche
 
@@ -246,6 +246,7 @@
 | [0.142.117.587](0.142.117.587%20Abkommen%20mit%20der%20Tunesischen%20Republik%20%C3%BCber%20den%20Austausch%20von%20jungen%20Berufsleuten%20%282012%29.md) | Abkommen vom 11. Juni 2012 zwischen der Schweizerischen Eidgenossenschaft und der Tunesischen Republik über den Austausch von jungen Berufsleuten |  | 2014-08-17 | 2014-08-17 ([AS 2014 3367](https://fedlex.data.admin.ch/eli/oc/2014/585)) |
 | [0.142.117.589](0.142.117.589%20Abkommen%20%C3%BCber%20die%20Zusammenarbeit%20im%20Migrationsbereich%20mit%20der%20Tunesischen%20Republik%20%282012%29.md) | Abkommen vom 11. Juni 2012 über die Zusammenarbeit im Migrationsbereich zwischen der Schweizerischen Eidgenossenschaft und der Tunesischen Republik (mit Anhängen) |  | 2014-08-16 | 2014-08-16 ([AS 2014 3371](https://fedlex.data.admin.ch/eli/oc/2014/586)) |
 | [0.142.117.602](0.142.117.602%20Abkommen%20mit%20der%20Regierung%20von%20Turkmenistan%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%282024%29.md) | Abkommen vom 12. Dezember 2024 zwischen dem schweizerischen Bundesrat und der Regierung von Turkmenistan über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomaten- oder Dienstpasses |  | 2025-03-31 | 2025-03-31 ([AS 2025 257](https://fedlex.data.admin.ch/eli/oc/2025/257)) |
+| [0.142.117.609](0.142.117.609%20Abkommen%20mit%20der%20Regierung%20von%20Turkmenistan%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%20mit%20unbefugtem%E2%80%A6%20%282024%29.md) | Abkommen vom 12. Dezember 2024 zwischen dem schweizerischen Bundesrat und der Regierung von Turkmenistan über die Rückübernahme von Personen mit unbefugtem Aufenthalt |  | 2025-03-31 | 2025-03-31 ([AS 2025 258](https://fedlex.data.admin.ch/eli/oc/2025/258)) |
 | [0.142.117.631](0.142.117.631%20Freundschaftsvertrag%20mit%20der%20T%C3%BCrkei%20%281925%29.md) | Freundschaftsvertrag vom 19. September 1925 zwischen der Schweiz und der Türkei |  | 1927-04-23 | 1927-04-23 ([AS 43 98](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
 | [0.142.117.632](0.142.117.632%20Niederlassungsabkommen%20mit%20der%20T%C3%BCrkischen%20Republik%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungsabkommen vom 13. Dezember 1930 zwischen der Schweiz und der Türkischen Republik (mit Unterzeichnungsprotokoll) |  | 1932-04-16 | 1932-04-16 ([AS 48 216](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
 | [0.142.117.635](0.142.117.635%20Briefwechsel%20mit%20der%20T%C3%BCrkei%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%281954%29.md) | Briefwechsel vom 11. Juni 1954 zwischen der Schweiz und der Türkei über die gegenseitige Aufhebung der Visumpflicht |  | 1954-07-11 | 1992-04-21 ([AS 1992 918](https://fedlex.data.admin.ch/eli/oc/1992/918_918_918)) |
