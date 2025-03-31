@@ -9,6 +9,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [122.1](122.1%20Gesetz%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20%28NAG%29.md) | Gesetz über Niederlassung und Aufenthalt | NAG | 1981-01-01 | 2025-04-01 ([NW 2025-010](https://gesetze.nw.ch/api/de/change_documents/file_dictionaries/199/pdf_file)) |
-| [122.11](122.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20%28NAV%29.md) | Vollzugsverordnung zum Gesetz über Niederlassung und Aufenthalt | NAV | 2003-10-01 | 2018-03-01 |
+| [122.11](122.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20%28NAV%29.md) | Verordnung zum Gesetz über Niederlassung und Aufenthalt | NAV | 2003-10-01 | 2025-04-01 ([NW 2025-011](https://gesetze.nw.ch/api/de/change_documents/file_dictionaries/207/pdf_file)) |
 | [122.2](122.2%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder%20sowie%E2%80%A6%20%28EG%20zum%20Ausl%C3%A4nderrecht%29.md) | Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz | EG zum Ausländerrecht | 2003-10-01 | 2016-01-01 |
 | [122.21](122.21%20Vollzugsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Ausl%C3%A4nderrecht%20%28Ausl%C3%A4nderverordnung%2C%20AusV%29.md) | Vollzugsverordnung zum Einführungsgesetz zum Ausländerrecht | Ausländerverordnung, AusV | 2002-01-01 | 2020-01-01 |
