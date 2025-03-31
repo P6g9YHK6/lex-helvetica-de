@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2025-02-01"
+version_date: "2025-04-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.02.2025)
+Vom 21.03.2006 (Stand 01.04.2025)
 
 Der Regierungsrat,
 
@@ -434,7 +434,7 @@ verordnet:
 - b. Bauten des Kantons,
 - c. Verwaltung und Einrichtung der Kantonsliegenschaften,
 - d. Strassenbau und -unterhalt,
-- e. Signalisation National- und Kantonsstrassen,
+- e. Signalisation Kantonsstrassen,
 - f. Fuss- und Wanderwege,
 - f1. Velowege
 - g. Wasserbau und Hochwasserschutz,

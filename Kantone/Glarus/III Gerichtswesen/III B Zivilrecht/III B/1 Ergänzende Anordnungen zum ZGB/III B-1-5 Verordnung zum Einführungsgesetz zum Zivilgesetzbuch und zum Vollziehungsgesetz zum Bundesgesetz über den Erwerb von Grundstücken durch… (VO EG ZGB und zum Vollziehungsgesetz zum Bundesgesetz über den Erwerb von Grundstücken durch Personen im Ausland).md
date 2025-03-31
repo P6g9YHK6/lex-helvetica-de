@@ -4,7 +4,7 @@ nr: "III B/1/5"
 title: "Verordnung zum Einführungsgesetz zum Zivilgesetzbuch und zum Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 short: "VO EG ZGB und zum Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.5"
-version_date: "2015-07-01"
+version_date: "2025-04-01"
 type: "Verordnung"
 adopted: "2015-07-02"
 in_force_since: "1988-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VO EG ZGB und zum Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland)
 
-Vom 02.07.2015 (Stand 01.07.2015)
+Vom 02.07.2015 (Stand 01.04.2025)
 
 Der Regierungsrat,
 
@@ -43,11 +43,11 @@ verordnet:
 
 <sup>1</sup> Zuständige kantonale Behörde für die Bewilligung von Namensänderungen gemäss Artikel 15b Absatz 1 EG ZGB und für die Einreichung von Eheungültigkeitsklagen sowie der Klagen auf Ungültigkeit eingetragener Partnerschaften gemäss Artikel 15b Absatz 3 EG ZGB ist der Zivilstands- und Bürgerrechtsdienst.
 
-### Art. 3 Departement Bau und Umwelt und Hauptabteilung Tiefbau <a id="art-3"></a>
+### Art. 3 Departement Bau und Umwelt und Hauptabteilung Mobilität und Tiefbau <a id="art-3"></a>
 
 <sup>1</sup> Zuständiges Departement im Bereich der Wuhrpflicht und der Offenhaltung der Wasserläufe gemäss den Artikeln 189 ff. EG ZGB ist das Departement Bau und Umwelt. Es nimmt sämtliche Aufgaben wahr, die in diesem Bereich dem zuständigen Departement zugewiesen sind. Insbesondere ist es Beschwerdeinstanz gegen die Korporationsentscheide gemäss Artikel 204 EG ZGB.
 
-<sup>2</sup> Zuständige kantonale Verwaltungsbehörde ist die Hauptabteilung Tiefbau. Sie nimmt sämtliche Aufgaben wahr, die im Bereich Wuhrpflicht und der Offenhaltung der Wasserläufe der zuständigen kantonalen Verwaltungsbehörde zugewiesen sind.
+<sup>2</sup> Zuständige kantonale Verwaltungsbehörde ist die Hauptabteilung Mobilität und Tiefbau. Sie nimmt sämtliche Aufgaben wahr, die im Bereich Wuhrpflicht und der Offenhaltung der Wasserläufe der zuständigen kantonalen Verwaltungsbehörde zugewiesen sind.
 
 ## 2. Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland
 
