@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-A.21.1"
-version_date: "2024-07-01"
+version_date: "2025-04-01"
 type: "Anderes"
 adopted: "1991-01-24"
 in_force_since: "2002-05-30"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 01.07.2024)
+Vom 24.01.1991 (Stand 01.04.2025)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -750,6 +750,30 @@ Vom 24.01.1991 (Stand 01.07.2024)
 <sup>1</sup> Der Kirchenrat meldet Ein- und Austritte dem zuständigen Amt der politischen Gemeinde.
 
 <sup>2</sup> Er führt ein Verzeichnis über Ein- und Austritte.
+
+##### Art. 116a Mitgliederregister <a id="art-116a"></a>
+
+<sup>1</sup> Der kantonale Kirchenrat kann für die Landeskirche und die Kirchgemeinde ein gemeinsames Mitgliederregister einrichten und betreiben oder sich an einem solchen beteiligen.
+
+##### Art. 116b Datenbearbeitung <a id="art-116b"></a>
+
+<sup>1</sup> Zum Zweck der Führung des Mitgliederregisters und zur allgemeinen Erfüllung der Verwaltungsaufgaben gemäss Artikel 217 Absatz 2 und Artikel 237 der Kirchenordnung sowie Artikel 7 und Artikel 23 der Verfassung der Evangelisch-Reformierten Landeskirche des Kantons Glarus[^art_116b-1], darf das Mitgliederregister mittels automatischem Abgleichverfahren mit der kantonalen Datenplattform der Einwohnerregister verknüpft werden.
+
+<sup>2</sup> Der automatisierte Zugriff und Abgleich betrifft die Personendaten der Merkmalsgruppen 1 – 7, gemäss Anhang 1 der Verordnung zum Betrieb einer kantonalen Datenplattform gestützt auf das Einführungsgesetz zum Registerharmonisierungsgesetz (EG RHG)[^art_116b-2].
+
+<sup>3</sup> Die Datenbearbeitung erfolgt durch die von der Landeskirche oder den Kirchgemeinden autorisierten Personen.
+
+<sup>4</sup> Der kantonale Kirchenrat regelt den Vollzug.
+
+[^art_116b-1]: GS [IV A/1/4](https://gesetze.gl.ch/data/IV-A.1.4/de)
+[^art_116b-2]: GS [I C/21/2](https://gesetze.gl.ch/data/I-C.21.2/de)
+
+##### Art. 116c Datenschutz und Datensicherheit <a id="art-116c"></a>
+
+<sup>1</sup> Sowohl für die Landeskirche wie auch für die Kirchgemeinden gelten die datenschutz- und datensicherheitsrechtlichen Bestimmungen des Kantons Glarus, namentlich das Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG)[^art_116c-1] sowie die Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (VIDAG)[^art_116c-2].
+
+[^art_116c-1]: GS [I F/1](https://gesetze.gl.ch/data/I-F.1/de)
+[^art_116c-2]: GS [I F/2](https://gesetze.gl.ch/data/I-F.2/de)
 
 ##### Art. 117 Handlungsfähigkeit für Ein- und Austrittserklärungen <a id="art-117"></a>
 
