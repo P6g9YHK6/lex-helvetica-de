@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [814.017](814.017%20Verordnung%20zum%20Register%20%C3%BCber%20die%20Freisetzung%20von%20Schadstoffen%20sowie%20den%20Transfer%20von%20Abf%C3%A4llen%E2%80%A6%20%28PRTR-V%29.md) | Verordnung vom 15. Dezember 2006 zum Register über die Freisetzung von Schadstoffen sowie den Transfer von Abfällen und von Schadstoffen in Abwasser (PRTR-V) | PRTR-V | 2007-03-01 | 2007-03-01 ([AS 2007 141](https://fedlex.data.admin.ch/eli/oc/2007/33)) |
 | [814.018](814.018%20Verordnung%20%C3%BCber%20die%20Lenkungsabgabe%20auf%20fl%C3%BCchtigen%20organischen%20Verbindungen%20%28VOCV%29.md) | Verordnung vom 12. November 1997 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV) | VOCV | 1998-01-01 | 2024-01-01 ([AS 2023 86](https://fedlex.data.admin.ch/eli/oc/2023/86)) |
 | [814.018.21](814.018.21%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Abgeltung%20der%20Kantone%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20des%20Vollzugs%20der%20Verordnung%E2%80%A6.md) | Verordnung des UVEK vom 15. Februar 2000 über die Abgeltung der Kantone für die Unterstützung des Vollzugs der Verordnung über die Lenkungsabgabe auf flüchtigen organischen Verbindungen |  | 2000-03-01 | 2023-01-01 ([AS 2022 727](https://fedlex.data.admin.ch/eli/oc/2022/727)) |
-| [814.020](814.020%20Verordnung%20%C3%BCber%20die%20Lenkungsabgabe%20auf%20Benzin%20und%20Diesel%C3%B6l%20mit%20einem%20Schwefelgehalt%20von%20mehr%20als%E2%80%A6%20%28BDSV%29.md) | Verordnung vom 15. Oktober 2003 über die Lenkungsabgabe auf Benzin und Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent (BDSV) | BDSV | 2004-01-01 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [814.021](814.021%20Verordnung%20%C3%BCber%20das%20Inverkehrbringen%20von%20Holz%20und%20Holzerzeugnissen%20%28Holzhandelsverordnung%2C%20HHV%29.md) | Verordnung vom 12. Mai 2021 über das Inverkehrbringen von Holz und Holzerzeugnissen (Holzhandelsverordnung, HHV) | HHV | 2022-01-01 | 2022-01-01 ([AS 2021 306](https://fedlex.data.admin.ch/eli/oc/2021/306)) |
 | [814.031](814.031%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20bilateralen%20Abkommens%20mit%20der%20EG%20%C3%BCber%20die%20Beteiligung%E2%80%A6.md) | Bundesbeschluss vom 17. Dezember 2004 über die Genehmigung des bilateralen Abkommens zwischen der Schweiz und der EG über die Beteiligung der Schweiz an der Europäischen Umweltagentur und am Netzwerk EIONET |  | 2006-04-01 | 2006-04-01 ([AS 2006 1109](https://fedlex.data.admin.ch/eli/oc/2006/196)) |
 | [814.076](814.076%20Verordnung%20%C3%BCber%20die%20Bezeichnung%20der%20im%20Bereich%20des%20Umweltschutzes%20sowie%20des%20Natur%E2%80%A6%20%28VBO%29.md) | Verordnung vom 27. Juni 1990 über die Bezeichnung der im Bereich des Umweltschutzes sowie des Natur- und Heimatschutzes beschwerdeberechtigten Organisationen (VBO) | VBO | 1990-08-01 | 2025-01-01 ([AS 2024 743](https://fedlex.data.admin.ch/eli/oc/2024/743)) |
