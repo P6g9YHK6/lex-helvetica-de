@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.214.1](172.214.1%20Organisationsverordnung%20f%C3%BCr%20das%20Eidgen%C3%B6ssische%20Departement%20f%C3%BCr%20Verteidigung%E2%80%A6%20%28OV-VBS%29.md) | Organisationsverordnung vom 7. März 2003 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (OV-VBS) | OV-VBS | 2004-01-01 | 2024-01-01 ([AS 2023 746](https://fedlex.data.admin.ch/eli/oc/2023/746)) |
+| [172.214.1](172.214.1%20Organisationsverordnung%20f%C3%BCr%20das%20Eidgen%C3%B6ssische%20Departement%20f%C3%BCr%20Verteidigung%E2%80%A6%20%28OV-VBS%29.md) | Organisationsverordnung vom 7. März 2003 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (OV-VBS) | OV-VBS | 2004-01-01 | 2025-04-01 ([AS 2025 169](https://fedlex.data.admin.ch/eli/oc/2025/169)) |
