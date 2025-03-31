@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII C/11/1/1"
 title: "Verordnung zum Strassengesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-C.11.1.1"
-version_date: "2020-03-01"
+version_date: "2025-04-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Strassengesetz
 
-Vom 21.03.2006 (Stand 01.03.2020)
+Vom 21.03.2006 (Stand 01.04.2025)
 
 Der Regierungsrat,
 
@@ -29,7 +29,7 @@ verordnet:
 
 ## Art. 2 Übertragung von Befugnissen des Departementes als Strassenbaubehörde <a id="art-2"></a>
 
-<sup>1</sup> Die nachfolgenden Befugnisse des Departementes für Bau und Umwelt als Strassenbaubehörde für die Kantonsstrassen werden gestützt auf Artikel 83 Absatz 3 des Gesetzes auf die Hauptabteilung Tiefbau übertragen:
+<sup>1</sup> Die nachfolgenden Befugnisse des Departementes für Bau und Umwelt als Strassenbaubehörde für die Kantonsstrassen werden gestützt auf Artikel 83 Absatz 3 des Gesetzes auf die Hauptabteilung Mobilität und Tiefbau übertragen:
 
 - a. Beseitigung von Verunreinigungen auf Kosten des Verursachers (Art. 26 Abs. 2 Gesetz);
 - b. Bewilligung zur Einleitung von Flüssigkeiten in die Strassenentwässerungsanlagen (Art. 27 Bst. b Gesetz);
@@ -66,3 +66,4 @@ SBE IX/7 373
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 373 |
 | 25.02.2020 | 01.03.2020 | Art. 2a | eingefügt | SBE 2020 05 |
+| 11.03.2025 | 01.04.2025 | Art. 2 Abs. 1 | geändert | SBE 2025 6 |
