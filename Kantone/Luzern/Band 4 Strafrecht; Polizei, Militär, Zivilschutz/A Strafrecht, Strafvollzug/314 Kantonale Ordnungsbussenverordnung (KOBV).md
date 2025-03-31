@@ -4,7 +4,7 @@ nr: "314"
 title: "Kantonale Ordnungsbussenverordnung"
 short: "KOBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/314"
-version_date: "2023-01-01"
+version_date: "2025-04-01"
 type: "Verordnung"
 adopted: "2019-11-26"
 in_force_since: "2004-05-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KOBV)
 
-vom 26.11.2019 (Stand 01.01.2023)
+vom 26.11.2019 (Stand 01.04.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -76,7 +76,7 @@ beschliesst:
 
 <sup>1</sup> Die Luzerner Polizei führt eine Statistik, aus der die Anzahl sämtlicher nach eidgenössischem und nach kantonalem Recht erhobenen Ordnungsbussen für die einzelnen Übertretungstatbestände festgestellt werden kann.
 
-## Anhang 1 Ordnungsbussenliste für Widerhandlungen gegen § 8 Übertretungsstrafgesetz
+## Anhang 1 Ordnungsbussenliste für Widerhandlungen gegen die §§ 8 und 26a Übertretungsstrafgesetz
 
 ### § A1-1
 
@@ -92,6 +92,10 @@ beschliesst:
 | 10f | Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen oder Sammelstellen: Abfälle ab 35 Liter | 220 |
 | 10g | Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen oder Sammelstellen: Abfälle ab 60 bis 110 Liter | 300 |
 | 11 | Verrichten der Notdurft innerhalb von bewohntem Gebiet | 80 |
+| 12a | Betteln in aufdringlicher, einschüchternder oder aggressiver Art und Weise | 100 |
+| 12b | Betteln von Haus zu Haus | 100 |
+| 12c | Betteln an Orten mit hohem Personenaufkommen und beschränkten Platzverhältnissen wie Ein- und Ausgängen oder Haltestellen des öffentlichen Verkehrs nach missachteter Wegweisung | 50 |
+| 12d | Betteln an sensiblen Örtlichkeiten wie Geld- und Zahlungsautomaten, Schulanlagen, Spielplätzen, Friedhöfen oder Unterführungen nach missachteter Wegweisung | 50 |
 
 ## Anhang 2 Ordnungsbussenliste für Widerhandlungen gegen Naturschutzrecht
 
@@ -164,3 +168,8 @@ G 2019-061
 | 15.11.2022 | 01.01.2023 | § A5-1 Abs. 1, Tabelle, "50" / "Übertretung" | geändert | G 2022-068 |
 | 15.11.2022 | 01.01.2023 | § A5-1 Abs. 1, Tabelle, "51a" / "Übertretung" | geändert | G 2022-068 |
 | 15.11.2022 | 01.01.2023 | § A5-1 Abs. 1, Tabelle, "51b" / "Übertretung" | geändert | G 2022-068 |
+| 11.03.2025 | 01.04.2025 | Titel Anhang 1 | geändert | G 2025-026 |
+| 11.03.2025 | 01.04.2025 | § A1-1 Abs. 1, Tabelle, "12a" | eingefügt | G 2025-026 |
+| 11.03.2025 | 01.04.2025 | § A1-1 Abs. 1, Tabelle, "12b" | eingefügt | G 2025-026 |
+| 11.03.2025 | 01.04.2025 | § A1-1 Abs. 1, Tabelle, "12c" | eingefügt | G 2025-026 |
+| 11.03.2025 | 01.04.2025 | § A1-1 Abs. 1, Tabelle, "12d" | eingefügt | G 2025-026 |
