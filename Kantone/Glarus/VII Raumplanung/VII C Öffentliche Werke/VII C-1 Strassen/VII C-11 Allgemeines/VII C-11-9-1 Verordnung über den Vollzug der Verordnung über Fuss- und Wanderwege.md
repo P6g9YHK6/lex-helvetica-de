@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII C/11/9/1"
 title: "Verordnung über den Vollzug der Verordnung über Fuss- und Wanderwege"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-C.11.9.1"
-version_date: "2014-09-01"
+version_date: "2025-04-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug der Verordnung über Fuss- und Wanderwege
 
-Vom 21.03.2006 (Stand 01.09.2014)
+Vom 21.03.2006 (Stand 01.04.2025)
 
 Der Regierungsrat,
 
@@ -29,7 +29,7 @@ verordnet:
 
 ## Art. 2 Fachstelle <a id="art-2"></a>
 
-<sup>1</sup> Die Aufgabe der Fachstelle wird von der Hauptabteilung Tiefbau wahrgenommen.
+<sup>1</sup> Die Aufgabe der Fachstelle wird von der Hauptabteilung Mobilität und Tiefbau wahrgenommen.
 
 ## Art. 3 Übertragung von Aufgaben <a id="art-3"></a>
 
@@ -56,3 +56,4 @@ SBE IX/7 375
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 375 |
 | 24.03.2009 | 24.03.2009 | Art. 2 | totalrevidiert | SBE XI/2 133 |
 | 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 11.03.2025 | 01.04.2025 | Art. 2 Abs. 1 | geändert | SBE 2025 6 |

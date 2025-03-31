@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII B/1/4/1"
 title: "Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.1.4.1"
-version_date: "2018-01-01"
+version_date: "2025-04-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung
 
-Vom 21.03.2006 (Stand 01.01.2018)
+Vom 21.03.2006 (Stand 01.04.2025)
 
 Der Regierungsrat,
 
@@ -38,9 +38,9 @@ verordnet:
 
 <sup>2</sup> Sie führt die kantonale Umweltschutzfachstelle und die kantonale Gewässerschutzfachstelle.
 
-## Art. 3 Hauptabteilung Tiefbau <a id="art-3"></a>
+## Art. 3 Hauptabteilung Mobilität und Tiefbau <a id="art-3"></a>
 
-<sup>1</sup> Die Hauptabteilung Tiefbau ist die zuständige kantonale Behörde zur Erstellung von Lärmsanierungsprogrammen und Mehrjahresplänen bei National- und Kantonsstrassen und zur Abstimmung des Vorgehens mit den Gemeinden bei allen Lärm- und Schallschutzmassnahmen an Strassen im Rahmen von Lärmsanierungsprogrammen gemäss Artikel 8 Absatz 3 der Verordnung zum kantonalen Umweltschutzgesetz.
+<sup>1</sup> Die Hauptabteilung Mobilität und Tiefbau ist die zuständige kantonale Behörde zur Erstellung von Lärmsanierungsprogrammen und Mehrjahresplänen bei National- und Kantonsstrassen und zur Abstimmung des Vorgehens mit den Gemeinden bei allen Lärm- und Schallschutzmassnahmen an Strassen im Rahmen von Lärmsanierungsprogrammen gemäss Artikel 8 Absatz 3 der Verordnung zum kantonalen Umweltschutzgesetz.
 
 ## Art. 4 Arbeitsinspektorat <a id="art-4"></a>
 
@@ -99,3 +99,5 @@ SBE IX/7 383
 | 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
 | 19.12.2017 | 01.01.2018 | Art. 7 Abs. 3 | geändert | SBE 2017 35 |
 | 19.12.2017 | 01.01.2018 | Art. 7 Abs. 3, e. | aufgehoben | SBE 2017 35 |
+| 11.03.2025 | 01.04.2025 | Art. 3 | Sachüberschrift geänd. | SBE 2025 6 |
+| 11.03.2025 | 01.04.2025 | Art. 3 Abs. 1 | geändert | SBE 2025 6 |
