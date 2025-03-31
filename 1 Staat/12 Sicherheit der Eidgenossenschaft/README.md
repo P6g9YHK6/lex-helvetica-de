@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [128.1](128.1%20Verordnung%20%C3%BCber%20die%20Informationssicherheit%E2%80%A6%20%28Informationssicherheitsverordnung%2C%20ISV%29.md) | Verordnung vom 8. November 2023 über die Informationssicherheit in der Bundesverwaltung und der Armee (Informationssicherheitsverordnung, ISV) | ISV | 2024-01-01 | 2024-07-01 ([AS 2024 224](https://fedlex.data.admin.ch/eli/oc/2024/224)) |
 | [128.31](128.31%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28VPSP%29.md) | Verordnung vom 8. November 2023 über die Personensicherheitsprüfungen (VPSP) | VPSP | 2024-01-01 | 2024-01-01 ([AS 2023 736](https://fedlex.data.admin.ch/eli/oc/2023/736)) |
 | [128.41](128.41%20Verordnung%20%C3%BCber%20das%20Betriebssicherheitsverfahren%20%28VBSV%29.md) | Verordnung vom 8. November 2023 über das Betriebssicherheitsverfahren (VBSV) | VBSV | 2024-01-01 | 2024-01-01 ([AS 2023 737](https://fedlex.data.admin.ch/eli/oc/2023/737)) |
+| [128.51](128.51%20Verordnung%20%C3%BCber%20die%20Cybersicherheit%20%28Cybersicherheitsverordnung%2C%20CSV%29.md) | Verordnung vom 7. März 2025 über die Cybersicherheit (Cybersicherheitsverordnung, CSV) | CSV | 2025-04-01 | 2025-04-01 ([AS 2025 169](https://fedlex.data.admin.ch/eli/oc/2025/169)) |
