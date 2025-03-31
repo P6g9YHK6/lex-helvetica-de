@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [956.1](956.1%20Bundesgesetz%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Finanzmarktaufsicht%20%28Finanzmarktaufsichtsgesetz%2C%20FINMAG%29.md) | Bundesgesetz vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht (Finanzmarktaufsichtsgesetz, FINMAG) | FINMAG | 2009-01-01 | 2024-03-01 ([AS 2024 53](https://fedlex.data.admin.ch/eli/oc/2024/53)) |
+| [956.1](956.1%20Bundesgesetz%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Finanzmarktaufsicht%20%28Finanzmarktaufsichtsgesetz%2C%20FINMAG%29.md) | Bundesgesetz vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht (Finanzmarktaufsichtsgesetz, FINMAG) | FINMAG | 2009-01-01 | 2025-04-01 ([AS 2024 257](https://fedlex.data.admin.ch/eli/oc/2024/257)) |
 | [956.11](956.11%20Verordnung%20zum%20Finanzmarktaufsichtsgesetz.md) | Verordnung vom 13. Dezember 2019 zum Finanzmarktaufsichtsgesetz |  | 2020-02-01 | 2020-02-01 ([AS 2020 137](https://fedlex.data.admin.ch/eli/oc/2020/23)) |
 | [956.121](956.121%20Verordnung%20der%20FINMA%20%C3%BCber%20ihr%20Personal%20%28FINMA-Personalverordnung%29.md) | Verordnung der FINMA vom 11. August 2008 über ihr Personal (FINMA-Personalverordnung) |  | 2009-01-01 | 2015-07-01 ([AS 2015 2035](https://fedlex.data.admin.ch/eli/oc/2015/376)) |
 | [956.122](956.122%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Geb%C3%BChren%20und%20Abgaben%20durch%20die%20Eidgen%C3%B6ssische%20Finanzmarktaufsicht%E2%80%A6.md) | Verordnung vom 15. Oktober 2008 über die Erhebung von Gebühren und Abgaben durch die Eidgenössische Finanzmarktaufsicht (FINMA-Gebühren- und Abgabenverordnung, FINMA-GebV) | FINMA-GebV | 2009-01-01 | 2024-03-01 ([AS 2024 73](https://fedlex.data.admin.ch/eli/oc/2024/73)) |
