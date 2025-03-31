@@ -4,7 +4,7 @@ nr: "VII A/2/3"
 title: "Verordnung zum Einführungsgesetz zum Geoinformationsgesetz"
 short: "Kantonale Geoinformationsverordnung, kGeoIV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.2.3"
-version_date: "2021-01-01"
+version_date: "2025-04-01"
 type: "Verordnung"
 adopted: "2012-08-21"
 in_force_since: "2012-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Geoinformationsverordnung, kGeoIV)
 
-Vom 21.08.2012 (Stand 01.01.2021)
+Vom 21.08.2012 (Stand 01.04.2025)
 
 Der Regierungsrat,
 
@@ -425,10 +425,10 @@ SBE XII/5
 
 ## Anhänge
 
-- [Anhang 1: Geobasisdaten des Bundesrechts in Zuständigkeit des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/284)
-- [Anhang 2: Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/285)
-- [Anhang 3: Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden](https://gesetze.gl.ch/api/annex_document_dictionaries/286)
-- [Anhang 4: Massgebende Entscheide für den Eintrag im ÖREB-Kataster](https://gesetze.gl.ch/api/annex_document_dictionaries/287)
+- [Anhang 1: Geobasisdaten des Bundesrechts in Zuständigkeit des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/541)
+- [Anhang 2: Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/542)
+- [Anhang 3: Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden](https://gesetze.gl.ch/api/annex_document_dictionaries/543)
+- [Anhang 4: Massgebende Entscheide für den Eintrag im ÖREB-Kataster](https://gesetze.gl.ch/api/annex_document_dictionaries/544)
 
 ## Änderungstabelle - Nach Beschluss
 
@@ -484,3 +484,5 @@ SBE XII/5
 | 20.10.2020 | 01.01.2021 | Anhang 2 | Inhalt geändert | SBE 2020 30 |
 | 20.10.2020 | 01.01.2021 | Anhang 3 | Inhalt geändert | SBE 2020 30 |
 | 20.10.2020 | 01.01.2021 | Anhang 4 | Inhalt geändert | SBE 2020 30 |
+| 11.03.2025 | 01.04.2025 | Anhang 1 | Inhalt geändert | SBE 2025 6 |
+| 11.03.2025 | 01.04.2025 | Anhang 2 | Inhalt geändert | SBE 2025 6 |
