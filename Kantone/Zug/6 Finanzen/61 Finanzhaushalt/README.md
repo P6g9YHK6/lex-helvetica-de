@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [613.16](613.16%20Kantonsratsbeschluss%20betreffend%20H%C3%A4rtefallmassnahmen%20f%C3%BCr%20Unternehmen%E2%80%A6%20%28Covid-19-H%C3%A4rtef%C3%A4lle%29.md) | Kantonsratsbeschluss betreffend Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie | Covid-19-Härtefälle | 2020-12-01 | 2020-12-01 |
 | [613.17](613.17%20Kantonsratsbeschluss%20betreffend%20H%C3%A4rtefallmassnahmen%20f%C3%BCr%20Unternehmen%E2%80%A6%20%28Covid-19-H%C3%A4rtef%C3%A4lle%29.md) | Kantonsratsbeschluss betreffend Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie | Covid-19-Härtefälle | 2021-03-01 | 2021-03-01 ([ZG 2021/044](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2868/pdf_file)) |
 | [613.18](613.18%20Kantonsratsbeschluss%20betreffend%20Nachtragskredit%20Nr.%201%20zum%20Budget%202022%20im%20Zusammenhang%20mit%20Covid-19%E2%80%A6.md) | Kantonsratsbeschluss betreffend Nachtragskredit Nr. 1 zum Budget 2022 im Zusammenhang mit Covid-19 (Kredit für die kantonale Verwaltung und die Gerichte) |  | 2022-03-12 | 2022-03-12 ([ZG 2022/014](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2915/pdf_file)) |
+| [613.19](613.19%20Kantonsratsbeschluss%20betreffend%20Genehmigung%20vorgezogener%20Budgetkredite%202026%20und%202027%E2%80%A6.md) | Kantonsratsbeschluss betreffend Genehmigung vorgezogener Budgetkredite 2026 und 2027 für die Vergütung von stationären Spitalbehandlungen |  | 2025-04-11 | 2025-04-11 ([ZG 2025/012](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3173/pdf_file)) |
 | [614.11](614.11%20Kantonsratsbeschluss%20betreffend%20Beitrag%20des%20Kantons%20Zug%20zur%20Unterst%C3%BCtzung%20des%20Aufbaus%E2%80%A6%20%28KRB%20NTC%29.md) | Kantonsratsbeschluss betreffend Beitrag des Kantons Zug zur Unterstützung des Aufbaus des Nationalen Testinstituts für Cybersicherheit NTC | KRB NTC | 2022-06-11 | 2022-06-11 ([ZG 2022/032](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2932/pdf_file)) |
 | [614.12](614.12%20Kantonsratsbeschluss%20betreffend%20Beitrag%20des%20Kantons%20Zug%20zur%20Unterst%C3%BCtzung%E2%80%A6%20%28ITSec4KMU%2C%20KRB%20ITSec4KMU%29.md) | Kantonsratsbeschluss betreffend Beitrag des Kantons Zug zur Unterstützung des Aufbaus einer zentralen Informations- und Anlaufstelle für KMU im Kontext der Cybersicherheit (ITSec4KMU) | KRB ITSec4KMU | 2022-06-11 | 2022-06-11 ([ZG 2022/033](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2933/pdf_file)) |
 | [614.13](614.13%20Kantonsratsbeschluss%20betreffend%20Baurechtsvertrag%20f%C3%BCr%20das%20Grundst%C3%BCck%20Nr.%201412%2C%20Artherstrasse%2C%20Zug.md) | Kantonsratsbeschluss betreffend Baurechtsvertrag für das Grundstück Nr. 1412, Artherstrasse, Zug |  | 2022-12-03 | 2022-12-03 ([ZG 2022/056](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2961/pdf_file)) |
