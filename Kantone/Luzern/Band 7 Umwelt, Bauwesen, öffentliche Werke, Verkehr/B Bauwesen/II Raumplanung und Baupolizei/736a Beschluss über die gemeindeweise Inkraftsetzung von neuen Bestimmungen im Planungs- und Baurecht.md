@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2025-04-08"
+version_date: "2025-04-15"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 08.04.2025)
+vom 04.07.2017 (Stand 15.04.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -75,6 +75,7 @@ beschliesst:
 | Meierskappel | 24. Juni 2024 | 1. April 2025 |
 | Ruswil | 18. Juni 2023 | 8. April 2025 |
 | Horw | 3. März 2024 | 8. April 2025 |
+| Aesch | 12. August 2024 | 15. April 2025 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
@@ -133,3 +134,4 @@ K 2017 1947 | G 2017-084
 | 01.04.2025 | 01.04.2025 | Ziff. 1 Abs. 1, Tabelle, "Meierskappel" | eingefügt | G 2025-033 |
 | 08.04.2025 | 08.04.2025 | Ziff. 1 Abs. 1, Tabelle, "Ruswil" | eingefügt | G 2025-034 |
 | 08.04.2025 | 08.04.2025 | Ziff. 1 Abs. 1, Tabelle, "Horw" | eingefügt | G 2025-034 |
+| 15.04.2025 | 15.04.2025 | Ziff. 1 Abs. 1, Tabelle, "Aesch" | eingefügt | G 2025-036 |
