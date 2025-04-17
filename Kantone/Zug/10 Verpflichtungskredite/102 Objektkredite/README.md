@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -40,3 +40,4 @@
 | [1021.030](1021.030%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20eine%20moderne%20Zuger%20Kantonsgeschichte.md) | Kantonsratsbeschluss betreffend Objektkredit für eine moderne Zuger Kantonsgeschichte |  | 2024-06-21 | 2024-06-21 ([ZG 2024/040](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3107/pdf_file)) |
 | [1021.031](1021.031%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABErsatz%20Bereichsrechner%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «Ersatz Bereichsrechner Lichtsignalanlagen» |  | 2024-07-12 | 2024-07-12 ([ZG 2024/045](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3112/pdf_file)) |
 | [1021.032](1021.032%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Planung%20der%20Instandsetzung%20und%20des%20Umbaus%20%C2%ABCasa%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Planung der Instandsetzung und des Umbaus «Casa Rossa» und den damit verbundenen Landerwerb in Zug |  | 2024-12-06 | 2024-12-06 |
+| [1021.033](1021.033%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%20382%2C%20Unterf%C3%BChrung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 382, Unterführung A4–Oberwil, Gemeinde Cham» |  | 2025-04-18 | 2025-04-18 ([ZG 2025/014](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3174/pdf_file)) |
