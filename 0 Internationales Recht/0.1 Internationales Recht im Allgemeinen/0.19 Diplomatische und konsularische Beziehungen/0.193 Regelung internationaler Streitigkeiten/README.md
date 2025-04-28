@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.193.211](0.193.211%20Konvention%20f%C3%BCr%20die%20friedliche%20Regelung%20internationaler%20Streitigkeiten%20%28mit%20Schlussprotokoll%29.md) | Konvention vom 29. Juli 1899 für die friedliche Regelung internationaler Streitigkeiten (mit Schlussprotokoll) |  | 1900-12-29 | 2015-10-29 ([AS 2015 4447](https://fedlex.data.admin.ch/eli/oc/2015/740)) |
+| [0.193.211](0.193.211%20Konvention%20f%C3%BCr%20die%20friedliche%20Regelung%20internationaler%20Streitigkeiten%20%28mit%20Schlussprotokoll%29.md) | Konvention vom 29. Juli 1899 für die friedliche Regelung internationaler Streitigkeiten (mit Schlussprotokoll) |  | 1900-12-29 | 2025-04-29 ([AS 2025 271](https://fedlex.data.admin.ch/eli/oc/2025/271)) |
 | [0.193.212](0.193.212%20Abkommen%20zur%20friedlichen%20Erledigung%20internationaler%20Streitf%C3%A4lle%20%28mit%20Schlussakte%29.md) | Abkommen vom 18. Oktober 1907 zur friedlichen Erledigung internationaler Streitfälle (mit Schlussakte) |  | 1910-07-11 | 2022-05-18 ([AS 2022 448](https://fedlex.data.admin.ch/eli/oc/2022/448)) |
 | [0.193.213](0.193.213%20Generalakte%20zur%20friedlichen%20Beilegung%20v%C3%B6lkerrechtlicher%20Streitigkeiten%20%281928%29.md) | Generalakte vom 26. September 1928 zur friedlichen Beilegung völkerrechtlicher Streitigkeiten |  | 1935-03-07 | 2006-06-01 ([AS 2006 3325](https://fedlex.data.admin.ch/eli/oc/2006/517)) |
 | [0.193.231](0.193.231%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zur%20friedlichen%20Beilegung%20von%20Streitigkeiten%20%281957%29.md) | Europäisches Übereinkommen vom 29. April 1957 zur friedlichen Beilegung von Streitigkeiten |  | 1965-11-29 | 2014-10-02 ([AS 1966 777](https://fedlex.data.admin.ch/eli/oc/1966/777_803_795)) |
