@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.010](172.010%20Verordnung%20%C3%BCber%20die%20Befugnisse%20des%20Pr%C3%A4sidiums%20und%20der%20Departemente.md) | Verordnung über die Befugnisse des Präsidiums und der Departemente |  | 2006-04-01 | 2021-05-01 ([VS 2021-098](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1510/pdf_file)) |
+| [172.010](172.010%20Verordnung%20%C3%BCber%20die%20Befugnisse%20des%20Pr%C3%A4sidiums%20und%20der%20Departemente.md) | Verordnung über die Befugnisse des Präsidiums und der Departemente |  | 2006-04-01 | 2025-05-01 ([VS RO/AGS 2025-061](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2796/pdf_file)) |
 | [172.011](172.011%20Reglement%20des%20Staatsrates.md) | Reglement des Staatsrates |  | 1997-05-01 | 2016-09-09 |
 | [172.050](172.050%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Kantonsverwaltung.md) | Reglement über die Organisation der Kantonsverwaltung |  | 2004-01-01 | 2018-08-01 ([VS 2018-039](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/460/pdf_file)) |
 | [172.10](172.10%20Gesetz%20%C3%BCber%20die%20kantonale%20%C3%B6ffentliche%20Statistik%20%28GStat%29.md) | Gesetz über die kantonale öffentliche Statistik | GStat | 2023-01-01 | 2023-01-01 ([VS RO/AGS 2022-065](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1846/pdf_file)) |
