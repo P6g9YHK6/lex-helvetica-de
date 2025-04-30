@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [172.111](172.111%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Departemente%2C%20Amtsstellen%20und%20Kommissionen%20%28StKB%20Dep%29.md) | Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen | StKB Dep | 2003-07-01 | 2025-01-01 ([AI 2025-7](https://ai.clex.ch/api/de/change_documents/file_dictionaries/332/pdf_file)) |
 | [172.112](172.112%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20bei%20den%20Immobilien%E2%80%A6%20%28StKB%20Immobilien%29.md) | Standeskommissionsbeschluss über die Zuständigkeiten bei den Immobilien und Konzessionen des Kantons | StKB Immobilien | 2003-07-01 | 2022-01-01 |
 | [172.113](172.113%20Gesch%C3%A4ftsreglement%20der%20Standeskommission%20%28GR%20StK%29.md) | Geschäftsreglement der Standeskommission | GR StK | 2022-01-01 | 2022-01-01 |
+| [172.114](172.114%20Register%20der%20Unterschriftsberechtigungen.md) | Register der Unterschriftsberechtigungen |  | 2025-05-01 | 2025-05-01 ([AI 2025 - 15](https://ai.clex.ch/api/de/change_documents/file_dictionaries/343/pdf_file)) |
