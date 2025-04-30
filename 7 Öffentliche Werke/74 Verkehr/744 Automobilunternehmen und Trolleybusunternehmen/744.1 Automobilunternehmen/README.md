@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [744.10](744.10%20Bundesgesetz%20%C3%BCber%20die%20Strassentransportunternehmen%20%28STUG%29.md) | Bundesgesetz vom 20. März 2009 über die Strassentransportunternehmen (STUG) | STUG | 2010-01-01 | 2025-05-01 ([AS 2025 174](https://fedlex.data.admin.ch/eli/oc/2025/174)) |
-| [744.103](744.103%20Verordnung%20%C3%BCber%20die%20Strassentransportunternehmen%20%28STUV%29.md) | Verordnung vom 2. September 2015 über die Strassentransportunternehmen (STUV) | STUV | 2016-01-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
+| [744.103](744.103%20Verordnung%20%C3%BCber%20die%20Strassentransportunternehmen%20%28STUV%29.md) | Verordnung vom 2. September 2015 über die Strassentransportunternehmen (STUV) | STUV | 2016-01-01 | 2025-05-01 ([AS 2025 204](https://fedlex.data.admin.ch/eli/oc/2025/204)) |
