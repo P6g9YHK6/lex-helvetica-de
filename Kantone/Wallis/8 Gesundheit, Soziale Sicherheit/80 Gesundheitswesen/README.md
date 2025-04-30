@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [800.1](800.1%20Gesundheitsgesetz%20%28GG%29.md) | Gesundheitsgesetz | GG | 2004-01-01 | 2021-01-01 ([VS 2020-103](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/980/pdf_file)) |
+| [800.1](800.1%20Gesundheitsgesetz%20%28GG%29.md) | Gesundheitsgesetz | GG | 2004-01-01 | 2025-05-01 ([VS RO/AGS 2025-044](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2762/pdf_file)) |
 | [800.10](800.10%20Gesetz%20%C3%BCber%20die%20Krankenanstalten%20und%20-institutionen%20%28GKAI%29.md) | Gesetz über die Krankenanstalten und -institutionen | GKAI | 2004-07-16 | 2023-04-15 ([VS RO/AGS 2023-044](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2092/pdf_file)) |
 | [800.100](800.100%20Verordnung%20%C3%BCber%20das%20Spital%20Wallis.md) | Verordnung über das Spital Wallis |  | 2012-01-01 | 2018-01-01 ([VS 2018-021](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/410/pdf_file)) |
 | [800.101](800.101%20Verordnung%20%C3%BCber%20die%20Zusammensetzung%20des%20Spital%20Wallis.md) | Verordnung über die Zusammensetzung des Spital Wallis |  | 2017-01-01 | 2020-04-01 ([VS 2020-093](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/962/pdf_file)) |
