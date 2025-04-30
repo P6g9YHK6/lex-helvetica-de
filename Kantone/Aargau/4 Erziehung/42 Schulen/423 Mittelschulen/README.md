@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [423.120](423.120%20Dekret%20%C3%BCber%20die%20Mittelschulen%20%28Mittelschuldekret%29.md) | Dekret über die Mittelschulen | Mittelschuldekret | 2010-08-01 | 2023-08-01 |
+| [423.120](423.120%20Dekret%20%C3%BCber%20die%20Mittelschulen%20%28Mittelschuldekret%29.md) | Dekret über die Mittelschulen | Mittelschuldekret | 2010-08-01 | 2025-05-01 |
 | [423.123](423.123%20Verordnung%20%C3%BCber%20die%20Mittelschule%20%28Mittelschulverordnung%29.md) | Verordnung über die Mittelschule | Mittelschulverordnung | 2016-08-01 | 2024-09-15 |
 | [423.152](423.152%20Verordnung%20%C3%BCber%20die%20Promotion%20und%20die%20Maturit%C3%A4t%20an%20den%20Mittelschulen%20%28Maturit%C3%A4tsverordnung%29.md) | Verordnung über die Promotion und die Maturität an den Mittelschulen | Maturitätsverordnung | 2003-07-01 | 2023-08-01 ([AG 2026/05-11](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1948/pdf_file)) |
 | [423.155](423.155%20Verordnung%20%C3%BCber%20die%20Handelsmittelschule%20%28V%20HMS%29.md) | Verordnung über die Handelsmittelschule | V HMS | 2010-08-01 | 2023-08-01 ([AG 2026/05-11](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1948/pdf_file)) |
