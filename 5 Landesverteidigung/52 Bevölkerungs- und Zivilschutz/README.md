@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [520.11](520.11%20Verordnung%20%C3%BCber%20den%20Zivilschutz%20%28Zivilschutzverordnung%2C%20ZSV%29.md) | Verordnung vom 11. November 2020 über den Zivilschutz (Zivilschutzverordnung, ZSV) | ZSV | 2021-01-01 | 2024-01-01 ([AS 2023 647](https://fedlex.data.admin.ch/eli/oc/2023/647)) |
 | [520.12](520.12%20Verordnung%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%20%28Bev%C3%B6lkerungsschutzverordnung%2C%20BevSV%29.md) | Verordnung vom 11. November 2020 über den Bevölkerungsschutz (Bevölkerungsschutzverordnung, BevSV) | BevSV | 2021-01-01 | 2025-01-01 ([AS 2024 775](https://fedlex.data.admin.ch/eli/oc/2024/775)) |
 | [520.13](520.13%20Verordnung%20%C3%BCber%20die%20Koordination%20des%20Wetterdienstes.md) | Verordnung vom 21. August 2013 über die Koordination des Wetterdienstes |  | 2013-10-01 | 2013-10-01 ([AS 2013 3167](https://fedlex.data.admin.ch/eli/oc/2013/603)) |
+| [520.151](520.151%20Verordnung%20%C3%BCber%20die%20Koordination%20im%20Bereich%20des%20Sanit%C3%A4tsdiensts%20%28VKSD%29.md) | Verordnung vom 21. März 2025 über die Koordination im Bereich des Sanitätsdiensts (VKSD) | VKSD | 2025-05-01 | 2025-05-01 ([AS 2025 201](https://fedlex.data.admin.ch/eli/oc/2025/201)) |
 | [520.16](520.16%20Verordnung%20%C3%BCber%20die%20Koordination%20des%20Verkehrs%20in%20Ausnahmesituationen%20%28VKOVA%29.md) | Verordnung vom 19. Juni 2024 über die Koordination des Verkehrs in Ausnahmesituationen (VKOVA) | VKOVA | 2024-08-01 | 2024-08-01 ([AS 2024 342](https://fedlex.data.admin.ch/eli/oc/2024/342)) |
 | [520.17](520.17%20Verordnung%20%C3%BCber%20den%20Bundesstab%20Bev%C3%B6lkerungsschutz%20%28VBSTB%29.md) | Verordnung vom 2. März 2018 über den Bundesstab Bevölkerungsschutz (VBSTB) | VBSTB | 2018-04-01 | 2023-01-01 ([AS 2022 570](https://fedlex.data.admin.ch/eli/oc/2022/570)) |
 | [520.20](520.20%20Verordnung%20%C3%BCber%20die%20Requisition%20von%20Schutzanlagen%20und%20Liegestellen%20zur%20Bew%C3%A4ltigung%20von%20Notlagen%E2%80%A6%20%28VRSL%29.md) | Verordnung vom 11. März 2016 über die Requisition von Schutzanlagen und Liegestellen zur Bewältigung von Notlagen im Asylbereich (VRSL) | VRSL | 2016-04-01 | 2024-01-01 ([AS 2023 541](https://fedlex.data.admin.ch/eli/oc/2023/541)) |
