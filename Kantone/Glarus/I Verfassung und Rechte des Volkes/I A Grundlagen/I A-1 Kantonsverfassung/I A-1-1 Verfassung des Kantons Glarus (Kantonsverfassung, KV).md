@@ -4,7 +4,7 @@ nr: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 short: "Kantonsverfassung, KV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-A.1.1"
-version_date: "2023-01-01"
+version_date: "2025-05-04"
 type: "Verfassung"
 adopted: "1988-05-01"
 in_force_since: "2003-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Glarus
 
-Vom 01.05.1988 (Stand 01.01.2023)
+Vom 01.05.1988 (Stand 04.05.2025)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
 
@@ -423,7 +423,7 @@ Verfassung:
 
 <sup>1</sup> Alle Schweizer sind im Kanton und in der Gemeinde stimmberechtigt, wenn sie hier wohnhaft sind und das 16. Altersjahr zurückgelegt haben.
 
-<sup>2</sup> Ausgeschlossen vom Stimmrecht ist, wer wegen geistiger Behinderung oder psychischer Störung unter umfassender Beistandschaft steht.
+<sup>2</sup> …
 
 <sup>3</sup> Das Stimmrecht wird an der Landsgemeinde und im Übrigen, soweit das Gesetz keine Erleichterungen vorsieht, am Wohnort ausgeübt; es wird mit der Niederlassung erlangt.
 
@@ -441,6 +441,12 @@ Verfassung:
 - a. an der Gemeindeversammlung oder an der Urne zu wählen und, ab zurückgelegtem 18. Altersjahr, gewählt zu werden;
 - b. Anträge zuhanden der Gemeindeversammlung zu stellen;
 - c. an der Gemeindeversammlung zu raten sowie an der Gemeindeversammlung oder an der Urne abzustimmen.
+
+#### Art. 57a Politische Partizipation <a id="art-57a"></a>
+
+<sup>1</sup> Der Kanton fördert die politische Partizipation.
+
+<sup>2</sup> Der Regierungsrat kann Massnahmen dazu ergreifen, damit auch stimmen kann, wer insbesondere wegen einer Behinderung unfähig ist, die für die Stimmabgabe nötigen Handlungen selbst vorzunehmen.
 
 #### Art. 58 Memorialsanträge <a id="art-58"></a>
 
@@ -486,7 +492,7 @@ Verfassung:
 
 <sup>3</sup> …
 
-<sup>4</sup> Das Landsgemeindememorial wird in einer ausreichenden Anzahl spätestens vier Wochen vor der Landsgemeinde an die Stimmberechtigten verteilt.
+<sup>4</sup> Das Landsgemeindememorial wird den Stimmberechtigten spätestens vier Wochen vor der Landsgemeinde zugänglich gemacht.
 
 <sup>5</sup> …
 
@@ -500,7 +506,7 @@ Verfassung:
 
 <sup>4</sup> …
 
-<sup>5</sup> Der Regierungsrat kann Massnahmen zur Erleichterung der Teilnahme treffen, besonders für Stimmberechtigte aus entfernteren Gemeinden.
+<sup>5</sup> Der Kanton kann Massnahmen zur Erleichterung der Teilnahme treffen.
 
 #### Art. 64 Leitung und Eröffnung <a id="art-64"></a>
 
@@ -1454,3 +1460,7 @@ SBE III/5 372
 | 01.05.2022 | 01.07.2022 | Art. 90 Abs. 1, a. | geändert | SBE 2022 29 |
 | 01.05.2022 | 01.07.2022 | Titel 2.1. | geändert | SBE 2022 31 |
 | 01.05.2022 | 01.07.2022 | Art. 22a | eingefügt | SBE 2022 31 |
+| 04.05.2025 | 04.05.2025 | Art. 56 Abs. 2 | aufgehoben | SBE 2025 20 |
+| 04.05.2025 | 04.05.2025 | Art. 57a | eingefügt | SBE 2025 20 |
+| 04.05.2025 | 04.05.2025 | Art. 62 Abs. 4 | geändert | SBE 2025 20 |
+| 04.05.2025 | 04.05.2025 | Art. 63 Abs. 5 | geändert | SBE 2025 20 |
