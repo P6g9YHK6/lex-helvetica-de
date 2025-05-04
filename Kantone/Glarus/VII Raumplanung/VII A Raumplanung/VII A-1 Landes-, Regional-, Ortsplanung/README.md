@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [VII A/1/3](VII%20A-1-3%20Kantonaler%20Richtplan%20Glarus%202018%20-%20Text.md) | Kantonaler Richtplan Glarus 2018 - Text |  | 2007-12-18 | 2022-08-17 |
 | [VII A/1/4](VII%20A-1-4%20Kantonaler%20Richtplan%20Glarus%202018%20-%20Plan.md) | Kantonaler Richtplan Glarus 2018 - Plan |  | 2007-12-18 | 2022-08-17 |
 | [VII A/1/6](VII%20A-1-6%20Fortschreibung%20Richtplan%20S3.01%20%C2%AB700%20ha%20Umfang%20Siedlungsgebiet%C2%BB.md) | Fortschreibung Richtplan S3.01 «700 ha Umfang Siedlungsgebiet» |  | 2025-05-05 | 2025-05-05 |
+| [VII A/1/7](VII%20A-1-7%20Fortschreibung%20Richtplan%20E5.01%20%C2%ABHaltengut%2C%20Mollis%C2%BB.md) | Fortschreibung Richtplan E5.01 «Haltengut, Mollis» |  | 2025-05-05 | 2025-05-05 |
