@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [121.3](121.3%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20nachrichtendienstlichen%20T%C3%A4tigkeiten%20%28VAND%29.md) | Verordnung vom 16. August 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten (VAND) | VAND | 2017-09-01 | 2024-01-01 ([AS 2023 746](https://fedlex.data.admin.ch/eli/oc/2023/746)) |
 | [122](122%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20das%20Verbot%20der%20Gruppierung%20Al-Qa%C3%AFda%20und%20verwandter%E2%80%A6%20%282011%29.md) | Verordnung der Bundesversammlung vom 23. Dezember 2011 über das Verbot der Gruppierung Al-Qaïda und verwandter Organisationen |  | 2012-01-01 | 2012-01-01 ([AS 2012 1](https://fedlex.data.admin.ch/eli/oc/2012/1)) |
 | [122](122%20Verordnung%20%C3%BCber%20das%20Verbot%20der%20Gruppierung%20%C2%ABAl-Qa%C3%AFda%C2%BB%20und%20verwandter%20Organisationen%20%282001%29.md) | Verordnung vom 7. November 2001 über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen |  | 2001-11-08 | 2010-01-01 ([AS 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
+| [122.1](122.1%20Bundesgesetz%20%C3%BCber%20das%20Verbot%20der%20Hamas%20sowie%20verwandter%20Organisationen.md) | Bundesgesetz vom 20. Dezember 2024 über das Verbot der Hamas sowie verwandter Organisationen |  | 2025-05-15 | 2025-05-15 ([AS 2025 269](https://fedlex.data.admin.ch/eli/oc/2025/269)) |
 | [122.2](122.2%20Verordnung%20%C3%BCber%20das%20Verbot%20der%20Gruppierung%20%C2%ABIslamischer%20Staat%C2%BB%20und%20verwandter%20Organisationen.md) | Verordnung vom 8. Oktober 2014 über das Verbot der Gruppierung «Islamischer Staat» und verwandter Organisationen |  | 2014-10-09 | 2014-10-09 ([AS 2014 3255](https://fedlex.data.admin.ch/eli/oc/2014/555)) |
 | [124](124%20Verordnung%20%C3%BCber%20den%20Einsatz%20von%20privaten%20Sicherheitsunternehmen%20f%C3%BCr%20Schutzaufgaben%20durch%E2%80%A6.md) | Verordnung vom 24. Juni 2015 über den Einsatz von privaten Sicherheitsunternehmen für Schutzaufgaben durch Bundesbehörden (Verordnung über den Einsatz von Sicherheitsunternehmen, VES) | VES | 2015-09-01 | 2015-10-20 ([AS 2015 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)) |
 | [128](128%20Bundesgesetz%20%C3%BCber%20die%20Informationssicherheit%20%28Informationssicherheitsgesetz%2C%20ISG%29.md) | Bundesgesetz vom 18. Dezember 2020 über die Informationssicherheit (Informationssicherheitsgesetz, ISG) | ISG | 2022-05-01 | 2025-04-01 ([AS 2024 257](https://fedlex.data.admin.ch/eli/oc/2024/257)) |
