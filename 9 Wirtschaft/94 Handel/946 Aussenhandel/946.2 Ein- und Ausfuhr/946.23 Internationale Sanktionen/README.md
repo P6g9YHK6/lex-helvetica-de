@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [946.231](946.231%20Bundesgesetz%20%C3%BCber%20die%20Durchsetzung%20von%20internationalen%20Sanktionen%20%28Embargogesetz%2C%20EmbG%29.md) | Bundesgesetz vom 22. März 2002 über die Durchsetzung von internationalen Sanktionen (Embargogesetz, EmbG) | EmbG | 2003-01-01 | 2023-07-01 ([AS 2023 259](https://fedlex.data.admin.ch/eli/oc/2023/259)) |
 | [946.231.07](946.231.07%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20bestimmten%20Personen%20und%20Gruppen%2C%20die%20mit%20den%20Taliban%E2%80%A6.md) | Verordnung vom 21. März 2025 über Massnahmen gegenüber bestimmten Personen und Gruppen, die mit den Taliban in Verbindung stehen |  | 2025-05-15 | 2025-05-15 ([AS 2025 193](https://fedlex.data.admin.ch/eli/oc/2025/193)) |
+| [946.231.08](946.231.08%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20bestimmten%20Personen%2C%20Gruppen%2C%20Unternehmen%20und%20Organisationen%E2%80%A6.md) | Verordnung vom 21. März 2025 über Massnahmen gegenüber bestimmten Personen, Gruppen, Unternehmen und Organisationen, die mit den Organisationen ISIL (Da’esh) und Al-Kaida in Verbindung stehen |  | 2025-05-15 | 2025-05-15 ([AS 2025 194](https://fedlex.data.admin.ch/eli/oc/2025/194)) |
 | [946.231.09](946.231.09%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Personen%20und%20Organisationen%2C%20welche%20die%20Hamas%E2%80%A6.md) | Verordnung vom 10. April 2024 über Massnahmen gegenüber Personen und Organisationen, welche die Hamas oder den Palästinensischen Islamischen Dschihad unterstützen |  | 2024-04-10 | 2024-07-09 ([AS 2024 346](https://fedlex.data.admin.ch/eli/oc/2024/346)) |
 | [946.231.10](946.231.10%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20bestimmten%20Personen%20in%20Zusammenhang%20mit%20dem%20Attentat%20auf%20Rafik%E2%80%A6.md) | Verordnung vom 21. Dezember 2005 über Massnahmen gegenüber bestimmten Personen in Zusammenhang mit dem Attentat auf Rafik Hariri |  | 2006-01-10 | 2024-03-15 ([AS 2024 107](https://fedlex.data.admin.ch/eli/oc/2024/107)) |
 | [946.231.11](946.231.11%20Verordnung%20%C3%BCber%20den%20internationalen%20Handel%20mit%20Rohdiamanten%20%28Diamantenverordnung%29.md) | Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung) |  | 2003-01-01 | 2025-01-21 ([AS 2025 33](https://fedlex.data.admin.ch/eli/oc/2025/33)) |
