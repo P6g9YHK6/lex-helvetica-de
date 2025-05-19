@@ -3,7 +3,7 @@ canton: "LU"
 nr: "880d"
 title: "Reglement über Organisation, Aufgaben, Kompetenzen und Verantwortlichkeiten der Kommissionen des Verwaltungsrates des Sozialversicherungszentrums (WAS)"
 link: "https://srl.lu.ch/app/de/texts_of_law/880d"
-version_date: "2020-02-01"
+version_date: "2025-05-20"
 type: "Reglement"
 adopted: "2019-03-18"
 in_force_since: "2019-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über Organisation, Aufgaben, Kompetenzen und Verantwortlichkeiten der Kommissionen des Verwaltungsrates des Sozialversicherungszentrums (WAS)
 
-vom 18.03.2019 (Stand 01.02.2020)
+vom 18.03.2019 (Stand 20.05.2025)
 
 Der Verwaltungsrat des Sozialversicherungszentrums (WAS) des Kantons Luzern,
 
@@ -44,7 +44,7 @@ beschliesst:
 <sup>2</sup> Der Verwaltungsrat sieht folgende ständigen Kommissionen vor:
 
 - a. Finanzen und Riskmanagement,
-- b. Informatik, Personal und Changemanagement.
+- b. Personal und Unternehmensentwicklung.
 
 <sup>3</sup> Der Verwaltungsrat kann weitere ständige Kommissionen bestellen.
 
