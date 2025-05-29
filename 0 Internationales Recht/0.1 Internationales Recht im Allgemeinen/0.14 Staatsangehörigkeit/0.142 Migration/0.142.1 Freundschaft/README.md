@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 248](https://img.shields.io/badge/Erlasse-248-A3261F)
+![Erlasse: 249](https://img.shields.io/badge/Erlasse-249-A3261F)
 
 ## Bereiche
 
@@ -77,6 +77,7 @@
 | [0.142.112.279](0.142.112.279%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kamerun%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Migration%20%282014%29.md) | Abkommen vom 26. September 2014 zwischen dem schweizerischen Bundesrat und der Regierung der Republik Kamerun über die Zusammenarbeit im Bereich der Migration (mit Anhängen) |  | 2014-09-26 | 2021-04-02 ([AS 2021 241](https://fedlex.data.admin.ch/eli/oc/2021/241)) |
 | [0.142.112.327](0.142.112.327%20Vereinbarung%20zwischen%20dem%20Schweizerischen%20Bundesrat%20einerseits%20und%20dem%20Ministerium%E2%80%A6%20%282007%29.md) | Vereinbarung vom 6. Februar 2007 zwischen dem Schweizerischen Bundesrat einerseits und dem Ministerium für auswärtige Angelegenheiten und internationalen Handel von Kanada andererseits über den Austausch junger Leute |  | 2007-02-06 | 2007-02-06 ([AS 2007 705](https://fedlex.data.admin.ch/eli/oc/2007/140)) |
 | [0.142.112.452](0.142.112.452%20Briefwechsel%20mit%20Chile%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%281948%29.md) | Briefwechsel vom 17. November 1948 zwischen der Schweiz und Chile über die gegenseitige Aufhebung der Visumpflicht |  | 1949-01-01 | 1990-07-01 ([AS 1990 903](https://fedlex.data.admin.ch/eli/oc/1990/903_903_903)) |
+| [0.142.112.453](0.142.112.453%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Chile%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%282024%29.md) | Abkommen vom 19. Januar 2024 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Chile über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomaten-, Dienst- und offiziellen Passes |  | 2025-05-30 | 2025-05-30 ([AS 2025 339](https://fedlex.data.admin.ch/eli/oc/2025/339)) |
 | [0.142.112.457](0.142.112.457%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Chile%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%282008%29.md) | Abkommen vom 22. Dezember 2008 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Chile über den Austausch von Stagiaires |  | 2010-12-18 | 2010-12-18 ([AS 2010 5907](https://fedlex.data.admin.ch/eli/oc/2010/844)) |
 | [0.142.112.459](0.142.112.459%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Chile%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 23. November 2006 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Chile über die Rückübernahme von Personen mit irregulärem Aufenthalt (Rückübernahmeabkommen) (mit Prot.) |  | 2016-06-30 | 2016-06-30 ([AS 2016 2277](https://fedlex.data.admin.ch/eli/oc/2016/366)) |
 | [0.142.112.491](0.142.112.491%20Freundschaftsvertrag%20mit%20der%20Republik%20China%20%281918%29.md) | Freundschaftsvertrag vom 13. Juni 1918 zwischen der Schweiz und der Republik China |  | 1919-10-08 | 1919-10-08 ([AS 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
