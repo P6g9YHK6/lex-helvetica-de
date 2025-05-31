@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 110](https://img.shields.io/badge/Erlasse-110-A3261F)
+![Erlasse: 111](https://img.shields.io/badge/Erlasse-111-A3261F)
 
 ## Erlasse
 
@@ -118,3 +118,4 @@
 | [547b](547b%20Promotionsordnung%20der%20Fakult%C3%A4t%20f%C3%BCr%20Verhaltenswissenschaften%20und%20Psychologie%20der%20Universit%C3%A4t%20Luzern.md) | Promotionsordnung der Fakultät für Verhaltenswissenschaften und Psychologie der Universität Luzern |  | 2024-05-01 | 2024-05-01 ([LU 2024-012](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2827/pdf_file)) |
 | [547c](547c%20Reglement%20zum%20Weiterbildungsangebot%20%C2%ABMaster%20of%20Advanced%20Studies%20%28MAS%29%20in%20Prozessbasierter%E2%80%A6.md) | Reglement zum Weiterbildungsangebot «Master of Advanced Studies (MAS) in Prozessbasierter Psychotherapie» der Universität Luzern |  | 2024-06-01 | 2024-06-01 ([LU 2024-015](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2829/pdf_file)) |
 | [547d](547d%20Reglement%20zum%20Weiterbildungsangebot%20%C2%ABCertificate%20of%20Advanced%20Studies%20%28CAS%29%E2%80%A6%20%28Reglement%20CAS%20TGT%29.md) | Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Tiergestützter Therapie» der Universität Luzern | Reglement CAS TGT | 2025-02-01 | 2025-02-01 ([LU 2025-003](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2935/pdf_file)) |
+| [547e](547e%20Organisationsreglement%20Institut%20f%C3%BCr%20Verhaltensforschung%20%28Institute%20for%20Behavioural%20Research%29.md) | Organisationsreglement Institut für Verhaltensforschung (Institute for Behavioural Research) |  | 2025-06-01 | 2025-06-01 ([LU 2025-039](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2975/pdf_file)) |
