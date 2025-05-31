@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [585](585%20Gesetz%20%C3%BCber%20das%20Archivwesen%20%28Archivgesetz%29.md) | Gesetz über das Archivwesen | Archivgesetz | 2004-01-01 | 2021-09-01 ([LU 2021-054](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2579/pdf_file)) |
+| [585](585%20Gesetz%20%C3%BCber%20das%20Archivwesen%20%28Archivgesetz%29.md) | Gesetz über das Archivwesen | Archivgesetz | 2004-01-01 | 2025-06-01 ([LU 2025-001](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2933/pdf_file)) |
 | [586](586%20Verordnung%20zum%20Archivgesetz%20%28Archivverordnung%29.md) | Verordnung zum Archivgesetz | Archivverordnung | 2004-01-01 | 2021-09-01 ([LU 2021-055](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2580/pdf_file)) |
