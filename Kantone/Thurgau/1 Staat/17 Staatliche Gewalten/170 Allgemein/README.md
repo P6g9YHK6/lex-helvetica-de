@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [170.6](170.6%20Gesetz%20%C3%BCber%20das%20%C3%96ffentlichkeitsprinzip%20%28%C3%96ffentlichkeitsgesetz%2C%20%C3%96ffG%29.md) | Gesetz über das Öffentlichkeitsprinzip | Öffentlichkeitsgesetz, ÖffG | 2022-06-01 | 2022-06-01 |
 | [170.7](170.7%20Gesetz%20%C3%BCber%20den%20Datenschutz%20%28TG%20DSG%29.md) | Gesetz über den Datenschutz | TG DSG | 1989-01-01 | 2022-06-01 |
 | [170.71](170.71%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20den%20Datenschutz%20%28Datenschutzverordnung%2C%20TG%20DSV%29.md) | Verordnung des Regierungsrates über den Datenschutz | Datenschutzverordnung, TG DSV | 1989-01-01 | 2013-03-01 |
+| [170.72](170.72%20Open%20Government%20Data%20Verordnung%20%28OGDV%29.md) | Open Government Data Verordnung | OGDV | 2025-06-01 | 2025-06-01 ([TG 21/2025](https://www.rechtsbuch.tg.ch/api/de/change_documents/file_dictionaries/65/pdf_file)) |
 | [170.8](170.8%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Statistik%20%28StatG%29.md) | Gesetz über die öffentliche Statistik | StatG | 2022-01-01 | 2022-01-01 |
