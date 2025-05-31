@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2018-01-01"
+version_date: "2025-06-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GG)
 
-vom 04.05.2004 (Stand 01.01.2018)
+vom 04.05.2004 (Stand 01.06.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -76,6 +76,14 @@ beschliesst:
 <sup>1</sup> Die Gemeinde regelt die Grundzüge ihrer Organisation in der Gemeindeordnung. Die Gemeindeordnung geht dem übrigen kommunalen Recht vor.
 
 <sup>2</sup> Die Gemeinde regelt die Zuständigkeiten ihrer Organe und Verwaltungseinheiten in einem rechtsetzenden Erlass.
+
+#### § 6a Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip <a id="art-6a"></a>
+
+<sup>1</sup> Die Einwohnergemeinde regelt in einem rechtsetzenden Erlass den Zugang zu amtlichen Informationen, die sie bei der Erfüllung ihrer Aufgaben erstellt oder erhalten hat, und gewährt den Zugang, soweit nicht besondere Vorschriften und überwiegende öffentliche oder schützenswerte private Interessen entgegenstehen.
+
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^art_6a-1].
+
+[^art_6a-1]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
 
 #### § 7 … <a id="art-7"></a>
 
@@ -865,6 +873,14 @@ beschliesst:
 
 <sup>1</sup> Für die Einführung der Anlagebuchhaltung gemäss § 88 und des Kostenausweises gemäss § 77 gilt eine Übergangsfrist bis spätestens 1. Januar 2009.
 
+### § 114a Übergangsbestimmung zur Änderung vom 21. Oktober 2024 <a id="art-114a"></a>
+
+<sup>1</sup> Erlässt die Gemeinde bis zum 1. Januar 2030 keine Regelungen nach § 6a, gelten die Bestimmungen des Organisationsgesetzes[^art_114a-1] über den Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip sinngemäss.
+
+<sup>2</sup> Die kantonale Aufsichtsbehörde kann die Frist um maximal sechs Monate erstrecken.
+
+[^art_114a-1]: SRL Nr. [20](https://srl.lu.ch/data/20/de)
+
 ### § 115 Aufhebung eines Erlasses <a id="art-115"></a>
 
 <sup>1</sup> Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 2003[^art_115-1] wird aufgehoben.
@@ -1054,3 +1070,5 @@ K 2004 1205 | G 2004 381
 | 20.06.2016 | 01.01.2018 | § 102 Abs. 2 | geändert | G 2016 173 |
 | 20.06.2016 | 01.01.2018 | § 111 Abs. 1 | geändert | G 2016 173 |
 | 20.06.2016 | 01.01.2018 | § 111 Abs. 2 | geändert | G 2016 173 |
+| 21.10.2024 | 01.06.2025 | § 6a | eingefügt | G 2025-001 |
+| 21.10.2024 | 01.06.2025 | § 114a | eingefügt | G 2025-001 |
