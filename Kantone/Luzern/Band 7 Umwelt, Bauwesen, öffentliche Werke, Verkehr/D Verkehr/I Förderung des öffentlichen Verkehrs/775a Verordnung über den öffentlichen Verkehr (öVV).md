@@ -4,7 +4,7 @@ nr: "775a"
 title: "Verordnung über den öffentlichen Verkehr"
 short: "öVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/775a"
-version_date: "2022-01-01"
+version_date: "2025-06-01"
 type: "Verordnung"
 adopted: "2009-10-20"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (öVV)
 
-vom 20.10.2009 (Stand 01.01.2022)
+vom 20.10.2009 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -115,11 +115,11 @@ beschliesst:
 - a. wenn es die bisherigen Kosten einer Linie oder die Qualität der erbrachten Leistungen erfordern,
 - b. wenn andere wichtige Gründe vorliegen.
 
-<sup>2</sup> Soweit die Vorschriften des Bundes nichts anderes bestimmen, findet für das Vergabeverfahren sinngemäss das kantonale Beschaffungsrecht Anwendung. Insbesondere sind die Vergabegrundsätze gemäss § 4 des Gesetzes über die öffentlichen Beschaffungen vom 19. Oktober 1998[^art_10-1] zu den öffentlich-rechtlichen Verpflichtungen der Transportunternehmen sowie zum Arbeitsschutz, zu den Arbeitsbedingungen und zur Gleichbehandlung des Personals zu beachten.
+<sup>2</sup> Soweit die Vorschriften des Bundes nichts anderes bestimmen, findet für das Vergabeverfahren sinngemäss das kantonale Beschaffungsrecht Anwendung. Insbesondere sind die Vergabegrundsätze gemäss den Artikeln 12 und 26 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 2019[^art_10-1] zu beachten.
 
 <sup>3</sup> Nach Möglichkeit sind die Ausschreibung sowie die Erteilung, Erneuerung, Änderung oder Übertragung einer Konzession oder Bewilligung für die regelmässige und gewerbsmässige Personenbeförderung zeitlich und inhaltlich aufeinander abzustimmen.
 
-[^art_10-1]: SRL Nr. [733](https://srl.lu.ch/data/733/de)
+[^art_10-1]: SRL Nr. [733b](https://srl.lu.ch/data/733b/de)
 
 ### § 11 Ausnahmen <a id="art-11"></a>
 
@@ -249,7 +249,7 @@ G 2009 309
 
 ## Anhänge
 
-- [Anhang 1: Anforderungsprofil für den Verbundrat (§ 2 Abs. 2)](https://srl.lu.ch/api/annex_document_dictionaries/3292)
+- [Anhang 1: Anforderungsprofil für den Verbundrat (§ 2 Abs. 2)](https://srl.lu.ch/api/annex_document_dictionaries/5402)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -275,3 +275,4 @@ G 2009 309
 | 19.10.2021 | 01.12.2021 | § 9 Abs. 2 | geändert | G 2021-071 |
 | 19.10.2021 | 01.12.2021 | § 9 Abs. 2, a. | geändert | G 2021-071 |
 | 19.10.2021 | 01.12.2021 | § 17 Abs. 3 | eingefügt | G 2021-071 |
+| 15.04.2025 | 01.06.2025 | § 10 Abs. 2 | geändert | G 2025-042 |
