@@ -4,7 +4,7 @@ nr: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 short: "EStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/630"
-version_date: "2025-01-01"
+version_date: "2025-06-01"
 type: "Gesetz"
 adopted: "1908-05-27"
 in_force_since: "2002-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EStG)
 
-vom 27.05.1908 (Stand 01.01.2025)
+vom 27.05.1908 (Stand 01.06.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -153,6 +153,12 @@ beschliesst:
 <sup>6</sup> Die Rechtsmittelfristen betragen 30 Tage.
 
 [^art_15-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+
+## § 15a <a id="art-15a"></a>
+
+<sup>1</sup> Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person sowie für die Bescheinigungs-, Auskunfts- und Meldepflicht Dritter gelten zusätzlich die Bestimmungen des Steuergesetzes vom 22. November 1999[^art_15a-1] sinngemäss.
+
+[^art_15a-1]: SRL Nr. [620](https://srl.lu.ch/data/620/de)
 
 ## § 16 <a id="art-16"></a>
 

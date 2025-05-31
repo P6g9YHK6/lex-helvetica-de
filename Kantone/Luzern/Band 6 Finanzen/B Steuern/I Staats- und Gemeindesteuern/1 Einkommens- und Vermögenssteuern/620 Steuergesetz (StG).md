@@ -4,7 +4,7 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2025-01-01"
+version_date: "2025-06-01"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StG)
 
-vom 22.11.1999 (Stand 01.01.2025)
+vom 22.11.1999 (Stand 01.06.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1696,6 +1696,10 @@ beschliesst:
 <sup>2</sup> Eine Auskunft, einschliesslich der Edition von Akten, ist zulässig, wenn dafür eine ausdrückliche gesetzliche Grundlage im Recht des Bundes oder des Kantons besteht. Fehlt eine solche Grundlage, ist eine Auskunft an Verwaltungsbehörden und Gerichte zulässig, soweit sie im öffentlichen Interesse geboten ist.
 
 <sup>3</sup> Über Auskunftsbegehren entscheidet das Finanzdepartement endgültig. Es kann für bestimmte Auskünfte generelle Ermächtigungen erteilen oder die Entscheidbefugnis der Dienststelle Steuern des Kantons übertragen.
+
+<sup>4</sup> Die Bestimmungen des Gesetzes über die Organisation von Regierung und Verwaltung (Organisationsgesetz, OG) vom 13. März 1995[^art_134-1] über den Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip finden in Steuersachen keine Anwendung.
+
+[^art_134-1]: SRL Nr. [20](https://srl.lu.ch/data/20/de)
 
 ###### § 135 Automatisierte Registratur und Dokumentation <a id="art-135"></a>
 
