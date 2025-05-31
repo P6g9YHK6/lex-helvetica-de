@@ -4,7 +4,7 @@ nr: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 short: "Stipendienverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/575a"
-version_date: "2022-04-01"
+version_date: "2025-06-01"
 type: "Verordnung"
 adopted: "2014-05-20"
 in_force_since: "2003-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Stipendienverordnung)
 
-vom 20.05.2014 (Stand 01.04.2022)
+vom 20.05.2014 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -326,34 +326,34 @@ beschliesst:
 
 <sup>1</sup>
 
-- a. 1 Person · Fr. 12 072.– pro Jahr
-- b. 2 Personen · Fr. 18 468.– pro Jahr
-- c. 3 Personen · Fr. 22 452.– pro Jahr
-- d. 4 Personen · Fr. 25 836.– pro Jahr
-- d<sup>bis</sup>. 5 Personen · Fr. 29 220.– pro Jahr
-- e. jede weitere Person · + Fr. 2 448.– pro Jahr
+- a. 1 Person · Fr. 12 732.– pro Jahr
+- b. 2 Personen · Fr. 19 488.– pro Jahr
+- c. 3 Personen · Fr. 23 688.– pro Jahr
+- d. 4 Personen · Fr. 27 252.– pro Jahr
+- d<sup>bis</sup>. 5 Personen · Fr. 30 816.– pro Jahr
+- e. jede weitere Person · + Fr. 2 592.– pro Jahr
 
 #### § A1-2 Wohnkosten nach Haushaltsgrösse (§ 14)
 
 <sup>1</sup> Region 1:
 
-- a. 1 Person · Fr. 15 000.– pro Jahr
-- b. 2 Personen · Fr. 19 800.– pro Jahr
-- c. 3 Personen · Fr. 20 400.– pro Jahr
+- a. 1 Person · Fr. 15 600.– pro Jahr
+- b. 2 Personen · Fr. 20 400.– pro Jahr
+- c. 3 Personen · Fr. 21 600.– pro Jahr
 - d. jede weitere Person · + Fr. 600.– pro Jahr
 
 <sup>2</sup> Region 2:
 
-- a. 1 Person · Fr. 15 000.– pro Jahr
-- b. 2 Personen · Fr. 21 000.– pro Jahr
-- c. 3 Personen · Fr. 22 800.– pro Jahr
+- a. 1 Person · Fr. 16 200.– pro Jahr
+- b. 2 Personen · Fr. 21 600.– pro Jahr
+- c. 3 Personen · Fr. 24 000.– pro Jahr
 - d. jede weitere Person · + Fr. 600.– pro Jahr
 
 <sup>3</sup> Region 3:
 
-- a. 1 Person · Fr. 13 800.– pro Jahr
-- b. 2 Personen · Fr. 18 600.– pro Jahr
-- c. 3 Personen · Fr. 20 400.– pro Jahr
+- a. 1 Person · Fr. 14 400.– pro Jahr
+- b. 2 Personen · Fr. 19 800.– pro Jahr
+- c. 3 Personen · Fr. 21 000.– pro Jahr
 - d. jede weitere Person · + Fr. 600.– pro Jahr
 
 #### § A1-3 Gesundheitskosten (§ 15)
@@ -389,8 +389,8 @@ beschliesst:
 
 <sup>1</sup>
 
-- a. Grundbedarf · Fr. 9240.– pro Jahr
-- b. Wohnkosten · Fr. 8400.– pro Jahr
+- a. Grundbedarf · Fr. 9750.– pro Jahr
+- b. Wohnkosten · Fr. 8520.– pro Jahr
 
 <sup>2</sup> Gesundheitskosten: Aktuelle Richtprämie des Kantons Luzern nach Altersgruppe und Prämienregion. Bei ausserkantonalem Wohnsitz gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
 
@@ -460,3 +460,20 @@ G 2014 227
 | 08.03.2022 | 01.04.2022 | § A1-2 Abs. 3, b. | geändert | G 2022-014 |
 | 08.03.2022 | 01.04.2022 | § A1-6 Abs. 1, a. | geändert | G 2022-014 |
 | 08.03.2022 | 01.04.2022 | § A1-6 Abs. 1, b. | geändert | G 2022-014 |
+| 01.04.2025 | 01.06.2025 | § A1-1 Abs. 1, a. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-1 Abs. 1, b. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-1 Abs. 1, c. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-1 Abs. 1, d. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-1 Abs. 1, d<sup>bis</sup>. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-1 Abs. 1, e. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-2 Abs. 1, a. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-2 Abs. 1, b. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-2 Abs. 1, c. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-2 Abs. 2, a. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-2 Abs. 2, b. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-2 Abs. 2, c. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-2 Abs. 3, a. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-2 Abs. 3, b. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-2 Abs. 3, c. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-6 Abs. 1, a. | geändert | G 2025-031 |
+| 01.04.2025 | 01.06.2025 | § A1-6 Abs. 1, b. | geändert | G 2025-031 |
