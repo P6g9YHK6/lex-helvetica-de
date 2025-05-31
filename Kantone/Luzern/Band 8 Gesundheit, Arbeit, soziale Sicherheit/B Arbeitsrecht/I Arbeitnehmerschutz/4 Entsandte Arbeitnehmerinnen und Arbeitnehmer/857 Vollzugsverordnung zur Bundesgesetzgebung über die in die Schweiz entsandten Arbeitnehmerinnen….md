@@ -3,7 +3,7 @@ canton: "LU"
 nr: "857"
 title: "Vollzugsverordnung zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer"
 link: "https://srl.lu.ch/app/de/texts_of_law/857"
-version_date: "2019-01-01"
+version_date: "2025-06-01"
 type: "Verordnung"
 adopted: "2004-05-25"
 in_force_since: "2004-06-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Vollzugsverordnung zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
 
-vom 25.05.2004 (Stand 01.01.2019)
+vom 25.05.2004 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ## § 6 Entschädigungen <a id="art-6"></a>
 
-<sup>1</sup> Die Mitglieder der tripartiten Arbeitsmarktkommission und die von ihr beigezogenen Personen haben Anspruch auf Vergütungen gemäss Anhang 6 zur Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_6-1].
+<sup>1</sup> Die Mitglieder der tripartiten Arbeitsmarktkommission und die von ihr beigezogenen Personen haben Anspruch auf Vergütungen gemäss Anhang 3 zur Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_6-1].
 
 [^art_6-1]: SRL Nr. [73a](https://srl.lu.ch/data/73a/de)
 

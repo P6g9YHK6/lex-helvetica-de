@@ -4,7 +4,7 @@ nr: "732"
 title: "Verordnung über Grundeigentümer-Beiträge an öffentliche Werke"
 short: "Perimeterverordnung, PV"
 link: "https://srl.lu.ch/app/de/texts_of_law/732"
-version_date: "2014-01-01"
+version_date: "2025-06-01"
 type: "Verordnung"
 adopted: "1969-10-16"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Perimeterverordnung, PV)
 
-vom 16.10.1969 (Stand 01.01.2014)
+vom 16.10.1969 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -196,7 +196,7 @@ beschliesst:
 
 <sup>1</sup> Wo nicht nur an die Bau-, sondern auch an die Betriebs- und Unterhaltskosten Beiträge erhoben werden, bleibt die einmal ermittelte anteilmässige Beitragspflicht grundsätzlich unverändert. Sie darf von der Gemeinde nur bei wesentlicher Veränderung der gemäss den §§ 7–9 massgebenden Verhältnisse von Amtes wegen oder auf begründetes Gesuch eines beteiligten Grundeigentümers hin abgeändert werden.
 
-<sup>2</sup> Die Neufestsetzung der anteilmässigen Beitragspflicht ist den betreffenden Grundeigentümern mit eingeschriebenem Brief mitzuteilen. Im übrigen gelten für das Verfahren die §§ 20 ff.
+<sup>2</sup> Die Neufestsetzung der anteilmässigen Beitragspflicht ist den betreffenden Grundeigentümern schriftlich mitzuteilen. Im Übrigen gelten für das Verfahren die §§ 20 ff.
 
 ### 2.2 Verfahren
 
@@ -215,7 +215,7 @@ beschliesst:
 
 #### § 21 Mitteilung <a id="art-21"></a>
 
-<sup>1</sup> Der Kostenverteiler ist den Eigentümern der beitragspflichtigen Grundstücke mit eingeschriebenem Brief vollumfänglich mitzuteilen.
+<sup>1</sup> Der Kostenverteiler ist den Eigentümern der beitragspflichtigen Grundstücke vollumfänglich schriftlich mitzuteilen.
 
 <sup>2</sup> Der Beitragsplan ist entweder dem Kostenverteiler beizulegen oder durch die Gemeinde während 30 Tagen zur Einsichtnahme bereitzuhalten. Zur Einsichtnahme ist jedermann berechtigt, der ein Interesse glaubhaft macht.
 
