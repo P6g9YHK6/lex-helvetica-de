@@ -4,7 +4,7 @@ nr: "38"
 title: "Kantonales Gesetz über den Schutz von Personendaten"
 short: "Kantonales Datenschutzgesetz, KDSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/38"
-version_date: "2021-09-01"
+version_date: "2025-06-01"
 type: "Gesetz"
 adopted: "1990-07-02"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonales Datenschutzgesetz, KDSG)
 
-vom 02.07.1990 (Stand 01.09.2021)
+vom 02.07.1990 (Stand 01.06.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -223,6 +223,18 @@ beschliesst:
 <sup>3</sup> Die Einwohnergemeinde kann durch Reglement oder Gemeindeordnung bestimmen, dass auch ohne Glaubhaftmachung eines schutzwürdigen Interesses Personendaten gemäss Absatz 1 zu politischen, kulturellen, gesellschaftlichen, wohltätigen und wissenschaftlichen Zwecken veröffentlicht oder auf Anfrage hin bekanntgegeben werden.
 
 <sup>4</sup> Jede betroffene Person kann bei der Einwohnerkontrolle das Bekanntgeben ihrer Personendaten ohne Angabe von Gründen sperren lassen; die Sperre ist indessen unwirksam, wenn die Einwohnerkontrolle durch Rechtssatz zum Bekanntgeben verpflichtet ist oder der Gesuchsteller eine Behinderung in der Verfolgung schutzwürdiger Ansprüche gegenüber der betroffenen Person glaubhaft macht.
+
+#### § 11a Bekanntgeben durch Zugänglichmachen gemäss Öffentlichkeitsprinzip <a id="art-11a"></a>
+
+<sup>1</sup> Bevor Organe im Rahmen der Regelungen ihrer Gemeinwesen zum Öffentlichkeitsprinzip den Zugang zu amtlichen Informationen ermöglichen, prüfen sie, ob die Informationen Personendaten enthalten.
+
+<sup>2</sup> Personendaten sind durch das Organ nach Möglichkeit so zu anonymisieren, dass die betroffenen Personen nicht mehr bestimmt oder bestimmbar sind. § 10 Absatz 2 gilt sinngemäss.
+
+<sup>3</sup> Ist eine Anonymisierung nicht möglich, kann das Organ den Zugang zu amtlichen Informationen ermöglichen, wenn die Voraussetzungen der Bestimmungen über das Öffentlichkeitsprinzip erfüllt sind und die betroffenen Personen eingewilligt haben oder ihre Einwilligung nach den Umständen vorausgesetzt werden kann.
+
+<sup>4</sup> Vorbehalten bleibt der Zugang auch ohne Einwilligung, wenn das öffentliche Interesse an den amtlichen Informationen das Interesse an der Geheimhaltung der Personendaten Dritter überwiegt. Die betroffenen Personen sind anzuhören. Bei besonders schützenswerten Personendaten wird vermutet, dass das private Interesse der betroffenen Personen gegenüber dem Zugangsanspruch überwiegt.
+
+<sup>5</sup> Der Regierungsrat regelt das Nähere durch Verordnung.
 
 #### § 12 Einschränkung <a id="art-12"></a>
 
@@ -564,3 +576,4 @@ K 1990 1338 | G 1990 513
 | 10.05.2021 | 01.09.2021 | § 24b | eingefügt | G 2021-054 |
 | 10.05.2021 | 01.09.2021 | § 26 | aufgehoben | G 2021-054 |
 | 10.05.2021 | 01.09.2021 | § 26a | eingefügt | G 2021-054 |
+| 21.10.2024 | 01.06.2025 | § 11a | eingefügt | G 2025-001 |

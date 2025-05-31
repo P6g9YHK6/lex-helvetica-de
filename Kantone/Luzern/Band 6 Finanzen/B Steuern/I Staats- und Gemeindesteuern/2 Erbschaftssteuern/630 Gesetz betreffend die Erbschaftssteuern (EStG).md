@@ -4,7 +4,7 @@ nr: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 short: "EStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/630"
-version_date: "2025-01-01"
+version_date: "2025-06-01"
 type: "Gesetz"
 adopted: "1908-05-27"
 in_force_since: "2002-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EStG)
 
-vom 27.05.1908 (Stand 01.01.2025)
+vom 27.05.1908 (Stand 01.06.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -154,6 +154,12 @@ beschliesst:
 
 [^art_15-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 
+## § 15a <a id="art-15a"></a>
+
+<sup>1</sup> Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person sowie für die Bescheinigungs-, Auskunfts- und Meldepflicht Dritter gelten zusätzlich die Bestimmungen des Steuergesetzes vom 22. November 1999[^art_15a-1] sinngemäss.
+
+[^art_15a-1]: SRL Nr. [620](https://srl.lu.ch/data/620/de)
+
 ## § 16 <a id="art-16"></a>
 
 <sup>1</sup> Der Regierungsrat erlässt die zur Vollziehung dieses Gesetzes dienenden Verordnungen.
@@ -213,3 +219,4 @@ G IX 50
 | 18.02.2019 | 01.01.2020 | § 12 Abs. 1 | geändert | G 2019-017 |
 | 18.03.2024 | 01.01.2025 | § 12 Abs. 2 | geändert | G 2024-074 |
 | 18.03.2024 | 01.01.2025 | § 12 Abs. 3 | eingefügt | G 2024-074 |
+| 21.10.2024 | 01.06.2025 | § 15a | eingefügt | G 2025-001 |
