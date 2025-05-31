@@ -4,7 +4,7 @@ nr: "845"
 title: "Kantonale Tierseuchenverordnung"
 short: "Kantonale Tierseuchenverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/845"
-version_date: "2020-06-01"
+version_date: "2025-06-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2004-04-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Kantonale Tierseuchenverordnung
 
-vom 22.11.2011 (Stand 01.06.2020)
+vom 22.11.2011 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -34,7 +34,7 @@ beschliesst:
 
 - a. übt die Oberaufsicht über den Vollzug der Tierseuchengesetzgebung aus,
 - b. wählt den Kantonstierarzt oder die Kantonstierärztin,
-- c. erlässt Sömmerungs- und Winterungsvorschriften,
+- c. …
 - d. bezeichnet die Anlagen für die Entsorgung von tierischen Nebenprodukten gemäss Artikel 37 der Verordnung über tierische Nebenprodukte (VTNP) vom 25. Mai 2011[^art_1-1],
 - e. …
 
@@ -61,6 +61,7 @@ beschliesst:
 - e. trifft Massnahmen zur Beaufsichtigung der Tiertransporte,
 - f. entscheidet über die Entschädigungen bei Tierverlusten und Seuchenbekämpfungsmassnahmen,
 - g. erteilt bei Seuchengefahr oder bei Ausbruch einer Seuche Weisungen an die übrigen Personen und Organe gemäss den §§ 6–10 und koordiniert deren Zusammenarbeit.
+- h. erlässt seuchenpolizeiliche Vorschriften über die Sömmerung und Winterung.
 
 <sup>3</sup> Der Veterinärdienst koordiniert seine Tätigkeit im Bereich der Tierseuchengesetzgebung soweit erforderlich mit den anderen Kantonen.
 
@@ -343,3 +344,5 @@ G 2011 345
 | 28.04.2020 | 01.06.2020 | § 20 Abs. 1, h. | geändert | G 2020-033 |
 | 28.04.2020 | 01.06.2020 | § 20 Abs. 1, j. | geändert | G 2020-033 |
 | 12.03.2021 | 01.01.2020 | § 20 Abs. 1, k. | geändert | G 2021-017 |
+| 15.04.2025 | 01.06.2025 | § 1 Abs. 1, c. | aufgehoben | G 2025-041 |
+| 15.04.2025 | 01.06.2025 | § 3 Abs. 2, h. | eingefügt | G 2025-041 |
