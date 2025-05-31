@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 108](https://img.shields.io/badge/Erlasse-108-A3261F)
+![Erlasse: 109](https://img.shields.io/badge/Erlasse-109-A3261F)
 
 ## Erlasse
 
@@ -87,6 +87,7 @@
 | [542q](542q%20Reglement%20%C3%BCber%20das%20Weiterbildungsangebot%20%C2%ABCAS%20Leadership%20%26%20Excellence%E2%80%A6%20%28WBR%20UniLU%20CAS%20LEAD%29.md) | Reglement über das Weiterbildungsangebot «CAS Leadership & Excellence in Argumentation + Diskurs (LEAD)» der Universität Luzern | WBR UniLU CAS LEAD | 2021-08-01 | 2024-08-01 ([LU 2024-036](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2854/pdf_file)) |
 | [542r](542r%20Organisationsreglement%20Center%20for%20Climate%20Politics%2C%20Economics%20and%20Law%20-%20C%E2%80%91CPEL%20%28OR%20C-CPEL%29.md) | Organisationsreglement Center for Climate Politics, Economics and Law - C‑CPEL | OR C-CPEL | 2024-08-01 | 2024-08-01 ([LU 2024-040](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2858/pdf_file)) |
 | [543a](543a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Interkantonale%20Universit%C3%A4tsvereinbarung%2C%20IUV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 2022-01-01 ([LU 2021-072](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2598/pdf_file)) |
+| [543c](543c%20Reglement%20zum%20Weiterbildungsangebot%20%C2%ABCAS%20in%20Hochschuldidaktik%C2%BB%20des%20Zentrums%20Lehre%E2%80%A6%20%28Reglement%20CAS%20HSD%29.md) | Reglement zum Weiterbildungsangebot «CAS in Hochschuldidaktik» des Zentrums Lehre der Universität Luzern | Reglement CAS HSD | 2025-06-01 | 2025-06-01 ([LU 2025-037](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2974/pdf_file)) |
 | [545a](545a%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern |  | 2016-08-01 | 2024-12-01 ([LU 2024-067](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2896/pdf_file)) |
 | [545b](545b%20Promotionsordnung%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Promotionsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern |  | 2016-10-01 | 2016-10-01 ([LU 2016-47](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2085/pdf_file)) |
 | [545c](545c%20Reglement%20%C3%BCber%20die%20Weiterbildungsangebote%20%C2%ABMAS%E2%80%A6%20%28Reglement%20%C2%ABMAS%20in%20Humanitarian%20Leadership%C2%BB%29.md) | Reglement über die Weiterbildungsangebote «MAS in Humanitarian Leadership» der Universität Luzern in Kooperation mit dem Internationalen Komitee vom Roten Kreuz, «CAS in Leading by Example», «CAS in Leading High Performing and Multidisciplinary Teams» und «CAS in Leading Complex Operations and Transformations» | Reglement «MAS in Humanitarian Leadership» | 2018-01-01 | 2024-12-01 ([LU 2024-066](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2897/pdf_file)) |
