@@ -4,7 +4,7 @@ nr: "585"
 title: "Gesetz über das Archivwesen"
 short: "Archivgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/585"
-version_date: "2021-09-01"
+version_date: "2025-06-01"
 type: "Gesetz"
 adopted: "2003-06-16"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Archivgesetz)
 
-vom 16.06.2003 (Stand 01.09.2021)
+vom 16.06.2003 (Stand 01.06.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -151,7 +151,7 @@ beschliesst:
 
 <sup>1</sup> Die öffentlichen Organe können auch während der Schutzfristen in die von ihnen abgelieferten Unterlagen Einsicht nehmen, sofern dies zur Aufgabenerfüllung erforderlich ist.
 
-### § 15 Einsichtnahme durch Dritte <a id="art-15"></a>
+### § 15 Einsichtnahme durch Dritte in Unterlagen mit Schutzfristen <a id="art-15"></a>
 
 <sup>1</sup> Das Staatsarchiv kann Dritten vor Ablauf der Schutzfristen Einsicht in das Archivgut gewähren, wenn keine überwiegenden schutzwürdigen öffentlichen oder privaten Interessen entgegenstehen oder wenn die betroffene Person in die Einsichtnahme einwilligt.
 
@@ -236,3 +236,4 @@ K 2003 1636 | G 2003 275
 | 03.12.2018 | 01.07.2019 | § 16a | eingefügt | G 2019-004 |
 | 10.05.2021 | 01.09.2021 | § 3 Abs. 5 | geändert | G 2021-054 |
 | 10.05.2021 | 01.09.2021 | § 6 Abs. 2 | eingefügt | G 2021-054 |
+| 21.10.2024 | 01.06.2025 | § 15 | Titel geändert | G 2025-001 |
