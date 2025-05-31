@@ -4,7 +4,7 @@ nr: "VIII A/1/8"
 title: "Kantonale Verordnung für die Förderung der Ausbildung im Bereich der Pflege"
 short: "Förderverordnung Pflege, FöPV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.1.8"
-version_date: "2024-07-01"
+version_date: "2025-06-01"
 type: "Verordnung"
 adopted: "2024-02-20"
 in_force_since: "2024-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Förderverordnung Pflege, FöPV)
 
-Vom 20.02.2024 (Stand 01.07.2024)
+Vom 20.02.2024 (Stand 01.06.2025)
 
 Der Regierungsrat,
 
@@ -90,9 +90,9 @@ erlässt:
 <sup>3</sup> Es werden folgende Beiträge geleistet:
 
 - a. Ausbildungsplatz Pflege HF: 12 000 Franken pro Schuljahr;
-- b. Ausbildungsplatz Bachelorstudiengang FH: 2100 Franken pro Schuljahr.
+- b. Ausbildungsplatz Bachelorstudiengang FH: 4200 Franken pro Schuljahr.
 
-<sup>4</sup> Für die Schuljahre 2024/2025 und 2025/2026 wird ein jährlicher Zusatzbeitrag für Pflege HF von 2000 Franken geleistet.
+<sup>4</sup> Für die Schuljahre 2024/2025 und 2025/2026 wird ein jährlicher Zusatzbeitrag für Pflege HF von 2000 Franken bzw. für Bachelorstudiengang FH von 1400 Franken geleistet.
 
 ### Art. 9 Berechtigte Ausbildungsplätze; Ausgangswert <a id="art-9"></a>
 
@@ -104,21 +104,21 @@ erlässt:
 
 ### Art. 10 Gesuch <a id="art-10"></a>
 
-<sup>1</sup> Die Einrichtungen reichen bis spätestens Ende August dem Bildungszentrum Gesundheit und Soziales die Gesuche ein und melden die Anzahl der besetzten Ausbildungsplätze der Bildungsgänge Pflege HF und FH des auslaufenden und des kommenden Schuljahres.
+<sup>1</sup> Die Einrichtungen reichen bis spätestens Ende März dem Bildungszentrum Gesundheit und Soziales die Gesuche ein und melden die Anzahl der besetzten Ausbildungsplätze der Bildungsgänge Pflege HF und FH des vergangenen Kalenderjahres.
 
 ### Art. 11 Bemessung und Abgeltung der anrechenbaren Leistungen <a id="art-11"></a>
 
 <sup>1</sup> Die Höhe der Abgeltung besteht aus der Anzahl der berechtigten Ausbildungsplätze multipliziert mit den für den Bildungsgang jeweils geltenden Beiträgen pro Ausbildungsplatz.
 
-<sup>2</sup> Das Bildungszentrum Gesundheit und Soziales berechnet die Höhe der Abgeltung der Einrichtung und übermittelt bis Ende September die Daten dem Departement.
+<sup>2</sup> Das Bildungszentrum Gesundheit und Soziales berechnet die Höhe der Abgeltung der Einrichtung und übermittelt bis Ende April die Daten dem Departement.
 
-<sup>3</sup> Die Hauptabteilung verfügt die Abgeltung für das vergangene Schuljahr.
+<sup>3</sup> Die Hauptabteilung verfügt die Abgeltung für das vergangene Kalenderjahr.
 
 ### Art. 12 Beiträge für die Verbesserung der Qualität der praktischen Ausbildung Pflege HF und FH <a id="art-12"></a>
 
 <sup>1</sup> Der Kanton kann für innovative Projekte zur Verbesserung der Qualität der praktischen Ausbildung HF und FH Beiträge gewähren.
 
-<sup>2</sup> Gesuche um finanzielle Unterstützung sind beim Departement einzureichen.
+<sup>2</sup> Gesuche um finanzielle Unterstützung für das folgende Kalenderjahr sind bis spätestens Ende Juli beim Departement einzureichen.
 
 <sup>3</sup> Für Beitragsgesuche bis zu einer Höhe von 10 000 Franken ist das Departement zuständig, im Übrigen der Regierungsrat.
 
@@ -362,3 +362,10 @@ SBE 2024 12
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.02.2024 | 01.07.2024 | Erlass | Erstfassung | SBE 2024 12 |
+| 01.04.2025 | 01.06.2025 | Art. 8 Abs. 3, a. | geändert | SBE 2025 9 |
+| 01.04.2025 | 01.06.2025 | Art. 8 Abs. 3, b. | geändert | SBE 2025 9 |
+| 01.04.2025 | 01.06.2025 | Art. 8 Abs. 4 | geändert | SBE 2025 9 |
+| 01.04.2025 | 01.06.2025 | Art. 10 Abs. 1 | geändert | SBE 2025 9 |
+| 01.04.2025 | 01.06.2025 | Art. 11 Abs. 2 | geändert | SBE 2025 9 |
+| 01.04.2025 | 01.06.2025 | Art. 11 Abs. 3 | geändert | SBE 2025 9 |
+| 01.04.2025 | 01.06.2025 | Art. 12 Abs. 2 | geändert | SBE 2025 9 |
