@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [410.110](410.110%20Schuldekret.md) | Schuldekret |  | 2005-01-01 | 2020-08-01 |
 | [410.112](410.112%20Verordnung%20des%20Erziehungsrates%20betreffend%20private%20Schulen%20und%20privater%20Unterricht.md) | Verordnung des Erziehungsrates betreffend private Schulen und privater Unterricht |  | 2023-04-01 | 2023-04-01 |
 | [410.114](410.114%20Verf%C3%BCgung%20%C3%BCber%20die%20Festlegung%20der%20Schulferien.md) | Verfügung über die Festlegung der Schulferien |  | 1999-02-01 | 2012-08-01 |
+| [410.115](410.115%20Verordnung%20des%20Erziehungsrates%20betreffend%20den%20Vollzug%20des%20F%C3%B6rderungskonzepts%20zum%20Programm%20des%20Bundes%E2%80%A6.md) | Verordnung des Erziehungsrates betreffend den Vollzug des Förderungskonzepts zum Programm des Bundes «Junge Talente Musik» |  | 2025-06-01 | 2025-06-01 ([SH 2025-07](https://rechtsbuch.sh.ch/api/de/change_documents/file_dictionaries/31/pdf_file)) |
 | [410.120](410.120%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20obligatorischen%20Schule.md) | Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule |  | 2009-08-01 | 2009-08-01 |
