@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 111](https://img.shields.io/badge/Erlasse-111-A3261F)
+![Erlasse: 112](https://img.shields.io/badge/Erlasse-112-A3261F)
 
 ## Erlasse
 
@@ -52,6 +52,7 @@
 | [540p](540p%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%C2%ABCertificate%20of%20Advanced%20Studies%E2%80%A6%20%28CAS%20Krankenversicherungsrecht%29.md) | Reglement über den Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Krankenversicherungsrecht an der Rechtswissenschaftlichen Fakultät der Universität Luzern» (CAS Krankenversicherungsrecht) |  | 2022-01-01 | 2022-01-01 ([LU 2021-074](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2600/pdf_file)) |
 | [540q](540q%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%C2%ABCertificate%20of%20Advanced%20Studies%E2%80%A6%20%28CAS%20Privatversicherungsrecht%29.md) | Reglement über den Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Privatversicherungsrecht an der Rechtswissenschaftlichen Fakultät der Universität Luzern» (CAS Privatversicherungsrecht) |  | 2022-01-01 | 2022-01-01 ([LU 2021-075](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2601/pdf_file)) |
 | [540r](540r%20Organisationsreglement%20Zentrum%20f%C3%BCr%20Konflikt%20und%20Verfahren%20%28Organisationsreglement%20CCR%29.md) | Organisationsreglement Zentrum für Konflikt und Verfahren | Organisationsreglement CCR | 2024-12-01 | 2024-12-01 ([LU 2024-068](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2894/pdf_file)) |
+| [540s](540s%20Organisationsreglement%20Center%E2%80%A6%20%28Zentrum%20f%C3%BCr%20Recht%20und%20Nachhaltigkeit%2C%20Organisationsreglement%20CLS%29.md) | Organisationsreglement Center for Law and Sustainability CLS (Zentrum für Recht und Nachhaltigkeit) | Organisationsreglement CLS | 2025-06-01 | 2025-06-01 ([LU 2025-040](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2972/pdf_file)) |
 | [541a](541a%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20die%20Diplom-%2C%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20der%20Theologischen%E2%80%A6.md) | Studien- und Prüfungsordnung für die Diplom-, Bachelor- und Masterstudiengänge der Theologischen Fakultät der Universität Luzern |  | 2004-10-01 | 2022-08-01 ([LU 2022-021](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2638/pdf_file)) |
 | [541b](541b%20Reglement%20%C3%BCber%20das%20Nachdiplomstudium%20Berufseinf%C3%BChrung%20an%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%E2%80%A6.md) | Reglement über das Nachdiplomstudium Berufseinführung an der Fakultät I für Römisch-katholische Theologie an der Hochschule Luzern |  | 1999-03-01 | 2009-01-01 ([LU 2009-36](https://srl.lu.ch/api/de/change_documents/file_dictionaries/523/pdf_file)) |
 | [541c](541c%20Reglement%20f%C3%BCr%20das%20Institut%20f%C3%BCr%20Liturgiewissenschaft.md) | Reglement für das Institut für Liturgiewissenschaft |  | 2000-09-30 | 2000-09-30 ([LU 2000-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1711/pdf_file)) |
