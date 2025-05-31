@@ -3,7 +3,7 @@ canton: "LU"
 nr: "681"
 title: "Gebührentarif und Kostenverordnung für die Staatsverwaltung"
 link: "https://srl.lu.ch/app/de/texts_of_law/681"
-version_date: "2025-01-01"
+version_date: "2025-06-01"
 type: "Anderes"
 adopted: "1982-05-28"
 in_force_since: "2006-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gebührentarif und Kostenverordnung für die Staatsverwaltung
 
-vom 28.05.1982 (Stand 01.01.2025)
+vom 28.05.1982 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -29,9 +29,9 @@ beschliesst:
 
 ### § 1 Gebührenansätze <a id="art-1"></a>
 
-<sup>1</sup> Die Gebühren für Entscheide des Regierungsrates sowie für Verrichtungen der Staatskanzlei betragen:
+<sup>1</sup> Die Gebühren für Entscheide des Regierungsrates sowie für Entscheide und Verrichtungen der Staatskanzlei betragen:
 
-- 1. Spruchgebühr für einen Entscheid des Regierungsrates: Fr. 300.– bis Fr. 25 000.–. Bei grossen wirtschaftlichen Interessen der Parteien kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf Fr. 50 000.–.
+- 1. Spruchgebühr für einen Entscheid des Regierungsrates oder der Staatskanzlei: Fr. 300.– bis Fr. 25 000.–. Bei grossen wirtschaftlichen Interessen der Parteien kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf Fr. 50 000.–.
 - 2. …
 - 3. Erstellen einer Kopie
   - a. für das erstmalige Kopieren des Originals, je Seite: Fr. 2.50
@@ -41,6 +41,7 @@ beschliesst:
 - 6. …
 - 7. …
 - 8. Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand, wenn die anfragende Person ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde: Fr. 85.– bis Fr. 275.–
+- 8<sup>bis</sup>. Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip, nach Zeitaufwand von mehr als einer Stunde, pro Stunde: Fr. 85.– bis Fr. 275.–
 - 9. …
 
 ## 2 Departemente und Dienststellen
@@ -58,6 +59,7 @@ beschliesst:
 - 5. …
 - 6. Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand, wenn die anfragende Person ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde: Fr. 85.– bis Fr. 275.–
 - 6<sup>bis</sup>. Vorprüfung von kommunalen Reglementen und Statuten von öffentlich-rechtlichen Genossenschaften des kantonalen Rechts, nach Zeitaufwand, pro Stunde: Fr. 85.– bis Fr. 275.–
+- 6<sup>ter</sup>. Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip, nach Zeitaufwand von mehr als einer Stunde, pro Stunde: Fr. 85.– bis Fr. 275.–
 - 7. …
 - 8. Apostillen und Legalisationen: Fr. 30.–
 
