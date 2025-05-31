@@ -3,7 +3,7 @@ canton: "LU"
 nr: "276"
 title: "Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Staatsanwältinnen und -anwälte und der Jugendanwältinnen und -anwälte"
 link: "https://srl.lu.ch/app/de/texts_of_law/276"
-version_date: "2020-07-01"
+version_date: "2025-06-01"
 type: "Anderes"
 adopted: "2010-05-10"
 in_force_since: "2011-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Staatsanwältinnen und -anwälte und der Jugendanwältinnen und -anwälte
 
-vom 10.05.2010 (Stand 01.07.2020)
+vom 10.05.2010 (Stand 01.06.2025)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -26,8 +26,8 @@ beschliesst:
 
 <sup>1</sup> Die Zahl und der Beschäftigungsgrad der Staatsanwältinnen und -anwälte werden wie folgt festgelegt:
 
-- a. 35 vollamtliche Staatsanwältinnen oder -anwälte,
-- b. 4 hauptamtliche Staatsanwältinnen oder -anwälte mit einem Beschäftigungsgrad von 80 Prozent (1 Stelle) beziehungsweise 50 Prozent (3 Stellen).
+- a. 38 vollamtliche Staatsanwältinnen oder -anwälte,
+- b. 9 hauptamtliche Staatsanwältinnen oder -anwälte mit einem Beschäftigungsgrad von 80 Prozent (2 Stellen) beziehungsweise 50 Prozent (7 Stellen).
 
 ## § 2 Jugendanwältinnen und -anwälte <a id="art-2"></a>
 
