@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [414.251](414.251%20Hochschulordnung%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%20Wissenschaften.md) | Hochschulordnung der Zürcher Hochschule für Angewandte Wissenschaften |  | 2008-04-01 | 2008-04-01 |
 | [414.252.3](414.252.3%20Rahmenpr%C3%BCfungsordnung%20f%C3%BCr%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6%20%28RPO%20ZHAW%29.md) | Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften | RPO ZHAW | 2008-03-01 | 2024-08-01 |
+| [414.252.4](414.252.4%20Rahmenordnung%20f%C3%BCr%20die%20Weiterbildung%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6%20%28RO%20WB%20ZHAW%29.md) | Rahmenordnung für die Weiterbildung an der Zürcher Hochschule für Angewandte Wissenschaften | RO WB ZHAW | 2025-06-01 | 2025-06-01 |
 | [414.253.111](414.253.111%20Studienordnung%20f%C3%BCr%20die%20Bachelorstudieng%C3%A4nge%20Architektur%20und%20Bauingenieurwesen%20an%20der%20Z%C3%BCrcher%E2%80%A6.md) | Studienordnung für die Bachelorstudiengänge Architektur und Bauingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2010-04-01 | 2023-01-01 |
 | [414.253.115](414.253.115%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Architektur%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6.md) | Studienordnung für den Masterstudiengang Architektur an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2010-04-01 | 2023-01-01 |
 | [414.253.211](414.253.211%20Studienordnung%20f%C3%BCr%20die%20Bachelorstudieng%C3%A4nge%20Ergotherapie%2C%20Gesundheitsf%C3%B6rderung%20und%20Pr%C3%A4vention%E2%80%A6.md) | Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2008-10-01 | 2023-04-01 |

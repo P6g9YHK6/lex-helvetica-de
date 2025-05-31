@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [321.1](321.1%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20der%20Gemeinden%20im%20%C3%9Cbertretungsstrafrecht.md) | Verordnung über die Zuständigkeit der Gemeinden im Übertretungsstrafrecht |  | 2005-01-01 | 2016-01-01 |
-| [321.2](321.2%20Kantonale%20Ordnungsbussenverordnung%20%28KOBV%29.md) | Kantonale Ordnungsbussenverordnung | KOBV | 2003-08-01 | 2024-01-01 |
+| [321.2](321.2%20Kantonale%20Ordnungsbussenverordnung%20%28KOBV%29.md) | Kantonale Ordnungsbussenverordnung | KOBV | 2003-08-01 | 2025-06-01 |
 | [321.3](321.3%20Verordnung%20%C3%BCber%20den%20Einsatz%20des%20Einzelgerichts%20als%20Zwangsmassnahmengericht%E2%80%A6%20%28Haftrichterverordnung%29.md) | Verordnung über den Einsatz des Einzelgerichts als Zwangsmassnahmengericht in Haftsachen | Haftrichterverordnung | 2007-01-01 | 2011-01-01 |
 | [321.4](321.4%20Verordnung%20%C3%BCber%20psychiatrische%20und%20psychologische%20Gutachten%20in%20Straf-%20und%20Zivilverfahren%20%28PPGV%29.md) | Verordnung über psychiatrische und psychologische Gutachten in Straf- und Zivilverfahren | PPGV | 2005-01-01 | 2019-03-01 |
 | [321.5](321.5%20DNA-Verordnung%20%28DNAV%29.md) | DNA-Verordnung | DNAV | 2005-11-01 | 2024-10-01 |
