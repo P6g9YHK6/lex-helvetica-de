@@ -4,7 +4,7 @@ nr: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 short: "Lohnverordnung, LohnV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-C.1.1"
-version_date: "2024-01-01"
+version_date: "2025-06-01"
 type: "Dekret"
 adopted: "2017-06-28"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Lohnverordnung, LohnV)
 
-Vom 28.06.2017 (Stand 01.01.2024)
+Vom 28.06.2017 (Stand 01.06.2025)
 
 Der Landrat,
 
@@ -304,7 +304,7 @@ erlässt:
 
 #### Art. 25 Sitzungsgeld <a id="art-25"></a>
 
-<sup>1</sup> Die Ratsmitglieder haben Anspruch auf ein Sitzungsgeld von 250 Franken.
+<sup>1</sup> Die Ratsmitglieder haben Anspruch auf ein Sitzungsgeld von 200 Franken.
 
 <sup>1a</sup> Pro Halbtag wird maximal ein Sitzungsgeld ausbezahlt. Vorbehalten bleibt Absatz 3.
 
