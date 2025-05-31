@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2019-01-01"
+version_date: "2025-06-01"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Justizgesetz, JusG)
 
-vom 10.05.2010 (Stand 01.01.2019)
+vom 10.05.2010 (Stand 01.06.2025)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -286,6 +286,10 @@ beschliesst:
 <sup>3</sup> Es kann zentrale Dienste, namentlich im Informatik- und im Finanzbereich, für das gesamte Gerichtswesen einsetzen.
 
 <sup>4</sup> Es vertritt die Gerichte und Behörden gegenüber dem Kantonsrat und dem Regierungsrat.
+
+<sup>5</sup> Es sorgt für die Information der Öffentlichkeit über die Tätigkeit und die Organisation der Gerichte und Behörden. Die Bestimmungen der §§ 68a–68g und 70a des Organisationsgesetzes[^art_22-1] über den Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip gelten sinngemäss für die Belange der Gerichtsverwaltung sowie für die dem Kantonsgericht unterstellten Dienststellen.
+
+[^art_22-1]: SRL Nr. [20](https://srl.lu.ch/data/20/de)
 
 #### 2.2.3 Organisation
 
