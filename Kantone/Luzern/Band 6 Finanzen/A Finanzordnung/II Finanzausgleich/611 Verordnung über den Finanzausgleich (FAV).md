@@ -4,7 +4,7 @@ nr: "611"
 title: "Verordnung über den Finanzausgleich"
 short: "FAV"
 link: "https://srl.lu.ch/app/de/texts_of_law/611"
-version_date: "2020-01-01"
+version_date: "2025-06-01"
 type: "Verordnung"
 adopted: "2002-12-03"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FAV)
 
-vom 03.12.2002 (Stand 01.01.2020)
+vom 03.12.2002 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -60,6 +60,10 @@ beschliesst:
 ### § 4 Mindestausstattung <a id="art-4"></a>
 
 <sup>1</sup> Für die Festlegung der Mindestausstattung der Gemeinden wird die mittlere Wohnbevölkerung in der Dreijahresperiode nach Absatz 2 berücksichtigt.
+
+<sup>1<sup>bis</sup></sup> Die Mindestausstattung ist auf eine Hundertstelstelle genau zu bestimmen.
+
+<sup>1<sup>ter</sup></sup> Zur Bestimmung des Wachstums des Ressourcenausgleichs wird der Besitzstand nicht mitberücksichtigt.
 
 <sup>2</sup> Als massgebende Jahre im Sinn von § 5 Absatz 3 des Gesetzes gelten die Werte des fünften bis dritten Jahres vor dem Bezugsjahr. Es wird der mittlere Steuerfuss über diese drei Jahre nach der Definition gemäss § 4 Absatz 3 des Gesetzes errechnet und mit dem mittleren Steuerfuss der Gemeinden über die gleiche Periode verglichen.
 
@@ -254,9 +258,9 @@ G 2002 558
 
 ## Anhänge
 
-- [Anhang 1: Mindestausstattung (§ 4 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/2052)
-- [Anhang 2: Topografischer Lastenausgleich (§ 5)](https://srl.lu.ch/api/annex_document_dictionaries/2053)
-- [Anhang 3: Bildungslastenausgleich (§ 6)](https://srl.lu.ch/api/annex_document_dictionaries/2054)
-- [Anhang 4: Lasten aus der Bevölkerungszusammensetzung (§ 7)](https://srl.lu.ch/api/annex_document_dictionaries/2055)
-- [Anhang 5: Infrastrukturlastenausgleich (§ 8)](https://srl.lu.ch/api/annex_document_dictionaries/2056)
-- [Anhang 6: Berechnung der Nettovermögenserträge (§ 3 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/2057)
+- [Anhang 1: Mindestausstattung (§ 4 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/5734)
+- [Anhang 2: Topografischer Lastenausgleich (§ 5)](https://srl.lu.ch/api/annex_document_dictionaries/5735)
+- [Anhang 3: Bildungslastenausgleich (§ 6)](https://srl.lu.ch/api/annex_document_dictionaries/5736)
+- [Anhang 4: Lasten aus der Bevölkerungszusammensetzung (§ 7)](https://srl.lu.ch/api/annex_document_dictionaries/5737)
+- [Anhang 5: Infrastrukturlastenausgleich (§ 8)](https://srl.lu.ch/api/annex_document_dictionaries/5738)
+- [Anhang 6: Berechnung der Nettovermögenserträge (§ 3 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/5739)
