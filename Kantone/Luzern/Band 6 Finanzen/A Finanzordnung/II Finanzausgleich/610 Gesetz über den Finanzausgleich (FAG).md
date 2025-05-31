@@ -4,7 +4,7 @@ nr: "610"
 title: "Gesetz über den Finanzausgleich"
 short: "FAG"
 link: "https://srl.lu.ch/app/de/texts_of_law/610"
-version_date: "2025-01-01"
+version_date: "2025-06-01"
 type: "Gesetz"
 adopted: "2002-03-05"
 in_force_since: "2002-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FAG)
 
-vom 05.03.2002 (Stand 01.01.2025)
+vom 05.03.2002 (Stand 01.06.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -106,15 +106,11 @@ beschliesst:
 
 <sup>2</sup> Die Beiträge an den Disparitätenabbau werden von dem Betrag an berechnet, der 86,4 Prozent des mittleren kantonalen Ressourcenpotenzials pro Einwohner und Einwohnerin übersteigt. Die Beiträge bemessen sich nach einem Grundbeitrag und einem einheitlichen Korrekturfaktor.
 
-<sup>3</sup> Der Grundbeitrag beträgt für die ersten 400 Franken
+<sup>3</sup> …
 
-- a. für das Hauptzentrum 9 Prozent,
-- b. für Regionalzentren 14 Prozent,
-- c. für die übrigen Gemeinden 17 Prozent.
+<sup>4</sup> …
 
-<sup>4</sup> Als Hauptzentrum und als Regionalzentren gelten Gemeinden, die im kantonalen Richtplan so bezeichnet sind.
-
-<sup>5</sup> Der Korrekturfaktor stellt sicher, dass die Abschöpfung insgesamt dem in § 6 festgelegten Anteil entspricht.
+<sup>5</sup> …
 
 <sup>6</sup> Der Beitrag, den eine Gemeinde an den Disparitätenabbau zu bezahlen hat, ist im Maximum begrenzt auf 40 Prozent des Ertrags einer Einheit der Gemeindesteuern in den für die Berechnung des Beitrags massgebenden Jahren.
 
@@ -293,8 +289,8 @@ beschliesst:
 
 <sup>1</sup> Das zuständige Departement setzt den Gemeinden bis 30. Juni des dem Bezugsjahr vorangehenden Jahres mit Verfügung fest:
 
-- a. die Finanzausgleichsbeiträge im Sinn der §§ 5 und 9–11,
-- b. die Beiträge an den horizontalen Finanzausgleich im Sinn von § 7.
+- a. die Finanzausgleichsbeiträge im Sinn der §§ 5 und 9–11, in der im Bezugsjahr geltenden Fassung,
+- b. die Beiträge an den horizontalen Finanzausgleich im Sinn von § 7, in der im Bezugsjahr geltenden Fassung.
 
 <sup>2</sup> Die Finanzausgleichsbeiträge werden den Gemeinden bis 30. April des Bezugsjahres ausbezahlt.
 
@@ -490,3 +486,8 @@ K 2002 549 | G 2002 257
 | 18.02.2019 | 01.01.2020 | § 20c | eingefügt | G 2019-017 |
 | 18.03.2024 | 01.01.2025 | § 4 Abs. 2, i. | geändert | G 2024-074 |
 | 18.03.2024 | 01.01.2025 | § 4 Abs. 2, j. | eingefügt | G 2024-074 |
+| 02.12.2024 | 01.06.2025 | § 7 Abs. 3 | aufgehoben | G 2025-046 |
+| 02.12.2024 | 01.06.2025 | § 7 Abs. 4 | aufgehoben | G 2025-046 |
+| 02.12.2024 | 01.06.2025 | § 7 Abs. 5 | aufgehoben | G 2025-046 |
+| 02.12.2024 | 01.06.2025 | § 17 Abs. 1, a. | geändert | G 2025-046 |
+| 02.12.2024 | 01.06.2025 | § 17 Abs. 1, b. | geändert | G 2025-046 |
