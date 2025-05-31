@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [852.17](852.17%20Verordnung%20%C3%BCber%20die%20Kindesschutzkommission%20%28VKSK%29.md) | Verordnung über die Kindesschutzkommission | VKSK | 2012-07-01 | 2012-07-01 |
 | [852.2](852.2%20Kinder-%20und%20Jugendheimgesetz%20%28KJG%29.md) | Kinder- und Jugendheimgesetz | KJG | 2005-01-01 | 2025-01-01 |
 | [852.21](852.21%20Kinder-%20und%20Jugendheimverordnung%20%28KJV%29.md) | Kinder- und Jugendheimverordnung | KJV | 2005-01-01 | 2025-01-01 |
+| [852.22](852.22%20Verordnung%20%C3%BCber%20abweichende%20Aufbewahrungsfristen%20im%20Bereich%20der%20erg%C3%A4nzenden%20Hilfen%20zur%20Erziehung.md) | Verordnung über abweichende Aufbewahrungsfristen im Bereich der ergänzenden Hilfen zur Erziehung |  | 2025-06-01 | 2025-06-01 |
