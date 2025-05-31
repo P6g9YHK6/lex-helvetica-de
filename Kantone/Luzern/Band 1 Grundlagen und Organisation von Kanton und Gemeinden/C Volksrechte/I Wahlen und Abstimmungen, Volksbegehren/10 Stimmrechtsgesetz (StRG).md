@@ -4,7 +4,7 @@ nr: "10"
 title: "Stimmrechtsgesetz"
 short: "StRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/10"
-version_date: "2025-01-01"
+version_date: "2025-06-01"
 type: "Gesetz"
 adopted: "1988-10-25"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StRG)
 
-vom 25.10.1988 (Stand 01.01.2025)
+vom 25.10.1988 (Stand 01.06.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1153,7 +1153,7 @@ beschliesst:
 
 <sup>2</sup> Die Protokollführung kann innert 10 Tagen seit diesem Anschlag durch Stimmrechtsbeschwerde beim Regierungsrat angefochten werden.
 
-<sup>3</sup> Die Stimmberechtigten können die Protokolle der Gemeindeversammlung jederzeit bei der Gemeinde einsehen.
+<sup>3</sup> Die Protokolle der Gemeindeversammlung können jederzeit bei der Gemeinde eingesehen werden.
 
 ### 5.4 Sachgeschäfte
 
@@ -1772,7 +1772,7 @@ K 1988 1430 | 1765 | G 1988 251
 
 ## Anhänge
 
-- [Anhang 1: Zuteilung der Gemeinden zu den Wahlkreisen (§ 95)](https://srl.lu.ch/api/annex_document_dictionaries/4860)
+- [Anhang 1: Zuteilung der Gemeinden zu den Wahlkreisen (§ 95)](https://srl.lu.ch/api/annex_document_dictionaries/7031)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -2040,3 +2040,4 @@ K 1988 1430 | 1765 | G 1988 251
 | 28.11.2022 | 01.03.2023 | § 149 | Titel geändert | G 2023-019 |
 | 28.11.2022 | 01.03.2023 | § 149a | eingefügt | G 2023-019 |
 | 17.06.2024 | 01.01.2025 | Anhang 1 | Inhalt geändert | K 2024 1890 |
+| 21.10.2024 | 01.06.2025 | § 115 Abs. 3 | geändert | G 2025-001 |
