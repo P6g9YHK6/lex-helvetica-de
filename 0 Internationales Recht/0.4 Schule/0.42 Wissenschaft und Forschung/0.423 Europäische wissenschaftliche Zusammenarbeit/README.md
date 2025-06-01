@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [0.423.137.1](0.423.137.1%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20ICOS%20ERIC%20%282023%29.md) | Erklärung der Schweiz vom 11. April 2023 über ihren Beitritt zu ICOS ERIC |  | 2023-08-02 | 2023-08-02 ([AS 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.138](0.423.138%20Satzung%20des%20Konsortiums%20f%C3%BCr%20die%20Europ%C3%A4ische%20Forschungsinfrastruktur%20%E2%80%93%20Europ%C3%A4ische%E2%80%A6%20%28ERIC%20ESS%29.md) | Satzung vom 11. Juni 2025 des Konsortiums für die Europäische Forschungsinfrastruktur – Europäische Sozialerhebung (ERIC ESS) |  | 2025-05-05 | 2025-05-05 ([AS 2025 456](https://fedlex.data.admin.ch/eli/oc/2025/456)) |
 | [0.423.138.1](0.423.138.1%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20ERIC%20ESS%20%282025%29.md) | Erklärung der Schweiz vom 16. April 2025 über ihren Beitritt zu ERIC ESS |  | 2025-05-05 | 2025-05-05 ([AS 2025 423](https://fedlex.data.admin.ch/eli/oc/2025/423)) |
+| [0.423.139.2](0.423.139.2%20Satzung%20von%2012%20Juni%202025%20des%20ACTRIS%20ERIC%20%282025%29.md) | Satzung von 12 Juni 2025 des ACTRIS ERIC |  | 2025-06-02 | 2025-06-02 ([AS 2025 629](https://fedlex.data.admin.ch/eli/oc/2025/629)) |
 | [0.423.139.3](0.423.139.3%20Satzung%20des%20CLARIN%20ERIC%20%282025%29.md) | Satzung des CLARIN ERIC vom 1. Juni 2025 |  | 2025-05-01 | 2025-05-01 ([AS 2025 457](https://fedlex.data.admin.ch/eli/oc/2025/457)) |
 | [0.423.139.31](0.423.139.31%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20CLARIN%20ERIC%20%282025%29.md) | Erklärung der Schweiz vom 16. April 2025 über ihren Beitritt zu CLARIN ERIC |  | 2025-05-01 | 2025-05-01 ([AS 2025 436](https://fedlex.data.admin.ch/eli/oc/2025/436)) |
 | [0.423.14](0.423.14%20Abkommen%20mit%20dem%20Institut%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20%C3%BCber%20die%20wissenschaftliche%E2%80%A6%20%282024%29.md) | Abkommen vom 6. Juni 2024 zwischen der Schweizerischen Eidgenossenschaft und dem Institut Max von Laue-Paul Langevin (ILL) über die wissenschaftliche Mitgliedschaft der Schweiz ab 2024 |  | 2024-01-01 | 2024-11-27 ([AS 2024 766](https://fedlex.data.admin.ch/eli/oc/2024/766)) |
