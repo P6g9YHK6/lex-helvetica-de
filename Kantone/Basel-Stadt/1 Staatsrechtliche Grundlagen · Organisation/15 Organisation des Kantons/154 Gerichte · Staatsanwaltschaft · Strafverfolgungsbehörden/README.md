@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [154.100](154.100%20Gesetz%20betreffend%20die%20Organisation%20der%20Gerichte%E2%80%A6%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft | Gerichtsorganisationsgesetz, GOG | 2004-01-04 | 2024-06-13 ([BS RS-BS40-0000000749](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1614/pdf_file)) |
+| [154.100](154.100%20Gesetz%20betreffend%20die%20Organisation%20der%20Gerichte%E2%80%A6%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft | Gerichtsorganisationsgesetz, GOG | 2004-01-04 | 2025-06-15 ([BS RS-BS40-0000000722](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1562/pdf_file)) |
 | [154.110](154.110%20Organisations-%20und%20Verfahrensreglement%20des%20Gerichtsrats.md) | Organisations- und Verfahrensreglement des Gerichtsrats |  | 2017-03-19 | 2017-03-19 ([BS 2017-042](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/333/pdf_file)) |
 | [154.112](154.112%20Personalreglement%20der%20Gerichte.md) | Personalreglement der Gerichte |  | 2017-10-12 | 2021-01-21 ([BS RS-BS90-0000000071](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1025/pdf_file)) |
 | [154.115](154.115%20Medien-%20und%20Informationsreglement%20der%20Gerichte.md) | Medien- und Informationsreglement der Gerichte |  | 2016-07-06 | 2016-07-06 ([BS 2016-092](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/246/pdf_file)) |
