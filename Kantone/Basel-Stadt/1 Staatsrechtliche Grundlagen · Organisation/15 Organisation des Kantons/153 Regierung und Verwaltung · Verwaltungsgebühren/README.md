@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -23,7 +23,6 @@
 | [153.320](153.320%20Verordnung%20%C3%BCber%20die%20Informationssicherheit%20%28ISV%29.md) | Verordnung über die Informationssicherheit | ISV | 2002-04-28 | 2016-12-18 |
 | [153.330](153.330%20Weisung%20des%20Regierungsrates%20betreffend%20die%20Aufnahme%20von%20Telephongespr%C3%A4chen%20in%20der%20Verwaltung.md) | Weisung des Regierungsrates betreffend die Aufnahme von Telephongesprächen in der Verwaltung |  | 1991-10-03 | 1991-10-03 |
 | [153.340](153.340%20Verordnung%20%C3%BCber%20die%20Einbindung%20des%20Authentifizierungsdienstes%20der%20Schweizer%20Beh%C3%B6rden%20AGOV%E2%80%A6%20%28VoAGOV%29.md) | Verordnung über die Einbindung des Authentifizierungsdienstes der Schweizer Behörden AGOV in das zentrale elektronische Behördenportal | VoAGOV | 2024-06-15 | 2024-06-15 ([BS RS-BS45-0000000903](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1604/pdf_file)) |
-| [153.400](153.400%20Verordnung%20betreffend%20die%20Abteilung%20Gleichstellung%20von%20Frauen%20und%20M%C3%A4nnern%E2%80%A6.md) | Verordnung betreffend die Abteilung Gleichstellung von Frauen und Männern und die Gleichstellungskommission Basel-Stadt |  | 2005-07-01 | 2022-08-25 |
 | [153.500](153.500%20Verordnung%20%C3%BCber%20die%20Mitwirkung%20der%20Quartierbev%C3%B6lkerung.md) | Verordnung über die Mitwirkung der Quartierbevölkerung |  | 2007-06-01 | 2012-01-01 |
 | [153.600](153.600%20Gesetz%20%C3%BCber%20das%20Archivwesen%20%28Archivgesetz%29.md) | Gesetz über das Archivwesen | Archivgesetz | 2005-02-27 | 2012-01-01 |
 | [153.610](153.610%20Verordnung%20%C3%BCber%20die%20Registraturen%20und%20das%20Archivieren%20%28Registratur-%20und%20Archivierungsverordnung%29.md) | Verordnung über die Registraturen und das Archivieren | Registratur- und Archivierungsverordnung | 1998-11-01 | 2012-01-01 |
