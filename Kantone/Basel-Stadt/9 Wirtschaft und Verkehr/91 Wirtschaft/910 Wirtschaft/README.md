@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [910.200](910.200%20Standortf%C3%B6rderungsgesetz%20%28Staf%C3%B6G%29.md) | Standortförderungsgesetz | StaföG | 2006-12-01 | 2024-05-01 ([BS RS-BS40-0000000727](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1569/pdf_file)) |
+| [910.200](910.200%20Standortf%C3%B6rderungsgesetz%20%28Staf%C3%B6G%29.md) | Standortförderungsgesetz | StaföG | 2006-12-01 | 2025-06-30 ([BS PR-BS10-0000000144](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1791/pdf_file)) |
 | [910.210](910.210%20Verordnung%20zum%20Standortf%C3%B6rderungsgesetz%20%28Staf%C3%B6V%29.md) | Verordnung zum Standortförderungsgesetz | StaföV | 2006-12-01 | 2009-01-01 |
 | [910.230](910.230%20Verordnung%20zum%20Stadtbelebungsfonds.md) | Verordnung zum Stadtbelebungsfonds |  | 2021-01-01 | 2023-08-31 ([BS RS-BS45-0000000792](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1496/pdf_file)) |
 | [910.300](910.300%20Verordnung%20betreffend%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20wirtschaftliche%20Landesversorgung%20%28LVG%29.md) | Verordnung betreffend den Vollzug des Bundesgesetzes über die wirtschaftliche Landesversorgung (LVG) |  | 2000-07-01 | 2009-12-03 |
