@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/1/12/2"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.1.12.2"
-version_date: "2022-12-01"
+version_date: "2025-07-01"
 type: "Interkantonale Vereinbarung"
 adopted: "1993-02-18"
 in_force_since: "1995-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
 
-Vom 18.02.1993 (Stand 01.12.2022)
+Vom 18.02.1993 (Stand 01.07.2025)
 
 (Beschlossen von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren)
 
@@ -188,7 +188,7 @@ Vom 18.02.1993 (Stand 01.12.2022)
 
 <sup>1</sup>
 
-- a. Osteopathin und Osteopath mit interkantonalem Diplom GDK
+- a. …
 - b. Diplomierte Logopädin und diplomierter Logopäde (EDK)
 - c. …
 - d. Master of Science FH in Ergotherapie
@@ -198,16 +198,17 @@ Vom 18.02.1993 (Stand 01.12.2022)
 - g. …
 - h. Aktivierungsfachfrau und Aktivierungsfachmann HF
 - i. Biomedizinische Analytikerin und biomedizinischer Analytiker HF
+- i1. Bachelor of Science in Biomedizinischer Labordiagnostik
 - j. Dentalhygienikerin und Deantalhygieniker HF
 - k. Drogistin und Drogist HF
 - l. Radiologiefachfrau und Radiologiefachmann HF
-- l1. Bachelor of Science HES-SO en technique en radiologie médicale
+- l1. Bachelor of Science in Medizinisch-technischer Radiologie
 - m. Fachfrau und Fachmann Operationstechnik HF
 - n. Orthoptistin und Orthoptist HF
 - o. Podologin und Podologe HF
 - p. Rettungssanitäterin und Rettungssanitäter HF
 - q. Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
-- r. Augenoptikerin und Augenoptiker HFP
+- r. …
 - s. Master of Science FH in Pflege / Master of Science in Nursing
 - t. …
 - u. Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom
@@ -284,3 +285,7 @@ SBE V/7 408
 | 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, v. | eingefügt | SBE 2021 27 |
 | 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, w. | eingefügt | SBE 2021 27 |
 | 24.11.2022 | 01.12.2022 | Art. A1-1a Abs. 1, d1. | eingefügt | SBE 2025 26 |
+| 26.06.2025 | 01.07.2025 | Art. A1-1a Abs. 1, a. | aufgehoben | SBE 2025 27 |
+| 26.06.2025 | 01.07.2025 | Art. A1-1a Abs. 1, i1. | eingefügt | SBE 2025 27 |
+| 26.06.2025 | 01.07.2025 | Art. A1-1a Abs. 1, l1. | geändert | SBE 2025 27 |
+| 26.06.2025 | 01.07.2025 | Art. A1-1a Abs. 1, r. | aufgehoben | SBE 2025 27 |
