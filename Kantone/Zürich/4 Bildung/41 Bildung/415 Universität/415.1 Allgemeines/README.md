@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [415.11](415.11%20Universit%C3%A4tsgesetz%20%28UniG%29.md) | Universitätsgesetz | UniG | 2006-01-01 | 2024-01-01 |
+| [415.11](415.11%20Universit%C3%A4tsgesetz%20%28UniG%29.md) | Universitätsgesetz | UniG | 2006-01-01 | 2025-07-01 |
 | [415.111](415.111%20Universit%C3%A4tsordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28UniO%29.md) | Universitätsordnung der Universität Zürich | UniO | 2006-01-01 | 2025-01-01 |
 | [415.111.1](415.111.1%20Organisationsreglement%20des%20Universit%C3%A4tsrats.md) | Organisationsreglement des Universitätsrats |  | 1998-10-19 | 1998-10-19 |
 | [415.111.2](415.111.2%20Reglement%20f%C3%BCr%20die%20Wahl%20der%20Delegierten%20der%20St%C3%A4nde%20in%20die%20Organe%20und%20weitere%20Gremien%E2%80%A6%20%28Wahlreglement%29.md) | Reglement für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich | Wahlreglement | 2020-04-01 | 2022-01-01 |
