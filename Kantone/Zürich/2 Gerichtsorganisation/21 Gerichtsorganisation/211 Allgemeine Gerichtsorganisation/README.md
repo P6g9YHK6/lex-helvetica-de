@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.1](211.1%20Gesetz%20%C3%BCber%20die%20Gerichts-%20und%20Beh%C3%B6rdenorganisation%20im%20Zivil-%20und%20Strafprozess%20%28GOG%29.md) | Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess | GOG | 2006-01-01 | 2024-01-01 |
+| [211.1](211.1%20Gesetz%20%C3%BCber%20die%20Gerichts-%20und%20Beh%C3%B6rdenorganisation%20im%20Zivil-%20und%20Strafprozess%20%28GOG%29.md) | Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess | GOG | 2006-01-01 | 2025-07-01 |
 | [211.11](211.11%20Geb%C3%BChrenverordnung%20des%20Obergerichts%20%28GebV%20OG%29.md) | Gebührenverordnung des Obergerichts | GebV OG | 1994-03-01 | 2011-01-01 |
 | [211.112](211.112%20Verordnung%20%C3%BCber%20das%20Inkasso%20von%20Geb%C3%BChren%20und%20Kosten%20%28Inkassoverordnung%20der%20obersten%20Gerichte%29.md) | Verordnung über das Inkasso von Gebühren und Kosten | Inkassoverordnung der obersten Gerichte | 2003-08-01 | 2011-01-01 |
 | [211.12](211.12%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Zeugen%20und%20Zeuginnen%E2%80%A6.md) | Verordnung der obersten kantonalen Gerichte über die Entschädigung der Zeugen und Zeuginnen, Auskunftspersonen und Sachverständigen | Entschädigungsverordnung der obersten Gerichte | 2002-07-01 | 2011-01-01 |
