@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [105.235.1-1](105.235.1-1%20Vollzugsvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20im%20Zusammenhang%E2%80%A6%20%28Vollzugsvereinbarung%20Nr.%201%29.md) | Vollzugsvereinbarung zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Kantonswechsel der Einwohnergemeinde Moutier betreffend die evangelisch-reformierte Kirchgemeinde Moutier | Vollzugsvereinbarung Nr. 1 | 2025-01-01 | 2025-01-01 ([BE 24-064](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4665/pdf_file)) |
 | [105.235.1-2](105.235.1-2%20Vollzugsvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20im%20Zusammenhang%E2%80%A6%20%28Vollzugsvereinbarung%20Nr.%202%29.md) | Vollzugsvereinbarung zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Kantonswechsel der Einwohnergemeinde Moutier betreffend die römisch-katholische Kirchgemeinde Moutier | Vollzugsvereinbarung Nr. 2 | 2025-01-01 | 2025-01-01 ([BE 24-065](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4667/pdf_file)) |
 | [105.235.1-3](105.235.1-3%20Vollzugsvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20im%20Zusammenhang%E2%80%A6%20%28Vollzugsvereinbarung%20Nr.%203%29.md) | Vollzugsvereinbarung zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Kantonswechsel der Einwohnergemeinde Moutier betreffend den Steuerbereich | Vollzugsvereinbarung Nr. 3 | 2025-01-01 | 2025-01-01 ([BE 24-066](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4669/pdf_file)) |
+| [105.235.1-4](105.235.1-4%20Vollzugsvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20im%20Zusammenhang%E2%80%A6%20%28Vollzugsvereinbarung%20Nr.%204%29.md) | Vollzugsvereinbarung zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Kantonswechsel der Einwohnergemeinde Moutier betreffend den Volksschulbereich | Vollzugsvereinbarung Nr. 4 | 2025-07-01 | 2025-07-01 ([BE 25-044](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4797/pdf_file)) |
