@@ -4,7 +4,7 @@ nr: "VI E/211/2"
 title: "Verordnung zum kantonalen Jagdgesetz"
 short: "Jagdverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.211.2"
-version_date: "2016-01-01"
+version_date: "2025-07-01"
 type: "Dekret"
 adopted: "1990-06-27"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Jagdverordnung)
 
-Vom 27.06.1990 (Stand 01.01.2016)
+Vom 27.06.1990 (Stand 01.07.2025)
 
 Der Landrat,
 
@@ -384,6 +384,34 @@ verordnet:
 ### Art. 43 Forschung <a id="art-43"></a>
 
 <sup>1</sup> Das zuständige Departement kann Aktionen zur Markierung jagdbarer Säugetiere und Vögel bewilligen bzw. anordnen, sofern sie wissenschaftlichen Zwecken, der Wildforschung oder der Jagdplanung und der Erhaltung der Artenvielfalt dienen.
+
+## 7a. Pilotprojekt Wolfsmonitoring[^art_43-1]
+
+[^art_43-1]: Diese Änderungen treten am 1. Juli 2025 in Kraft und gelten befristet für 4 Jahre.
+
+### Art. 43a Besenderung und Vergrämung <a id="art-43a"></a>
+
+<sup>1</sup> Nach Möglichkeit werden in jedem im Kanton Glarus ansässigen Wolfsrudel ein bis zwei Tiere mit einem Sender versehen.
+
+<sup>2</sup> Eine Besenderung gemäss Absatz 1 wird erst nach Abschluss allfälliger Regulierungen von Wolfsrudeln vorgenommen. Besenderte Wölfe sind möglichst von Regulierungen auszunehmen.
+
+<sup>3</sup> Wölfe werden durch geeignete Massnahmen, insbesondere Vergrämung, nach Möglichkeit scheu gehalten.
+
+### Art. 43b Verwendung der Daten <a id="art-43b"></a>
+
+<sup>1</sup> Die aufgrund der Besenderung gemäss Artikel 43a gewonnenen Daten werden für die Überwachung und für Massnahmen im Umgang mit Wölfen verwendet.
+
+<sup>2</sup> Die kantonale Jagdbehörde und die Wildhut haben Zugriff auf diese Daten.
+
+<sup>3</sup> Die Daten können der Vollzugsbehörde des Herdenschutzes für den Herdenschutz sowie Dritten zu wissenschaftlichen Zwecken zur Verfügung gestellt werden.
+
+### Art. 43c Finanzierung und Vollzug <a id="art-43c"></a>
+
+<sup>1</sup> Die Finanzierung der Massnahmen nach diesem Kapitel erfolgt durch einen Verpflichtungskredit. Der Landrat legt dessen Höhe fest.
+
+<sup>2</sup> Die Wildhut vollzieht das Pilotprojekt Wolfsmonitoring. Zur Erfüllung ihrer Aufgabe kann sie Dritte beiziehen.
+
+<sup>3</sup> Die kantonale Jagdbehörde berichtet im Rahmen des Tätigkeitsberichts jährlich über den Zwischenstand sowie nach Ablauf des Pilotprojekts über dessen Ergebnisse.
 
 ## 8. Straf- und Schlussbestimmungen
 
