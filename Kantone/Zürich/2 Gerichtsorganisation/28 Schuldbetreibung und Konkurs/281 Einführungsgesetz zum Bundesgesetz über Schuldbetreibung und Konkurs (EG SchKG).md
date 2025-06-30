@@ -4,7 +4,7 @@ nr: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 short: "EG SchKG"
 link: "https://www.lexfind.ch/fe/de/tol/22220"
-version_date: "2023-01-01"
+version_date: "2025-07-01"
 type: "Gesetz"
 in_force_since: "1999-07-01"
 source_format: "pdf"
@@ -385,7 +385,7 @@ Dieses Gesetz tritt nach seiner Genehmigung durch den Bund[^art_28-2] auf den vo
 
 Gestützt auf § 1 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 26. November 2007<sup>9</sup> hat der Regierungsrat folgende Betreibungskreise festgelegt[^betreibungskreise-1]:
 
-[^betreibungskreise-1]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789) und vom 20. Juni 2012 (ABl 2012, 1300).
+[^betreibungskreise-1]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789), 20.Juni 2012 (ABl 2012, 1300) und vom 4. Juni 2025 (ABl 2025-06-13).
 
 ### Bezirk Zürich
 
@@ -413,8 +413,7 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 ### Bezirk Hinwil
 
 - Bäretswil, Seegräben, Wetzikon
-- Bubikon, Dürnten, Rüti
-- Fischenthal, Wald
+- Bubikon, Dürnten, Fischenthal, Rüti, Wald
 - Gossau, Grüningen, Hinwil
 
 ### Bezirk Uster

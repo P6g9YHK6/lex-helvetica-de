@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [732.1](732.1%20Gesetz%20betreffend%20die%20Elektrizit%C3%A4tswerke%20des%20Kantons%20Z%C3%BCrich%20%28EKZ-Gesetz%29.md) | Gesetz betreffend die Elektrizitätswerke des Kantons Zürich | EKZ-Gesetz | 1992-07-26 | 2019-07-01 |
+| [732.1](732.1%20Gesetz%20betreffend%20die%20Elektrizit%C3%A4tswerke%20des%20Kantons%20Z%C3%BCrich%20%28EKZ-Gesetz%29.md) | Gesetz betreffend die Elektrizitätswerke des Kantons Zürich | EKZ-Gesetz | 1992-07-26 | 2025-07-01 |
 | [732.11](732.11%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20Verwaltung%20der%20Elektrizit%C3%A4tswerke%20des%20Kantons%E2%80%A6%20%28EKZ-Verordnung%29.md) | Verordnung über die Organisation und Verwaltung der Elektrizitätswerke des Kantons Zürich | EKZ-Verordnung | 1985-10-01 | 2019-07-01 |
 | [732.15](732.15%20Allgemeine%20Bedingungen%20der%20Elektrizit%C3%A4tswerke%20des%20Kantons%20Z%C3%BCrich%20%28EKZ%29%20f%C3%BCr%20Endverbraucher%E2%80%A6.md) | Allgemeine Bedingungen der Elektrizitätswerke des Kantons Zürich (EKZ) für Endverbraucher und Produzenten |  | 2006-10-01 | 2025-01-01 |
 | [732.151](732.151%20Tarife%20der%20Elektrizit%C3%A4tswerke%20des%20Kantons%20Z%C3%BCrich%20%28EKZ%29.md) | Tarife der Elektrizitätswerke des Kantons Zürich (EKZ) |  | 2020-09-11 | 2020-09-11 |
