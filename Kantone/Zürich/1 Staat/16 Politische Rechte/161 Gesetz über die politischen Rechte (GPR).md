@@ -4,7 +4,7 @@ nr: "161"
 title: "Gesetz über die politischen Rechte"
 short: "GPR"
 link: "https://www.lexfind.ch/fe/de/tol/22647"
-version_date: "2022-10-01"
+version_date: "2025-07-01"
 type: "Gesetz"
 in_force_since: "2005-04-01"
 source_format: "pdf"
@@ -378,9 +378,7 @@ c. Entscheid durch das Los.
 
 #### C. Amtszwang
 
-##### Amtszwang33
-
-###### § 31. <a id="art-31"></a>
+##### § 31. <a id="art-31"></a>
 
 <sup>1</sup> Für folgende Organe besteht Amtszwang: a.[^n34] Gemeindevorstand, Rechnungsprüfungskommission, Schulpflege und Wahlbüro, b.[^n25] Beisitzende des Arbeitsgerichts und des Mietgerichts sowie Handelsrichterinnen und Handelsrichter,
 
@@ -409,6 +407,8 @@ d. wem die Ausübung des Amtes aus andern wichtigen Gründen nicht zumutbar ist.
 <sup>2</sup> Die Amtsdauer beginnt bei Organen mit mehreren Mitgliedern mit der Konstituierung des neu gewählten Organs, bei Organen mit einem Mitglied mit dem Amtsantritt.
 
 <sup>3</sup> Die Amtsdauer endet mit dem Beginn der Amtsdauer des erneuerten Organs.
+
+<sup>4</sup> Voll- und teilamtlich tätige Mitglieder und Ersatzmitglieder der Gerichte scheiden am Ende des Monats, in dem sie das 68. Altersjahr vollenden, aus dem Amt aus.[^n52]
 
 ##### Konstituierung und Amtsantritt
 
@@ -2181,3 +2181,5 @@ Im Zeitpunkt des Inkrafttretens der Änderung vom 30. November 2020 gewählte Mi
 [^n50]: Fassung gemäss G vom 9. Mai 2022 (OS 77, 403; ABl 2021-07-16). In Kraft seit 1. Oktober 2022.
 
 [^n51]: Aufgehoben durch G vom 9. Mai 2022 (OS 77, 403; ABl 2021-07-16). In Kraft seit 1. Oktober 2022.
+
+[^n52]: Eingefügt durch Gesetz über die Anpassung der Wählbarkeitsvoraussetzungen für die obersten kantonalen Gerichte vom 25. September 2023 (OS 79, 217). In Kraft seit 1. Juli 2025.
