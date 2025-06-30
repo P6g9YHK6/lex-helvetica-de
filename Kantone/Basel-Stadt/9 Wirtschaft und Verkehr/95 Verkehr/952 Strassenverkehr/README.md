@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [952.200](952.200%20Verordnung%20%C3%BCber%20den%20Strassenverkehr%20%28Strassenverkehrsverordnung%2C%20StVO%29.md) | Verordnung über den Strassenverkehr | Strassenverkehrsverordnung, StVO | 2005-01-01 | 2020-07-01 ([BS RS-BS45-0000000218](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/865/pdf_file)) |
+| [952.200](952.200%20Verordnung%20%C3%BCber%20den%20Strassenverkehr%20%28Strassenverkehrsverordnung%2C%20StVO%29.md) | Verordnung über den Strassenverkehr | Strassenverkehrsverordnung, StVO | 2005-01-01 | 2025-07-01 ([BS RS-BS45-0000001074](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1759/pdf_file)) |
 | [952.250](952.250%20Reglement%20%C3%BCber%20die%20Versteigerung%20von%20Kontrollschildern%20im%20Internet.md) | Reglement über die Versteigerung von Kontrollschildern im Internet |  | 2007-07-01 | 2007-07-01 |
 | [952.260](952.260%20Reglement%20%C3%BCber%20Wunschkontrollschilder.md) | Reglement über Wunschkontrollschilder |  | 2010-08-01 | 2010-08-01 |
 | [952.300](952.300%20Verordnung%20betreffend%20die%20ausnahmsweise%20Zufahrt%20in%20die%20Innenstadt%20%28Zufahrtsverordnung%29.md) | Verordnung betreffend die ausnahmsweise Zufahrt in die Innenstadt | Zufahrtsverordnung | 2014-01-01 | 2023-07-01 ([BS RS-BS45-0000000776](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1473/pdf_file)) |
