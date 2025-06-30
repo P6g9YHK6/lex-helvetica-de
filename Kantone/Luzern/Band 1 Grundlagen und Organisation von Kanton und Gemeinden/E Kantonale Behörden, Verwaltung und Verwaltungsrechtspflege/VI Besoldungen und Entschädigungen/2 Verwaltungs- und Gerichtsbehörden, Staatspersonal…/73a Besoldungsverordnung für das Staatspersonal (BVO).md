@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2025-01-01"
+version_date: "2025-07-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BVO)
 
-vom 24.09.2002 (Stand 01.01.2025)
+vom 24.09.2002 (Stand 01.07.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -238,6 +238,16 @@ beschliesst:
 
 <sup>2</sup> Die zuständige Behörde kann einzelnen oder einer Gruppe von Angestellten eine Vergütung von maximal 1000 Franken zusprechen. Auf Antrag der zuständigen Behörde kann das zuständige Departement, die Staatskanzlei oder das zuständige oberste Gericht den Angestellten eine Vergütung von maximal 2000 Franken zusprechen.
 
+### § 20a Vergütung für die Empfehlung von neuem Personal <a id="art-20a"></a>
+
+<sup>1</sup> Für die Empfehlung, die zu einer Neuanstellung einer Person in einem befristeten Arbeitsverhältnis von mindestens 12 Monaten oder in einem unbefristeten Arbeitsverhältnis führt, spricht die zuständige Behörde der oder dem empfehlenden Angestellten eine Vergütung von 500 Franken zu.
+
+<sup>2</sup> Für Empfehlungen zur Anstellung von Lernenden sowie Praktikantinnen und Praktikanten werden keine Vergütungen zugesprochen.
+
+<sup>3</sup> Angestellte der Funktionsgruppe Ia gemäss § 2 der Besoldungsordnung[^art_20a-1], direkte Vorgesetzte der zu besetzenden Stelle sowie Angestellte, die in der HR-Beratung und im Recruiting Center der Dienststelle Personal tätig sind, haben keinen Anspruch auf die Vergütung.
+
+[^art_20a-1]: SRL Nr. [73](https://srl.lu.ch/data/73/de)
+
 ### § 21 … <a id="art-21"></a>
 
 ## 5 Spesenersatz
@@ -408,12 +418,12 @@ G 2002 379
 
 ## Anhänge
 
-- [Anhang 1: Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/5156)
-- [Anhang 2: Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/5157)
-- [Anhang 2a: Einreihung der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des Kantons](https://srl.lu.ch/api/annex_document_dictionaries/5158)
-- [Anhang 3: Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz sowie Stundenlöhne gemäss § 3 der Besoldungsordnung](https://srl.lu.ch/api/annex_document_dictionaries/5159)
+- [Anhang 1: Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/5261)
+- [Anhang 2: Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/5262)
+- [Anhang 2a: Einreihung der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des Kantons](https://srl.lu.ch/api/annex_document_dictionaries/5263)
+- [Anhang 3: Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz sowie Stundenlöhne gemäss § 3 der Besoldungsordnung](https://srl.lu.ch/api/annex_document_dictionaries/5264)
 - [Anhang 4: Ausser Kraft](#)
-- [Anhang 5: Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung](https://srl.lu.ch/api/annex_document_dictionaries/5161)
+- [Anhang 5: Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung](https://srl.lu.ch/api/annex_document_dictionaries/5266)
 - [Anhang 6: Ausser Kraft](#)
 
 ## Änderungstabelle - nach Beschlussdatum
@@ -494,3 +504,4 @@ G 2002 379
 | 10.12.2024 | 01.01.2025 | § 22 Abs. 2 | geändert | G 2024-099 |
 | 10.12.2024 | 01.01.2025 | § 24 Abs. 2, a) | geändert | G 2024-099 |
 | 10.12.2024 | 01.01.2025 | § 25 Abs. 1 | geändert | G 2024-099 |
+| 18.02.2025 | 01.07.2025 | § 20a | eingefügt | G 2025-025 |
