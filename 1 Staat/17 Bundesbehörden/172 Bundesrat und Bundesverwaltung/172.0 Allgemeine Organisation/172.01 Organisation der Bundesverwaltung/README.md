@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [172.018](172.018%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Umweltprogrammen%20und%20-projekten%20von%20globaler%20Bedeutung%E2%80%A6.md) | Verordnung vom 14. August 1991 über die Durchführung von Umweltprogrammen und -projekten von globaler Bedeutung in Entwicklungsländern |  | 1991-08-15 | 2022-01-01 ([AS 2021 807](https://fedlex.data.admin.ch/eli/oc/2021/807)) |
 | [172.019](172.019%20Bundesgesetz%20%C3%BCber%20den%20Einsatz%20elektronischer%20Mittel%20zur%20Erf%C3%BCllung%20von%20Beh%C3%B6rdenaufgaben%20%28EMBAG%29.md) | Bundesgesetz vom 17. März 2023 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben (EMBAG) | EMBAG | 2024-01-01 | 2025-05-01 ([AS 2023 682](https://fedlex.data.admin.ch/eli/oc/2023/682)) |
 | [172.019.1](172.019.1%20Verordnung%20%C3%BCber%20die%20digitalen%20Dienste%20und%20die%20digitale%E2%80%A6%20%28Digitalisierungsverordnung%2C%20DigiV%29.md) | Verordnung vom 2. April 2025 über die digitalen Dienste und die digitale Transformation in der Bundesverwaltung (Digitalisierungsverordnung, DigiV) | DigiV | 2025-05-01 | 2025-05-01 ([AS 2025 235](https://fedlex.data.admin.ch/eli/oc/2025/235)) |
+| [172.019.2](172.019.2%20Vereinbarung%20zwischen%20den%20Kantonen%20und%20dem%20Bund%20%C3%BCber%20die%20Harmonisierung%20der%20Informatik%E2%80%A6%20%28VHIS%29.md) | Vereinbarung vom 13. Dezember 2024 zwischen den Kantonen und dem Bund über die Harmonisierung der Informatik in der Strafjustiz (VHIS) | VHIS | 2025-07-01 | 2025-07-01 ([AS 2025 511](https://fedlex.data.admin.ch/eli/oc/2025/511)) |
