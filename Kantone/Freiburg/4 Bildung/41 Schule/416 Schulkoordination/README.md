@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [416.3](416.3%20Westschweizer%20Schulvereinbarung%20der%20Interkantonalen%20Erziehungsdirektorenkonferenz%20der%20franz%C3%B6sischen%E2%80%A6.md) | Westschweizer Schulvereinbarung der Interkantonalen Erziehungsdirektorenkonferenz der französischen Schweiz und des Tessins |  | 2009-08-01 | 2009-08-01 ([FR 2009_013](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/175/pdf_file)) |
 | [416.4](416.4%20Regionales%20Schulabkommen%20%C3%BCber%20die%20gegenseitige%20Aufnahme%20von%20Auszubildenden%20und%20Ausrichtung%E2%80%A6%20%28RSA%202009%29.md) | Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen | RSA 2009 | 2005-08-01 | 2009-08-01 ([FR 2009_014](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/177/pdf_file)) |
 | [416.5](416.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Sonderp%C3%A4dagogik.md) | Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik |  | 2011-01-01 | 2011-01-01 ([FR 2010_002](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/75/pdf_file)) |
+| [416.6](416.6%20Interkantonale%20Vereinbarung%20f%C3%BCr%20schulische%20Angebote%20in%20Spit%C3%A4lern%20%28ISV%29.md) | Interkantonale Vereinbarung für schulische Angebote in Spitälern | ISV | 2025-07-01 | 2025-07-01 |
