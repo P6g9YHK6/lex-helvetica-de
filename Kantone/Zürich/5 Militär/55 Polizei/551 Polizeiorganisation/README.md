@@ -13,7 +13,7 @@
 | [551.102](551.102%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20gemeindepolizeiliche%20Aufgaben%20%28VEGPA%29.md) | Verordnung über die Entschädigung für gemeindepolizeiliche Aufgaben | VEGPA | 2006-01-01 | 2018-01-01 |
 | [551.103](551.103%20Verordnung%20%C3%BCber%20das%20Polizei-Informationssystem%20POLIS%20%28POLIS-Verordnung%29.md) | Verordnung über das Polizei-Informationssystem POLIS | POLIS-Verordnung | 2006-05-01 | 2022-01-01 |
 | [551.104](551.104%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zum%20ViCLAS-Konkordat.md) | Beschluss des Regierungsrates über den Beitritt zum ViCLAS-Konkordat |  | 2010-11-24 | 2010-11-24 |
-| [551.11](551.11%20Kantonspolizeiverordnung%20%28KapoV%29.md) | Kantonspolizeiverordnung | KapoV | 2001-01-01 | 2023-03-01 |
+| [551.11](551.11%20Kantonspolizeiverordnung%20%28KapoV%29.md) | Kantonspolizeiverordnung | KapoV | 2001-01-01 | 2025-07-01 |
 | [551.112](551.112%20Verordnung%20%C3%BCber%20die%20erkennungsdienstliche%20Behandlung%20von%20Personen.md) | Verordnung über die erkennungsdienstliche Behandlung von Personen |  | 2006-01-01 | 2022-01-01 |
 | [551.12](551.12%20Reglement%20%C3%BCber%20die%20Bef%C3%B6rderungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Beförderungen bei der Kantonspolizei |  | 2006-05-01 | 2011-03-01 |
 | [551.131](551.131%20Reglement%20%C3%BCber%20die%20Zulagen%20und%20Entsch%C3%A4digungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Zulagen und Entschädigungen bei der Kantonspolizei |  | 2006-05-01 | 2011-03-01 |
