@@ -4,7 +4,7 @@ nr: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BVOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/75"
-version_date: "2021-08-01"
+version_date: "2025-07-01"
 type: "Verordnung"
 adopted: "2005-06-17"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BVOL)
 
-vom 17.06.2005 (Stand 01.08.2021)
+vom 17.06.2005 (Stand 01.07.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -60,7 +60,10 @@ beschliesst:
 - a. § 13a: über die Arbeitsmarktzulage,
 - b. § 14: über die Leistungszulage.
 
+<sup>3</sup> Auf das öffentlich-rechtliche Arbeitsverhältnis der Lehrpersonen der kantonalen Schulen ist zusätzlich § 20a der Besoldungsverordnung für das Staatspersonal[^art_2-2] sinngemäss anzuwenden.
+
 [^art_2-1]: SRL Nr. [73a](https://srl.lu.ch/data/73a/de). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^art_2-2]: SRL Nr. [73a](https://srl.lu.ch/data/73a/de)
 
 ### § 3 Generelle Lohnanpassung <a id="art-3"></a>
 
@@ -212,5 +215,5 @@ G 2005 153
 
 ## Anhänge
 
-- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/2989)
-- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/2990)
+- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/5268)
+- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/5269)
