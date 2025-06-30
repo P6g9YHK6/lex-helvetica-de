@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [105.235.1-3](105.235.1-3%20Vollzugsvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20im%20Zusammenhang%E2%80%A6%20%28Vollzugsvereinbarung%20Nr.%203%29.md) | Vollzugsvereinbarung zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Kantonswechsel der Einwohnergemeinde Moutier betreffend den Steuerbereich | Vollzugsvereinbarung Nr. 3 | 2025-01-01 | 2025-01-01 ([BE 24-066](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4669/pdf_file)) |
 | [105.235.1-4](105.235.1-4%20Vollzugsvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20im%20Zusammenhang%E2%80%A6%20%28Vollzugsvereinbarung%20Nr.%204%29.md) | Vollzugsvereinbarung zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Kantonswechsel der Einwohnergemeinde Moutier betreffend den Volksschulbereich | Vollzugsvereinbarung Nr. 4 | 2025-07-01 | 2025-07-01 ([BE 25-044](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4797/pdf_file)) |
 | [105.235.1-5](105.235.1-5%20Vollzugsvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20im%20Zusammenhang%E2%80%A6%20%28Vollzugsvereinbarung%20Nr.%205%29.md) | Vollzugsvereinbarung zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Kantonswechsel der Einwohnergemeinde Moutier betreffend die Sekundarstufe II | Vollzugsvereinbarung Nr. 5 | 2025-07-01 | 2025-07-01 ([BE 25-045](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4799/pdf_file)) |
+| [105.235.1-6](105.235.1-6%20Rahmenvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20f%C3%BCr%20s%C3%A4mtliche%E2%80%A6%20%28Vollzugsvereinbarung%20Nr.%206%29.md) | Rahmenvereinbarung zwischen den Kantonen Bern und Jura für sämtliche Vollzugsvereinbarungen im Zusammenhang mit dem Kantonswechsel der Einwohnergemeinde Moutier | Vollzugsvereinbarung Nr. 6 | 2025-07-01 | 2025-07-01 ([BE 25-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4801/pdf_file)) |
