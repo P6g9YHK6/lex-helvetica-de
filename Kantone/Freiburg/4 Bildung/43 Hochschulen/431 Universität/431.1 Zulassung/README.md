@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [431.1.17](431.1.17%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkung%20zum%20franz%C3%B6sischsprachigen%20Spezialisierten%20Master%20of%20Arts%E2%80%A6.md) | Verordnung über die Zulassungsbeschränkung zum französischsprachigen Spezialisierten Master of Arts in Sonderpädagogik: Vertiefungsrichtung Schulische Heilpädagogik der Universität Freiburg im akademischen Jahr 2023/24 |  | 2023-06-26 | 2023-06-26 ([FR 2023_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9091/pdf_file)) |
 | [431.1.18](431.1.18%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkungen%20zum%20Master%20of%20Medicine%20%28MMed%29%20der%20Universit%C3%A4t%20Freiburg%E2%80%A6.md) | Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2026/27 |  | 2025-06-01 | 2025-06-01 ([FR 2025_027](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10971/pdf_file)) |
 | [431.1.19](431.1.19%20Verordnung%20%C3%BCber%20die%20Zulassung%20ausl%C3%A4ndischer%20Studienanw%C3%A4rterinnen%20und%20Studienanw%C3%A4rter%E2%80%A6.md) | Verordnung über die Zulassung ausländischer Studienanwärterinnen und Studienanwärter zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2026/27 |  | 2025-06-01 | 2025-06-01 ([FR 2025_028](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10973/pdf_file)) |
+| [431.1.20](431.1.20%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkungen%20f%C3%BCr%20die%20Lehrpersonenbildung%20f%C3%BCr%20die%20Primarstufe%E2%80%A6.md) | Verordnung über die Zulassungsbeschränkungen für die Lehrpersonenbildung für die Primarstufe im akademischen Jahr 2025/26 |  | 2025-07-04 | 2025-07-04 ([FR 2025_056](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11209/pdf_file)) |
