@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [VI E/211/6](VI%20E-211-6%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Gesetzgebung%20zur%20Regulierung%20von%20Steinwildbest%C3%A4nden.md) | Verordnung über den Vollzug der Gesetzgebung zur Regulierung von Steinwildbeständen |  | 2006-05-07 | 2014-09-01 ([GL SBE 2014 25](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/105/pdf_file)) |
 | [VI E/211/7](VI%20E-211-7%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Dienstleistungen%20der%20Jagd-%20und%20Fischereibeh%C3%B6rden.md) | Verordnung über die Gebühren für Dienstleistungen der Jagd- und Fischereibehörden | Gebührenverordnung Jagd und Fischerei, GebVJF | 2016-01-01 | 2016-01-01 ([GL SBE 2015 59](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/214/pdf_file)) |
 | [VI E/211/8](VI%20E-211-8%20Reglement%20f%C3%BCr%20die%20kantonalen%20Jagd-%20und%20Fischereiaufsichtsorgane%20%28JFAOR%29.md) | Reglement für die kantonalen Jagd- und Fischereiaufsichtsorgane | JFAOR | 2024-03-01 | 2024-03-01 ([GL SBE 2024 10](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/604/pdf_file)) |
+| [VI E/211/9](VI%20E-211-9%20Verordnung%20%C3%BCber%20den%20Einbezug%20von%20Jagdberechtigten%20im%20Umgang%20mit%20W%C3%B6lfen%20%28VEJW%29.md) | Verordnung über den Einbezug von Jagdberechtigten im Umgang mit Wölfen | VEJW | 2025-07-15 | 2025-07-15 ([GL SBE 2025 18](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/663/pdf_file)) |
