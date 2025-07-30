@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -27,6 +27,7 @@
 | [0.423.138](0.423.138%20Satzung%20des%20Konsortiums%20f%C3%BCr%20die%20Europ%C3%A4ische%20Forschungsinfrastruktur%20%E2%80%93%20Europ%C3%A4ische%E2%80%A6%20%28ERIC%20ESS%29.md) | Satzung vom 11. Juni 2025 des Konsortiums für die Europäische Forschungsinfrastruktur – Europäische Sozialerhebung (ERIC ESS) |  | 2025-05-05 | 2025-05-05 ([AS 2025 456](https://fedlex.data.admin.ch/eli/oc/2025/456)) |
 | [0.423.138.1](0.423.138.1%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20ERIC%20ESS%20%282025%29.md) | Erklärung der Schweiz vom 16. April 2025 über ihren Beitritt zu ERIC ESS |  | 2025-05-05 | 2025-05-05 ([AS 2025 423](https://fedlex.data.admin.ch/eli/oc/2025/423)) |
 | [0.423.139.1](0.423.139.1%20Satzung%20des%20Cherenkov%20Telescope%20Array%20Observatory%20%E2%80%93%20Konsortium%20f%C3%BCr%20eine%20Europ%C3%A4ische%E2%80%A6%20%28CTAO%20ERIC%29.md) | Satzung vom 26. Juni 2025 des Cherenkov Telescope Array Observatory – Konsortium für eine Europäische Forschungsinfrastruktur (CTAO ERIC) |  | 2025-07-31 | 2025-07-31 ([AS 2025 623](https://fedlex.data.admin.ch/eli/oc/2025/623)) |
+| [0.423.139.11](0.423.139.11%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20CTAO%20ERIC%20%282025%29.md) | Erklärung der Schweiz vom 16. April 2025 über ihren Beitritt zu CTAO ERIC |  | 2025-07-31 | 2025-07-31 ([AS 2025 654](https://fedlex.data.admin.ch/eli/oc/2025/654)) |
 | [0.423.139.2](0.423.139.2%20Satzung%20von%2012%20Juni%202025%20des%20ACTRIS%20ERIC%20%282025%29.md) | Satzung von 12 Juni 2025 des ACTRIS ERIC |  | 2025-06-02 | 2025-06-02 ([AS 2025 629](https://fedlex.data.admin.ch/eli/oc/2025/629)) |
 | [0.423.139.21](0.423.139.21%20Erkl%C3%A4rung%20der%20Schweiz%20%C3%BCber%20ihren%20Beitritt%20zu%20ACTRIS%20ERIC%20%282025%29.md) | Erklärung der Schweiz vom 16. April 2025 über ihren Beitritt zu ACTRIS ERIC |  | 2025-06-02 | 2025-06-02 ([AS 2025 655](https://fedlex.data.admin.ch/eli/oc/2025/655)) |
 | [0.423.139.3](0.423.139.3%20Satzung%20des%20CLARIN%20ERIC%20%282025%29.md) | Satzung des CLARIN ERIC vom 1. Juni 2025 |  | 2025-05-01 | 2025-05-01 ([AS 2025 457](https://fedlex.data.admin.ch/eli/oc/2025/457)) |
