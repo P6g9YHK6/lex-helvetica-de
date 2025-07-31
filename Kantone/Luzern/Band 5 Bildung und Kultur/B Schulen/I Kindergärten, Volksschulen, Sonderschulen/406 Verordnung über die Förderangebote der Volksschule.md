@@ -3,7 +3,7 @@ canton: "LU"
 nr: "406"
 title: "Verordnung über die Förderangebote der Volksschule"
 link: "https://srl.lu.ch/app/de/texts_of_law/406"
-version_date: "2015-08-01"
+version_date: "2025-08-01"
 type: "Verordnung"
 adopted: "2011-04-12"
 in_force_since: "2005-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Förderangebote der Volksschule
 
-vom 12.04.2011 (Stand 01.08.2015)
+vom 12.04.2011 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -70,7 +70,7 @@ beschliesst:
 
 <sup>2</sup> Die IF-Lehrperson unterstützt auf Entscheid der Schulleitung Lernende mit einer vom schulpsychologischen Dienst diagnostizierten Teilleistungsschwäche, auch wenn diese die Stammklasse im Niveau A oder B oder die Niveaufächer A oder B besuchen.
 
-<sup>3</sup> Die Begabtenförderung erfolgt in der Sekundarschule in der Regel durch den Besuch von Fächern in den Stammklassen des Niveaus A und durch den Besuch von Niveaufächern A.
+<sup>3</sup> Die Begabungs- und Begabtenförderung wird in der Sekundarschule in allen Niveaus umgesetzt.
 
 ### § 7 Massnahmen <a id="art-7"></a>
 
@@ -186,13 +186,15 @@ beschliesst:
 
 <sup>1</sup> Nachhilfeunterricht wird Lernenden mit schulischen Defiziten erteilt, welche in der Regel durch längere krankheits- oder unfallbedingte Abwesenheiten oder durch einen Wechsel des Schulortes entstanden sind und innert kürzerer Zeit aufgeholt werden können. Damit wird diesen Lernenden der weitere Besuch der Regelklasse ermöglicht.
 
-#### § 20 Spezielle Angebote zur Förderung von Begabten <a id="art-20"></a>
+#### § 20 Spezielle Angebote zur Begabungs- und Begabtenförderung <a id="art-20"></a>
 
-<sup>1</sup> Zusätzlich zur Begabtenförderung im Rahmen der Integrativen Förderung können spezielle Angebote zur Förderung von Begabten bereitgestellt werden.
+<sup>1</sup> Zusätzlich zur Begabungs- und Begabtenförderung im Rahmen der Integrativen Förderung werden spezielle Angebote zur Förderung von Begabungen und Begabten bereitgestellt.
 
 <sup>2</sup> Die Angebote richten sich an Lernende mit besonderen Fähigkeiten oder besonders hoher Leistungsbereitschaft. Sie finden als speziell organisierte Angebote in Gruppen oder Klassen statt.
 
 <sup>3</sup> Sie können auch als regionale Angebote von einer Gemeinde, einem Verbund von Gemeinden oder von Privaten im Auftrag des Kantons geführt werden.
+
+<sup>3<sup>bis</sup></sup> Für die speziellen Angebote der Begabungs- und Begabtenförderung wird ein Pensum von 1 Lektion pro Klasse eingesetzt.
 
 <sup>4</sup> Im Rahmen der verfügbaren kantonalen Mittel kann die Dienststelle Volksschulbildung auf Gesuch der Wohngemeinde die Finanzierung der speziellen Förderung von Höchstbegabten im Einzelfall gemäss den Bestimmungen über die Sonderschulung bewilligen.
 
@@ -269,14 +271,11 @@ beschliesst:
 
 [^art_27-1]: G 1999 378 (SRL Nr. 406)
 
-### § 28 Übergangsbestimmungen <a id="art-28"></a>
+### § 28 … <a id="art-28"></a>
 
-<sup>1</sup> Kleinklassen, die im Schuljahr 2011/2012 schon bestehen, können bis Ende Primarstufe, das Niveau D bis Ende Sekundarstufe I weitergeführt werden. Für sie gilt das bisherige Recht, insbesondere die Bestimmungen zu den Kleinklassen der Verordnung über die Förderangebote der Volksschule vom 21. Dezember 1999[^art_28-1] und für die Klassenbestände der bisherige § 7 der Volksschulbildungsverordnung vom 16. Dezember 2008[^art_28-2]. Auf das Schuljahr 2012/2013 werden keine neuen Kleinklassen mehr errichtet und keine neuen Lernenden mehr einer Kleinklasse zugewiesen.
+### § 28a Übergangsbestimmung zur Änderung vom 4. Februar 2025. <a id="art-28a"></a>
 
-<sup>2</sup> Die Förderkonzepte der Gemeinden sind der Dienststelle Volksschulbildung bis spätestens Ende Schuljahr 2013/2014 zur Genehmigung zu unterbreiten.
-
-[^art_28-1]: G 1999 378 (SRL Nr. 406)
-[^art_28-2]: SRL Nr. 405
+<sup>1</sup> Die Gemeinden haben die speziellen Angebote zur Begabungs- und Begabtenförderung bis zum 1. August 2027 einzuführen.
 
 ### § 29 Inkrafttreten <a id="art-29"></a>
 
