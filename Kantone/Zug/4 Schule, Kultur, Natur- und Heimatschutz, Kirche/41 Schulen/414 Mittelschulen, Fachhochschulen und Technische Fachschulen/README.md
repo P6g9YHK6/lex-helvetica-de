@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
@@ -32,7 +32,6 @@
 | [414.312](414.312%20Personalverordnung%20der%20Hochschule%20Luzern%2C%20FH%20Zentralschweiz%20%28PVO%20HSLU%29.md) | Personalverordnung der Hochschule Luzern, FH Zentralschweiz | PVO HSLU | 2024-09-01 | 2024-09-01 ([ZG 2023/046](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3025/pdf_file)) |
 | [414.313](414.313%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20an%20der%20Hochschule%20Luzern%2C%20FH%E2%80%A6%20%28Geb%C3%BChrenverordnung%20HSLU%2C%20GebVo-HSLU%29.md) | Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz | Gebührenverordnung HSLU, GebVo-HSLU | 2025-03-01 | 2025-03-01 ([ZG 2025/005](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3164/pdf_file)) |
 | [414.361.1](414.361.1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Aufhebung%20des%20PHZ-Konkordats%20per%2031.%20Juli%202013.md) | Kantonsratsbeschluss über die Aufhebung des PHZ-Konkordats per 31. Juli 2013 |  | 2013-08-01 | 2013-08-01 ([ZG 31/66](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/766/pdf_file)) |
-| [414.362](414.362%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-08-11 | 2001-08-11 |
 | [414.41](414.41%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zug%20%28PH-Gesetz%2C%20PHG%29.md) | Gesetz über die Pädagogische Hochschule Zug | PH-Gesetz, PHG | 2013-08-01 | 2024-01-01 ([ZG 2024/031](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3097/pdf_file)) |
 | [414.411](414.411%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zug%20%28PH-Verordnung%2C%20PHV%29.md) | Verordnung zum Gesetz über die Pädagogische Hochschule Zug | PH-Verordnung, PHV | 2013-08-01 | 2024-01-01 ([ZG 2023/086](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3066/pdf_file)) |
 | [414.412](414.412%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Zug%20%28PHGeb%29.md) | Verordnung über die Gebühren an der Pädagogischen Hochschule Zug | PHGeb | 2013-08-01 | 2024-01-01 ([ZG 2024/034](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3099/pdf_file)) |
