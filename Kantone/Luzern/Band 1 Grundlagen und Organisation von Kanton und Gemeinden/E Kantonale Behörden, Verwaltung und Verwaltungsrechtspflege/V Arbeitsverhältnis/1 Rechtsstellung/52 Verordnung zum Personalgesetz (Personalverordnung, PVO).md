@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2025-04-01"
+version_date: "2025-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.04.2025)
+vom 24.09.2002 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -1030,8 +1030,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 4)](https://srl.lu.ch/api/annex_document_dictionaries/5554)
-- [Anhang 2: Entlastungen und Berechnung Schulleitungspensen](https://srl.lu.ch/api/annex_document_dictionaries/5555)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 4)](https://srl.lu.ch/api/annex_document_dictionaries/5859)
+- [Anhang 2: Entlastungen und Berechnung Schulleitungspensen](https://srl.lu.ch/api/annex_document_dictionaries/5860)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -1198,6 +1198,8 @@ G 2002 342
 | 12.03.2024 | 01.01.2024 | § 44 Abs. 1<sup>ter</sup> | eingefügt | G 2024-006 |
 | 12.03.2024 | 01.01.2024 | § 45 Abs. 1 | geändert | G 2024-006 |
 | 12.03.2024 | 01.01.2024 | § 45b | eingefügt | G 2024-006 |
+| 04.02.2025 | 01.08.2025 | Anhang 1 | Inhalt geändert | G 2025-020 |
+| 04.02.2025 | 01.08.2025 | Anhang 2 | Inhalt geändert | G 2025-020 |
 | 18.03.2025 | 01.04.2025 | § 2a | eingefügt | G 2025-027 |
 | 18.03.2025 | 01.04.2025 | § 41 Abs. 3 | geändert | G 2025-027 |
 | 18.03.2025 | 01.04.2025 | § 59 Abs. 1, c. | geändert | G 2025-027 |
