@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [921.0](921.0%20Bundesgesetz%20%C3%BCber%20den%20Wald%20%28Waldgesetz%2C%20WaG%29.md) | Bundesgesetz vom 4. Oktober 1991 über den Wald (Waldgesetz, WaG) | WaG | 1993-01-01 | 2025-01-01 ([AS 2024 623](https://fedlex.data.admin.ch/eli/oc/2024/623)) |
+| [921.0](921.0%20Bundesgesetz%20%C3%BCber%20den%20Wald%20%28Waldgesetz%2C%20WaG%29.md) | Bundesgesetz vom 4. Oktober 1991 über den Wald (Waldgesetz, WaG) | WaG | 1993-01-01 | 2025-08-01 ([AS 2025 403](https://fedlex.data.admin.ch/eli/oc/2025/403)) |
 | [921.01](921.01%20Verordnung%20%C3%BCber%20den%20Wald%20%28Waldverordnung%2C%20WaV%29.md) | Verordnung vom 30. November 1992 über den Wald (Waldverordnung, WaV) | WaV | 1993-01-01 | 2025-01-01 ([AS 2024 252](https://fedlex.data.admin.ch/eli/oc/2024/252)) |
 | [921.552.1](921.552.1%20Verordnung%20%C3%BCber%20forstliches%20Vermehrungsgut.md) | Verordnung vom 29. November 1994 über forstliches Vermehrungsgut |  | 1995-01-01 | 2020-08-01 ([AS 2020 3073](https://fedlex.data.admin.ch/eli/oc/2020/555)) |
