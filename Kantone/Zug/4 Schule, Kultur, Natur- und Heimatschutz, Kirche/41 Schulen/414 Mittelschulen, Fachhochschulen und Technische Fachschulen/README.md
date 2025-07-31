@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
+![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [414.132](414.132%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Menzingen%20%28PO%20LZG%20KSM%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Menzingen | PO LZG KSM | 2015-08-01 | 2023-08-01 ([ZG 2023/041](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3019/pdf_file)) |
 | [414.133](414.133%20Promotionsordnung%20f%C3%BCr%20das%20Kurzzeitgymnasium%20der%20Kantonsschule%20Menzingen%20%28PO%20KZG%20KSM%29.md) | Promotionsordnung für das Kurzzeitgymnasium der Kantonsschule Menzingen | PO KZG KSM | 2015-08-01 | 2023-08-01 ([ZG 2023/039](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3021/pdf_file)) |
 | [414.135](414.135%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Rotkreuz%20%28PO%20LZG%20KSR%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Rotkreuz | PO LZG KSR | 2025-08-01 | 2025-08-01 ([ZG 2025/029](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3189/pdf_file)) |
+| [414.136](414.136%20Promotionsordnung%20f%C3%BCr%20das%20Kurzzeitgymnasium%20der%20Kantonsschule%20Rotkreuz%20%28PO%20KZG%20KSR%29.md) | Promotionsordnung für das Kurzzeitgymnasium der Kantonsschule Rotkreuz | PO KZG KSR | 2025-08-01 | 2025-08-01 ([ZG 2025/030](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3190/pdf_file)) |
 | [414.14](414.14%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20den%20kantonalen%20und%20an%20den%20anerkannten%20privaten%20Gymnasien.md) | Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien |  | 2005-08-01 | 2022-08-01 ([ZG 2022/042](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2943/pdf_file)) |
 | [414.151](414.151%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Wirtschaftsmittelschule%20Zug.md) | Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule Zug |  | 2005-08-01 | 2011-08-01 ([ZG 31/55](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/756/pdf_file)) |
 | [414.154](414.154%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug%20%28PO%20WMS%29.md) | Promotionsordnung für die Wirtschaftsmittelschule Zug | PO WMS | 2015-08-01 | 2023-08-01 ([ZG 2023/040](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3020/pdf_file)) |
