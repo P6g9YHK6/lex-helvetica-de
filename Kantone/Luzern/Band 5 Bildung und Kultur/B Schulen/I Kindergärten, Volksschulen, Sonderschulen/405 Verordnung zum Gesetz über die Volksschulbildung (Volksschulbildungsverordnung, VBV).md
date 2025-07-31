@@ -4,7 +4,7 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung, VBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2024-01-01"
+version_date: "2025-08-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.01.2024)
+vom 16.12.2008 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -326,6 +326,8 @@ beschliesst:
 <sup>1</sup> Der Kanton sorgt für ein ausreichendes und geeignetes Weiterbildungsangebot. Die Dienststelle Volksschulbildung kann bestimmte Angebote für obligatorisch erklären.
 
 <sup>2</sup> Die Schulleitung legt nach Absprache mit der Lehrperson Art und Umfang ihrer Weiterbildung fest.
+
+<sup>3</sup> Fehlt es für bestimmte Funktionen an qualifizierten Lehr- oder Fachpersonen kann der Besuch entsprechender Weiterbildungsangebote durch finanzielle Zuwendungen an die Teilnehmenden gefördert werden. Die Dienststelle Volksschulbildung bestimmt im Rahmen der verfügbaren Mittel die Angebote, die Voraussetzungen für die Unterstützung sowie deren Umfang.
 
 ### § 22b Finanzierung <a id="art-22b"></a>
 
