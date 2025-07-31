@@ -3,7 +3,7 @@ canton: "BL"
 nr: "178"
 title: "Anwaltsgesetz Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/178"
-version_date: "2013-01-01"
+version_date: "2025-08-01"
 type: "Gesetz"
 adopted: "2001-10-25"
 in_force_since: "2003-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Anwaltsgesetz Basel-Landschaft
 
-Vom 25.10.2001 (Stand 01.01.2013)
+Vom 25.10.2001 (Stand 01.08.2025)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:
 
@@ -36,9 +36,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Zur nicht berufsmässigen Vertretung vor den Gerichten des Kantons Basel-Landschaft sind Personen befugt, die folgende Voraussetzungen erfüllen:
 
-- a. sie müssen handlungsfähig sein;
-- b. es darf keine strafrechtliche Verurteilung vorliegen wegen Handlungen, die mit einer Vertretung vor den Gerichten nicht zu vereinbaren sind, es sei denn, diese Verurteilung erscheine nicht mehr im Strafregisterauszug für Privatpersonen;
-- c. es dürfen gegen sie keine Verlustscheine bestehen.
+- a. Sie müssen handlungsfähig sein.
+- b. Es darf keine strafrechtliche Verurteilung vorliegen wegen Handlungen, die mit einer Vertretung vor den Gerichten nicht zu vereinbaren sind, es sei denn, diese Verurteilung erscheine nicht mehr im Strafregisterauszug für Privatpersonen.
+- c. Es dürfen gegen sie keine Verlustscheine bestehen.
 
 <sup>2</sup> Im Interesse der vertretenen Person kann das Gericht im Einzelfall bei Unfähigkeit oder fehlender Vertrauenswürdigkeit die Vertretungsbefugnis entziehen.
 
@@ -46,22 +46,29 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 ### § 4 Berufsmässige Vertretung <a id="art-4"></a>
 
-<sup>1</sup> Zur berufsmässigen Vertretung vor den Gerichten des Kantons Basel-Landschaft ist nur befugt, wer im Anwaltsregister eingetragen ist. Vorbehalten bleiben Absatz 3 und §§ 31 bis 33 dieses Gesetzes.
+<sup>1</sup> Zur berufsmässigen Vertretung vor den Gerichten des Kantons Basel-Landschaft ist befugt:
+
+- a. wer im Anwaltsregister eingetragen ist, wobei die §§ 31–33 dieses Gesetzes vorbehalten bleiben;
+- b. gestützt auf Art. 68 Abs. 2 ZPO[^art_4-1] in summarischen und vereinfachten Verfahren sowie in anschliessenden Rechtsmittelverfahren:
+  - 1. qualifizierte Vertreterinnen und Vertreter einer Mieter- oder Vermieterorganisation oder einer Liegenschaftsverwaltung in mietrechtlichen Verfahren;
+  - 2. qualifizierte Vertreterinnen und Vertreter einer Arbeitnehmer- oder Arbeitgeberorganisation in arbeitsrechtlichen Verfahren;
+- c. qualifizierte Vertreterinnen und Vertreter von Patienten- und Behindertenorganisationen in sozialversicherungsrechtlichen Verfahren;
+- d. wer handlungsfähig ist in Verfahren in Steuersachen vor dem Steuer- und Enteignungsgericht und in anschliessenden Rechtsmittelverfahren.
 
 <sup>2</sup> Als berufsmässig gilt die wiederkehrende Vertretung gegen Entgelt.
 
-<sup>3</sup> Im Verfahren in Steuersachen vor der Steuerrekurskommission[^art_4-1] und vor dem Kantonsgericht ist zur berufsmässigen Vertretung zugelassen, wer handlungsfähig ist und in bürgerlichen Ehren und Rechten steht. Für diese berufsmässige Vertretung gelten die für die Anwältinnen und Anwälte anwendbaren Berufsregeln sinngemäss.
+<sup>3</sup> Für die berufsmässige Vertretung gelten die für die Anwältinnen und Anwälte anwendbaren Berufsregeln sinngemäss.
 
-[^art_4-1]: Seit 1. April 2002 Steuer- und Enteignungsgericht (GS 34.161).
+[^art_4-1]: [SR 272](https://db.clex.ch/link/Bund/272/de)
 
 ## 2 Anwaltspatent
 
 ### § 5 Erteilung des Anwaltspatents <a id="art-5"></a>
 
-<sup>1</sup> Die Anwaltsaufsichtskommission erteilt das Anwaltspatent Bewerberinnen und Bewerbern, die
+<sup>1</sup> Die Anwaltsaufsichtskommission erteilt das Anwaltspatent Bewerberinnen und Bewerbern, die:
 
-- a. das schweizerische Bürgerrecht oder die schweizerische Niederlassung besitzen,
-- b. die fachlichen Voraussetzungen gemäss Bundesanwaltsgesetz für den Eintrag ins Anwaltsregister erfüllen,
+- a. das schweizerische Bürgerrecht oder die schweizerische Niederlassung besitzen;
+- b. die fachlichen Voraussetzungen gemäss Bundesanwaltsgesetz für den Eintrag ins Anwaltsregister erfüllen;
 - c. die persönlichen Voraussetzungen mit Ausnahme der unabhängigen Berufsausübung gemäss Bundesanwaltsgesetz für den Eintrag ins Anwaltsregister erfüllen und
 - d. die Anwaltsprüfung des Kantons Basel-Landschaft bestanden haben.
 
@@ -96,7 +103,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>2</sup> Der Zulassungsentscheid obliegt dem Präsidium der Anwaltsprüfungskommission. Gegen einen ablehnenden Entscheid kann innert 5 Tagen seit der Mitteilung bei der Anwaltsprüfungskommission Beschwerde erhoben werden.
 
-<sup>3</sup> Die Anwaltsprüfung kann höchstens einmal wiederholt werden. Prüfungsversuche in anderen Kantonen werden mitgezählt.
+<sup>3</sup> Die Anwaltsprüfung kann höchstens 1-mal wiederholt werden. Prüfungsversuche in anderen Kantonen werden mitgezählt.
 
 [^art_6-1]: In Kraft seit 1. Januar 2003.
 
@@ -144,9 +151,11 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 ### § 12 Inhalt des Anwaltsregisters <a id="art-12"></a>
 
-<sup>1</sup> Der Inhalt des Anwaltsregisters richtet sich nach den Bestimmungen des Bundesanwaltsgesetzes.
+<sup>1</sup> Der Inhalt des Anwaltsregisters richtet sich nach den Bestimmungen des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA)[^art_12-1].
 
 <sup>2</sup> Die Neueintragung einer Anwältin oder eines Anwaltes im Anwaltsregister ist im Amtsblatt zu publizieren.
+
+[^art_12-1]: [SR 935.61](https://db.clex.ch/link/Bund/935.61/de)
 
 ### § 13 Eintragung im Anwaltsregister <a id="art-13"></a>
 
@@ -165,7 +174,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> …
 
-<sup>2</sup> Die Löschung kann auf Antrag der Anwältin oder des Anwalts, auf Antrag eines Dritten oder von Amtes wegen erfolgen. Das rechtliche Gehör ist zu wahren.
+<sup>2</sup> Die Löschung kann auf Antrag der Anwältin oder des Anwalts, auf Antrag eines Dritten oder von Amts wegen erfolgen. Das rechtliche Gehör ist zu wahren.
 
 <sup>3</sup> Eine Löschung des Eintrags der Anwältin oder des Anwalts im Anwaltsregister ist im Amtsblatt zu publizieren.
 
@@ -227,7 +236,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>3</sup> Die Anwaltsaufsichtskommission wählt aus ihrer Mitte das Präsidium und einen Ausschuss, dem 2 Richterinnen oder Richter und 1 Anwältin oder 1 Anwalt angehören.
 
-<sup>4</sup> Im übrigen konstituiert sich die Anwaltsaufsichtskommission selbst.
+<sup>4</sup> Im Übrigen konstituiert sich die Anwaltsaufsichtskommission selbst.
 
 ### § 21 Beschlussfassung, Sekretariat und Protokoll <a id="art-21"></a>
 
@@ -237,7 +246,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>3</sup> Eine Schreiberin oder ein Schreiber des Kantonsgerichts führt das Protokoll der Anwaltsaufsichtskommission und des Ausschusses und hat bei den Sitzungen beratende Stimme.
 
-[^art_21-1]: GS 34.161, SGS [170](https://bl.clex.ch/data/170/de)
+[^art_21-1]: [SGS 170](https://bl.clex.ch/data/170/de)
 
 ### § 22 Schweigepflicht <a id="art-22"></a>
 
@@ -292,7 +301,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 ### § 27 Disziplinarverfahren <a id="art-27"></a>
 
-<sup>1</sup> Der Ausschuss der Anwaltsaufsichtskommission leitet das Disziplinarverfahren von Amtes wegen oder auf Anzeige hin ein. In Bagatellfällen kann er von der Eröffnung eines Verfahrens absehen.
+<sup>1</sup> Der Ausschuss der Anwaltsaufsichtskommission leitet das Disziplinarverfahren von Amts wegen oder auf Anzeige hin ein. In Bagatellfällen kann er von der Eröffnung eines Verfahrens absehen.
 
 <sup>2</sup> Die betroffene Anwältin oder der betroffene Anwalt ist anzuhören und über den Entscheid zu orientieren.
 
@@ -316,7 +325,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 ### § 30 Gebührentarif <a id="art-30"></a>
 
-<sup>1</sup> Es können Gebühren bis CHF 10'000 erhoben werden.
+<sup>1</sup> Es können Gebühren bis CHF 10'000.– erhoben werden.
 
 <sup>2</sup> Die Geschäftsleitung der Gerichte erlässt auf Antrag der Anwaltsaufsichtskommission einen Gebührentarif.
 
@@ -326,7 +335,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Die Gerichte des Kantons Basel-Landschaft verlangen im Falle der vorübergehenden Berufsausübung durch eine Anwältin oder einen Anwalt aus Mitgliedstaaten der EU den Nachweis der Eigenschaft als Anwältin oder Anwalt im Herkunftsstaat.
 
-<sup>2</sup> § 13 Absatz 1 Buchstabe b gilt sinngemäss.
+<sup>2</sup> § 13 Abs. 1 Bst. b gilt sinngemäss.
 
 <sup>3</sup> Die Anwaltsaufsichtskommission führt ein Verzeichnis dieser erfolgten Nachweise.
 
@@ -338,7 +347,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>3</sup> Das Präsidium der Anwaltsaufsichtskommission stellt den Kontakt mit der zuständigen Aufsichtsbehörde des Herkunftsstaates sicher. Das Präsidium kann diese Aufgabe anderen Mitgliedern der Anwaltsaufsichtskommission oder deren Schreiber oder Schreiberin übertragen.
 
-<sup>4</sup> § 13 Absatz 1 Buchstabe b gilt sinngemäss.
+<sup>4</sup> § 13 Abs. 1 Bst. b gilt sinngemäss.
 
 ### § 33 Ständige Berufsausübung mit Eintragung im Anwaltsregister <a id="art-33"></a>
 
@@ -348,7 +357,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>3</sup> Anwältinnen und Anwälte, welche die Eignungsprüfung bestanden oder das Gespräch absolviert haben, sind berechtigt, die Titel gemäss § 10 dieses Gesetzes zu führen.
 
-<sup>4</sup> § 13 Absatz 1 Buchstabe b gilt sinngemäss.
+<sup>4</sup> § 13 Abs. 1 Bst. b gilt sinngemäss.
 
 ## 7 Übergangs- und Schlussbestimmungen
 
@@ -376,7 +385,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^art_38-1] wird wie folgt geändert: ...[^art_38-2]
 
-[^art_38-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de)
+[^art_38-1]: [SGS 175](https://bl.clex.ch/data/175/de)
 [^art_38-2]: GS 34.532
 
 ### § 39 Änderung des Gesetzes über die Einführung des Schweizerischen Strafgesetzbuches <a id="art-39"></a>
@@ -409,7 +418,7 @@ Fundstelle: GS 34.0523
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/2538)
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/28221)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -442,3 +451,10 @@ Fundstelle: GS 34.0523
 | 21.06.2012 | 01.01.2013 | § 8 Abs. 4 | geändert | wg. GS 37.1049 |
 | 21.06.2012 | 01.01.2013 | § 20 Abs. 1 | geändert | wg. GS 37.1049 |
 | 21.06.2012 | 01.01.2013 | § 30 Abs. 2 | geändert | wg. GS 37.1049 |
+| 27.03.2025 | 01.08.2025 | § 4 Abs. 1 | geändert | GS 2025.033 |
+| 27.03.2025 | 01.08.2025 | § 4 Abs. 1, Bst. a. | eingefügt | GS 2025.033 |
+| 27.03.2025 | 01.08.2025 | § 4 Abs. 1, Bst. b. | eingefügt | GS 2025.033 |
+| 27.03.2025 | 01.08.2025 | § 4 Abs. 1, Bst. c. | eingefügt | GS 2025.033 |
+| 27.03.2025 | 01.08.2025 | § 4 Abs. 1, Bst. d. | eingefügt | GS 2025.033 |
+| 27.03.2025 | 01.08.2025 | § 4 Abs. 3 | geändert | GS 2025.033 |
+| 27.03.2025 | 01.08.2025 | § 12 Abs. 1 | geändert | GS 2025.033 |
