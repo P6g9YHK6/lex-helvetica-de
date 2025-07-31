@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.4.21](412.4.21%20Reglement%20%C3%BCber%20die%20Fachmittelschulausbildung%20%28FMSR%29.md) | Reglement über die Fachmittelschulausbildung | FMSR | 2008-03-01 | 2022-02-01 ([FR 2022_026](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7307/pdf_file)) |
+| [412.4.21](412.4.21%20Reglement%20%C3%BCber%20die%20Fachmittelschulausbildung%20%28FMSR%29.md) | Reglement über die Fachmittelschulausbildung | FMSR | 2008-03-01 | 2025-08-01 ([FR 2025_044](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11027/pdf_file)) |
 | [412.4.22](412.4.22%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20Fachmittelschulen%20%28FMSPR%29.md) | Reglement über die Abschlussprüfungen an Fachmittelschulen | FMSPR | 2004-01-01 | 2022-02-01 |
