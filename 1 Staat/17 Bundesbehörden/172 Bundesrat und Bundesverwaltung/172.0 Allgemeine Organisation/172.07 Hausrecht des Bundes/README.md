@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.071](172.071%20Verordnung%20%C3%BCber%20die%20Akkreditierung%20von%20Medienschaffenden%20f%C3%BCr%20das%20Medienzentrum%20Bundeshaus%E2%80%A6%20%28MAkkV%29.md) | Verordnung vom 30. November 2012 über die Akkreditierung von Medienschaffenden für das Medienzentrum Bundeshaus und über die Zutrittsberechtigung zum Medienzentrum (MAkkV) | MAkkV | 2013-01-01 | 2013-01-01 ([AS 2012 6967](https://fedlex.data.admin.ch/eli/oc/2012/846)) |
+| [172.071](172.071%20Verordnung%20%C3%BCber%20die%20Akkreditierung%20von%20Medienschaffenden%20und%20die%20Zutrittsberechtigung%E2%80%A6%20%28MAkkV%29.md) | Verordnung vom 20. Juni 2025 über die Akkreditierung von Medienschaffenden und die Zutrittsberechtigung zum Medienzentrum Bundeshaus (MAkkV) | MAkkV | 2025-08-01 | 2025-08-01 ([AS 2025 432](https://fedlex.data.admin.ch/eli/oc/2025/432)) |
