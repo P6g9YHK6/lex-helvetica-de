@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [740.000](740.000%20Kantonales%20Jagdgesetz%20%28KJG%29.md) | Kantonales Jagdgesetz | KJG | 2006-06-01 | 2019-07-01 ([GR 2019-006](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3526/pdf_file)) |
+| [740.000](740.000%20Kantonales%20Jagdgesetz%20%28KJG%29.md) | Kantonales Jagdgesetz | KJG | 2006-06-01 | 2025-08-01 ([GR 2025-039](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37514/pdf_file)) |
 | [740.010](740.010%20Kantonale%20Jagdverordnung%20%28KJV%29.md) | Kantonale Jagdverordnung | KJV | 2003-12-01 | 2016-12-01 ([GR 2016-026](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3229/pdf_file)) |
 | [740.020](740.020%20Regierungsr%C3%A4tliche%20Jagdverordnung%20%28RJV%29.md) | Regierungsrätliche Jagdverordnung | RJV | 2005-01-01 | 2025-05-01 ([GR 2025-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37481/pdf_file)) |
 | [740.025](740.025%20Verordnung%20%C3%BCber%20den%20Jagdbetrieb%20%28Jagdbetriebsvorschriften%3B%20JBV%29.md) | Verordnung über den Jagdbetrieb | Jagdbetriebsvorschriften; JBV | 2018-08-01 | 2024-08-01 ([GR 2024-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37301/pdf_file)) |
