@@ -3,7 +3,7 @@ canton: "LU"
 nr: "503"
 title: "Verordnung über die Benützung kantonaler Schulanlagen durch Dritte"
 link: "https://srl.lu.ch/app/de/texts_of_law/503"
-version_date: "2014-09-01"
+version_date: "2025-08-01"
 type: "Verordnung"
 adopted: "1995-11-24"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Benützung kantonaler Schulanlagen durch Dritte
 
-vom 24.11.1995 (Stand 01.09.2014)
+vom 24.11.1995 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -87,7 +87,7 @@ beschliesst:
 
 <sup>1</sup> Sofern mit der Benützung kantonaler Schulanlagen gewinnbringende Einnahmen erzielt werden, sind Zuschläge zur Gebühr gemäss Anhang 1 zu entrichten.
 
-<sup>2</sup> Umfangreiche Vorbereitungs- und Abräumarbeiten, Apparatebedienung, die Anwesenheit des Hauswarts nach 22 Uhr sowie an Samstagen, Sonn- und Feiertagen werden nach Zeitaufwand in Rechnung gestellt.
+<sup>2</sup> Umfangreiche Vorbereitungs- und Abräumarbeiten, Apparatebedienung, die Anwesenheit des Hauswarts nach 17 Uhr sowie an Samstagen, Sonn- und Feiertagen werden nach Zeitaufwand in Rechnung gestellt.
 
 ## § 9 Gebührenerlass <a id="art-9"></a>
 
@@ -99,13 +99,7 @@ beschliesst:
 
 <sup>1</sup> Die zuständige Schulleitung erhebt die Gebühren.
 
-## § 11 Indexierung <a id="art-11"></a>
-
-<sup>1</sup> Die Gebührenansätze entsprechen einem Indexstand von 102,9 Punkten per Ende Oktober 2003 gemäss Landesindex der Konsumentenpreise (Stand Mai 2000 = 100 Punkte).
-
-<sup>2</sup> Wenn sich der Index um fünf Punkte verändert, werden die Ansätze auf den folgenden 1. August der Teuerung angepasst, wobei die Ansätze jeweils auf die nächsten fünf Franken aufgerundet werden.
-
-<sup>3</sup> Die Dienststelle Immobilien weist die Schulleitungen schriftlich auf einen Anpassungsbedarf bei den Gebühren hin.
+## § 11 … <a id="art-11"></a>
 
 ## § 12 Rechtsmittel <a id="art-12"></a>
 
@@ -130,8 +124,8 @@ G 1995 454
 
 ## Anhänge
 
-- [Anhang 1: Gebührentarif für die Benützung kantonaler Schulanlagen](https://srl.lu.ch/api/annex_document_dictionaries/67)
-- [Anhang 2: Gebührentarif für die Dauerbenützung kantonaler Schulanlagen durch Sportvereine, kulturelle Vereine und gemeinnützige Organisationen](https://srl.lu.ch/api/annex_document_dictionaries/68)
+- [Anhang 1: Gebührentarif für die Benützung kantonaler Schulanlagen](https://srl.lu.ch/api/annex_document_dictionaries/5238)
+- [Anhang 2: Gebührentarif für die Dauerbenützung kantonaler Schulanlagen durch Sportvereine, kulturelle Vereine und gemeinnützige Organisationen](https://srl.lu.ch/api/annex_document_dictionaries/5239)
 - [Anhang 3: Ausser Kraft](#)
 - [Anhang 4: Ausser Kraft](#)
 - [Anhang 5: Ausser Kraft](#)
@@ -152,3 +146,7 @@ G 1995 454
 | 04.12.2012 | 01.01.2013 | Anhang 4 | aufgehoben | G 2012 368 |
 | 16.04.2013 | 01.08.2013 | Anhang 1 | Inhalt geändert | G 2013 158 |
 | 19.08.2014 | 01.09.2014 | Anhang 5 | aufgehoben | G 2014 332 |
+| 11.02.2025 | 01.08.2025 | § 8 Abs. 2 | geändert | G 2025-023 |
+| 11.02.2025 | 01.08.2025 | § 11 | aufgehoben | G 2025-023 |
+| 11.02.2025 | 01.08.2025 | Anhang 1 | Inhalt geändert | G 2025-023 |
+| 11.02.2025 | 01.08.2025 | Anhang 2 | Inhalt geändert | G 2025-023 |
