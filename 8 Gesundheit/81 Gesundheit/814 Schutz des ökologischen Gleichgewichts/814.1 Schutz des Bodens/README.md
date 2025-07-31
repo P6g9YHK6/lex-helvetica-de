@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.12](814.12%20Verordnung%20%C3%BCber%20Belastungen%20des%20Bodens%20%28VBBo%29.md) | Verordnung vom 1. Juli 1998 über Belastungen des Bodens (VBBo) | VBBo | 1998-10-01 | 2016-04-12 ([AS 2016 1149](https://fedlex.data.admin.ch/eli/oc/2016/213)) |
+| [814.12](814.12%20Verordnung%20%C3%BCber%20Belastungen%20des%20Bodens%20%28VBBo%29.md) | Verordnung vom 1. Juli 1998 über Belastungen des Bodens (VBBo) | VBBo | 1998-10-01 | 2025-08-01 ([AS 2025 452](https://fedlex.data.admin.ch/eli/oc/2025/452)) |
