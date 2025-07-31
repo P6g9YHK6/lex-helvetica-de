@@ -4,7 +4,7 @@ nr: "29a"
 title: "Geoinformationsverordnung"
 short: "GIV"
 link: "https://srl.lu.ch/app/de/texts_of_law/29a"
-version_date: "2025-01-01"
+version_date: "2025-08-01"
 type: "Verordnung"
 adopted: "2004-02-13"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GIV)
 
-vom 13.02.2004 (Stand 01.01.2025)
+vom 13.02.2004 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -555,5 +555,5 @@ G 2004 54
 
 ## Anhänge
 
-- [Anhang 1: Nachführungskreise / Bearbeitungsgebühren](https://srl.lu.ch/api/annex_document_dictionaries/5170)
-- [Anhang 2: Kantonaler Geobasisdatenkatalog](https://srl.lu.ch/api/annex_document_dictionaries/5171)
+- [Anhang 1: Nachführungskreise / Bearbeitungsgebühren](https://srl.lu.ch/api/annex_document_dictionaries/5843)
+- [Anhang 2: Kantonaler Geobasisdatenkatalog](https://srl.lu.ch/api/annex_document_dictionaries/5844)
