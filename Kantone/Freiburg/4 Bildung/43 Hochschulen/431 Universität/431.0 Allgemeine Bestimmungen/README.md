@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [431.0.1](431.0.1%20Gesetz%20%C3%BCber%20die%20Universit%C3%A4t%20%28UniG%29.md) | Gesetz über die Universität | UniG | 1998-04-01 | 2023-09-01 ([FR 2023_059](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9153/pdf_file)) |
+| [431.0.1](431.0.1%20Gesetz%20%C3%BCber%20die%20Universit%C3%A4t%20%28UniG%29.md) | Gesetz über die Universität | UniG | 1998-04-01 | 2025-08-01 ([FR 2023_059](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9153/pdf_file)) |
 | [431.0.10](431.0.10%20Erlasse%20der%20Organe%20der%20Universit%C3%A4t%20Freiburg.md) | Erlasse der Organe der Universität Freiburg |  | 2020-03-01 | 2020-03-01 |
 | [431.0.16](431.0.16%20Verordnung%20%C3%BCber%20die%20Einschreibegeb%C3%BChr%20der%20Studierenden%20und%20der%20H%C3%B6rerinnen%20und%20H%C3%B6rer%20der%20Universit%C3%A4t%E2%80%A6.md) | Verordnung über die Einschreibegebühr der Studierenden und der Hörerinnen und Hörer der Universität Freiburg |  | 2010-01-01 | 2024-11-15 ([FR 2024_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10785/pdf_file)) |
 | [431.0.18](431.0.18%20Abkommen%20zwischen%20den%20schweizerischen%20Bisch%C3%B6fen%20einerseits%20und%20dem%20Staatsrat%20des%20Kantons%20Freiburg%E2%80%A6.md) | Abkommen zwischen den schweizerischen Bischöfen einerseits und dem Staatsrat des Kantons Freiburg anderseits über die Förderung und finanzielle Sicherstellung der Universität Freiburg |  | 1949-09-02 | 1978-06-20 |
