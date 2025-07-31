@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [415.436](415.436%20Reglement%20%C3%BCber%20die%20Verleihung%20des%20Titels%20%C2%ABKlinische%20Dozentin%C2%BB%20oder%20%C2%ABKlinischer%20Dozent%C2%BB%E2%80%A6.md) | Reglement über die Verleihung des Titels «Klinische Dozentin» oder «Klinischer Dozent» an der Medizinischen Fakultät der Universität Zürich |  | 2023-08-01 | 2023-08-01 |
 | [415.437](415.437%20Verordnung%20%C3%BCber%20das%20Zentrum%20f%C3%BCr%20Zahnmedizin%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28V-ZZM%29.md) | Verordnung über das Zentrum für Zahnmedizin der Universität Zürich | V-ZZM | 2002-12-01 | 2023-08-01 |
 | [415.438](415.438%20Habilitationsordnung%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28HabilO%20MeF%29.md) | Habilitationsordnung der Medizinischen Fakultät der Universität Zürich | HabilO MeF | 2004-09-01 | 2020-12-01 |
+| [415.439](415.439%20Verordnung%20%C3%BCber%20das%20Institut%20f%C3%BCr%20Rechtsmedizin%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28V-IRM%29.md) | Verordnung über das Institut für Rechtsmedizin der Universität Zürich | V-IRM | 2025-08-01 | 2025-08-01 |
 | [415.439.1](415.439.1%20Geb%C3%BChrenverordnung%20f%C3%BCr%20das%20Institut%20f%C3%BCr%20Medizinische%20Genetik%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Gebührenverordnung für das Institut für Medizinische Genetik der Universität Zürich |  | 1995-04-01 | 2020-04-01 |
 | [415.439.2](415.439.2%20Geb%C3%BChrenverordnung%20der%20Institute%20f%C3%BCr%20Medizinische%20Mikrobiologie%20und%20f%C3%BCr%20Medizinische%20Virologie%E2%80%A6.md) | Gebührenverordnung der Institute für Medizinische Mikrobiologie und für Medizinische Virologie der Universität Zürich |  | 1994-10-01 | 2020-01-01 |
 | [415.439.3](415.439.3%20Geb%C3%BChrenverordnung%20des%20Instituts%20f%C3%BCr%20Rechtsmedizin%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Gebührenverordnung des Instituts für Rechtsmedizin der Universität Zürich |  | 2003-10-01 | 2013-10-01 |
