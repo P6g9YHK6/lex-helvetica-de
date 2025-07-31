@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [412.215](412.215%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20an%20den%20Berufsfachschulen%20%28BbM%29.md) | Verordnung über die Berufsmaturität an den Berufsfachschulen | BbM | 2015-08-01 | 2023-02-01 |
 | [412.225](412.225%20Reglement%20des%20Departements%20f%C3%BCr%20Erziehung%20und%20Kultur%E2%80%A6%20%28Reglement%20HF%20Betriebswirtschaft%29.md) | Reglement des Departements für Erziehung und Kultur über die Ausbildung zur diplomierten Betriebswirtschafterin HF oder zum diplomierten Betriebswirtschafter HF | Reglement HF Betriebswirtschaft | 2011-01-29 | 2022-10-01 |
 | [412.227](412.227%20Reglement%20des%20Departements%20f%C3%BCr%20Erziehung%20und%20Kultur%20%C3%BCber%20die%20Ausbildung%20zur%20diplomierten%E2%80%A6.md) | Reglement des Departements für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF |  | 2012-08-01 | 2022-01-01 |
+| [412.228](412.228%20Reglement%20des%20Departements%20f%C3%BCr%20Erziehung%20und%20Kultur%20%C3%BCber%20die%20Bildungsg%C3%A4nge%E2%80%A6%20%28Reglement%20HF%20Technik%29.md) | Reglement des Departements für Erziehung und Kultur über die Bildungsgänge der höheren Fachschule am Bildungszentrum für Technik | Reglement HF Technik | 2025-08-01 | 2025-08-01 ([TG 16/2025](https://www.rechtsbuch.tg.ch/api/de/change_documents/file_dictionaries/60/pdf_file)) |
