@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [0.814.012.136.3](0.814.012.136.3%20Kooperationsabkommen%20mit%20der%20Republik%20Ghana%20zur%20Umsetzung%20des%20Klima%C3%BCbereinkommens%20von%20Paris%20%282020%29.md) | Kooperationsabkommen vom 23. November 2020 zwischen der schweizerischen Eidgenossenschaft und der Republik Ghana zur Umsetzung des Klimaübereinkommens von Paris |  | 2021-01-22 | 2021-01-22 ([AS 2020 6589](https://fedlex.data.admin.ch/eli/oc/2020/1068)) |
 | [0.814.012.153.2](0.814.012.153.2%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20der%20Regierung%20der%20Republik%20Malawi%20%282022%29.md) | Durchführungsabkommen vom 16. November 2022 zum Übereinkommen von Paris zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Malawi |  | 2023-01-15 | 2023-01-15 ([AS 2022 860](https://fedlex.data.admin.ch/eli/oc/2022/860)) |
 | [0.814.012.154.9](0.814.012.154.9%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20dem%20K%C3%B6nigreich%20Marokko%20%282022%29.md) | Durchführungsabkommen vom 7. November 2022 zum Übereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Marokko |  | 2023-01-06 | 2023-01-06 ([AS 2022 850](https://fedlex.data.admin.ch/eli/oc/2022/850)) |
+| [0.814.012.159.8](0.814.012.159.8%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Norwegen%20%C3%BCber%20grenz%C3%BCberschreitende%20Zusammenarbeit%20bei%E2%80%A6%20%282025%29.md) | Abkommen vom 17. Juni 2025 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Norwegen über grenzüberschreitende Zusammenarbeit bei der Kohlenstoffabscheidung, -nutzung und -speicherung und der Kohlenstoffentnahme |  | 2025-08-16 | 2025-08-16 ([AS 2025 527](https://fedlex.data.admin.ch/eli/oc/2025/527)) |
 | [0.814.012.164.1](0.814.012.164.1%20Durchf%C3%BChrungsabkommen%20zum%20Klima%C3%BCbereinkommen%20von%20Paris%20mit%20der%20Republik%20Peru%20%282020%29.md) | Durchführungsabkommen vom 20. Oktober 2020 zum Klimaübereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und der Republik Peru |  | 2021-08-01 | 2021-08-01 ([AS 2021 389](https://fedlex.data.admin.ch/eli/oc/2021/389)) |
 | [0.814.012.168.1](0.814.012.168.1%20Durchf%C3%BChrungsabkommen%20mit%20der%20Regierung%20der%20Republik%20Senegal%20zum%20%C3%9Cbereinkommen%20von%20Paris%E2%80%A6%20%282021%29.md) | Durchführungsabkommen vom 6. Juli 2021 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Senegal zum Übereinkommen von Paris, des Rahmenübereinkommens der Vereinten Nationen über Klimaänderungen |  | 2021-09-04 | 2021-09-04 ([AS 2021 526](https://fedlex.data.admin.ch/eli/oc/2021/526)) |
 | [0.814.012.174.5](0.814.012.174.5%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20dem%20K%C3%B6nigreich%20Thailand%20%282022%29.md) | Durchführungsabkommen vom 24. Juni 2022 zum Übereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Thailand |  | 2022-08-23 | 2022-08-23 ([AS 2022 433](https://fedlex.data.admin.ch/eli/oc/2022/433)) |
