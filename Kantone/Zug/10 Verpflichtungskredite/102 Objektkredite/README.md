@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -43,3 +43,4 @@
 | [1021.033](1021.033%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%20382%2C%20Unterf%C3%BChrung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 382, Unterführung A4–Oberwil, Gemeinde Cham» |  | 2025-04-18 | 2025-04-18 ([ZG 2025/014](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3174/pdf_file)) |
 | [1021.034](1021.034%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Planung%20des%20Ersatzneubaus%20altes%20Laborgeb%C3%A4ude%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Planung des Ersatzneubaus altes Laborgebäude, Zugerstrasse 50, Steinhausen |  | 2025-06-06 | 2025-06-06 ([ZG 2025/017](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3177/pdf_file)) |
 | [1021.035](1021.035%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Planung%20des%20Umbaus%20und%20der%20Instandsetzung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Planung des Umbaus und der Instandsetzung des Kaufmännischen Bildungszentrums Zug |  | 2025-08-22 | 2025-08-22 ([ZG 2025/034](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3195/pdf_file)) |
+| [1021.036](1021.036%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABWeiterentwicklung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «Weiterentwicklung Brüggli, Gemeinde Zug» |  | 2025-08-22 | 2025-08-22 ([ZG 2025/036](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3197/pdf_file)) |
