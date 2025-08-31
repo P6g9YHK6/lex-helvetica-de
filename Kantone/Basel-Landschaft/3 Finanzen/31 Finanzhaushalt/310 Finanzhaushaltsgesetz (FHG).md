@@ -4,7 +4,7 @@ nr: "310"
 title: "Finanzhaushaltsgesetz"
 short: "FHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/310"
-version_date: "2022-04-01"
+version_date: "2025-09-01"
 type: "Gesetz"
 adopted: "2017-06-01"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FHG)
 
-Vom 01.06.2017 (Stand 01.04.2022)
+Vom 01.06.2017 (Stand 01.09.2025)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -407,7 +407,14 @@ beschliesst:
 
 <sup>2</sup> Für die Erhöhung ist dasjenige Organ zuständig, das für die gesamte Ausgabenbewilligung zuständig wäre.
 
+<sup>2<sup>bis</sup></sup> Ist der Landrat für die Erhöhung zuständig, untersteht der Erhöhungsbetrag bei einmaligen Ausgaben bei einer Erhöhung von mehr als CHF 1 Mio. und bei wiederkehrenden Ausgaben bei einer Erhöhung von mehr als CHF 200'000.– der fakultativen Volksabstimmung gemäss § 31 Abs. 1 Bst. b der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^art_39-1].
+
+<sup>2<sup>ter</sup></sup> Der Landrat kann tiefere Erhöhungsbeiträge der fakultativen Volksabstimmung gemäss § 31 Abs. 1 Bst. b der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^art_39-2] unterstellen. Dafür ist das Erreichen eines 4/5-Mehrs erforderlich.
+
 <sup>3</sup> Eine Erhöhung der Ausgabenbewilligung ist nicht erforderlich für teuerungsbedingte Mehrausgaben.
+
+[^art_39-1]: [SGS 100](https://bl.clex.ch/data/100/de/art31)
+[^art_39-2]: [SGS 100](https://bl.clex.ch/data/100/de/art31)
 
 ### § 40 Arten von Ausgabenbewilligungen <a id="art-40"></a>
 
@@ -646,7 +653,7 @@ Fundstelle: GS 2017.063
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12369)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/24528)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -660,3 +667,6 @@ Fundstelle: GS 2017.063
 | 27.06.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2019.079 |
 | 13.01.2022 | 01.04.2022 | § 2 Abs. 2, Bst. f. | geändert | GS 2022.043 |
 | 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |
+| 27.02.2025 | 01.09.2025 | § 39 Abs. 2<sup>bis</sup> | eingefügt | GS 2025.040 |
+| 27.02.2025 | 01.09.2025 | § 39 Abs. 2<sup>ter</sup> | eingefügt | GS 2025.040 |
+| 27.02.2025 | 01.09.2025 | Anhang 1 | Inhalt geändert | GS 2025.040 |
