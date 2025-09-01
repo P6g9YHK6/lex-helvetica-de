@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2025-08-18"
+version_date: "2025-09-02"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 18.08.2025)
+vom 04.07.2017 (Stand 02.09.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -82,6 +82,7 @@ beschliesst:
 | Malters | 22. September 2024 | 1. Juli 2025 |
 | Udligenswil | 25. November 2024 | 1. Juli 2025 |
 | Nottwil | 6. Juni 2024 | 18. August 2025 |
+| Eschenbach | 9. Juni 2024 | 2. September 2025 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
