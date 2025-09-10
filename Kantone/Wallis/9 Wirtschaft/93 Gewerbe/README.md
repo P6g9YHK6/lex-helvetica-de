@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [935.505](935.505%20Verordnung%20betreffend%20der%20Verteilung%20der%20Gewinne%20aus%20Lotterien%20%28VGL%29.md) | Verordnung betreffend der Verteilung der Gewinne aus Lotterien | VGL | 2001-07-01 | 2021-03-19 ([VS 2021-028](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1102/pdf_file)) |
 | [935.506](935.506%20Reglement%20betreffend%20die%20j%C3%A4hrliche%20Verteilung%20der%20dem%20Hilfsfonds%20des%20Staatsrates%20zugeteilten%20Gewinne%E2%80%A6.md) | Reglement betreffend die jährliche Verteilung der dem Hilfsfonds des Staatsrates zugeteilten Gewinne der Loterie Romande |  | 2010-07-01 | 2021-03-19 ([VS 2021-029](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1104/pdf_file)) |
 | [935.508](935.508%20Dekret%20%C3%BCber%20den%20Solidarit%C3%A4tsbeitrag%20f%C3%BCr%20die%20Bev%C3%B6lkerung%E2%80%A6%20%28Dekret%20%C3%BCber%20die%20Soforthilfe%20f%C3%BCr%20Blatten%29.md) | Dekret über den Solidaritätsbeitrag für die Bevölkerung, die Unternehmen und die lokalen Vereine von Blatten im Zusammenhang mit dem Bergsturz vom 28. Mai 2025 | Dekret über die Soforthilfe für Blatten | 2025-09-11 | 2025-09-11 ([VS RO/AGS 2025-097](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2882/pdf_file)) |
+| [935.509](935.509%20Reglement%20%C3%BCber%20den%20Solidarit%C3%A4tsbeitrag%E2%80%A6%20%28Reglement%20%C3%BCber%20die%20Soforthilfe%20von%20Blatten%29.md) | Reglement über den Solidaritätsbeitrag für die Bevölkerung, die Unternehmen und die lokalen Vereine von Blatten im Zusammenhang mit dem Bergsturz vom 28. Mai 2025 sowie die Bewilligung eines Nachtragskredits im Budget 2025 für die Auszahlung von 10 Millionen Franken Hilfsgeldern im Rahmen der Soforthilfe für Blatten | Reglement über die Soforthilfe von Blatten | 2025-09-11 | 2025-09-11 ([VS RO/AGS 2025-098](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2884/pdf_file)) |
 | [935.510](935.510%20Beitrittsdekret%20zur%20Zusatzvereinbarung%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%E2%80%A6.md) | Beitrittsdekret zur Zusatzvereinbarung zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten |  | 2018-12-11 | 2018-12-11 ([VS 2019-045](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/628/pdf_file)) |
 | [935.520](935.520%20Verordnung%20betreffend%20die%20Verteilung%20des%20Anteils%20der%20Spielertr%C3%A4ge%20aus%20dem%20Betrieb%20von%20Spielbanken.md) | Verordnung betreffend die Verteilung des Anteils der Spielerträge aus dem Betrieb von Spielbanken |  | 2003-05-01 | 2021-03-19 ([VS 2021-030](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1106/pdf_file)) |
 | [935.53](935.53%20Gesamtschweizerisches%20Geldspielkonkordat%20%28GSK%29.md) | Gesamtschweizerisches Geldspielkonkordat | GSK | 2021-01-01 | 2021-01-01 ([VS 2020-109](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/994/pdf_file)) |
