@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.155](414.155%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Lausanne%E2%80%A6%20%28Stipendienverordnung%20ETHL%29.md) | Verordnung der Eidgenössischen Technischen Hochschule Lausanne vom 2. August 2021 über die Stipendien (Stipendienverordnung ETHL) |  | 2021-09-15 | 2021-09-15 ([AS 2021 484](https://fedlex.data.admin.ch/eli/oc/2021/484)) |
+| [414.155](414.155%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Lausanne%E2%80%A6%20%28Stipendienverordnung%20ETHL%29.md) | Verordnung der Eidgenössischen Technischen Hochschule Lausanne vom 2. August 2021 über die Stipendien (Stipendienverordnung ETHL) |  | 2021-09-15 | 2025-09-15 ([AS 2025 519](https://fedlex.data.admin.ch/eli/oc/2025/519)) |
 | [414.156](414.156%20Verordnung%20der%20ETH%20Z%C3%BCrich%20%C3%BCber%20Stipendien%20und%20Darlehen%20%28Stipendienverordnung%20ETH%20Z%C3%BCrich%29.md) | Verordnung der ETH Zürich vom 17. August 2023 über Stipendien und Darlehen (Stipendienverordnung ETH Zürich) |  | 2023-09-15 | 2025-09-01 ([AS 2025 461](https://fedlex.data.admin.ch/eli/oc/2025/461)) |
