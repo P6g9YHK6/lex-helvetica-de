@@ -3,7 +3,7 @@ canton: "LU"
 nr: "539a"
 title: "Personalverordnung der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/539a"
-version_date: "2024-01-01"
+version_date: "2025-10-01"
 type: "Verordnung"
 adopted: "2005-10-25"
 in_force_since: "2006-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Personalverordnung der Universität Luzern
 
-vom 25.10.2005 (Stand 01.01.2024)
+vom 25.10.2005 (Stand 01.10.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -110,7 +110,7 @@ beschliesst:
 
 <sup>1</sup> Das Arbeitsverhältnis der Professorinnen und Professoren und des übrigen in der Lehre tätigen wissenschaftlichen Personals endet mit dem Semester, in dem sie das 65. Altersjahr erfüllen.
 
-<sup>2</sup> Der Rektor oder die Rektorin kann das Alter, mit dem das Arbeitsverhältnis endet, für nebenamtliche Lehrbeauftragte im Einzelfall auf 75 Jahre anheben.
+<sup>2</sup> Die zuständigen Organe der Universität können das Alter, mit dem das Arbeitsverhältnis endet, für nebenamtliche Lehrbeauftragte im Einzelfall bis auf 75 Jahre anheben.
 
 <sup>3</sup> Das Arbeitsverhältnis des Rektors oder der Rektorin endet mit dem akademischen Jahr, in welchem er oder sie das 70. Altersjahr erreicht.
 
@@ -150,7 +150,7 @@ beschliesst:
 
 #### § 11d Ausserordentliche Zulagen <a id="art-11d"></a>
 
-<sup>1</sup> Ausserordentliche Zulagen zur Gewinnung oder Erhaltung von Personen gemäss § 35 Absatz 2 des Personalgesetzes[^art_11d-1] können ganz oder teilweise in Form von Einkaufsbeiträgen an die Luzerner Pensionskasse ausgerichtet werden. Diese sind auf insgesamt höchstens 100 000 Franken innert fünf Jahren pro Person beschränkt und werden maximal in der Höhe der eigenen Einkaufsbeiträge der betreffenden Person ausgerichtet.
+<sup>1</sup> Ausserordentliche Zulagen zur Gewinnung oder Erhaltung von Personen gemäss § 35 Absatz 2 des Personalgesetzes[^art_11d-1] können ganz oder teilweise in Form von Einkaufsbeiträgen an die Luzerner Pensionskasse ausgerichtet werden. Diese sind auf insgesamt höchstens 100 000 Franken innert zehn Jahren pro Person beschränkt und werden maximal in der Höhe der eigenen Einkaufsbeiträge der betreffenden Person ausgerichtet.
 
 [^art_11d-1]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
 
@@ -225,6 +225,10 @@ beschliesst:
 [^art_18-1]: G 2001 118 (SRL Nr. 539a)
 [^art_18-2]: G 2001 432 (SRL Nr. 539b)
 
+### § 18a Übergangsbestimmung der Änderung vom 16. September 2025 <a id="art-18a"></a>
+
+<sup>1</sup> Bei Arbeitsverhältnissen, die vor Inkrafttreten der Änderung vom 16. September 2025 abgeschlossen wurden, kann der Rektor die Frist für die Ausrichtung von ausserordentlichen Zulagen gemäss § 11d um maximal weitere fünf Jahre verlängern.
+
 ### § 19 Inkrafttreten <a id="art-19"></a>
 
 <sup>1</sup> Die Verordnung tritt am 1. Januar 2006 in Kraft. Sie ist zu veröffentlichen.
@@ -233,7 +237,7 @@ G 2005 368
 
 ## Anhänge
 
-- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/4484)
+- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/5956)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -273,3 +277,6 @@ G 2005 368
 | 12.12.2023 | 01.01.2024 | § 8 | Titel geändert | G 2023-102 |
 | 12.12.2023 | 01.01.2024 | § 8 Abs. 1 | geändert | G 2023-102 |
 | 12.12.2023 | 01.01.2024 | § 11b Abs. 5 | geändert | G 2023-102 |
+| 16.09.2025 | 01.10.2025 | § 11 Abs. 2 | geändert | G 2025-069 |
+| 16.09.2025 | 01.10.2025 | § 11d Abs. 1 | geändert | G 2025-069 |
+| 16.09.2025 | 01.10.2025 | § 18a | eingefügt | G 2025-069 |
