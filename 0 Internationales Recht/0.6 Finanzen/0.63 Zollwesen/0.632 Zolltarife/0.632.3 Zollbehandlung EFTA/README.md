@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
+![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
 
 ## Erlasse
 
@@ -33,6 +33,7 @@
 | [0.632.314.161](0.632.314.161%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20Hongkong%2C%20China%20%282011%29.md) | Freihandelsabkommen vom 21. Juni 2011 zwischen den EFTA-Staaten und Hongkong, China (mit Anhängen) |  | 2012-10-01 | 2021-05-07 ([AS 2021 447](https://fedlex.data.admin.ch/eli/oc/2021/447)) |
 | [0.632.314.161.1](0.632.314.161.1%20Landwirtschaftsabkommen%20mit%20Hongkong%2C%20China%20%282011%29.md) | Landwirtschaftsabkommen vom 21. Juni 2011 zwischen der Schweizerischen Eidgenossenschaft und Hongkong, China (mit Anhängen) |  | 2012-10-01 | 2012-10-01 ([AS 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
 | [0.632.314.161.2](0.632.314.161.2%20Abkommen%20%C3%BCber%20Arbeitsstandards%20zwischen%20den%20EFTA-Staaten%20und%20Hongkong%2C%20China%20%282011%29.md) | Abkommen vom 21. Juni 2011 über Arbeitsstandards zwischen den EFTA-Staaten und Hongkong, China |  | 2012-10-01 | 2012-10-01 ([AS 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
+| [0.632.314.231](0.632.314.231%20Handels-%20und%20Wirtschaftspartnerschaftsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20Indien%20%282024%29.md) | Handels- und Wirtschaftspartnerschaftsabkommen vom 10. März 2024 zwischen den EFTA-Staaten und Indien |  | 2025-10-01 | 2025-10-01 ([AS 2025 558](https://fedlex.data.admin.ch/eli/oc/2025/558)) |
 | [0.632.314.271](0.632.314.271%20Umfassendes%20Wirtschaftspartnerschaftsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20Indonesien%20%282018%29.md) | Umfassendes Wirtschaftspartnerschaftsabkommen vom 16. Dezember 2018 zwischen den EFTA-Staaten und Indonesien |  | 2021-11-01 | 2021-11-01 ([AS 2021 714](https://fedlex.data.admin.ch/eli/oc/2021/714)) |
 | [0.632.314.271.1](0.632.314.271.1%20Verst%C3%A4ndigungsprotokoll%20betreffend%20Artikel%205%20%28Patente%29%20von%20Anhang%20XVII%20des%20umfassenden%E2%80%A6%20%282018%29.md) | Verständigungsprotokoll vom 16. Dezember 2018 betreffend Artikel 5 (Patente) von Anhang XVII des umfassenden Wirtschaftspartnerschaftsabkommens zwischen den EFTA-Staaten und Indonesien |  | 2021-11-01 | 2021-11-01 ([AS 2021 716](https://fedlex.data.admin.ch/eli/oc/2021/716)) |
 | [0.632.314.271.2](0.632.314.271.2%20Verst%C3%A4ndigungsprotokoll%20betreffend%20Anhang%20XIV%20des%20umfassenden%20Wirtschaftspartnerschaftsabkommens%E2%80%A6%20%282018%29.md) | Verständigungsprotokoll vom 16. Dezember 2018 betreffend Anhang XIV des umfassenden Wirtschaftspartnerschaftsabkommens zwischen den EFTA-Staaten und Indonesien |  | 2021-11-01 | 2021-11-01 ([AS 2021 717](https://fedlex.data.admin.ch/eli/oc/2021/717)) |
