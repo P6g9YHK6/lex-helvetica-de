@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -35,7 +35,6 @@
 | [817.023.41](817.023.41%20Verordnung%20des%20EDI%20%C3%BCber%20Gegenst%C3%A4nde%20f%C3%BCr%20den%20Schleimhaut-%2C%20Haut-%20und%20Haarkontakt%20sowie%20%C3%BCber%20Kerzen%E2%80%A6.md) | Verordnung des EDI vom 23. November 2005 über Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie über Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel (Verordnung über Gegenstände für den Humankontakt, HKV) |  | 2006-01-01 | 2025-09-15 ([AS 2025 563](https://fedlex.data.admin.ch/eli/oc/2025/563)) |
 | [817.023.61](817.023.61%20Verordnung%20des%20EDI%20%C3%BCber%20Aerosolpackungen.md) | Verordnung des EDI vom 23. November 2005 über Aerosolpackungen |  | 2006-01-01 | 2019-12-01 ([AS 2019 3411](https://fedlex.data.admin.ch/eli/oc/2019/617)) |
 | [817.024.1](817.024.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Hygiene%20beim%20Umgang%20mit%20Lebensmitteln%20%28Hygieneverordnung%20EDI%2C%20HyV%29.md) | Verordnung des EDI vom 16. Dezember 2016 über die Hygiene beim Umgang mit Lebensmitteln (Hygieneverordnung EDI, HyV) | HyV | 2017-05-01 | 2025-07-01 ([AS 2025 396](https://fedlex.data.admin.ch/eli/oc/2025/396)) |
-| [817.026.1](817.026.1%20Verordnung%20des%20BLV%20%C3%BCber%20die%20Einfuhr%20von%20Guarkernmehl%20mit%20Ursprung%20oder%20Herkunft%20Indien.md) | Verordnung des BLV vom 14. September 2015 über die Einfuhr von Guarkernmehl mit Ursprung oder Herkunft Indien |  | 2015-10-01 | 2021-02-01 ([AS 2021 42](https://fedlex.data.admin.ch/eli/oc/2021/42)) |
 | [817.032](817.032%20Verordnung%20%C3%BCber%20den%20mehrj%C3%A4hrigen%20nationalen%20Kontrollplan%20f%C3%BCr%20die%20Lebensmittelkette%E2%80%A6%20%28MNKPV%29.md) | Verordnung vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (MNKPV) | MNKPV | 2020-07-01 | 2025-02-01 ([AS 2024 790](https://fedlex.data.admin.ch/eli/oc/2024/790)) |
 | [817.041](817.041%20Verordnung%20des%20BLV%20%C3%BCber%20Einfuhrbeschr%C3%A4nkungen%20f%C3%BCr%20bestimmte%2C%20nicht%20sichere%20Lebensmittel.md) | Verordnung des BLV vom 25. August 2020 über Einfuhrbeschränkungen für bestimmte, nicht sichere Lebensmittel |  | 2020-10-01 | 2021-08-01 ([AS 2021 426](https://fedlex.data.admin.ch/eli/oc/2021/426)) |
 | [817.042](817.042%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Lebensmittelgesetzgebung%20%28LMVV%29.md) | Verordnung vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung (LMVV) | LMVV | 2020-07-01 | 2025-09-15 ([AS 2025 539](https://fedlex.data.admin.ch/eli/oc/2025/539)) |
