@@ -21,7 +21,7 @@
 | [211.6](211.6%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung.md) | Gesetz über die amtliche Vermessung |  | 1996-05-01 | 2016-07-01 |
 | [211.600](211.600%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28kVaV%29.md) | Verordnung über die amtliche Vermessung | kVaV | 2006-07-01 | 2018-04-01 ([VS 2018-018](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/408/pdf_file)) |
 | [211.610](211.610%20Verordnung%20betreffend%20die%20Grundbucheinf%C3%BChrung%20im%20Kanton%20Wallis.md) | Verordnung betreffend die Grundbucheinführung im Kanton Wallis |  | 1966-11-01 | 2012-02-03 |
-| [211.611](211.611%20Kantonale%20Grundbuchverordnung%20%28kGBV%29.md) | Kantonale Grundbuchverordnung | kGBV | 2006-01-01 | 2021-03-01 ([VS 2020-130](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1040/pdf_file)) |
+| [211.611](211.611%20Kantonale%20Grundbuchverordnung%20%28kGBV%29.md) | Kantonale Grundbuchverordnung | kGBV | 2006-01-01 | 2025-10-01 ([VS RO/AGS 2025-088](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2862/pdf_file)) |
 | [211.612](211.612%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20informatisierten%20Grundbuchs.md) | Verordnung über die Führung des informatisierten Grundbuchs |  | 2013-02-01 | 2024-03-01 ([VS RO/AGS 2024-019](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2342/pdf_file)) |
 | [211.613](211.613%20Beschluss%20betreffend%20das%20Stockwerkeigentum.md) | Beschluss betreffend das Stockwerkeigentum |  | 1966-11-01 | 1966-11-01 |
 | [211.7](211.7%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geoinformation%20%28kGeoIG%29.md) | Ausführungsgesetz zum Bundesgesetz über Geoinformation | kGeoIG | 2016-07-01 | 2016-07-01 |
