@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [40.7011](40.7011%20Kantonales%20Umweltgesetz%20%28KUG%29.md) | Kantonales Umweltgesetz | KUG | 2007-06-01 | 2024-07-01 |
 | [40.7015](40.7015%20Kantonale%20Umweltverordnung%20%28KUV%29.md) | Kantonale Umweltverordnung | KUV | 2007-06-01 | 2009-01-01 |
 | [40.7017](40.7017%20Reglement%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28UVPR%29.md) | Reglement über die Umweltverträglichkeitsprüfung | UVPR | 2007-08-01 | 2018-01-01 |
+| [40.7025](40.7025%20Reglement%20%C3%BCber%20die%20Generelle%20Wasserversorgungsplanung%20%28RGWP%29.md) | Reglement über die Generelle Wasserversorgungsplanung | RGWP | 2025-10-01 | 2025-10-01 |
 | [40.7040](40.7040%20Reglement%20%C3%BCber%20die%20Aufgaben%20und%20Zust%C3%A4ndigkeiten%20in%20der%20Chemikaliengesetzgebung.md) | Reglement über die Aufgaben und Zuständigkeiten in der Chemikaliengesetzgebung |  | 2015-04-01 | 2015-04-01 |
 | [40.7110](40.7110%20Reglement%20zur%20Partikelfilterpflicht%20f%C3%BCr%20station%C3%A4re%2C%20dieselbetriebene%20Maschinen%2C%20Ger%C3%A4te%20und%20Motoren.md) | Reglement zur Partikelfilterpflicht für stationäre, dieselbetriebene Maschinen, Geräte und Motoren |  | 2014-11-01 | 2014-11-01 |
 | [40.7115](40.7115%20Reglement%20%C3%BCber%20zeitlich%20begrenzte%20Sofortmassnahmen%20bei%20gesundheitsgef%C3%A4hrdenden%E2%80%A6%20%28Smog-Reglement%29.md) | Reglement über zeitlich begrenzte Sofortmassnahmen bei gesundheitsgefährdenden Luftbelastungen | Smog-Reglement | 2007-09-01 | 2010-01-01 |
