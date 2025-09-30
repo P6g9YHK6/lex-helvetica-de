@@ -4,7 +4,7 @@ nr: "V A/11/1"
 title: "Polizeigesetz"
 short: "PolG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-A.11.1"
-version_date: "2023-01-01"
+version_date: "2025-10-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1988-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolG)
 
-Vom 06.05.2007 (Stand 01.01.2023)
+Vom 06.05.2007 (Stand 01.10.2025)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -157,37 +157,54 @@ Vom 06.05.2007 (Stand 01.01.2023)
 - c. sie oder eine Ansammlung von Personen, der sie angehört, Einsatzkräfte wie Polizei, Feuerwehr oder Rettungsdienste bei der Aufgabenerfüllung behindert oder gefährdet;
 - d. sie selber ernsthaft und unmittelbar gefährdet ist.
 
-### Art. 16 Wegweisung und Zutrittsverbot bei häuslicher Gewalt <a id="art-16"></a>
+### Art. 16 Gewalt in Beziehungen <a id="art-16"></a>
 
-<sup>1</sup> Die Kantonspolizei darf eine Person, zum Schutz von anderen Personen gegen Gewalt, Drohungen oder Nachstellungen vorläufig aus deren Wohnung und deren unmittelbaren Umgebung wegweisen oder ihr den Zutritt verbieten.
+<sup>1</sup> Die Kantonspolizei kann eine Person, die im Rahmen einer bestehenden oder aufgelösten familiären oder partnerschaftlichen Beziehung eine andere Person ernsthaft und unmittelbar gefährdet, bedroht oder ihr nachstellt, aus der Wohnung oder aus dem Haus und der unmittelbaren Umgebung wegweisen und ihr die Rückkehr dorthin verbieten.
 
-<sup>2</sup> Nachdem der weggewiesenen Person die Gelegenheit gegeben wurde, die notwendigen Gegenstände des persönlichen Bedarfs mitzunehmen, nimmt die Polizei ihr nötigenfalls die Haus- bzw. Wohnungsschlüssel oder dergleichen ab. Die weggewiesene Person hat der Polizei eine Zustelladresse anzugeben.
+<sup>2</sup> Ausserdem kann sie ihr verbieten, sich der gefährdeten Person zu nähern (Annäherungsverbot), mit bestimmten Personen Kontakt aufzunehmen (Kontaktverbot) oder sich an bestimmten Orten, namentlich bestimmten Strassen, Plätzen oder Quartieren, aufzuhalten (Rayonverbot).
 
-<sup>3</sup> Die Polizei informiert die weggewiesene Person über den räumlichen Bereich, auf welchen sich Wegweisung und Zutrittsverbot beziehen und über die Folgen der Missachtung der Wegweisung und des Zutrittsverbotes gemäss Artikel 292 Strafgesetzbuch. Des Weiteren hat die Polizei die gefährdete Person über den unmittelbaren Fortgang des Verfahrens und über geeignete Beratungsstellen aufzuklären.
+<sup>3</sup> Die Kantonspolizei ist berechtigt, die jeweils geeignete Fachstelle über den Sachverhalt und die getroffenen polizeilichen Anordnungen zu orientieren.
 
 <sup>4</sup> …
 
-### Art. 16a Verfahren in Fällen häuslicher Gewalt <a id="art-16a"></a>
+<sup>5</sup> Die Kantonspolizei orientiert eine der in Absatz 3 aufgeführten Stellen über den Sachverhalt und die getroffenen polizeilichen Anordnungen immer dann, wenn Kinder oder Jugendliche im gleichen Haushalt leben.
 
-<sup>1</sup> Jede weggewiesene Person ist innert fünf Tagen nach der polizeilichen Wegweisung vom Zwangsmassnahmengericht einzuvernehmen, welches bis zum Ablauf dieser Frist über Aufhebung, Abänderung oder Verlängerung der Wegweisungsmassnahmen zu entscheiden hat. Die Wegweisung kann höchstens um zehn Tage verlängert werden.
+### Art. 16a Vorgehen <a id="art-16a"></a>
 
-<sup>2</sup> Das Zwangsmassnahmengericht erlässt unter Hinweis auf die Straffolgen nach Artikel 292 StGB einen schriftlich begründeten Entscheid und informiert die weggewiesene Person über geeignete Beratungs- und Therapieangebote. Erscheint diese nicht zur Einvernahme, ist aufgrund der Aktenlage zu entscheiden. Fallen Kindes- oder Erwachsenenschutzmassnahmen in Betracht, bringt das Zwangsmassnahmengericht die Wegweisung der zuständigen KESB unverzüglich zur Kenntnis.
+<sup>1</sup> Die Kantonspolizei ermittelt den Sachverhalt und trifft umgehend die zum Schutz der gefährdeten Personen notwendigen polizeilichen Anordnungen, namentlich:
 
-<sup>3</sup> Das Zwangsmassnahmengericht informiert die gefährdete Person und die Kantonspolizei umgehend über den Inhalt und die Dauer der Wegweisungsverfügung, über die Folgen von deren Missachtung durch die weggewiesene Person, über geeignete Beratungsstellen und über die rechtlichen Möglichkeiten, insbesondere über die Möglichkeit der Anrufung des Zivilrichters.
+- a. Verfügung betreffend Wegweisung, Rückkehrverbot, Annäherungsverbot, Kontaktverbot und/oder Rayonverbot, unter Strafandrohung nach Artikel 292 des Schweizerischen Strafgesetzbuches (StGB)[^art_16a-1] samt Hinweis auf die Artikel 16c und 16d;
+- b. Abnahme der Wohnungsschlüssel der weggewiesenen Person bzw. Veranlassung einer Sperre bei Zutrittssystemen;
+- c. Orientierung der gefährdeten Person über die Zuständigkeit zur Anordnung von zivilrechtlichen Massnahmen;
+- d. Orientierung der geeigneten Fachstelle.
 
-<sup>3a</sup> Das Verfahren und der Entscheid sind nicht öffentlich.
+<sup>2</sup> Eine nach Artikel 16 weggewiesene Person erhält Gelegenheit, die nötigen Gegenstände des persönlichen Bedarfs mitzunehmen. Sie hat eine Zustelladresse zu bezeichnen. Unterlässt sie dies, können behördliche Zustellungen während der Dauer der Wegweisung durch Hinterlegung bei der Kantonspolizei erfolgen.
 
-<sup>4</sup> Einer allfälligen Beschwerde gegen die Entscheidung des Zwangsmassnahmengerichts betreffend die Wegweisungsmassnahmen kommt keine aufschiebende Wirkung zu.
+<sup>3–4</sup> …
 
-### Art. 16b Verlängerung der Wegweisung und des Zutrittsverbotes bei häuslicher Gewalt <a id="art-16b"></a>
+[^art_16a-1]: SR 311.0
 
-<sup>1</sup> Ersucht die gefährdete Person vor Ablauf der vom Zwangsmassnahmengericht angesetzten Wegweisungsdauer, längstens jedoch innert fünf Tagen nach Zustellung der Wegweisungsverfügung des Zwangsmassnahmengerichts, auf dem zivilrechtlichen Weg um Anordnung von Schutzmassnahmen nach den Artikeln 28 ff., 137 oder 175 ff. ZGB, verlängern sich die Wegweisung und das Zutrittsverbot bis zum zivilrichterlichen Entscheid, längstens jedoch um zehn Tage.
+### Art. 16b Zusammenarbeit mit der Kindes- und Erwachsenenschutzbehörde <a id="art-16b"></a>
 
-<sup>2</sup> Der Zivilrichter teilt den Betroffenen, dem Zwangsmassnahmengericht und der Kantonspolizei unverzüglich den Eingang des Gesuches und die Verlängerung der Wegweisung mit.
+<sup>1</sup> Kommen Kindesschutz- oder Erwachsenenschutzmassnahmen in Betracht, meldet die Kantonspolizei den Sachverhalt sowie die getroffenen polizeilichen Anordnungen der zuständigen Kindes- und Erwachsenenschutzbehörde.
 
-### Art. 16c Anwendbares Verfahrensrecht <a id="art-16c"></a>
+<sup>2</sup> …
 
-<sup>1</sup> Für das Verfahren bei der Wegweisung kommen im Übrigen die Bestimmungen der StPO sinngemäss zur Anwendung.
+### Art. 16c Dauer <a id="art-16c"></a>
+
+<sup>1</sup> Die polizeilichen Anordnungen gelten für die Dauer von 20 Tagen.
+
+<sup>2</sup> Beantragt die gefährdete Person innert zehn Tagen seit Erlass der polizeilichen Anordnungen zivilrechtliche vorsorgliche Massnahmen, verlängert sich die Dauer der polizeilichen Anordnungen bis zur Erledigung des zivilrechtlichen Verfahrens, unter dem Vorbehalt anderer zivilrechtlicher Anordnungen. Das Kantonsgericht orientiert die Parteien und die Kantonspolizei über den Eingang des Begehrens und die Verlängerung.
+
+<sup>3</sup> Die Kantonspolizei kann die polizeilichen Anordnungen in Wiedererwägung ziehen, wenn die gefährdete Person deren Aufhebung ausdrücklich und aus freiem Willen verlangt und sofern anzunehmen ist, dass von der weggewiesenen Person keine Gefährdung mehr ausgeht.
+
+### Art. 16d Gerichtliche Überprüfung <a id="art-16d"></a>
+
+<sup>1</sup> Während der Gültigkeitsdauer kann die weggewiesene Person die polizeilichen Anordnungen vom Kantonsgericht gerichtlich überprüfen lassen. Einem solchen Gesuch kommt keine aufschiebende Wirkung zu.
+
+<sup>2</sup> Das Kantonsgericht entscheidet im summarischen Verfahren gemäss der Schweizerischen Zivilprozessordnung (ZPO)[^art_16d-1]. Es hört die Beteiligten innert dreier Arbeitstage an. Der Entscheid ist innerhalb dreier Arbeitstage nach Anhörung der Beteiligten zu eröffnen.
+
+[^art_16d-1]: SR 272
 
 ### Art. 17 Polizeigewahrsam <a id="art-17"></a>
 
@@ -574,9 +591,13 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 ### Art. 45 … <a id="art-45"></a>
 
-### Art. 46 Änderung bisherigen Rechts[^art_45-1] <a id="art-46"></a>
+### Art. 45a Übergangsbestimmung zur Änderung vom 4. Mai 2025 <a id="art-45a"></a>
 
-[^art_45-1]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+<sup>1</sup> Für Verfahren nach Artikel 16, 16a–16d, welche bei Inkrafttreten dieser Bestimmungen rechtshängig sind, findet das bisherige Recht bis zum rechtskräftigen Abschluss des Verfahrens Anwendung.
+
+### Art. 46 Änderung bisherigen Rechts[^art_45a-1] <a id="art-46"></a>
+
+[^art_45a-1]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
 
 ### Art. 47 Inkrafttreten <a id="art-47"></a>
 
@@ -672,3 +693,27 @@ SBE X/5 279
 | 05.09.2021 | 01.01.2023 | Art. 31 Abs. 2 | geändert | SBE 2022 47 |
 | 05.09.2021 | 01.01.2023 | Art. 31 Abs. 3 | geändert | SBE 2022 47 |
 | 05.09.2021 | 01.01.2023 | Art. 32b Abs. 1 | geändert | SBE 2022 47 |
+| 04.05.2025 | 01.10.2025 | Art. 16 | Sachüberschrift geänd. | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16 Abs. 1 | geändert | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16 Abs. 2 | geändert | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16 Abs. 3 | geändert | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16 Abs. 5 | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a | Sachüberschrift geänd. | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 1 | geändert | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 1, a. | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 1, b. | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 1, c. | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 1, d. | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 2 | geändert | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 3 | aufgehoben | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 3a | aufgehoben | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 4 | aufgehoben | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16b | Sachüberschrift geänd. | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16b Abs. 1 | geändert | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16b Abs. 2 | aufgehoben | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16c | Sachüberschrift geänd. | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16c Abs. 1 | geändert | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16c Abs. 2 | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16c Abs. 3 | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16d | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 45a | eingefügt | SBE 2025 19 |
