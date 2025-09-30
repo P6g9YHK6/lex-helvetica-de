@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [105.235.1-6](105.235.1-6%20Rahmenvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20f%C3%BCr%20s%C3%A4mtliche%E2%80%A6%20%28Vollzugsvereinbarung%20Nr.%206%29.md) | Rahmenvereinbarung zwischen den Kantonen Bern und Jura für sämtliche Vollzugsvereinbarungen im Zusammenhang mit dem Kantonswechsel der Einwohnergemeinde Moutier | Vollzugsvereinbarung Nr. 6 | 2025-07-01 | 2025-07-01 ([BE 25-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4801/pdf_file)) |
 | [105.235.1-7](105.235.1-7%20Vollzugsvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20im%20Zusammenhang%E2%80%A6%20%28Vollzugsvereinbarung%20Nr.%207%29.md) | Vollzugsvereinbarung zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Kantonswechsel der Einwohnergemeinde Moutier betreffend die Burgergemeinde Moutier | Vollzugsvereinbarung Nr. 7 | 2025-07-01 | 2025-07-01 ([BE 25-047](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4803/pdf_file)) |
 | [105.235.1-8](105.235.1-8%20Vollzugsvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20im%20Zusammenhang%E2%80%A6%20%28Vollzugsvereinbarung%20Nr.%208%29.md) | Vollzugsvereinbarung zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Kantonswechsel der Einwohnergemeinde Moutier betreffend das Bürgerrecht | Vollzugsvereinbarung Nr. 8 | 2025-10-01 | 2025-10-01 ([BE 25-048](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4805/pdf_file)) |
+| [105.235.1-9](105.235.1-9%20Vollzugsvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20im%20Zusammenhang%E2%80%A6%20%28Vollzugsvereinbarung%20Nr.%209%29.md) | Vollzugsvereinbarung zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Kantonswechsel der Einwohnergemeinde Moutier betreffend die Verwaltung der in der Gemeinde Moutier gelegenen belasteten Standorte | Vollzugsvereinbarung Nr. 9 | 2025-10-01 | 2025-10-01 ([BE 25-049](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4807/pdf_file)) |
