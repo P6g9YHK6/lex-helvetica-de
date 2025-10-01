@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [861.540](861.540%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Wohnraum%20%28Wohnraumschutzverordnung%2C%20WRSchV%29.md) | Verordnung über den Schutz von Wohnraum | Wohnraumschutzverordnung, WRSchV | 2022-05-28 | 2023-03-30 ([BS RS-BS45-0000000745](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1429/pdf_file)) |
 | [861.600](861.600%20Gesetz%20%C3%BCber%20die%20Stiftung%20f%C3%BCr%20preisg%C3%BCnstigen%20Wohnraum%20Basel-Stadt%20%28Wohnstiftungsgesetz%2C%20WSG%29.md) | Gesetz über die Stiftung für preisgünstigen Wohnraum Basel-Stadt | Wohnstiftungsgesetz, WSG | 2021-12-01 | 2021-12-01 ([BS RS-BS45-0000000309](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1046/pdf_file)) |
 | [861.625](861.625%20Mietreglement%20der%20Stiftung%20f%C3%BCr%20preisg%C3%BCnstigen%20Wohnraum%20Basel-Stadt%20%28Mietreglement%2C%20MR%29.md) | Mietreglement der Stiftung für preisgünstigen Wohnraum Basel-Stadt | Mietreglement, MR | 2025-10-02 | 2025-10-02 ([BS RS-BS45-0000001137](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1818/pdf_file)) |
+| [861.626](861.626%20Richtlinien%20zur%20Mietzinsgestaltung%20der%20Stiftung%20f%C3%BCr%20preisg%C3%BCnstigen%E2%80%A6%20%28Richtlinien%20Mietzinsgestaltung%29.md) | Richtlinien zur Mietzinsgestaltung der Stiftung für preisgünstigen Wohnraum Basel-Stadt | Richtlinien Mietzinsgestaltung | 2025-10-02 | 2025-10-02 ([BS RS-BS45-0000001138](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1819/pdf_file)) |
