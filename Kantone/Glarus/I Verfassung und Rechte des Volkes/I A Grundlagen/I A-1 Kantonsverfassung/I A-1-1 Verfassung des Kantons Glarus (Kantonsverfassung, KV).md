@@ -4,7 +4,7 @@ nr: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 short: "Kantonsverfassung, KV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-A.1.1"
-version_date: "2025-05-04"
+version_date: "2025-10-21"
 type: "Verfassung"
 adopted: "1988-05-01"
 in_force_since: "2003-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Glarus
 
-Vom 01.05.1988 (Stand 04.05.2025)
+Vom 01.05.1988 (Stand 21.10.2025)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
 
@@ -725,7 +725,7 @@ Verfassung:
 - a. die Festsetzung des Budgets, die Prüfung und Abnahme der Jahresrechnung und die Kenntnisnahme des Integrierten Aufgaben- und Finanzplans;
 - b. Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 1 Million Franken, und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 200 000 Franken im Jahr nicht übersteigen;
 - c. der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge im Betrag von mehr als 600 000 Franken bis zu 5 Millionen Franken;
-- d. Beschlüsse über die Aufnahme und Erneuerung langfristiger Anleihen.
+- d. …
 
 #### Art. 91 Sachbefugnisse <a id="art-91"></a>
 
@@ -740,7 +740,7 @@ Verfassung:
 - g. der Entscheid von Kompetenzstreitigkeiten zwischen dem Regierungsrat und den Gerichten;
 - h. das Recht der Begnadigung in den durch Gesetz vorgesehenen Fällen;
 - i. die Anordnung kantonaler Truppenaufgebote, wenn die öffentliche Ordnung im Kanton gestört ist oder Gefahr von aussen droht;
-- k. die Abnahme der Rechnungen und Geschäftsberichte der Kantonalen Sachversicherung.
+- k. …
 
 #### Art. 92 Mitwirkung im Bund <a id="art-92"></a>
 
@@ -1374,6 +1374,7 @@ SBE III/5 372
 | 03.05.2009 | 03.05.2009 | Art. 33 Abs. 1 | geändert | SBE XI/3 184 |
 | 03.05.2009 | 01.01.2010 | Art. 91 Abs. 1, k. | geändert | SBE XI/3 201 |
 | 03.05.2009 | 01.01.2011 | Art. 52 Abs. 1 | geändert | SBE XI/3 211 |
+| 02.05.2010 | 21.10.2025 | Art. 91 Abs. 1, k. | aufgehoben | SBE 2025 38 |
 | 02.05.2010 | 02.05.2010 | Art. 116 Abs. 2 | geändert | SBE XI/5 323 |
 | 02.05.2010 | 01.01.2011 | Art. 55 | totalrevidiert | SBE XI/5 333 |
 | 02.05.2010 | 01.01.2011 | Art. 55a | eingefügt | SBE XI/5 333 |
@@ -1464,3 +1465,4 @@ SBE III/5 372
 | 04.05.2025 | 04.05.2025 | Art. 57a | eingefügt | SBE 2025 20 |
 | 04.05.2025 | 04.05.2025 | Art. 62 Abs. 4 | geändert | SBE 2025 20 |
 | 04.05.2025 | 04.05.2025 | Art. 63 Abs. 5 | geändert | SBE 2025 20 |
+| 21.10.2025 | 21.10.2025 | Art. 90 Abs. 1, d. | aufgehoben | SBE 2025 37 |
