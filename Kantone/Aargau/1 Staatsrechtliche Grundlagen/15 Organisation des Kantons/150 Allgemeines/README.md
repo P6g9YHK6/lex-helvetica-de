@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [150.200](150.200%20Haftungsgesetz%20%28HG%29.md) | Haftungsgesetz | HG | 2010-03-01 | 2024-07-01 ([AG 2024/04-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1777/pdf_file)) |
 | [150.211](150.211%20Haftungsverordnung%20%28HV%29.md) | Haftungsverordnung | HV | 2010-03-01 | 2010-03-01 |
-| [150.300](150.300%20Unvereinbarkeitsgesetz%20%28UG%29.md) | Unvereinbarkeitsgesetz | UG | 2005-08-01 | 2020-04-01 ([AG 2025/06-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1886/pdf_file)) |
+| [150.300](150.300%20Unvereinbarkeitsgesetz%20%28UG%29.md) | Unvereinbarkeitsgesetz | UG | 2005-08-01 | 2025-11-01 ([AG 2025/06-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1886/pdf_file)) |
 | [150.400](150.400%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Statistik%20%28Statistikgesetz%2C%20StatG%29.md) | Gesetz über die öffentliche Statistik | Statistikgesetz, StatG | 2024-05-01 | 2024-05-01 ([AG 2024/03-05](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1768/pdf_file)) |
 | [150.411](150.411%20Statistikverordnung%20%28StatV%29.md) | Statistikverordnung | StatV | 2024-05-01 | 2024-05-01 ([AG 2024/03-12](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1775/pdf_file)) |
 | [150.600](150.600%20Gesetz%20%C3%BCber%20die%20amtlichen%20Publikationsorgane%20%28Publikationsgesetz%2C%20PuG%29.md) | Gesetz über die amtlichen Publikationsorgane | Publikationsgesetz, PuG | 2012-01-01 | 2024-07-01 ([AG 2024/04-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1777/pdf_file)) |
