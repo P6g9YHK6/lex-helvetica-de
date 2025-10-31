@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [73](73%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20%C3%96ffentliche%20Werke/731%20Allgemeines/">731</a> Allgemeines (4)<br>📂 <a href="73%20%C3%96ffentliche%20Werke/732%20Verkehrswege/">732</a> Verkehrswege (3)</details> |
 | [74](74%20Energie/) | Energie | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Energie/741%20Allgemeines/">741</a> Allgemeines (4)</details> |
 | [75](75%20Wasser/) | Wasser | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Wasser/751%20Wasserbau/">751</a> Wasserbau (3)<br>📂 <a href="75%20Wasser/752%20Wasserwirtschaft/">752</a> Wasserwirtschaft (7)</details> |
-| [76](76%20Verkehr/) | Verkehr | <details><summary>23 Erlasse, Inhalt anzeigen</summary>📂 <a href="76%20Verkehr/761%20Strassenverkehr/">761</a> Strassenverkehr (5)<br>📂 <a href="76%20Verkehr/762%20%C3%96ffentlicher%20Verkehr/">762</a> Öffentlicher Verkehr (4)<br>📂 <a href="76%20Verkehr/763%20Seilbahnen%20und%20Skilifte/">763</a> Seilbahnen und Skilifte (2)<br>📂 <a href="76%20Verkehr/764%20Personentransporte/">764</a> Personentransporte (1)<br>📂 <a href="76%20Verkehr/766%20Rohrleitungsanlagen/">766</a> Rohrleitungsanlagen (1)<br>📂 <a href="76%20Verkehr/767%20Schifffahrt/">767</a> Schifffahrt (9)<br>📂 <a href="76%20Verkehr/768%20Luftfahrt/">768</a> Luftfahrt (1)</details> |
+| [76](76%20Verkehr/) | Verkehr | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="76%20Verkehr/761%20Strassenverkehr/">761</a> Strassenverkehr (5)<br>📂 <a href="76%20Verkehr/762%20%C3%96ffentlicher%20Verkehr/">762</a> Öffentlicher Verkehr (5)<br>📂 <a href="76%20Verkehr/763%20Seilbahnen%20und%20Skilifte/">763</a> Seilbahnen und Skilifte (2)<br>📂 <a href="76%20Verkehr/764%20Personentransporte/">764</a> Personentransporte (1)<br>📂 <a href="76%20Verkehr/766%20Rohrleitungsanlagen/">766</a> Rohrleitungsanlagen (1)<br>📂 <a href="76%20Verkehr/767%20Schifffahrt/">767</a> Schifffahrt (9)<br>📂 <a href="76%20Verkehr/768%20Luftfahrt/">768</a> Luftfahrt (1)</details> |
