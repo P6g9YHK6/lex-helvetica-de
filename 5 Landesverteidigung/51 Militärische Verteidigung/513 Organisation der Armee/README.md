@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -21,3 +21,4 @@
 | [513.11](513.11%20Verordnung%20%C3%BCber%20die%20Strukturen%20der%20Armee%20%28VSA%29.md) | Verordnung vom 29. März 2017 über die Strukturen der Armee (VSA) | VSA | 2018-01-01 | 2024-01-01 ([AS 2023 746](https://fedlex.data.admin.ch/eli/oc/2023/746)) |
 | [513.111](513.111%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Detailorganisation%20der%20Armee%20%28VDA%29.md) | Verordnung des VBS vom 29. März 2017 über die Detailorganisation der Armee (VDA) | VDA | 2018-01-01 | 2023-01-01 ([AS 2022 796](https://fedlex.data.admin.ch/eli/oc/2022/796)) |
 | [513.12](513.12%20Verordnung%20%C3%BCber%20den%20Stab%20Bundesrat%20Nationale%20Alarmzentrale%20%28VSBN%29.md) | Verordnung vom 21. Mai 2008 über den Stab Bundesrat Nationale Alarmzentrale (VSBN) | VSBN | 2008-06-15 | 2023-04-01 ([AS 2023 133](https://fedlex.data.admin.ch/eli/oc/2023/133)) |
+| [513.13](513.13%20Verordnung%20%C3%BCber%20den%20Stab%20Einsatzunterst%C3%BCtzung%20Landesregierung%20%28VSEL%29.md) | Verordnung vom 26. September 2025 über den Stab Einsatzunterstützung Landesregierung (VSEL) | VSEL | 2025-11-01 | 2025-11-01 ([AS 2025 610](https://fedlex.data.admin.ch/eli/oc/2025/610)) |
