@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [120.100](120.100%20Gemeindegesetz.md) | Gemeindegesetz |  | 2005-01-01 | 2024-01-01 |
+| [120.100](120.100%20Gemeindegesetz.md) | Gemeindegesetz |  | 2005-01-01 | 2025-11-01 |
 | [120.101](120.101%20Gemeindearchivverordnung.md) | Gemeindearchivverordnung |  | 2010-01-01 | 2010-01-01 |
