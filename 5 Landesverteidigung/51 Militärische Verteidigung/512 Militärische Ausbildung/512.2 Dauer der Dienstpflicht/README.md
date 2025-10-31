@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [512.21](512.21%20Verordnung%20%C3%BCber%20die%20Milit%C3%A4rdienstpflicht%20%28VMDP%29.md) | Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP) | VMDP | 2018-01-01 | 2025-01-01 ([AS 2024 685](https://fedlex.data.admin.ch/eli/oc/2024/685)) |
+| [512.21](512.21%20Verordnung%20%C3%BCber%20die%20Milit%C3%A4rdienstpflicht%20%28VMDP%29.md) | Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP) | VMDP | 2018-01-01 | 2025-11-01 ([AS 2025 610](https://fedlex.data.admin.ch/eli/oc/2025/610)) |
 | [512.26](512.26%20Verordnung%20%C3%BCber%20die%20Ausbildung%20der%20Truppe%20bei%20polizeilichen%20Eins%C3%A4tzen%20%28VATPE%29.md) | Verordnung vom 14. April 1999 über die Ausbildung der Truppe bei polizeilichen Einsätzen (VATPE) | VATPE | 1999-05-01 | 2023-01-01 ([AS 2022 791](https://fedlex.data.admin.ch/eli/oc/2022/791)) |
 | [512.271](512.271%20Verordnung%20%C3%BCber%20den%20milit%C3%A4rischen%20Flugdienst%20%28Milit%C3%A4rflugdienstverordnung%2C%20MFV%29.md) | Verordnung vom 18. März 2022 über den militärischen Flugdienst (Militärflugdienstverordnung, MFV) | MFV | 2022-07-01 | 2022-07-01 ([AS 2022 213](https://fedlex.data.admin.ch/eli/oc/2022/213)) |
 | [512.271.1](512.271.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Angeh%C3%B6rigen%20des%20milit%C3%A4rischen%20Flugdienstes%20%28VAmFD%29.md) | Verordnung des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes (VAmFD) | VAmFD | 2022-07-01 | 2022-07-01 ([AS 2022 214](https://fedlex.data.admin.ch/eli/oc/2022/214)) |
