@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -39,6 +39,7 @@
 | [916.443.116](916.443.116%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Avi%C3%A4ren%20Influenza%20%282022%29.md) | Verordnung des BLV vom 24. November 2022 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza |  | 2022-11-25 | 2023-04-20 ([AS 2023 153](https://fedlex.data.admin.ch/eli/oc/2023/153)) |
 | [916.443.116](916.443.116%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Avi%C3%A4ren%20Influenza%20%282023%29.md) | Verordnung des BLV vom 25. Mai 2023 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza |  | 2023-05-27 | 2023-08-01 ([AS 2023 416](https://fedlex.data.admin.ch/eli/oc/2023/416)) |
 | [916.443.116](916.443.116%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Avi%C3%A4ren%20Influenza%20%282024%29.md) | Verordnung des BLV vom 13. Dezember 2024 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza |  | 2024-12-14 | 2025-01-16 ([AS 2025 32](https://fedlex.data.admin.ch/eli/oc/2025/32)) |
+| [916.443.116](916.443.116%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Avi%C3%A4ren%20Influenza%20%282025%29.md) | Verordnung des BLV vom 6. November 2025 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza |  | 2025-11-06 | 2025-11-06 ([AS 2025 683](https://fedlex.data.admin.ch/eli/oc/2025/683)) |
 | [916.443.117](916.443.117%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Newcastle-Krankheit.md) | Verordnung des BLV vom 16. März 2022 über Massnahmen zur Verhinderung der Weiterverbreitung der Newcastle-Krankheit |  | 2022-03-18 | 2022-03-18 ([AS 2022 177](https://fedlex.data.admin.ch/eli/oc/2022/177)) |
 | [916.443.118](916.443.118%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Schaf-%20und%20Ziegenpocken%E2%80%A6.md) | Verordnung des BLV vom 12. Oktober 2022 über Massnahmen zur Verhinderung der Einschleppung der Schaf- und Ziegenpocken aus Spanien |  | 2022-10-14 | 2022-12-13 ([AS 2022 794](https://fedlex.data.admin.ch/eli/oc/2022/794)) |
 | [916.443.14](916.443.14%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Heimtieren%20%28EDAV-Ht%29.md) | Verordnung vom 28. November 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren (EDAV-Ht) | EDAV-Ht | 2014-12-29 | 2024-09-16 ([AS 2024 271](https://fedlex.data.admin.ch/eli/oc/2024/271)) |
