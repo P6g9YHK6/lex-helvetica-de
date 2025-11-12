@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [752.57](752.57%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Gerisbaches%2C%20Gemeinde%20Sarnen.md) | Konzession zur Ausnützung der Wasserkraft des Gerisbaches, Gemeinde Sarnen |  | 2010-08-20 | 2010-08-20 ([OW OGS 2010, 049 - ABl 2010, 1651](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/543/pdf_file)) |
 | [752.58](752.58%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20%C3%9Cberschusswassers%20aus%20dem%20Reservoir%20Steini%2C%20Gemeinde%E2%80%A6.md) | Konzession zur Ausnützung der Wasserkraft des Überschusswassers aus dem Reservoir Steini, Gemeinde Kerns |  | 2011-02-16 | 2011-02-16 ([OW OGS 2011, 020 - ABl 2011, 595](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/59/pdf_file)) |
 | [752.59](752.59%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Sandbachs%2C%20Gemeinde%20Kerns.md) | Konzession zur Ausnützung der Wasserkraft des Sandbachs, Gemeinde Kerns |  | 2011-09-27 | 2011-09-27 ([OW OGS 2011, 050 - ABl 2011, 1686](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/89/pdf_file)) |
+| [752.61](752.61%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20der%20Diesselbach-Quellen%2C%20Gemeinde%20Kerns.md) | Konzession zur Ausnützung der Wasserkraft der Diesselbach-Quellen, Gemeinde Kerns |  | 2025-11-13 | 2025-11-13 |
