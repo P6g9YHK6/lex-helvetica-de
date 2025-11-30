@@ -1,22 +1,22 @@
 ---
 canton: "LU"
 nr: "539s"
-title: "Reglement zur Verleihung von Titular-, Honorar- und ständigen Gastprofessuren sowie von Professuren für medizinische Wissenschaften an der Universität Luzern"
+title: "Reglement zur Verleihung von Titeln an der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/539s"
-version_date: "2025-02-01"
+version_date: "2025-12-01"
 type: "Anderes"
 adopted: "2024-03-27"
 in_force_since: "2024-04-01"
 source_format: "lexwork"
 ---
 
-# Reglement zur Verleihung von Titular-, Honorar- und ständigen Gastprofessuren sowie von Professuren für medizinische Wissenschaften an der Universität Luzern
+# Reglement zur Verleihung von Titeln an der Universität Luzern
 
-vom 27.03.2024 (Stand 01.02.2025)
+vom 27.03.2024 (Stand 01.12.2025)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 39 Absatz 6 des Statuts der Universität Luzern vom 13. Dezember 2023 (Universitätsstatut[^preamble-1]),
+gestützt auf § 12 Absatz 2f und § 39 Absatz 6 des Statuts der Universität Luzern vom 13. Dezember 2023 (Universitätsstatut[^preamble-1]),
 
 auf Antrag des Senats,
 
@@ -28,15 +28,22 @@ beschliesst:
 
 <sup>1</sup> Dieses Reglement legt die allgemeinen Anforderungen für die Verleihung von Titular-, Honorar- und ständigen Gastprofessuren sowie von Professuren für medizinische Wissenschaften an der Universität Luzern gemäss § 39 Absatz 5 des Universitätsstatuts[^art_1-1] fest.
 
-<sup>2</sup> Die Fakultäten können Einzelheiten sowie weitergehende Anforderungen und Rechte für Titularprofessuren und Professuren für medizinische Wissenschaften im Sinne von Absatz 1 festlegen.
+<sup>1<sup>bis</sup></sup> Es legt zudem die allgemeinen Anforderungen für die Verleihung von Klinischen Dozenturen fest.
+
+<sup>2</sup> Die Fakultäten können Einzelheiten sowie weitergehende Anforderungen und Rechte für Titularprofessuren und Professuren für medizinische Wissenschaften im Sinne von Absatz 1 sowie für Klinische Dozenturen im Sinne von Absatz 1<sup>bis</sup> festlegen.
 
 <sup>3</sup> …
 
+<sup>4</sup> Nicht unter dieses Reglement fällt die Verleihung von mit dem universitären Abschluss verbundenen Titeln oder Graden (§ 72 Abs.1 Universitätsstatut[^art_1-2]).
+
 [^art_1-1]: SRL Nr. [539c](https://srl.lu.ch/data/539c/de)
+[^art_1-2]: SRL Nr. [539c](https://srl.lu.ch/data/539c/de)
 
 ## § 2 Zuständigkeiten <a id="art-2"></a>
 
 <sup>1</sup> Die Verleihung einer Professur im Sinne von § 1 Absatz 1 erfolgt auf Antrag derjenigen Fakultät, in der die Professur verliehen werden soll, durch den Senat.
+
+<sup>2</sup> Die Verleihung einer Klinischen Dozentur im Sinne von § 1<sup>bis</sup> erfolgt durch die jeweilige Fakultät und bedarf der Genehmigung durch den Senat.
 
 ## § 3 Befangenheit / Ausstand <a id="art-3"></a>
 
@@ -78,7 +85,9 @@ beschliesst:
 - a. mit der endgültigen Aufgabe der Lehrtätigkeit an der Universität Luzern,
 - b. mit dem Verzicht auf die Erneuerung des Lehrauftrags durch die Fakultät.
 
-<sup>4</sup> Eine nichtständige Gastprofessur kann von den Fakultäten und Departementen selbständig verliehen werden.
+<sup>4</sup> Eine nichtständige Gastprofessur kann von den Fakultäten und Departementen selbständig verliehen werden. Die Voraussetzung von Absatz 1 gilt auch für nicht-ständige Gastprofessuren (§ 39 Abs. 5c Universitätsstatut[^art_6-1]).
+
+[^art_6-1]: SRL Nr. [539c](https://srl.lu.ch/data/539c/de)
 
 ## § 7 Professur für medizinische Wissenschaften <a id="art-7"></a>
 
@@ -95,6 +104,14 @@ beschliesst:
 - a. wenn sie die Partnerinstitution verlassen,
 - b. wenn sie eines der Kriterien gemäss Absatz 1 und Absatz 4 nicht mehr erfüllen.
 
+## § 7a Klinische Dozentur <a id="art-7a"></a>
+
+<sup>1</sup> Der Titel einer Klinischen Dozentin oder eines Klinischen Dozenten kann an promovierte Ärztinnen und Ärzte verliehen werden, die an einer mit der Universität Luzern verbundenen Partnerinstitution in der Gesundheitsversorgung angestellt sind.
+
+<sup>2</sup> Für die Verleihung einer Klinischen Dozentur sind eine mindestens fünfjährige Lehrtätigkeit sowie der Nachweis didaktischer Fähigkeiten und wissenschaftlicher Publikationstätigkeit Voraussetzung. Einzelheiten sowie das Verfahren regelt die jeweilige Fakultät in einer Richtlinie, die der Genehmigung des Senats bedarf.
+
+<sup>3</sup> Die Titelträgerin oder der Titelträger ist berechtigt, den Titel während ihrer oder seiner Lehrtätigkeit an der Universität Luzern zu tragen. Das Recht erlischt mit Beendigung der Lehrtätigkeit oder durch Entzug des Titels.
+
 ## § 8 Titelentzug <a id="art-8"></a>
 
 <sup>1</sup> Entfallen die Voraussetzungen für eine Titelführung, stellt die betroffene Fakultät dies fest und widerruft den Titel.
@@ -103,13 +120,13 @@ beschliesst:
 
 <sup>2</sup> Titel, die durch Täuschung oder irrtümlich erworben wurden, werden auf Antrag der betroffenen Fakultät durch den Senat widerrufen.
 
-<sup>3</sup> Aus wichtigen Gründen, unter anderem bei schweren Verstössen gegen die wissenschaftliche Integrität, kann der Senat auf Antrag der betroffenen Fakultät einen verliehenen Titel entziehen, obschon die in diesem Reglement genannten Voraussetzungen noch erfüllt sind.
+<sup>3</sup> Aus wichtigen Gründen, unter anderem bei schweren Verstössen gegen die wissenschaftliche Integrität, kann die Fakultät von ihr verliehene Titel gemäss § 7a entziehen, obschon die in diesem Reglement genannten Voraussetzungen noch erfüllt sind. Titel von Professorinnen und Professoren, die vom Senat verliehen worden sind, werden auf Antrag der zuständigen Fakultät vom Senat entzogen.
 
 ## § 9 Übergangsbestimmungen <a id="art-9"></a>
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Reglements sind die Richtlinien zur Verleihung von Titular-, Senior- und Honorarprofessuren, ständigen Gastprofessuren sowie von Professuren für medizinische Wissenschaften an der Universität Luzern vom 24. Juni 2015[^art_9-1] aufgehoben. Laufende Verfahren werden nach dem bisherigen Recht abgeschlossen.
+<sup>1</sup> Dieses Reglement gilt mit seinem Inkrafttreten für alle Titelverleihungen gemäss diesem Reglement, einschliesslich für laufende Verfahren.
 
-[^art_9-1]: Beschluss des Universitätsrates vom 24. Juni 2015 (Stand 1. August 2022)
+<sup>2</sup> § 7a und § 8 gelten auch für die vor Inkrafttreten dieses Reglements nach dem bisherigen Verfahren verliehenen Titel einer Klinischen Dozentin oder eines Klinischen Dozenten. Die Verleihungen gelten als genehmigt.
 
 G 2024-011
 
@@ -126,3 +143,14 @@ G 2024-011
 | 18.12.2024 | 01.02.2025 | § 7 Abs. 3 | geändert | G 2025-007 |
 | 18.12.2024 | 01.02.2025 | § 7 Abs. 4 | geändert | G 2025-007 |
 | 18.12.2024 | 01.02.2025 | § 8 Abs. 1<sup>bis</sup> | eingefügt | G 2025-007 |
+| 24.10.2025 | 01.12.2025 | Erlasstitel | geändert | G 2025-075 |
+| 24.10.2025 | 01.12.2025 | Ingress | geändert | G 2025-075 |
+| 24.10.2025 | 01.12.2025 | § 1 Abs. 1<sup>bis</sup> | eingefügt | G 2025-075 |
+| 24.10.2025 | 01.12.2025 | § 1 Abs. 2 | geändert | G 2025-075 |
+| 24.10.2025 | 01.12.2025 | § 1 Abs. 4 | eingefügt | G 2025-075 |
+| 24.10.2025 | 01.12.2025 | § 2 Abs. 2 | eingefügt | G 2025-075 |
+| 24.10.2025 | 01.12.2025 | § 6 Abs. 4 | geändert | G 2025-075 |
+| 24.10.2025 | 01.12.2025 | § 7a | eingefügt | G 2025-075 |
+| 24.10.2025 | 01.12.2025 | § 8 Abs. 3 | geändert | G 2025-075 |
+| 24.10.2025 | 01.12.2025 | § 9 Abs. 1 | geändert | G 2025-075 |
+| 24.10.2025 | 01.12.2025 | § 9 Abs. 2 | eingefügt | G 2025-075 |
