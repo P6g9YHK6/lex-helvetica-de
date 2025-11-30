@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -34,3 +34,4 @@
 | [721.3.35](721.3.35%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Cheyres-Font.md) | Verordnung über das Waldreservat Cheyres-Font |  | 2025-12-01 | 2025-12-01 ([FR 2025_093](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11635/pdf_file)) |
 | [721.3.36](721.3.36%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Breccaschlund.md) | Verordnung über das Waldreservat Breccaschlund |  | 2025-12-01 | 2025-12-01 ([FR 2025_094](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11637/pdf_file)) |
 | [721.3.37](721.3.37%20Verordnung%20%C3%BCber%20das%20Sonderwaldreservat%20Chablais%20de%20Sugiez.md) | Verordnung über das Sonderwaldreservat Chablais de Sugiez |  | 2025-12-01 | 2025-12-01 ([FR 2025_095](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11641/pdf_file)) |
+| [721.3.38](721.3.38%20Verordnung%20%C3%BCber%20das%20Sonderwaldreservat%20La%20Patta.md) | Verordnung über das Sonderwaldreservat La Patta |  | 2025-12-01 | 2025-12-01 ([FR 2026_021](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11755/pdf_file)) |
