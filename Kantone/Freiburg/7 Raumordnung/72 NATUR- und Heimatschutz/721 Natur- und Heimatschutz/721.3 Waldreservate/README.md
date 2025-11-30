@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -32,3 +32,4 @@
 | [721.3.33](721.3.33%20Verordnung%20%C3%BCber%20das%20Sonderwaldreservat%20Tourbi%C3%A8re%20du%20Niremont%20in%20der%20Gemeinde%20Semsales.md) | Verordnung über das Sonderwaldreservat Tourbière du Niremont in der Gemeinde Semsales |  | 2023-03-01 | 2023-03-01 ([FR 2023_092](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9217/pdf_file)) |
 | [721.3.34](721.3.34%20Verordnung%20%C3%BCber%20das%20Sonderwaldreservat%20Les%20Gr%C3%A8ves%20de%20la%20Corbi%C3%A8re%20in%20der%20Gemeinde%20Estavayer.md) | Verordnung über das Sonderwaldreservat Les Grèves de la Corbière in der Gemeinde Estavayer |  | 2023-03-01 | 2023-03-01 ([FR 2023_091](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9215/pdf_file)) |
 | [721.3.35](721.3.35%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Cheyres-Font.md) | Verordnung über das Waldreservat Cheyres-Font |  | 2025-12-01 | 2025-12-01 ([FR 2025_093](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11635/pdf_file)) |
+| [721.3.36](721.3.36%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Breccaschlund.md) | Verordnung über das Waldreservat Breccaschlund |  | 2025-12-01 | 2025-12-01 ([FR 2025_094](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11637/pdf_file)) |
