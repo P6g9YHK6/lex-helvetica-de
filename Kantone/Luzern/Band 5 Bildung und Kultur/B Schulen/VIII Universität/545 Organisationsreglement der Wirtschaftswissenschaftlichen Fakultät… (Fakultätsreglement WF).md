@@ -4,7 +4,7 @@ nr: "545"
 title: "Organisationsreglement der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern"
 short: "Fakultätsreglement WF"
 link: "https://srl.lu.ch/app/de/texts_of_law/545"
-version_date: "2024-08-01"
+version_date: "2025-12-01"
 type: "Reglement"
 adopted: "2024-06-26"
 in_force_since: "2016-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Fakultätsreglement WF)
 
-vom 26.06.2024 (Stand 01.08.2024)
+vom 26.06.2024 (Stand 01.12.2025)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -185,11 +185,11 @@ beschliesst:
 
 #### § 13 Geheimhaltung <a id="art-13"></a>
 
-<sup>1</sup> Die Sitzungen der Fakultätsorgane sind nicht öffentlich.
+<sup>1</sup> Die Mitglieder der Fakultätsversammlung dürfen der durch sie vertretenen Gruppierung die Beschlüsse der Fakultätsversammlung, deren wesentliche Begründung und die Stimmenverhältnisse der Abstimmungen bekannt geben.
 
-<sup>2</sup> Die Teilnehmerinnen und Teilnehmer an den Sitzungen der Fakultätsorgane unterliegen der Geheimhaltungspflicht.
+<sup>2</sup> In den von der Fakultätsleitung bestimmten Ausnahmefällen dürfen die Mitglieder der Fakultätsversammlung mit den Angehörigen der Fakultät und der Gruppierungen traktandierte Geschäfte vorbesprechen. Die Mitglieder können Ausnahmen bei der Dekanin oder beim Dekan beantragen.
 
-<sup>3</sup> Von vorstehenden Bestimmungen bleibt unberührt, dass die Fakultätsleitung die Universitätsleitung oder dass einzelne Mitglieder die durch sie vertretene Gruppierung über Beschlüsse oder den Stand der Beratungen, nicht aber über die Beratungen selbst, unterrichten, es sei denn, dies wird ausdrücklich ausgeschlossen.
+<sup>3</sup> Im Übrigen sind sie verpflichtet, über die Gegenstände, die ihnen bei der Ausübung ihrer Funktion zur Kenntnis gelangen, Verschwiegenheit zu bewahren. Nicht informieren dürfen sie insbesondere über persönliche Äusserungen sowie über Tatsachen, die zum Schutz der Persönlichkeit oder aus Rücksicht auf ein hängiges Verfahren geheim zu halten oder vertraulich sind.
 
 #### § 14 Schlichtung <a id="art-14"></a>
 
