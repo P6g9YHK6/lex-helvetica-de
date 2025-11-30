@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2025-09-01"
+version_date: "2025-12-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.09.2025)
+vom 06.04.2004 (Stand 01.12.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -221,9 +221,9 @@ beschliesst:
 - a. Polizeiregion Stadt Luzern
 - b. Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
   - 1. …
-  - 2. Ebikon: Ebikon, Buchrain, Dierikon
+  - 2. Ebikon: Ebikon, Buchrain, Dierikon, Gisikon, Root
   - 3. Meggen: Meggen, Adligenswil, Meierskappel, Udligenswil
-  - 4. Root: Root, Gisikon
+  - 4. …
   - 5. Weggis: Weggis, Greppen, Vitznau
 - c. Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden und Gemeindeteilen:
   - 1. Reussbühl: Ortsteil Littau von Luzern
@@ -422,5 +422,7 @@ G 2004 293
 | 25.04.2023 | 01.09.2023 | § 9 Abs. 1, h., 3. | aufgehoben | G 2023-040 |
 | 07.01.2025 | 01.01.2025 | § 9 Abs. 1, b., 4. | geändert | G 2025-002 |
 | 18.08.2025 | 01.09.2025 | § 8 Abs. 1, e. | aufgehoben | G 2025-066 |
+| 18.08.2025 | 01.12.2025 | § 9 Abs. 1, b., 2. | geändert | G 2025-073 |
+| 18.08.2025 | 01.12.2025 | § 9 Abs. 1, b., 4. | aufgehoben | G 2025-073 |
 | 18.08.2025 | 01.09.2025 | § 9 Abs. 1, g., 1. | geändert | G 2025-066 |
 | 18.08.2025 | 01.09.2025 | § 9 Abs. 1, g., 3. | aufgehoben | G 2025-066 |
