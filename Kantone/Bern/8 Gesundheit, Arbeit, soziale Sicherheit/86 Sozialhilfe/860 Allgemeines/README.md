@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [860.1](860.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2006-01-01 | 2024-01-01 ([BE 23-086](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4549/pdf_file)) |
-| [860.111](860.111%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 2006-01-01 | 2025-01-01 ([BE 25-009](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4727/pdf_file)) |
+| [860.111](860.111%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 2006-01-01 | 2025-12-01 ([BE 25-090](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4887/pdf_file)) |
 | [860.111.1](860.111.1%20Direktionsverordnung%20%C3%BCber%20bestimmte%20situationsbedingte%20Leistungen%20%28SILDV%29.md) | Direktionsverordnung über bestimmte situationsbedingte Leistungen | SILDV | 2015-10-01 | 2022-01-01 ([BE 21-129](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4063/pdf_file)) |
 | [860.2](860.2%20Gesetz%20%C3%BCber%20die%20sozialen%20Leistungsangebote%20%28SLG%29.md) | Gesetz über die sozialen Leistungsangebote | SLG | 2022-01-01 | 2024-01-01 ([BE 23-086](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4549/pdf_file)) |
 | [860.21](860.21%20Verordnung%20%C3%BCber%20die%20sozialen%20Leistungsangebote%20%28SLV%29.md) | Verordnung über die sozialen Leistungsangebote | SLV | 2022-01-01 | 2025-01-01 ([BE 24-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4657/pdf_file)) |
