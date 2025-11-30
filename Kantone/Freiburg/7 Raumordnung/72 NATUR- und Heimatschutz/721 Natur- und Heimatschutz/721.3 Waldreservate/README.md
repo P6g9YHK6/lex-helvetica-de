@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -38,3 +38,4 @@
 | [721.3.39](721.3.39%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Les%20Planeys.md) | Verordnung über das Waldreservat Les Planeys |  | 2025-12-01 | 2025-12-01 ([FR 2026_022](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11749/pdf_file)) |
 | [721.3.40](721.3.40%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Bois%20des%20Combes.md) | Verordnung über das Waldreservat Bois des Combes |  | 2025-12-01 | 2025-12-01 ([FR 2026_036](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11823/pdf_file)) |
 | [721.3.41](721.3.41%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Le%20Canada.md) | Verordnung über das Waldreservat Le Canada |  | 2025-12-01 | 2025-12-01 ([FR 2026_038](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11837/pdf_file)) |
+| [721.3.42](721.3.42%20Verordnung%20%C3%BCber%20das%20Waldreservat%20La%20Cr%C3%AAta.md) | Verordnung über das Waldreservat La Crêta |  | 2025-12-01 | 2025-12-01 ([FR 2026_051](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11871/pdf_file)) |
