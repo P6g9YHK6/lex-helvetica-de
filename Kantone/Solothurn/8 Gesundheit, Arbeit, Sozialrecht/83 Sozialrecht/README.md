@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [831](831%20Soziale%20Sicherheit/) | Soziale Sicherheit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="831%20Soziale%20Sicherheit/831.1%20Sozialgesetz%20%28SG%29.md">831.1</a> Sozialgesetz<br>📄 <a href="831%20Soziale%20Sicherheit/831.2%20Sozialverordnung%20%28SV%29.md">831.2</a> Sozialverordnung<br>📄 <a href="831%20Soziale%20Sicherheit/831.3%20Reglement%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%20den%20Erg%C3%A4nzungsleistungen%20%28RKEL%29.md">831.3</a> Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen</details> |
-| [832](832%20Kranken-%20und%20Unfallversicherung/) | Kranken- und Unfallversicherung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="832%20Kranken-%20und%20Unfallversicherung/832.1%20Krankenversicherung/">832.1</a> Krankenversicherung (1)<br>📂 <a href="832%20Kranken-%20und%20Unfallversicherung/832.2%20Pr%C3%A4mienverbilligung/">832.2</a> Prämienverbilligung (3)</details> |
+| [832](832%20Kranken-%20und%20Unfallversicherung/) | Kranken- und Unfallversicherung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="832%20Kranken-%20und%20Unfallversicherung/832.1%20Krankenversicherung/">832.1</a> Krankenversicherung (1)<br>📂 <a href="832%20Kranken-%20und%20Unfallversicherung/832.2%20Pr%C3%A4mienverbilligung/">832.2</a> Prämienverbilligung (2)</details> |
 | [835](835%20Ausgleichskasse/) | Ausgleichskasse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="835%20Ausgleichskasse/835.1%20Verwaltungskostenbeitr%C3%A4ge%20der%20Ausgleichskasse%20des%20Kantons%20Solothurn%20%28AKSO%29.md">835.1</a> Verwaltungskostenbeiträge der Ausgleichskasse des Kantons Solothurn (AKSO)</details> |
 | [836](836%20Wohnungsbau%2C%20Hypothekar-Hilfe/) | Wohnungsbau, Hypothekar-Hilfe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="836%20Wohnungsbau%2C%20Hypothekar-Hilfe/836.1%20Wohnungsbau/">836.1</a> Wohnungsbau (1)</details> |
 | [837.3](837.3%20Interkantonale%20Vereinbarungen/) | Interkantonale Vereinbarungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="837.3%20Interkantonale%20Vereinbarungen/837.33%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md">837.33</a> Interkantonale Vereinbarung für soziale Einrichtungen<br>📄 <a href="837.3%20Interkantonale%20Vereinbarungen/837.331%20Beitritt%20des%20Kantons%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md">837.331</a> Beitritt des Kantons zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)</details> |
