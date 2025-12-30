@@ -4,7 +4,7 @@ nr: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/600a"
-version_date: "2025-01-01"
+version_date: "2025-12-31"
 type: "Verordnung"
 adopted: "2010-12-17"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FLV)
 
-vom 17.12.2010 (Stand 01.01.2025)
+vom 17.12.2010 (Stand 31.12.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -602,13 +602,13 @@ beschliesst:
 <sup>2</sup> Die zu veranlagenden und in der Erfolgsrechnung n auszuweisenden Staatssteuern setzen sich zusammen aus
 
 - a. den im Jahr n den natürlichen und juristischen Personen für die Steuerperiode n in Rechnung gestellten Einkommens-, Vermögens-, Gewinn- und Kapitalsteuern,
-- b. den in den Jahren n+1 bis n+4 zu erwartenden Nach- und Rückträgen für die Steuerperiode n,
-- b<sup>bis</sup>. allfälligen Korrekturen der in den Jahresrechnungen n–3 bis n–1 vorgenommenen Schätzungen der erwarteten Nach- und Rückträge,
-- c. der Differenz zwischen den in der Jahresrechnung n–4 berücksichtigten Nach- und Rückträgen für die Steuerperiode n–4 und den tatsächlichen Nach- und Rückträgen für die Steuerperiode n–4 in den Jahren n–3 bis n,
-- d. den tatsächlichen Nach- und Rückträgen für Steuerperioden vor dem Jahr n–4,
+- b. den in den Jahren n+1 bis n+3 zu erwartenden Nach- und Rückträgen für die Steuerperiode n,
+- b<sup>bis</sup>. …
+- c. der Differenz zwischen den in der Jahresrechnung n–3 berücksichtigten Nach- und Rückträgen für die Steuerperiode n–3 und den tatsächlichen Nach- und Rückträgen für die Steuerperiode n–3 in den Jahren n–2 bis n,
+- d. den tatsächlichen Nach- und Rückträgen für Steuerperioden vor dem Jahr n–3,
 - e. den im Jahr n in Rechnung gestellten Nach- und Strafsteuern sowie den Sondersteuern auf Kapitalauszahlungen.
 
-<sup>3</sup> Die gemäss Absatz 2b zu erwartenden Nach- und Rückträge für die Steuerperiode n ergeben sich aus dem Durchschnitt der tatsächlichen Nach- und Rückträge in den Jahren n–7 bis n. Die zu erwartenden Nach- und Rückträge sind tiefer anzusetzen, wenn das geschätzte Wachstum des nationalen Bruttoinlandprodukts im Jahr n mindestens 0,5 Prozentpunkte unter dem Durchschnitt der Jahre n–8 bis n–1 liegt. Ist infolge Änderungen des Steuergesetzes oder der Staatssteuereinheiten mit einer erheblichen Ab- oder Zunahme der Nach- und Rückträge zu rechnen, sind diese entsprechend anzupassen.
+<sup>3</sup> Die gemäss Absatz 2b zu erwartenden Nach- und Rückträge für die Steuerperiode n werden als relativer Zuschlag in Bezug auf die gemäss Absatz 2a ausgewiesenen Erträge berechnet. Die Höhe dieses Zuschlagswertes entspricht dem Medianwert des relativen Verhältnisses von effektiven Nachträgen zu den Einnahmen der Kalenderjahre aus sechs Steuerperioden der Vergangenheit. Ist aufgrund von Änderungen des Steuergesetzes mit einer erheblichen Ab- oder Zunahme der Nach- und Rückträge zu rechnen, können diese entsprechend angepasst werden.
 
 ##### § 53 Ausserordentlicher Aufwand und Ertrag <a id="art-53"></a>
 
@@ -675,12 +675,16 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
 
+### § 59 Übergangsbestimmung zur Änderung vom 18. März 2025 <a id="art-59"></a>
+
+<sup>1</sup> Beim Ausweis der Staatssteuererträge in der Erfolgsrechnung gemäss § 52 werden im ersten Jahresabschluss nach dem Inkrafttreten der Änderung vom 18. März 2025 die bestehenden Abgrenzungen der Jahre n−4 und n−3 gleichzeitig aufgelöst und die bestehenden Abgrenzungen der Jahre n−2 und n−1 in Absprache mit der Finanzkontrolle auf ihre Werthaltigkeit überprüft.
+
 G 2010 371
 
 ## Anhänge
 
-- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/5140)
-- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/5141)
+- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/5308)
+- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/5309)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -745,3 +749,9 @@ G 2010 371
 | 10.12.2024 | 01.01.2025 | § 41 Abs. 1 | geändert | G 2024-098 |
 | 10.12.2024 | 01.01.2025 | Anhang 1 | Inhalt geändert | G 2024-098 |
 | 10.12.2024 | 01.01.2025 | Anhang 2 | Inhalt geändert | G 2024-098 |
+| 18.03.2025 | 31.12.2025 | § 52 Abs. 2, b. | geändert | G 2025-028 |
+| 18.03.2025 | 31.12.2025 | § 52 Abs. 2, b<sup>bis</sup>. | aufgehoben | G 2025-028 |
+| 18.03.2025 | 31.12.2025 | § 52 Abs. 2, c. | geändert | G 2025-028 |
+| 18.03.2025 | 31.12.2025 | § 52 Abs. 2, d. | geändert | G 2025-028 |
+| 18.03.2025 | 31.12.2025 | § 52 Abs. 3 | geändert | G 2025-028 |
+| 18.03.2025 | 31.12.2025 | § 59 | eingefügt | G 2025-028 |
