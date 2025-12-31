@@ -3,7 +3,7 @@ canton: "LU"
 nr: "61"
 title: "Verordnung über die Prüfung der Grundbuchverwalterinnen und -verwalter und ihrer Stellvertretungen"
 link: "https://srl.lu.ch/app/de/texts_of_law/61"
-version_date: "2013-06-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2010-12-17"
 in_force_since: "2005-03-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Prüfung der Grundbuchverwalterinnen und -verwalter und ihrer Stellvertretungen
 
-vom 17.12.2010 (Stand 01.06.2013)
+vom 17.12.2010 (Stand 01.01.2026)
 
 Das Obergericht des Kantons Luzern,
 
@@ -54,7 +54,7 @@ beschliesst:
 - b. eine Bescheinigung der Handlungsfähigkeit,
 - c. ein Auszug aus dem Strafregister,
 - d. eine Bescheinigung, dass der Kandidat oder die Kandidatin in den letzten fünf Jahren keine Verlustscheine ausgestellt hat,
-- e. der Ausweis der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
+- e. der Ausweis des Finanz- und Rechnungswesens Gerichte (FRG) über die Bezahlung der Prüfungsgebühr.
 
 <sup>4</sup> Das Kantonsgericht kann weitere Abklärungen vornehmen.
 
