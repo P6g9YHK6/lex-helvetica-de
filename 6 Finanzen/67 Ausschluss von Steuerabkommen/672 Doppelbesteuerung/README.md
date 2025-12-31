@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [672.1](672.1%20Bundesbeschluss%20%C3%BCber%20die%20Erm%C3%A4chtigung%20des%20Bundesrates%20zum%20Austausch%20von%20Gegenrechtserkl%C3%A4rungen%E2%80%A6.md) | Bundesbeschluss vom 1. Oktober 1952 über die Ermächtigung des Bundesrates zum Austausch von Gegenrechtserklärungen betreffend die Besteuerung von Unternehmungen der Seeschifffahrt, der Binnenschifffahrt und der Luftfahrt |  | 1953-01-10 | 1953-01-10 ([AS 1953 1](https://fedlex.data.admin.ch/eli/oc/1953/1_1_1)) |
-| [672.2](672.2%20Bundesgesetz%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20internationalen%20Abkommen%20im%20Steuerbereich%20%28StADG%29.md) | Bundesgesetz vom 18. Juni 2021 über die Durchführung von internationalen Abkommen im Steuerbereich (StADG) | StADG | 2022-01-01 | 2022-01-01 ([AS 2021 703](https://fedlex.data.admin.ch/eli/oc/2021/703)) |
+| [672.2](672.2%20Bundesgesetz%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20internationalen%20Abkommen%20im%20Steuerbereich%20%28StADG%29.md) | Bundesgesetz vom 18. Juni 2021 über die Durchführung von internationalen Abkommen im Steuerbereich (StADG) | StADG | 2022-01-01 | 2026-01-01 ([AS 2025 504](https://fedlex.data.admin.ch/eli/oc/2025/504)) |
 | [672.201](672.201%20Verordnung%20%C3%BCber%20die%20Anrechnung%20ausl%C3%A4ndischer%20Quellensteuern.md) | Verordnung vom 22. August 1967 über die Anrechnung ausländischer Quellensteuern |  | 1967-09-01 | 2024-01-01 ([AS 2023 841](https://fedlex.data.admin.ch/eli/oc/2023/841)) |
 | [672.201.1](672.201.1%20Verordnung%201%20des%20EFD%20%C3%BCber%20die%20Anrechnung%20ausl%C3%A4ndischer%20Quellensteuern.md) | Verordnung 1 des EFD vom 4. Dezember 2019 über die Anrechnung ausländischer Quellensteuern |  | 2020-02-01 | 2025-02-01 ([AS 2024 797](https://fedlex.data.admin.ch/eli/oc/2024/797)) |
 | [672.201.3](672.201.3%20Verordnung%202%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Verordnung 2 vom 12. Februar 1973 über die pauschale Steueranrechnung |  | 1973-03-01 | 1982-01-01 ([AS 1981 1999](https://fedlex.data.admin.ch/eli/oc/1981/1999_1999_1999)) |
@@ -38,6 +38,7 @@
 | [672.934.51](672.934.51%20Verordnung%20zum%20schweizerisch-finnischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 23. August 2006 zum schweizerisch-finnischen Doppelbesteuerungsabkommen |  | 2007-01-01 | 2022-01-01 ([AS 2021 704](https://fedlex.data.admin.ch/eli/oc/2021/704)) |
 | [672.934.9](672.934.9%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Zusatzabkommens%20zum%20Doppelbesteuerungsabkommen%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Zusatzabkommens zum Doppelbesteuerungsabkommen zwischen der Schweiz und Frankreich |  | 2010-11-04 | 2010-11-04 ([AS 2010 5681](https://fedlex.data.admin.ch/eli/oc/2010/804)) |
 | [672.934.90](672.934.90%20Bundesbeschluss%20%C3%BCber%20eine%20Erg%C3%A4nzung%20des%20Doppelbesteuerungsabkommens%20mit%20Frankreich.md) | Bundesbeschluss vom 23. Dezember 2011 über eine Ergänzung des Doppelbesteuerungsabkommens zwischen der Schweiz und Frankreich |  | 2016-03-30 | 2016-03-30 ([AS 2016 1193](https://fedlex.data.admin.ch/eli/oc/2016/227)) |
+| [672.934.91](672.934.91%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20und%20die%20Umsetzung%20eines%20Zusatzabkommens%E2%80%A6.md) | Bundesbeschluss vom 14. Juni 2024 über die Genehmigung und die Umsetzung eines Zusatzabkommens zum Doppelbesteuerungsabkommen zwischen der Schweiz und Frankreich |  | 2026-01-01 | 2026-01-01 ([AS 2025 504](https://fedlex.data.admin.ch/eli/oc/2025/504)) |
 | [672.936.7](672.936.7%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und dem Vereinigten Königreich von Grossbritannien und Nordirland |  | 2010-12-15 | 2010-12-15 ([AS 2011 51](https://fedlex.data.admin.ch/eli/oc/2011/11)) |
 | [672.936.71](672.936.71%20Verordnung%20zum%20schweizerisch-britischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 15. Oktober 2008 zum schweizerisch-britischen Doppelbesteuerungsabkommen |  | 2008-12-22 | 2022-01-01 ([AS 2021 704](https://fedlex.data.admin.ch/eli/oc/2021/704)) |
 | [672.937.2](672.937.2%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Griechenland |  | 2011-12-27 | 2011-12-27 ([AS 2012 635](https://fedlex.data.admin.ch/eli/oc/2012/97)) |
