@@ -4,7 +4,7 @@ nr: "IV B/4/2"
 title: "Reglement über den Bildungsgang Gymnasium der Kantonsschule Glarus"
 short: "Reglement Gymnasium, RGym"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.4.2"
-version_date: "2022-03-01"
+version_date: "2026-01-01"
 type: "Reglement"
 adopted: "2020-06-12"
 in_force_since: "2006-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Reglement Gymnasium, RGym)
 
-Vom 12.06.2020 (Stand 01.03.2022)
+Vom 12.06.2020 (Stand 01.01.2026)
 
 Der Kantonsschulrat,
 
@@ -57,13 +57,13 @@ erlässt:
 
 <sup>4</sup> Die Schulleitung erlässt eine Weisung zur Aufnahmeprüfung, in welcher sie insbesondere Anmeldung, Durchführung und Bestehen der Prüfung regelt.
 
-<sup>5</sup> Bei Lernenden von ausserkantonalen Schulen zählt die Beurteilung der Fachleistung durch die abgebende Schule bei der Aufnahmeprüfung nicht.
+<sup>5</sup> …
 
 <sup>6</sup> Für ausserkantonale Lernende wird eine Prüfungsgebühr erhoben.
 
 ### Art. 5 Ausserordentliche Aufnahme <a id="art-5"></a>
 
-<sup>1</sup> Lernende aus ausserkantonalen, staatlich anerkannten Mittelschulen werden gemäss ihrem Promotionsstand in die Kantonsschule aufgenommen.
+<sup>1</sup> Lernende aus ausserkantonalen, staatlich anerkannten Mittelschulen können gemäss ihrem Promotionsstand in die Kantonsschule aufgenommen werden.
 
 <sup>2</sup> Die Schulleitung kann einer Aufnahme auch zustimmen, wenn eine gleichwertige Vorbildung nachgewiesen ist.
 
@@ -153,7 +153,7 @@ erlässt:
 
 <sup>1</sup> Die Promotionstermine fallen für die ersten bis dritten Klassen auf die Zeugnistermine (Semesterende); für die vierten und fünften Klassen auf das Ende des Schuljahres.
 
-<sup>2</sup> Lernende der ersten bis dritten Klassen, welche die Promotionsbedingungen nicht erfüllen, werden ins Provisorium versetzt.
+<sup>2</sup> Lernende der ersten bis dritten Klassen, welche die Promotionsbedingungen nicht erfüllen, werden provisorisch promoviert.
 
 <sup>3</sup> Erfüllen provisorisch promovierte Lernende am Ende der nächsten Zeugnisperiode die Promotionsbedingungen nicht, so werden sie nicht promoviert.
 
@@ -232,3 +232,6 @@ SBE 2020 26
 | 12.06.2020 | 01.08.2020 | Erlass | Erstfassung | SBE 2020 26 |
 | 15.02.2022 | 01.03.2022 | Titel 5. | geändert | SBE 2022 08 |
 | 15.02.2022 | 01.03.2022 | Art. 18a | eingefügt | SBE 2022 08 |
+| 12.06.2025 | 01.01.2026 | Art. 4 Abs. 5 | aufgehoben | SBE 2025 31 |
+| 12.06.2025 | 01.01.2026 | Art. 5 Abs. 1 | geändert | SBE 2025 31 |
+| 12.06.2025 | 01.01.2026 | Art. 13 Abs. 2 | geändert | SBE 2025 31 |
