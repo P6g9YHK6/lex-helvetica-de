@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [128.111](128.111%20Verordnung%20%C3%BCber%20die%20juristische%20Grundausbildung.md) | Verordnung über die juristische Grundausbildung |  | 1993-05-21 | 2011-01-01 ([SO GS 105, 206](https://bgs.so.ch/api/de/change_documents/file_dictionaries/740/pdf_file)) |
+| [128.111](128.111%20Verordnung%20%C3%BCber%20die%20juristische%20Grundausbildung.md) | Verordnung über die juristische Grundausbildung |  | 1993-05-21 | 2026-01-01 ([SO GS 2024, 49](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1625/pdf_file)) |
 | [128.121](128.121%20Verordnung%20%C3%BCber%20Seminarkurse%20f%C3%BCr%20Angestellte%20der%20Amtschreibereien%20zur%20Vorbereitung%20auf%E2%80%A6.md) | Verordnung über Seminarkurse für Angestellte der Amtschreibereien zur Vorbereitung auf die solothurnische Notariatsprüfung |  | 1970-02-01 | 2006-01-01 ([SO GS 100, 159](https://bgs.so.ch/api/de/change_documents/file_dictionaries/332/pdf_file)) |
