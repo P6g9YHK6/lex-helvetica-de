@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [BaB 153.100](BaB%20153.100%20Gesch%C3%A4ftsordnung%20des%20B%C3%BCrgerrates%20der%20Stadt%20Basel.md) | Geschäftsordnung des Bürgerrates der Stadt Basel |  | 2005-09-06 | 2018-01-01 ([BS 2017-138](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/437/pdf_file)) |
+| [BaB 153.100](BaB%20153.100%20Gesch%C3%A4ftsordnung%20des%20B%C3%BCrgerrates%20der%20Stadt%20Basel.md) | Geschäftsordnung des Bürgerrates der Stadt Basel |  | 2005-09-06 | 2026-01-01 ([BS KO-BS30-0000000257](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1917/pdf_file)) |
 | [BaB 153.110](BaB%20153.110%20Ausf%C3%BChrungsbestimmungen%20zur%20Gesch%C3%A4ftsordnung%20des%20B%C3%BCrgerrates%20der%20Stadt%20Basel.md) | Ausführungsbestimmungen zur Geschäftsordnung des Bürgerrates der Stadt Basel |  | 1986-11-01 | 2026-01-01 ([BS RS-BS55-0000000108](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1805/pdf_file)) |
 | [BaB 153.115](BaB%20153.115%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Mitglieder%20des%20B%C3%BCrgerrats.md) | Reglement über die Entschädigung der Mitglieder des Bürgerrats |  | 2026-01-01 | 2026-01-01 ([BS RS-BS55-0000000120](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1901/pdf_file)) |
 | [BaB 153.200](BaB%20153.200%20Reglement%20f%C3%BCr%20die%20Institutionen%20und%20die%20Zentralen%20Dienste.md) | Reglement für die Institutionen und die Zentralen Dienste |  | 2007-03-11 | 2022-02-10 ([BS RS-BS55-0000000057](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1273/pdf_file)) |
