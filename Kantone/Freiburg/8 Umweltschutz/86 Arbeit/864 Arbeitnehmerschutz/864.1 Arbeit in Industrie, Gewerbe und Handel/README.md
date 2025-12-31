@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [864.1.16](864.1.16%20Beschluss%20betreffend%20die%20Verwaltungsgeb%C3%BChren%20f%C3%BCr%20Bewilligungen%20und%20Genehmigungen%20in%20Anwendung%E2%80%A6.md) | Beschluss betreffend die Verwaltungsgebühren für Bewilligungen und Genehmigungen in Anwendung der Gesetzgebung über die Arbeit in der Industrie, im Gewerbe und im Handel |  | 1975-03-03 | 2003-01-01 ([FR 2003_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2791/pdf_file)) |
+| [864.1.16](864.1.16%20Beschluss%20betreffend%20die%20Verwaltungsgeb%C3%BChren%20f%C3%BCr%20Bewilligungen%20und%20Genehmigungen%20in%20Anwendung%E2%80%A6.md) | Beschluss betreffend die Verwaltungsgebühren für Bewilligungen und Genehmigungen in Anwendung der Gesetzgebung über die Arbeit in der Industrie, im Gewerbe und im Handel |  | 1975-03-03 | 2026-01-01 ([FR 2025_109](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11677/pdf_file)) |
