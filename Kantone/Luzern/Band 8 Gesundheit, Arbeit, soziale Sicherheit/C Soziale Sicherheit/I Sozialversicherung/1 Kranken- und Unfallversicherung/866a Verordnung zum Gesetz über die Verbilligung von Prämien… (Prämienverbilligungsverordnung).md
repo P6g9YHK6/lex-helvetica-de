@@ -4,7 +4,7 @@ nr: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/866a"
-version_date: "2025-01-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "1995-12-12"
 in_force_since: "2002-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Prämienverbilligungsverordnung)
 
-vom 12.12.1995 (Stand 01.01.2025)
+vom 12.12.1995 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,9 +35,9 @@ beschliesst:
 
 ## 2 Anspruch auf Prämienverbilligung
 
-### § 2 Genereller Anspruch für das Jahr 2025 <a id="art-2"></a>
+### § 2 Genereller Anspruch für das Jahr 2026 <a id="art-2"></a>
 
-<sup>1</sup> Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2025, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2025 mindestens 10 Prozent. Für jeden Franken des massgebenden Einkommens steigt er um 0,00006 Prozentpunkte an.
+<sup>1</sup> Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2026, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2026 mindestens 10 Prozent. Für jeden Franken des massgebenden Einkommens steigt er um 0,00006 Prozentpunkte an.
 
 - a. …
 - b. …
@@ -46,17 +46,17 @@ beschliesst:
 
 <sup>3</sup> …
 
-### § 2a Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene für das Jahr 2025 <a id="art-2a"></a>
+### § 2a Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene für das Jahr 2026 <a id="art-2a"></a>
 
-<sup>1</sup> Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben für das Jahr 2025 Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um 80 Prozent, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2025
+<sup>1</sup> Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben für das Jahr 2026 Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um 80 Prozent, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2026
 
-- a. bei Eltern · Fr. 90 688.–
-- b. bei einem Elternteil · Fr. 72 550.–
+- a. bei Eltern · Fr. 96 392.–
+- b. bei einem Elternteil · Fr. 77 114.–
 
-<sup>2</sup> Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für das Jahr 2025 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^art_2a-1] begründet. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern oder einem unterhaltspflichtigen Elternteil wohnen, besteht der Anspruch auf eine hälftige Verbilligung der anrechenbaren Prämien für das Jahr 2025 zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2025
+<sup>2</sup> Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für das Jahr 2026 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^art_2a-1] begründet. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern oder einem unterhaltspflichtigen Elternteil wohnen, besteht der Anspruch auf eine hälftige Verbilligung der anrechenbaren Prämien für das Jahr 2026 zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2026
 
-- a. bei Eltern · Fr. 90 688.–
-- b. bei einem Elternteil · Fr. 72 550.–
+- a. bei Eltern · Fr. 96 392.–
+- b. bei einem Elternteil · Fr. 77 114.–
 
 <sup>2<sup>bis</sup></sup> …
 
@@ -76,20 +76,20 @@ beschliesst:
 
 ### § 3 Anrechenbare Prämien <a id="art-3"></a>
 
-<sup>1</sup> Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2025 gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken:
+<sup>1</sup> Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2026 gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken:
 
 - a. Prämienregion 1:
-  - 1. Erwachsene · 5436.–
-  - 2. junge Erwachsene · 4056.–
-  - 3. Kinder · 1260.–
+  - 1. Erwachsene · 5628.–
+  - 2. junge Erwachsene · 4044.–
+  - 3. Kinder · 1308.–
 - b. Prämienregion 2:
-  - 1. Erwachsene · 5112.–
-  - 2. junge Erwachsene · 3804.–
-  - 3. Kinder · 1164.–
+  - 1. Erwachsene · 5304.–
+  - 2. junge Erwachsene · 3780.–
+  - 3. Kinder · 1224.–
 - c. Prämienregion 3:
-  - 1. Erwachsene · 4932.–
-  - 2. junge Erwachsene · 3672.–
-  - 3. Kinder · 1128.–
+  - 1. Erwachsene · 5100.–
+  - 2. junge Erwachsene · 3660.–
+  - 3. Kinder · 1176.–
 
 <sup>2</sup> Für Personen, die Ergänzungsleistungen zur AHV/IV beziehen, gelten die vom Bund für die Berechnung der Ergänzungsleistungen festgelegten Durchschnittsprämien für die obligatorische Krankenpflegeversicherung.
 
