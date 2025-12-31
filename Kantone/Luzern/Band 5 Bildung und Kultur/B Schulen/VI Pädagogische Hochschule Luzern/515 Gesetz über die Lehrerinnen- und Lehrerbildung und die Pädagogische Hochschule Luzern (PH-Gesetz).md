@@ -4,7 +4,7 @@ nr: "515"
 title: "Gesetz über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochschule Luzern"
 short: "PH-Gesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/515"
-version_date: "2014-11-30"
+version_date: "2026-01-01"
 type: "Gesetz"
 adopted: "2012-12-10"
 in_force_since: "2002-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PH-Gesetz)
 
-vom 10.12.2012 (Stand 30.11.2014)
+vom 10.12.2012 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -186,7 +186,7 @@ Grafik gemäss Anhang 1
 - i. regelt die Anforderungen für die Erteilung von Professorentiteln, soweit er diese Zuständigkeit nicht auf ein anderes Organ übertragen hat,
 - j. erlässt Studienreglemente, soweit er diese Zuständigkeit nicht auf ein anderes Organ übertragen hat,
 - k. schliesst im Rahmen seiner Entscheidungs- und Finanzkompetenzen Vereinbarungen mit Dritten ab,
-- l. wählt den Rektor oder die Rektorin und genehmigt auf Antrag des Rektors oder der Rektorin die Wahl der Mitglieder der Hochschulleitung.
+- l. stellt den Rektor oder die Rektorin an und genehmigt auf Antrag des Rektors oder der Rektorin die Anstellung der Mitglieder der Hochschulleitung.
 
 <sup>2</sup> Das Statut und die Reglemente der pädagogischen Hochschule sind in der Gesetzessammlung des Kantons Luzern zu veröffentlichen.
 
@@ -410,4 +410,4 @@ K 2012 3798 | G 2013 133
 
 ## Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/285)
+- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/6311)
