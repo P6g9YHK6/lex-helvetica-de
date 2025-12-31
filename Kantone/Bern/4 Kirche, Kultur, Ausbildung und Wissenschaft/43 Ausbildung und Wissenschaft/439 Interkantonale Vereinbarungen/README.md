@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
+![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
 
 ## Bereiche
 
@@ -68,3 +68,4 @@
 | [439.38-1](439.38-1%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2015-08-01 | 2022-08-01 ([BE 22-033](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4139/pdf_file)) |
 | [439.51-1](439.51-1%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20zur%20Errichtung%20der%20interjurassischen%E2%80%A6%20%28IKOLAB%29.md) | Vereinbarung zwischen den Kantonen Bern und Jura zur Errichtung der interjurassischen Kommission für die land- und hauswirtschaftliche Berufsbildung (IKOLAB) |  | 2007-01-01 | 2026-01-01 |
 | [439.52-1](439.52-1%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20%C3%BCber%20das%20interjurassische%20MIKT-Zentrum.md) | Vertrag zwischen den Kantonen Bern und Jura über das interjurassische MIKT-Zentrum |  | 2007-03-01 | 2007-03-01 |
+| [439.54-1](439.54-1%20Interkantonale%20Vereinbarung%20f%C3%BCr%20schulische%20Angebote%E2%80%A6%20%28Interkantonale%20Spitalschulvereinbarung%2C%20ISV%29.md) | Interkantonale Vereinbarung für schulische Angebote in Spitälern | Interkantonale Spitalschulvereinbarung, ISV | 2026-01-01 | 2026-01-01 |
