@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [414.101](414.101%20Verordnung%20zum%20Fachhochschulgesetz%20%28VFaHG%29.md) | Verordnung zum Fachhochschulgesetz | VFaHG | 2009-08-01 | 2024-08-01 |
 | [414.102](414.102%20Finanzverordnung%20der%20Z%C3%BCrcher%20Fachhochschulen%20%28FVF%29.md) | Finanzverordnung der Zürcher Fachhochschulen | FVF | 2012-01-01 | 2024-08-01 |
 | [414.112](414.112%20Personalverordnung%20der%20Z%C3%BCrcher%20Fachhochschulen%20%28PVF%29.md) | Personalverordnung der Zürcher Fachhochschulen | PVF | 2001-12-01 | 2024-08-01 |
-| [414.112.2](414.112.2%20Reglement%20%C3%BCber%20den%20Titel%20der%20Professorin%20oder%20des%20Professors%20an%20der%20Z%C3%BCrcher%20Fachhochschule.md) | Reglement über den Titel der Professorin oder des Professors an der Zürcher Fachhochschule |  | 2001-12-01 | 2024-08-01 |
 | [414.113](414.113%20Organisationsreglement%20des%20Fachhochschulrats%20der%20Z%C3%BCrcher%20Fachhochschule.md) | Organisationsreglement des Fachhochschulrats der Zürcher Fachhochschule |  | 1999-02-09 | 2009-10-01 |
 | [414.114](414.114%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Rekurserledigung%20im%20Fachhochschulbereich.md) | Beschluss des Regierungsrates über die Rekurserledigung im Fachhochschulbereich |  | 2004-01-01 | 2004-01-01 |
 | [414.12](414.12%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20ab%E2%80%A6%20%28FHV%29.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Fachhochschulvereinbarung ab 2005 (FHV) |  | 2005-10-01 | 2005-10-01 |
