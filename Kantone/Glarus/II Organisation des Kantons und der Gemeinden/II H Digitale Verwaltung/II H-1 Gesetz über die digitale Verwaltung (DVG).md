@@ -4,7 +4,7 @@ nr: "II H/1"
 title: "Gesetz über die digitale Verwaltung"
 short: "DVG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-H.1"
-version_date: "2023-01-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 adopted: "2022-05-01"
 in_force_since: "2023-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (DVG)
 
-Vom 01.05.2022 (Stand 01.01.2023)
+Vom 01.05.2022 (Stand 01.01.2026)
 
 Die Landsgemeinde,
 
@@ -40,9 +40,13 @@ erlässt:
 
 <sup>1</sup> Dieses Gesetz gilt für Behörden und Träger öffentlicher Aufgaben des Kantons und der Gemeinden unabhängig von ihrer Rechtsform (Behörden).
 
-<sup>2</sup> Es gilt nicht für die gerichtlichen Behörden gemäss Gerichtsorganisationsgesetz (GOG)[^art_2-1].
+<sup>2</sup> Es gilt nicht für:
+
+- a. die gerichtlichen Behörden gemäss Gerichtsorganisationsgesetz[^art_2-1];
+- b. die öffentlich-rechtlichen Korporationen gemäss Gemeindegesetz[^art_2-2].
 
 [^art_2-1]: GS [III A/2](https://gesetze.gl.ch/data/III-A.2/de)
+[^art_2-2]: GS [II E/2](https://gesetze.gl.ch/data/II-E.2/de)
 
 ## 2. Grundsätze
 
@@ -367,3 +371,6 @@ SBE 2022 64
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 01.05.2022 | 01.01.2023 | Erlass | Erstfassung | SBE 2022 64 |
+| 04.05.2025 | 01.01.2026 | Art. 2 Abs. 2 | geändert | SBE 2025 30 |
+| 04.05.2025 | 01.01.2026 | Art. 2 Abs. 2, a. | eingefügt | SBE 2025 30 |
+| 04.05.2025 | 01.01.2026 | Art. 2 Abs. 2, b. | eingefügt | SBE 2025 30 |

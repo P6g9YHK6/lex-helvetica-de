@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III B/1/4"
 title: "Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.4"
-version_date: "2016-10-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 adopted: "1986-05-04"
 in_force_since: "1987-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland
 
-Vom 04.05.1986 (Stand 01.10.2016)
+Vom 04.05.1986 (Stand 01.01.2026)
 
 (Erlassen von der Landsgemeinde am 4. Mai 1986)
 
@@ -28,7 +28,7 @@ Vom 04.05.1986 (Stand 01.10.2016)
 
 <sup>1</sup> Der Erwerb von Wohneinheiten in Apparthotels ist bis zu 60 Prozent der auf die Wohneinheiten entfallenden Wertquoten zulässig.
 
-<sup>2</sup> Die Fremdenverkehrsorte können durch Beschluss der Gemeindeversammlung weitergehende Beschränkungen einführen. Der Gemeinderat teilt solche Beschlüsse unverzüglich dem Regierungsrat mit, welcher sie dem Bundesamt für Justiz zur Kenntnis bringt.
+<sup>2</sup> Die Fremdenverkehrsorte können weitergehende Beschränkungen einführen. Der Gemeinderat teilt solche Beschlüsse unverzüglich dem Regierungsrat mit, welcher sie dem Bundesamt für Justiz zur Kenntnis bringt.
 
 ### Art. 3 Verteilung des kantonalen Kontingents <a id="art-3"></a>
 
@@ -145,3 +145,4 @@ SBE III/1 22
 | 06.09.2016 | 01.10.2016 | Art. 12 Abs. 1 | geändert | SBE 2016 25 |
 | 06.09.2016 | 01.10.2016 | Art. A1-1 Abs. 1 | aufgehoben | SBE 2016 25 |
 | 06.09.2016 | 01.10.2016 | Art. A1-1 Abs. 2 | eingefügt | SBE 2016 25 |
+| 04.05.2025 | 01.01.2026 | Art. 2 Abs. 2 | geändert | SBE 2025 30 |
