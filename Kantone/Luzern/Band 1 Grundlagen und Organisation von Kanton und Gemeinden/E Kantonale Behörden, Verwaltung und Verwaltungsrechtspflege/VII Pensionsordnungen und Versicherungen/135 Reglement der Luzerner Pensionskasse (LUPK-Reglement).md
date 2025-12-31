@@ -4,7 +4,7 @@ nr: "135"
 title: "Reglement der Luzerner Pensionskasse"
 short: "LUPK-Reglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/135"
-version_date: "2024-01-01"
+version_date: "2026-01-01"
 type: "Reglement"
 adopted: "2013-12-12"
 in_force_since: "2014-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (LUPK-Reglement)
 
-vom 12.12.2013 (Stand 01.01.2024)
+vom 12.12.2013 (Stand 01.01.2026)
 
 ## 1 Allgemeine Bestimmungen
 
@@ -763,13 +763,13 @@ Die Umwandlungssätze für die Schattenrechnung entsprechen beim Rücktritt im R
 
 <sup>1</sup> Die Versammlung der Versicherten hat folgende Aufgaben:
 
-- a. Wahl von sechs Vorstandsmitgliedern als Arbeitnehmervertretung, vorbehältlich einer stillen Wahl gemäss Wahlreglement,
+- a. …
 - b. Stellungnahmen zu Änderungen dieses Reglements, welche wesentliche Auswirkungen auf die Rechte und Pflichten der Versicherten haben,
 - c. Antragstellung zuhanden des Vorstandes.
 
 #### Art. 60 Versammlung der Versicherten <a id="art-60"></a>
 
-<sup>1</sup> Die Versammlung der Versicherten wird einberufen für Wahlen und bei Änderungen des Reglements gemäss Art. 59b.
+<sup>1</sup> Die Versammlung der Versicherten wird einberufen bei Änderungen des Reglements gemäss Art. 59a.
 
 <sup>2</sup> Die Versammlung der Versicherten findet auf Beschluss des Vorstandes oder auf Verlangen von 5 Prozent der Versicherten statt.
 
@@ -779,7 +779,7 @@ Die Umwandlungssätze für die Schattenrechnung entsprechen beim Rücktritt im R
 
 <sup>2</sup> Die Präsidentin oder der Präsident des Vorstandes leitet in der Regel die Versammlung.
 
-<sup>3</sup> Beschlüsse bedürfen des absoluten Mehrs der Stimmen. Bei Wahlen gemäss Art. 55.2 gelten die Bestimmungen des Wahlreglements.
+<sup>3</sup> Beschlüsse bedürfen des absoluten Mehrs der Stimmen.
 
 ### 4.4 Organisationsrechtliche Stellung, Aufsicht, Kontrolle
 
@@ -933,9 +933,9 @@ G 2013 648
 
 ## Anhänge
 
-- [Anhang 1: Versicherungsplan Plus2 und Plus3 (Art. 9)](https://srl.lu.ch/api/annex_document_dictionaries/4561)
-- [Anhang 2: Tabelle für freiwillige Eintrittsleistungen (Art. 51.2a)](https://srl.lu.ch/api/annex_document_dictionaries/4562)
-- [Anhang 3: Weiter geltende Bestimmungen der Verordnung über die Luzerner Pensionskasse (Art. 70)](https://srl.lu.ch/api/annex_document_dictionaries/4563)
-- [Anhang 4: Umwandlungssätze für die Altersrente gemäss Übergangsbestimmung in § 72c Absätze 1 und 2](https://srl.lu.ch/api/annex_document_dictionaries/4564)
-- [Anhang 5: Definition der gelegentlich anfallenden Lohnbestandteile (Art. 8.1)](https://srl.lu.ch/api/annex_document_dictionaries/4565)
-- [Anhang 6: Bestimmungen zum Vorsorgeausgleich bei Scheidung (Art. 45.4)](https://srl.lu.ch/api/annex_document_dictionaries/4566)
+- [Anhang 1: Versicherungsplan Plus2 und Plus3 (Art. 9)](https://srl.lu.ch/api/annex_document_dictionaries/6785)
+- [Anhang 2: Tabelle für freiwillige Eintrittsleistungen (Art. 51.2a)](https://srl.lu.ch/api/annex_document_dictionaries/6786)
+- [Anhang 3: Weiter geltende Bestimmungen der Verordnung über die Luzerner Pensionskasse (Art. 70)](https://srl.lu.ch/api/annex_document_dictionaries/6787)
+- [Anhang 4: Umwandlungssätze für die Altersrente gemäss Übergangsbestimmung in § 72c Absätze 1 und 2](https://srl.lu.ch/api/annex_document_dictionaries/6788)
+- [Anhang 5: Definition der gelegentlich anfallenden Lohnbestandteile (Art. 8.1)](https://srl.lu.ch/api/annex_document_dictionaries/6789)
+- [Anhang 6: Bestimmungen zum Vorsorgeausgleich bei Scheidung (Art. 45.4)](https://srl.lu.ch/api/annex_document_dictionaries/6790)
