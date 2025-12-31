@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -29,4 +29,5 @@
 | [211.911](211.911%20Grossratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20BVG%E2%80%A6%20%28IVBSA%29.md) | Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin (IVBSA) |  | 2007-02-26 | 2024-10-21 ([AI 2025-38](https://ai.clex.ch/api/de/change_documents/file_dictionaries/373/pdf_file)) |
 | [211.912](211.912%20Geb%C3%BChrentarif%20der%20Ostschweizer%20BVG-%20und%20Stiftungsaufsicht.md) | Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht |  | 2011-01-01 | 2020-01-01 |
 | [211.913](211.913%20Verfahrensrechtliche%20Bestimmungen%20der%20Ostschweizer%20BVG-%20und%20Stiftungsaufsicht%20%28AVS%29.md) | Verfahrensrechtliche Bestimmungen der Ostschweizer BVG- und Stiftungsaufsicht (AVS) |  | 2011-01-01 | 2011-01-01 |
+| [211.914](211.914%20Geb%C3%BChrenreglement%20der%20BVG-%20und%20Stiftungsaufsicht%20der%20Kantone%20Z%C3%BCrich%2C%20Glarus%2C%20Schaffhausen%2C%20Appenzell%E2%80%A6.md) | Gebührenreglement der BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin |  | 2026-01-01 | 2026-01-01 ([AI 2025-43](https://ai.clex.ch/api/de/change_documents/file_dictionaries/382/pdf_file)) |
 | [211.920](211.920%20%C3%9Cbereinkommen%20zwischen%20den%20Regierungen%20der%20Kantone%20Appenzell%20A.%20Rh.%20und%20Appenzell%20I.%20Rh.%20betreffend%E2%80%A6.md) | Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und Appenzell I. Rh. betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen |  | 1941-03-24 | 1941-03-24 |
