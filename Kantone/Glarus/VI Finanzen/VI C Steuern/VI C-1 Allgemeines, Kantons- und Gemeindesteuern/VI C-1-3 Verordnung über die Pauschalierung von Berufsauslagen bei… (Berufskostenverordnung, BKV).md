@@ -4,7 +4,7 @@ nr: "VI C/1/3"
 title: "Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit"
 short: "Berufskostenverordnung, BKV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.3"
-version_date: "2016-09-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2000-11-21"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Berufskostenverordnung, BKV)
 
-Vom 21.11.2000 (Stand 01.09.2016)
+Vom 21.11.2000 (Stand 01.01.2026)
 
 Der Regierungsrat,
 
@@ -104,7 +104,7 @@ verordnet:
 |---|---|---|
 | Fahrräder, Motorfahrräder, Motorräder mit gelbem Kontrollschild | im Jahr | 700 Fr. |
 | Motorräder mit weissem Kontrollschild | pro Fahrkilometer | 0.40 Fr. |
-| Autos | pro Fahrkilometer | 0.70 Fr. |
+| Autos | pro Fahrkilometer | 0.75 Fr. |
 
 ### Art. A1-2 Mehrkosten für Verpflegung
 
@@ -143,3 +143,4 @@ verordnet:
 | 25.11.2014 | 01.01.2015 | Art. A1-4 | eingefügt | SBE 2014 66 |
 | 30.08.2016 | 01.09.2016 | Erlasstitel | geändert | SBE 2016 24 |
 | 30.08.2016 | 01.09.2016 | Art. 7 | aufgehoben | SBE 2016 24 |
+| 30.09.2025 | 01.01.2026 | Art. A1-1 Abs. 1, Tabelle, "Autos" / "Pauschale" | geändert | SBE 2025 35 |
