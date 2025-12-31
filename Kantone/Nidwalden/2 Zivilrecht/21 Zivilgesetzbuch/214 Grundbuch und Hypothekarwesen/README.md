@@ -13,5 +13,5 @@
 | [214.2](214.2%20Gesetz%20%C3%BCber%20Geoinformation%20%28Kantonales%20Geoinformationsgesetz%2C%20kGeoIG%29.md) | Gesetz über Geoinformation | Kantonales Geoinformationsgesetz, kGeoIG | 1999-01-01 | 2016-01-01 |
 | [214.21](214.21%20Vollzugsverordnung%20zum%20kantonalen%20Geoinformationsgesetz.md) | Vollzugsverordnung zum kantonalen Geoinformationsgesetz | Kantonale Geoinformationsverordnung, kGeoIV | 2012-12-01 | 2024-01-01 |
 | [214.22](214.22%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Nutzung%20des%20Geoinformationssystems%20%28GIS-Geb%C3%BChrentarif%29.md) | Gebührentarif für die Nutzung des Geoinformationssystems | GIS-Gebührentarif | 2012-11-01 | 2012-11-01 |
-| [214.222](214.222%20Reglement%20%C3%BCber%20das%20Meldewesen%20der%20amtlichen%20Vermessung.md) | Reglement über das Meldewesen der amtlichen Vermessung |  | 1996-11-25 | 2020-01-01 |
+| [214.222](214.222%20Reglement%20%C3%BCber%20das%20Meldewesen%20der%20amtlichen%20Vermessung.md) | Reglement über das Meldewesen der amtlichen Vermessung |  | 1996-11-25 | 2026-01-01 ([NW 2025-054](https://gesetze.nw.ch/api/de/change_documents/file_dictionaries/252/pdf_file)) |
 | [214.3](214.3%20Hypothekar-Gesetz.md) | Hypothekar-Gesetz |  | 1900-04-29 | 1987-01-01 |
