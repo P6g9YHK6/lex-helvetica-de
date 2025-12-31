@@ -4,7 +4,7 @@ nr: "IV B/4/3"
 title: "Reglement über den Bildungsgang Fachmittelschule der Kantonsschule Glarus"
 short: "Reglement Fachmittelschule, RFMS"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.4.3"
-version_date: "2025-01-01"
+version_date: "2026-01-01"
 type: "Reglement"
 adopted: "2020-06-12"
 in_force_since: "2020-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Reglement Fachmittelschule, RFMS)
 
-Vom 12.06.2020 (Stand 01.01.2025)
+Vom 12.06.2020 (Stand 01.01.2026)
 
 Der Kantonsschulrat,
 
@@ -55,13 +55,13 @@ erlässt:
 
 <sup>4</sup> Die Schulleitung erlässt eine Weisung zur Aufnahmeprüfung, in welcher sie insbesondere Anmeldung, Durchführung und Bestehen der Prüfung regelt.
 
-<sup>5</sup> Bei Lernenden von ausserkantonalen Schulen zählen die Beurteilungen durch die abgebende Schule bei der Aufnahmeprüfung nicht.
+<sup>5</sup> …
 
 <sup>6</sup> Für ausserkantonale Lernende wird eine Prüfungsgebühr erhoben.
 
 ### Art. 5 Ausserordentliche Aufnahme <a id="art-5"></a>
 
-<sup>1</sup> Lernende aus ausserkantonalen, staatlich anerkannten Mittelschulen werden gemäss ihrem Promotionsstand in die Fachmittelschule aufgenommen.
+<sup>1</sup> Lernende aus ausserkantonalen, staatlich anerkannten Mittelschulen können gemäss ihrem Promotionsstand in die Fachmittelschule aufgenommen werden.
 
 <sup>2</sup> Die Schulleitung kann einer Aufnahme auch zustimmen, wenn eine gleichwertige Vorbildung nachgewiesen ist.
 
@@ -166,11 +166,11 @@ erlässt:
 
 ### Art. 14 Promotionsrhythmus <a id="art-14"></a>
 
-<sup>1</sup> Die Promotionen fallen für die ersten und zweiten Klassen auf das Ende des Schuljahres.
+<sup>1</sup> Die Promotionstermine fallen für die ersten und zweiten Klassen auf das Ende des Schuljahres.
 
 <sup>2</sup> Lernende der ersten und zweiten Klassen, welche die Promotionsbedingungen nicht erfüllen, werden nicht promoviert.
 
-<sup>3</sup> Für die dritte Klasse gibt es keine Promotionsentscheide, sondern die Abschlussprüfung
+<sup>3</sup> Für die dritte Klasse gibt es keine Promotionsentscheide, sondern die Abschlussprüfung.
 
 ### Art. 15 Repetition <a id="art-15"></a>
 
