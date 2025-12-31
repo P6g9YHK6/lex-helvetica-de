@@ -4,7 +4,7 @@ nr: "800"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://srl.lu.ch/app/de/texts_of_law/800"
-version_date: "2021-09-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 adopted: "2005-09-13"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GesG)
 
-vom 13.09.2005 (Stand 01.09.2021)
+vom 13.09.2005 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -117,7 +117,7 @@ beschliesst:
 
 #### § 15 Lebensmittelkontrolle <a id="art-15"></a>
 
-<sup>1</sup> Der Regierungsrat kann den Gemeinden durch Verordnung einzelne Aufgaben und Befugnisse der Lebensmittelkontrolle, insbesondere die Wahl und die Entschädigung der Lebensmittelkontrolleurinnen und -kontrolleure sowie der Fleischkontrolleurinnen und -kontrolleure, übertragen.
+<sup>1</sup> Der Regierungsrat kann den Gemeinden durch Verordnung einzelne Aufgaben und Befugnisse der Lebensmittelkontrolle, insbesondere die Anstellung und die Entschädigung der Lebensmittelkontrolleurinnen und -kontrolleure sowie der Fleischkontrolleurinnen und -kontrolleure, übertragen.
 
 ## 3 Berufe im Gesundheitswesen
 
@@ -794,3 +794,4 @@ K 2005 2263 | G 2005 445
 | 26.10.2020 | 01.01.2021 | § 61a | eingefügt | G 2021-004 |
 | 26.10.2020 | 01.01.2021 | § 64a | eingefügt | G 2021-004 |
 | 10.05.2021 | 01.09.2021 | § 53h Abs. 4 | geändert | G 2021-054 |
+| 20.10.2025 | 01.01.2026 | § 15 Abs. 1 | geändert | G 2026-004 |
