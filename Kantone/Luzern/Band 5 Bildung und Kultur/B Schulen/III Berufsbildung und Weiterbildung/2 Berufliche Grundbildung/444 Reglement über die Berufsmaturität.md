@@ -3,7 +3,7 @@ canton: "LU"
 nr: "444"
 title: "Reglement über die Berufsmaturität"
 link: "https://srl.lu.ch/app/de/texts_of_law/444"
-version_date: "2024-08-01"
+version_date: "2026-01-01"
 type: "Reglement"
 adopted: "2013-07-02"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über die Berufsmaturität
 
-vom 02.07.2013 (Stand 01.08.2024)
+vom 02.07.2013 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -84,7 +84,7 @@ beschliesst:
 
 ### § 9 Expertinnen und Experten <a id="art-9"></a>
 
-<sup>1</sup> Die Expertinnen und Experten sind von der Dienststelle Berufs- und Weiterbildung gewählte externe Fachleute.
+<sup>1</sup> Die Expertinnen und Experten sind von der Dienststelle Berufs- und Weiterbildung bestimmte externe Fachleute.
 
 <sup>2</sup> Sie begutachten die schriftlichen und überwachen den ordnungsgemässen Verlauf der mündlichen und der praktischen Berufsmaturitätsprüfungen.
 
