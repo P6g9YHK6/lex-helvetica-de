@@ -4,7 +4,7 @@ nr: "161"
 title: "Gesetz über die politischen Rechte"
 short: "GPR"
 link: "https://www.lexfind.ch/fe/de/tol/22647"
-version_date: "2025-07-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 in_force_since: "2005-04-01"
 source_format: "pdf"
@@ -153,7 +153,7 @@ a. der Regierungsrat für kantonale Wahlen und Abstimmungen,
 
 b. der Bezirksrat für Wahlen im Bezirk,
 
-c.<sup>21</sup> der Gemeindevorstand<sup>34</sup> der Sitzgemeinde eines Zweckverbandes, eines Notariatskreises oder eines Betreibungskreises bei Wahlen und Abstimmungen in dessen Gebiet,
+c.<sup>53</sup> der Gemeindevorstand der Sitzgemeinde eines Zweckverbands, eines Notariatskreises, eines Friedensrichterkreises oder eines Betreibungskreises bei Wahlen und Abstimmungen in dessen Gebiet,
 
 d. der Gemeindevorstand<sup>34</sup> für Wahlen und Abstimmungen in der Gemeinde.
 
@@ -164,6 +164,8 @@ d. der Gemeindevorstand<sup>34</sup> für Wahlen und Abstimmungen in der Gemeind
 § 13.<sup>51</sup>
 
 ##### Gemeindewahlbüro
+
+##### a. Im Allgemeinen
 
 ###### § 14. <a id="art-14"></a>
 
@@ -644,9 +646,13 @@ Bei Mehrheitswahlen wird ein Vorverfahren durchgeführt.
 
 ##### b. Voraussetzungen und Erklärung der Wahl
 
-###### § 54.<sup>50</sup> <a id="art-54"></a>
+###### § 54. <a id="art-54"></a>
 
-<sup>1</sup> Die stille Wahl ist möglich bei Wahlen gemäss § 39 lit. b und c.
+<sup>1</sup> Die stille Wahl ist möglich bei Wahlen gemäss<sup>53</sup>
+
+a. § 39 lit. b und c,
+
+b. § 40 lit. a Ziff. 5, wenn sich mehrere Gemeinden zu einem Friedensrichterkreis zusammengeschlossen haben.
 
 <sup>2</sup> Sie ist möglich bei Gemeindewahlen, soweit die Gemeindeordnung die stille Wahl vorsieht.
 
@@ -692,6 +698,8 @@ Die Verordnung regelt, mit welchen Angaben die Namen auf den Wahlvorschlägen, d
 
 ##### Anordnung
 
+##### a. Zuständigkeit, Inhalt und Veröffentlichung
+
 ###### § 57.<sup>50</sup> <a id="art-57"></a>
 
 <sup>1</sup> Wahlen und Abstimmungen an der Urne werden von der wahlleitenden Behörde angeordnet.
@@ -736,7 +744,7 @@ a. ab endgültiger Verabschiedung einer Vorlage durch den Kantonsrat, wenn diese
 
 b. ab Feststellung des Zustandekommens eines fakultativen Referendums.
 
-. . .<sup>31</sup> c.
+c. . . .<sup>31</sup>
 
 <sup>2</sup> Wird eine Vorlage angefochten, legt der Regierungsrat das Datum frühestens nach dem rechtskräftigen Abschluss des Verfahrens fest.
 
@@ -1207,7 +1215,7 @@ Die Direktion prüft die Wahlvorschläge gemäss § 52.
 
 <sup>1</sup> Die bereinigten Wahlvorschläge heissen Listen.
 
-<sup>2</sup> Listen, die in der laufenden Amtsdauer im Rat vertreten sind, erhalten Listennummern in der Reihenfolge der bei der letzten Wahl im Kanton erhaltenen Parteistimmen, beginnend mit der Liste mit den meisten Parteistimmen.<sup>50</sup>
+<sup>2</sup> Listen, die in der laufenden Amtsdauer im Rat vertreten sind, erhalten Listennummern in der Reihenfolge der bei der letzten Wahl im Kanton erreichten Wählerzahl gemäss § 103, beginnend mit der Liste mit der höchsten Wählerzahl.<sup>54</sup>
 
 <sup>3</sup> Den übrigen Listen wird unter Aufsicht der Vorsteherin oder des Vorstehers der Direktion durch Losentscheid eine Listennummer zugewiesen. Listen aus verschiedenen Wahlkreisen, aber mit gleicher Bezeichnung, erhalten dieselbe Listennummer.
 
@@ -1305,9 +1313,7 @@ c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
 
 <sup>3</sup> Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn entweder<sup>47</sup>
 
-a. wenigstens eine ihrer Listen mindestens 5% aller Parteistimmen des betreffenden Wahlkreises erhalten hat oder
-
-b. ihre Listen zusammen mindestens 3% aller Parteistimmen im ganzen Kanton erhalten haben.
+a. wenigstens eine ihrer Listen mindestens 5% aller Parteistimmen des betreffenden Wahlkreises erhalten hat oder b.<sup>54</sup> ihre Wählerzahl gemäss § 103 mindestens 3% der Wählerzahlen aller Listengruppen im ganzen Kanton entspricht.
 
 #### c. Oberzuteilung auf die Listengruppen
 
@@ -1383,7 +1389,7 @@ Auf die konstituierende Sitzung des Kantonsrates hin stellt der Regierungsrat Be
 
 <sup>2</sup> Listen, die in der laufenden Amtsdauer im Nationalrat vertreten sind, erhalten Listennummern in der Reihenfolge der bei der letzten Wahl erhaltenen Parteistimmen im Kanton, beginnend mit der Liste mit den meisten Parteistimmen.
 
-<sup>3</sup> Listen, die in der laufenden Amtsdauer nicht im Nationalrat, aber im Kantonsrat vertreten sind, erhalten die nachfolgenden Listennummern in der Reihenfolge der bei der letzten Kantonsratswahl erhaltenen Parteistimmen.
+<sup>3</sup> Listen, die in der laufenden Amtsdauer nicht im Nationalrat, aber im Kantonsrat vertreten sind, erhalten die nachfolgenden Listennummern in der Reihenfolge der bei der letzten Kantonsratswahl erreichten Wählerzahl gemäss § 103.<sup>54</sup>
 
 <sup>4</sup> Listen, die nicht unter Abs. 2 oder 3 fallen und die in einer Unterlistenverbindung mit einer Liste stehen, die in der laufenden Amtszeit im Nationalrat vertreten ist, erhalten die nachfolgenden Listennummern in der Reihenfolge der bei der letzten Nationalratswahl erhaltenen Parteistimmen.
 
@@ -2203,3 +2209,7 @@ Im Zeitpunkt des Inkrafttretens der Änderung vom 30. November 2020 gewählte Mi
 <sup>51</sup> Aufgehoben durch G vom 9. Mai 2022 (OS 77, 403; ABl 2021-07-16). In Kraft seit 1. Oktober 2022.
 
 <sup>52</sup> Eingefügt durch Gesetz über die Anpassung der Wählbarkeitsvoraussetzungen für die obersten kantonalen Gerichte vom 25. September 2023 (OS 79, 217). In Kraft seit 1. Juli 2025.
+
+<sup>53</sup> Fassung gemäss G vom 12. Mai 2025 (OS 80, 289; ABl 2023-11-10). In Kraft seit 1. Januar 2026.
+
+<sup>54</sup> Fassung gemäss G vom 30. Juni 2025 (OS 80, 292; ABl 2024-04-12). In Kraft seit 1. Januar 2026.
