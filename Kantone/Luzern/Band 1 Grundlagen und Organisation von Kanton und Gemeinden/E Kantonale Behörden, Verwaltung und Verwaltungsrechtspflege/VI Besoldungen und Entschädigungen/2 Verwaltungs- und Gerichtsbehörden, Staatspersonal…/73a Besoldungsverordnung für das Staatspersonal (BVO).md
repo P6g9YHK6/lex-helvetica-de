@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2025-07-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BVO)
 
-vom 24.09.2002 (Stand 01.07.2025)
+vom 24.09.2002 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -178,7 +178,7 @@ beschliesst:
 
 <sup>2</sup> Die Anerkennung ist ereignisgebunden und kann zu einem beliebigen Zeitpunkt gewährt werden.
 
-## 3 Sozialzulagen
+## 3 Sozialzulagen und Soziallohn
 
 ### § 15 Besondere Sozialzulage <a id="art-15"></a>
 
@@ -193,6 +193,12 @@ beschliesst:
 <sup>5</sup> Die Angestellten haben der zuständigen Behörde alle Tatsachen zu melden, die ihren Anspruch auf die besondere Sozialzulage beeinflussen.
 
 [^art_15-1]: SR [836.2](https://db.clex.ch/link/Bund/836.2/de)
+
+### § 15a Soziallohn <a id="art-15a"></a>
+
+<sup>1</sup> Praktikantinnen und Praktikanten, Polizeiaspirantinnen und -aspiranten sowie Lernende, die Anspruch auf die besondere Sozialzulage nach § 15 haben und das soziale Existenzminimum gemäss den Richtlinien der Schweizerischen Konferenz für Sozialhilfe (SKOS) nicht erreichen, können einen monatlichen Soziallohn beantragen.
+
+<sup>2</sup> Die Höhe des Soziallohns berechnet sich im Einzelfall nach der tatsächlichen Unterschreitung des sozialen Existenzminimums gemäss den SKOS-Richtlinien und hängt vom Beschäftigungsgrad ab. Bei einem Vollpensum beträgt der Soziallohn maximal 650 Franken pro Monat.
 
 ## 4 Vergütungen
 
@@ -282,9 +288,11 @@ beschliesst:
 - d) Mofas · Fr. –.25/km
 - e) Velos · Fr. 5.– pro Einsatz
 
-<sup>3</sup> Kosten für den Arbeitsweg und Parkgebühren am Arbeitsort werden nicht vergütet. Bei einer Dienstreise ist nur die kürzestmögliche Wegstrecke anrechenbar. Parkkosten, die auf einer Dienstreise anfallen, werden vergütet. Für die Privatfahrzeuge auf Dienstreisen besteht eine vom Kanton abgeschlossene Vollkaskoversicherung.
+<sup>3</sup> Kosten für den Arbeitsweg und Parkgebühren am Arbeitsort werden nicht vergütet. Bei einer Dienstreise ist nur die kürzestmögliche Wegstrecke anrechenbar. Parkkosten, die auf einer Dienstreise anfallen, werden vergütet.
 
 <sup>4</sup> Muss das Privatfahrzeug regelmässig für Dienstreisen mitgebracht werden, kann die zuständige Behörde in begründeten Fällen für die Kosten des Arbeitsweges und die Parkkosten eine pauschale Entschädigung zusprechen.
+
+<sup>5</sup> Schäden, die während einer Dienstreise mit einem Privatfahrzeug eintreten, sind über die Versicherungen der Fahrzeughalterin oder des Fahrzeughalters abzuwickeln. Allfällige nicht versicherte Kosten hat die zuständige Behörde zu vergüten.
 
 ### § 25 Ersatz der Kosten für auswärtige Verpflegung <a id="art-25"></a>
 
@@ -418,12 +426,12 @@ G 2002 379
 
 ## Anhänge
 
-- [Anhang 1: Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/5261)
-- [Anhang 2: Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/5262)
-- [Anhang 2a: Einreihung der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des Kantons](https://srl.lu.ch/api/annex_document_dictionaries/5263)
-- [Anhang 3: Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz sowie Stundenlöhne gemäss § 3 der Besoldungsordnung](https://srl.lu.ch/api/annex_document_dictionaries/5264)
+- [Anhang 1: Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/6298)
+- [Anhang 2: Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/6299)
+- [Anhang 2a: Einreihung der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des Kantons](https://srl.lu.ch/api/annex_document_dictionaries/6300)
+- [Anhang 3: Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz sowie Stundenlöhne gemäss § 3 der Besoldungsordnung](https://srl.lu.ch/api/annex_document_dictionaries/6301)
 - [Anhang 4: Ausser Kraft](#)
-- [Anhang 5: Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung](https://srl.lu.ch/api/annex_document_dictionaries/5266)
+- [Anhang 5: Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung](https://srl.lu.ch/api/annex_document_dictionaries/6303)
 - [Anhang 6: Ausser Kraft](#)
 
 ## Änderungstabelle - nach Beschlussdatum
@@ -505,3 +513,7 @@ G 2002 379
 | 10.12.2024 | 01.01.2025 | § 24 Abs. 2, a) | geändert | G 2024-099 |
 | 10.12.2024 | 01.01.2025 | § 25 Abs. 1 | geändert | G 2024-099 |
 | 18.02.2025 | 01.07.2025 | § 20a | eingefügt | G 2025-025 |
+| 18.11.2025 | 01.01.2026 | Titel 3 | geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 15a | eingefügt | G 2025-084 |
+| 16.12.2025 | 01.01.2026 | § 24 Abs. 3 | geändert | G 2025-103 |
+| 16.12.2025 | 01.01.2026 | § 24 Abs. 5 | eingefügt | G 2025-103 |
