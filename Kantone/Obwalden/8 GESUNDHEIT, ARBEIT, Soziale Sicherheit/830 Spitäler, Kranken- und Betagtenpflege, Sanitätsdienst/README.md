@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [830.1](830.1%20Spitalgesetz.md) | Spitalgesetz | SpitalG | 2026-01-01 | 2026-01-01 ([OW OGS 2025, 021a](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4584/pdf_file)) |
 | [830.110](830.110%20Organisations-%20und%20Gesch%C3%A4ftsreglement%20des%20Kantonsspitals%20Obwalden.md) | Organisations- und Geschäftsreglement des Kantonsspitals Obwalden |  | 2018-01-01 | 2018-01-01 ([OW OGS 2017, 068 - ABl 2017, 2043](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4181/pdf_file)) |
 | [830.111](830.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20F%C3%BChrung%20des%20Kantonsspitals.md) | Ausführungsbestimmungen über die Führung des Kantonsspitals |  | 2004-01-01 | 2020-03-01 |
 | [830.112](830.112%20Reglement%20%C3%BCber%20die%20Taxen%20des%20Kantonsspitals%20f%C3%BCr%20die%20station%C3%A4re%20und%20ambulante%E2%80%A6%20%28Taxordnung%20Kantonsspital%29.md) | Reglement über die Taxen des Kantonsspitals für die stationäre und ambulante Behandlung von Patientinnen und Patienten sowie den Rettungsdienst | Taxordnung Kantonsspital | 2020-07-01 | 2023-06-01 ([OW OGS 2023, 012 - ABl 2023, 756](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4471/pdf_file)) |
