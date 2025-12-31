@@ -4,7 +4,7 @@ nr: "611"
 title: "Verordnung über den Finanzausgleich"
 short: "FAV"
 link: "https://srl.lu.ch/app/de/texts_of_law/611"
-version_date: "2025-06-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2002-12-03"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FAV)
 
-vom 03.12.2002 (Stand 01.06.2025)
+vom 03.12.2002 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -166,7 +166,7 @@ beschliesst:
 - a. beim Finanzdepartement für Sonderbeiträge an eine einzelne Gemeinde,
 - b. beim Justiz- und Sicherheitsdepartement für Beiträge an Gemeindefusionen und für Beiträge für die Zusammenarbeit von Gemeinden.
 
-<sup>2</sup> Das zuständige Departement prüft die Gesuche unter Mitwirkung des andern Departementes gemäss Absatz 1 und unterbreitet sie dem Regierungsrat zum Entscheid.
+<sup>2</sup> Das zuständige Departement prüft die Gesuche unter Mitwirkung des andern Departementes gemäss Absatz 1 und unterbreitet sie dem Regierungsrat zum Entscheid, soweit es nicht selber zum Entscheid befugt ist.
 
 #### § 12 Sonderbeiträge an einzelne Gemeinden <a id="art-12"></a>
 
@@ -184,7 +184,7 @@ beschliesst:
 
 <sup>3</sup> Anrechenbar sind die direkten Kosten, die den Gemeinden durch die Planung und die Umsetzung des beitragsberechtigten Projekts entstehen. Nicht anrechenbar sind insbesondere Betriebskosten, Kosten, die auch ohne das Projekt auf Dauer anfallen würden, sowie Projektkosten, die das unbedingt notwendige Mass überschreiten.
 
-<sup>4</sup> Bei der Prüfung von Gesuchen ist der Verband Luzerner Gemeinden anzuhören.
+<sup>4</sup> …
 
 ## 5 Mitwirkung der Gemeinden
 
@@ -258,9 +258,9 @@ G 2002 558
 
 ## Anhänge
 
-- [Anhang 1: Mindestausstattung (§ 4 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/5734)
-- [Anhang 2: Topografischer Lastenausgleich (§ 5)](https://srl.lu.ch/api/annex_document_dictionaries/5735)
-- [Anhang 3: Bildungslastenausgleich (§ 6)](https://srl.lu.ch/api/annex_document_dictionaries/5736)
-- [Anhang 4: Lasten aus der Bevölkerungszusammensetzung (§ 7)](https://srl.lu.ch/api/annex_document_dictionaries/5737)
-- [Anhang 5: Infrastrukturlastenausgleich (§ 8)](https://srl.lu.ch/api/annex_document_dictionaries/5738)
-- [Anhang 6: Berechnung der Nettovermögenserträge (§ 3 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/5739)
+- [Anhang 1: Mindestausstattung (§ 4 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/6819)
+- [Anhang 2: Topografischer Lastenausgleich (§ 5)](https://srl.lu.ch/api/annex_document_dictionaries/6820)
+- [Anhang 3: Bildungslastenausgleich (§ 6)](https://srl.lu.ch/api/annex_document_dictionaries/6821)
+- [Anhang 4: Lasten aus der Bevölkerungszusammensetzung (§ 7)](https://srl.lu.ch/api/annex_document_dictionaries/6822)
+- [Anhang 5: Infrastrukturlastenausgleich (§ 8)](https://srl.lu.ch/api/annex_document_dictionaries/6823)
+- [Anhang 6: Berechnung der Nettovermögenserträge (§ 3 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/6824)
