@@ -4,7 +4,7 @@ nr: "865c"
 title: "Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 short: "Kantonale Zulassungsverordnung, VZL"
 link: "https://srl.lu.ch/app/de/texts_of_law/865c"
-version_date: "2023-07-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2021-11-30"
 in_force_since: "2007-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Zulassungsverordnung, VZL)
 
-vom 30.11.2021 (Stand 01.07.2023)
+vom 30.11.2021 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -60,15 +60,17 @@ beschliesst:
 
 <sup>2</sup> Bei Ärztinnen und Ärzten bezieht sich die Bestätigung immer auf eine Tätigkeit für eine bestimmte ambulante ärztliche Einrichtung.
 
+<sup>3</sup> Die §§ 3–6 dieser Verordnung gelten für die Bestätigung sinngemäss.
+
 ### § 3 Zulassungsvoraussetzungen <a id="art-3"></a>
 
-<sup>1</sup> Eine Zulassung oder Bestätigung erhält, wer die geltenden Zulassungsvoraussetzungen gemäss dem Krankenversicherungsrecht des Bundes erfüllt.
+<sup>1</sup> Eine Zulassung erhält, wer die geltenden Zulassungsvoraussetzungen gemäss dem Krankenversicherungsrecht des Bundes erfüllt.
 
 <sup>2</sup> Vorbehalten bleibt die Beschränkung der Anzahl Ärztinnen und Ärzte, die im ambulanten Bereich tätig sein dürfen, auf eine Höchstzahl gemäss § 7.
 
 ### § 4 Gesuch <a id="art-4"></a>
 
-<sup>1</sup> Das Gesuch um eine Zulassung oder um eine Bestätigung ist der Dienststelle Gesundheit und Sport einzureichen.
+<sup>1</sup> Das Gesuch um eine Zulassung ist der Dienststelle Gesundheit und Sport einzureichen.
 
 <sup>2</sup> Dem Gesuch beizufügen sind die Nachweise über das Erfüllen der Zulassungsvoraussetzungen.
 
@@ -85,7 +87,7 @@ beschliesst:
 - c. der schriftlichen Verzichtserklärung des Inhabers oder der Inhaberin oder
 - d. dem Erlöschen der Berufsausübungs- oder Betriebsbewilligung.
 
-<sup>2</sup> Sie verfällt, wenn der Inhaber oder die Inhaberin nicht innert sechs Monaten nach der Erteilung von ihr Gebrauch macht.
+<sup>2</sup> Bei Ärztinnen und Ärzten verfällt die Zulassung, wenn der Inhaber oder die Inhaberin nicht innert zwölf Monaten nach der Erteilung von ihr Gebrauch macht.
 
 ## 3 Beschränkung der Anzahl Ärztinnen und Ärzte, die im ambulanten Bereich Leistungen erbringen
 
@@ -127,4 +129,4 @@ G 2021-084
 
 ## Anhänge
 
-- [Anhang 1: Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich](https://srl.lu.ch/api/annex_document_dictionaries/4250)
+- [Anhang 1: Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich](https://srl.lu.ch/api/annex_document_dictionaries/6176)
