@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII E/1/2/1"
 title: "Verordnung über den Vollzug der Energiegesetzgebung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.2.1"
-version_date: "2023-01-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2001-09-04"
 in_force_since: "2010-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug der Energiegesetzgebung
 
-Vom 04.09.2001 (Stand 01.01.2023)
+Vom 04.09.2001 (Stand 01.01.2026)
 
 Der Regierungsrat,
 
@@ -362,6 +362,24 @@ verordnet:
 
 <sup>1</sup> Die aufgrund einer Verbrauchsanalyse zu realisierenden Massnahmen sind für Grossverbraucher zumutbar, wenn sie dem Stand der Technik entsprechen sowie über die Nutzungsdauer der Investition wirtschaftlich und nicht mit wesentlichen betrieblichen Nachteilen verbunden sind.
 
+### Art. 11d Befreiung von den Bewilligungsgebühren bei förderungswürdigen Anlagen <a id="art-11d"></a>
+
+<sup>1</sup> Gemäss Artikel 26 Absatz 5 der Verordnung zum Energiegesetz von den Bewilligungsgebühren befreit sind Anlagen zur Wärmegewinnung, die:
+
+- a. massgeblich zur Versorgung von in der kommunalen Energieplanung ausgewiesenen Prioritätsgebieten für Fernwärme beitragen; und
+- b. im Jahresmittel zu mehr als 75 Prozent mit Wärme aus erneuerbaren Energien betrieben werden.
+
+<sup>2</sup> Für weitere Anlagen zur Wärme- oder Kältegewinnung kann im Einzelfall eine ganze oder teilweise Befreiung von den Bewilligungsgebühren erfolgen, wenn an ihnen ein öffentliches Interesse besteht.
+
+### Art. 11e Befreiung von der jährlichen Abgabe <a id="art-11e"></a>
+
+<sup>1</sup> Gemäss Artikel 6 Absatz 1a des Energiegesetzes von der jährlichen Abgabe befreit sind:
+
+- a. nicht-freistehende Fotovoltaikanlagen an oder auf Gebäuden und Infrastrukturanlagen (bspw. Parkplätzen, Lärmschutzwänden, Staumauern, Lawinenverbauungen);
+- b. freistehende Fotovoltaikanlagen, die für die Winterstromproduktion optimiert sind.
+
+<sup>2</sup> Für weitere Anlagen der Alternativenergie und Betriebe mit grosser volkswirtschaftlicher oder kommunaler Bedeutung kann im Einzelfall eine ganze oder teilweise Befreiung von der jährlichen Abgabe erfolgen, wenn an ihnen ein öffentliches Interesse besteht.
+
 ## 6 Schlussbestimmungen
 
 ### Art. 12 Aufhebung bisherigen Rechts <a id="art-12"></a>
@@ -387,11 +405,11 @@ SBE VIII/3 131
 ## Anhänge
 
 - [Anhang 1: Ausser Kraft](#)
-- [Anhang 2: Einzelbauteilgrenzwerte bei Neubauten und neuen Bauteilen (Artikel 3 Absatz 2)](https://gesetze.gl.ch/api/annex_document_dictionaries/391)
-- [Anhang 3: Einzelbauteilgrenzwerte bei Umbauten und Umnutzungen (Artikel 3 Absatz 2)](https://gesetze.gl.ch/api/annex_document_dictionaries/392)
-- [Anhang 4: Grenzwerte für den Heizwärmebedarf pro Jahr von Neubauten, Umbauten und Umnutzungen (Artikel 2 Absatz 2)](https://gesetze.gl.ch/api/annex_document_dictionaries/393)
-- [Anhang 4a: Grenzwerte für den gewichteten Energiebedarf in Neubauten (Artikel 5a Absatz 1)](https://gesetze.gl.ch/api/annex_document_dictionaries/402)
-- [Anhang 4b: Standardlösungskombinationen (Artikel 5c Absatz 1)](https://gesetze.gl.ch/api/annex_document_dictionaries/403)
-- [Anhang 5: Minimale Dämmstärken bei Verteilleitungen der Heizung sowie bei Warmwasserleitungen (Artikel 7a Absatz 1)](https://gesetze.gl.ch/api/annex_document_dictionaries/394)
-- [Anhang 6: Minimale UR-Werte für erdverlegte Leitungen (Artikel 7a Absatz 3)](https://gesetze.gl.ch/api/annex_document_dictionaries/395)
+- [Anhang 2: Einzelbauteilgrenzwerte bei Neubauten und neuen Bauteilen (Artikel 3 Absatz 2)](https://gesetze.gl.ch/api/annex_document_dictionaries/524)
+- [Anhang 3: Einzelbauteilgrenzwerte bei Umbauten und Umnutzungen (Artikel 3 Absatz 2)](https://gesetze.gl.ch/api/annex_document_dictionaries/525)
+- [Anhang 4: Grenzwerte für den Heizwärmebedarf pro Jahr von Neubauten, Umbauten und Umnutzungen (Artikel 2 Absatz 2)](https://gesetze.gl.ch/api/annex_document_dictionaries/526)
+- [Anhang 4a: Grenzwerte für den gewichteten Energiebedarf in Neubauten (Artikel 5a Absatz 1)](https://gesetze.gl.ch/api/annex_document_dictionaries/527)
+- [Anhang 4b: Standardlösungskombinationen (Artikel 5c Absatz 1)](https://gesetze.gl.ch/api/annex_document_dictionaries/528)
+- [Anhang 5: Minimale Dämmstärken bei Verteilleitungen der Heizung sowie bei Warmwasserleitungen (Artikel 7a Absatz 1)](https://gesetze.gl.ch/api/annex_document_dictionaries/529)
+- [Anhang 6: Minimale UR-Werte für erdverlegte Leitungen (Artikel 7a Absatz 3)](https://gesetze.gl.ch/api/annex_document_dictionaries/530)
 - [Anhang 7: Ausser Kraft](#)
