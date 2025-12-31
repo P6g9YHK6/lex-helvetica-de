@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [33](33%20Strafregister/) | Strafregister | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="33%20Strafregister/331.101%20Verordnung%20%C3%BCber%20das%20Strafregister.md">331.101</a> Verordnung über das Strafregister</details> |
 | [34](34%20Strafvollzug/) | Strafvollzug | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="34%20Strafvollzug/341.101%20Justizvollzugsverordnung%20%28JVV%29.md">341.101</a> Justizvollzugsverordnung<br>📄 <a href="34%20Strafvollzug/341.202%20Hausordnung%20f%C3%BCr%20das%20kantonale%20Gef%C3%A4ngnis.md">341.202</a> Hausordnung für das kantonale Gefängnis<br>📄 <a href="34%20Strafvollzug/343.110%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md">343.110</a> Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen<br>📄 <a href="34%20Strafvollzug/343.120%20Beschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%E2%80%A6.md">343.120</a> Beschluss über den Beitritt zum Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen<br>📄 <a href="34%20Strafvollzug/343.130%20Vereinbarung%20%C3%BCber%20das%20Rehabilitationszentrum%20f%C3%BCr%20Drogenabh%C3%A4ngige%20Lutzenberg%20%28Drogenheim%29.md">343.130</a> Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim)</details> |
 | [35](35%20Rechtshilfe%20und%20Polizei/) | Rechtshilfe und Polizei | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="35%20Rechtshilfe%20und%20Polizei/354%20Polizei/">354</a> Polizei (14)</details> |
-| [36](36%20Opferhilfe/) | Opferhilfe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="36%20Opferhilfe/360.101%20Kantonale%20Verordnung%20%C3%BCber%20die%20Opferhilfe%20%28KOHV%29.md">360.101</a> Kantonale Verordnung über die Opferhilfe</details> |
+| [36](36%20Opferhilfe/) | Opferhilfe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="36%20Opferhilfe/360.100%20Gesetz%20%C3%BCber%20den%20Solidarit%C3%A4tsbeitrag%20an%20Opfer%20von%20f%C3%BCrsorgerischen%20Zwangsmassnahmen%E2%80%A6%20%28GSO%29.md">360.100</a> Gesetz über den Solidaritätsbeitrag an Opfer von fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 und an Betroffene von Medikamentenversuchen in der psychiatrischen Klinik Breitenau zwischen 1950 und 1980<br>📄 <a href="36%20Opferhilfe/360.101%20Kantonale%20Verordnung%20%C3%BCber%20die%20Opferhilfe%20%28KOHV%29.md">360.101</a> Kantonale Verordnung über die Opferhilfe</details> |
