@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [641.61](641.61%20Mineral%C3%B6lsteuergesetz%20%28Min%C3%B6StG%29.md) | Mineralölsteuergesetz vom 21. Juni 1996 (MinöStG) | MinöStG | 1997-01-01 | 2025-01-01 ([AS 2022 262](https://fedlex.data.admin.ch/eli/oc/2022/262)) |
+| [641.61](641.61%20Mineral%C3%B6lsteuergesetz%20%28Min%C3%B6StG%29.md) | Mineralölsteuergesetz vom 21. Juni 1996 (MinöStG) | MinöStG | 1997-01-01 | 2026-01-01 ([AS 2024 376](https://fedlex.data.admin.ch/eli/oc/2024/376)) |
 | [641.611](641.611%20Mineral%C3%B6lsteuerverordnung%20%28Min%C3%B6StV%29.md) | Mineralölsteuerverordnung vom 20. November 1996 (MinöStV) | MinöStV | 1997-01-01 | 2025-01-01 ([AS 2024 702](https://fedlex.data.admin.ch/eli/oc/2024/702)) |
 | [641.611.21](641.611.21%20Verordnung%20des%20UVEK%20%C3%BCber%20den%20Nachweis%20der%20Erf%C3%BCllung%20der%20%C3%B6kologischen%20Anforderungen%E2%80%A6%20%28ETrV%29.md) | Verordnung des UVEK vom 15. Juni 2016 über den Nachweis der Erfüllung der ökologischen Anforderungen an erneuerbare  Treibstoffe (ETrV) | ETrV | 2016-08-01 | 2025-05-01 ([AS 2025 249](https://fedlex.data.admin.ch/eli/oc/2025/249)) |
 | [641.612](641.612%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Steuerbeg%C3%BCnstigungen%20bei%20der%20Mineral%C3%B6lsteuer.md) | Verordnung des EFD vom 22. November 2013 über die Steuerbegünstigungen bei der Mineralölsteuer |  | 2014-01-01 | 2021-01-01 ([AS 2020 3361](https://fedlex.data.admin.ch/eli/oc/2020/575)) |
