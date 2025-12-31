@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [815.122](815.122%20Einf%C3%BChrungsverordnung%20zur%20eidgen%C3%B6ssischen%20Epidemiengesetzgebung%20%28EV%20EpG%29.md) | Einführungsverordnung zur eidgenössischen Epidemiengesetzgebung | EV EpG | 1998-01-01 | 2022-07-01 ([BE 22-047](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4173/pdf_file)) |
+| [815.122](815.122%20Einf%C3%BChrungsverordnung%20zur%20eidgen%C3%B6ssischen%20Epidemiengesetzgebung%20%28EV%20EpG%29.md) | Einführungsverordnung zur eidgenössischen Epidemiengesetzgebung | EV EpG | 1998-01-01 | 2026-01-01 ([BE 25-096](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4907/pdf_file)) |
