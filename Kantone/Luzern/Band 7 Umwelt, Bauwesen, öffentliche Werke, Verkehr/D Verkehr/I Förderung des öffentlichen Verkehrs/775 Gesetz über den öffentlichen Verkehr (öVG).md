@@ -4,7 +4,7 @@ nr: "775"
 title: "Gesetz über den öffentlichen Verkehr"
 short: "öVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/775"
-version_date: "2025-01-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 adopted: "2009-06-22"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (öVG)
 
-vom 22.06.2009 (Stand 01.01.2025)
+vom 22.06.2009 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -153,7 +153,7 @@ beschliesst:
 <sup>2</sup> Der Verbundrat nimmt die strategische Führung wahr. Er ist für die dem Verkehrsverbund übertragenen Aufgaben verantwortlich und folglich insbesondere dafür zuständig,
 
 - a. das Reglement für den Verkehrsverbund Luzern zu erlassen,
-- b. die Geschäftsleitung zu wählen,
+- b. die Geschäftsleitung anzustellen,
 - c. die Aufsicht auszuüben,
 - d. die Leistungsvereinbarung mit dem Kanton abzuschliessen,
 - e. den Geschäftsbericht zuhanden des Regierungsrates zu verabschieden,
