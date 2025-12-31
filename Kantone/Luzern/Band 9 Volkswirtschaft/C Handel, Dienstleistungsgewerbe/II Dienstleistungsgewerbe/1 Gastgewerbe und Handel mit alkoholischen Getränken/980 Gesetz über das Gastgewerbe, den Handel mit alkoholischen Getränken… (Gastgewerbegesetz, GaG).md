@@ -4,7 +4,7 @@ nr: "980"
 title: "Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 short: "Gastgewerbegesetz, GaG"
 link: "https://srl.lu.ch/app/de/texts_of_law/980"
-version_date: "2010-09-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 adopted: "1997-09-15"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gastgewerbegesetz, GaG)
 
-vom 15.09.1997 (Stand 01.09.2010)
+vom 15.09.1997 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -231,6 +231,10 @@ beschliesst:
 
 <sup>2</sup> Der Meldeschein ist den Polizeiorganen zur Verfügung zu stellen.
 
+<sup>3</sup> Zur Erhebung der Daten können die Beherbergenden eine elektronische Plattform verwenden. Der Regierungsrat kann die Verwendung der Plattform zur Erhebung der Tourismusabgaben für die Datenerhebung des Meldescheines für obligatorisch erklären. Der Kanton beteiligt sich mit Mitteln aus der kantonalen Beherbergungsabgabe nach dem Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996[^art_20-1] an den Kosten für Errichtung und Betrieb der elektronischen Plattform.
+
+[^art_20-1]: SRL Nr. [650](https://srl.lu.ch/data/650/de)
+
 #### § 21 Betriebsführung <a id="art-21"></a>
 
 <sup>1</sup> Bewilligungsinhaber und -inhaberinnen sind verpflichtet zur Aufrechterhaltung von Ruhe, Ordnung und Anstand im Betrieb und in dessen unmittelbarer Umgebung, soweit die Immissionen durch Gäste des Betriebs verursacht werden.
@@ -418,3 +422,4 @@ K 1997 2527 | G 1997 401
 | 14.09.2009 | 01.01.2010 | § 15 Abs. 1, b. | geändert | G 2009 349 |
 | 21.06.2010 | 01.09.2010 | § 22 | aufgehoben | G 2010 205 |
 | 21.06.2010 | 01.09.2010 | § 32 Abs. 1, a. | geändert | G 2010 205 |
+| 20.10.2025 | 01.01.2026 | § 20 Abs. 3 | eingefügt | G 2026-003 |
