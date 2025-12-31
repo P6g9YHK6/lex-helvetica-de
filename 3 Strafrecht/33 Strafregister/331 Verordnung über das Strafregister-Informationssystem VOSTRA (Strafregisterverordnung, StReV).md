@@ -3,8 +3,8 @@ sr: "331"
 title: "Verordnung vom 19. Oktober 2022 über das Strafregister-Informationssystem VOSTRA (Strafregisterverordnung, StReV)"
 short: "StReV"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/698/20250101/de"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/698/20260101/de"
+version_date: "2026-01-01"
 type: "Verordnung des Bundesrates"
 adopted: "2022-10-19"
 in_force_since: "2023-01-23"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Strafregisterverordnung, StReV)
 
-vom 19. Oktober 2022 (Stand am 1. Januar 2025)
+vom 19. Oktober 2022 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -23,7 +23,7 @@ gestützt auf das Strafregistergesetz vom 17. Juni 2016[^preamble-1] (StReG),
 
 verordnet:
 
-[^preamble-1]: [SR **330**](https://fedlex.data.admin.ch/eli/cc/2022/600)
+[^preamble-1]: [SR **330**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6257)
 
 ## 1. Kapitel: Gegenstand und Begriffe
 
@@ -63,9 +63,9 @@ Stellt eine Behörde bei der Eintragung von Urteilen in VOSTRA das Vorliegen fol
 - a. bedingt ausgefällte Strafen, die widerrufen wurden, ohne dass eine Gesamtstrafe im Sinne von Artikel 46 Absatz 1 des Strafgesetzbuches (StGB)[^art_4-1], Artikel 31 Absatz 2 des Jugendstrafgesetzes vom 20. Juni 2003[^art_4-2] (JStG) oder Artikel 40 Absatz 1 des Militärstrafgesetzes vom 13. Juni 1927[^art_4-3] (MStG) gebildet wurde: der Behörde, die für den Vollzug des widerrufenen Urteils zuständig ist;
 - b. bedingte Entlassungen aus dem Straf- oder Massnahmenvollzug, die widerrufen wurden, ohne dass eine Gesamtstrafe im Sinne von Artikel 62*a* Absatz 2 oder 89 Absatz 6 StGB oder Artikel 31 Absatz 2 JStG gebildet wurde: der Behörde, die für den Vollzug der durch den Widerruf vollziehbar gewordenen Reststrafe zuständig ist.
 
-[^art_4-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_4-2]: [SR **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
-[^art_4-3]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_4-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_4-2]: [SR **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
+[^art_4-3]: [SR **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 ## 3. Kapitel: Online-Zugangsrechte
 
@@ -164,9 +164,9 @@ Das Recht zur Änderung und Entfernung identifizierender Angaben zur Person ist 
 
 <sup>3</sup> Die registerführende Stelle sorgt dafür, dass die Vorgaben der Datensicherheit eingehalten werden.
 
-[^art_11-1]: [SR **235.11**](https://fedlex.data.admin.ch/eli/cc/2022/568). Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 ([SR **170.512**](https://fedlex.data.admin.ch/eli/cc/2004/745)) auf den 1. Sept. 2023 angepasst.
+[^art_11-1]: [SR **235.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5994). Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 ([SR **170.512**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4975)) auf den 1. Sept. 2023 angepasst.
 [^art_11-2]: Fassung gemäss Anhang 2 Ziff. II 15 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 ([AS **2023** 735](https://fedlex.data.admin.ch/eli/oc/2023/735)).
-[^art_11-3]: [SR **128.1**](https://fedlex.data.admin.ch/eli/cc/2023/735)
+[^art_11-3]: [SR **128.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40166)
 
 ### Art. 12 Technische Anforderungen (Art. 14 StReG) <a id="art-12"></a>
 
@@ -180,8 +180,8 @@ Das Recht zur Änderung und Entfernung identifizierender Angaben zur Person ist 
 
 <sup>2</sup> Die Protokollierung nach Artikel 25 StReG erfolgt zusätzlich zur Protokollierung nach Artikel 4 DSV[^art_13-2].
 
-[^art_13-1]: [SR **235.11**](https://fedlex.data.admin.ch/eli/cc/2022/568). Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 ([SR **170.512**](https://fedlex.data.admin.ch/eli/cc/2004/745)) auf den 1. Sept. 2023 angepasst.
-[^art_13-2]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 ([SR **170.512**](https://fedlex.data.admin.ch/eli/cc/2004/745)) auf den 1. Sept. 2023 angepasst.
+[^art_13-1]: [SR **235.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5994). Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 ([SR **170.512**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4975)) auf den 1. Sept. 2023 angepasst.
+[^art_13-2]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 ([SR **170.512**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4975)) auf den 1. Sept. 2023 angepasst.
 
 ### Art. 14 Weitergabe anonymisierter Daten (Art. 15 StReG) <a id="art-14"></a>
 
@@ -191,7 +191,7 @@ Das Recht zur Änderung und Entfernung identifizierender Angaben zur Person ist 
 
 <sup>3</sup> Die registerführende Stelle legt gegenüber der Empfängerin oder dem Empfänger die Bedingungen der anonymisierten Datenbearbeitung vertraglich fest, soweit dies erforderlich ist, um eine sichere und nicht personenbezogene Verwendung der VOSTRA-Daten zu gewährleisten.
 
-[^art_14-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491). Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 ([SR **170.512**](https://fedlex.data.admin.ch/eli/cc/2004/745)) auf den 1. Sept. 2023 angepasst.
+[^art_14-1]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993). Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 ([SR **170.512**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4975)) auf den 1. Sept. 2023 angepasst.
 
 ## 5. Kapitel: Inhalt von VOSTRA
 
@@ -207,7 +207,7 @@ Die Datensätze und die dazugehörigen Datenfelder, die sich auf identifizierend
 
 <sup>2</sup> Wird eine Übertretung wegen geringfügiger Schuld und geringfügigen Tatfolgen mit einem Schuldspruch mit Absehen von Strafe sanktioniert, werden dieses Delikt und diese Rechtsfolge auch dann nicht in VOSTRA eingetragen, wenn die Übertretung Teil eines Grundurteils bildet, das andere einzutragende Delikte enthält.
 
-[^art_16-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_16-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 #### Art. 17 Eintragungsvoraussetzungen für Grundurteile mit Delikten, die teils vor und teils nach Vollendung des 18. Altersjahrs begangen worden sind (Art. 18 und 19 StReG) <a id="art-17"></a>
 
@@ -240,8 +240,8 @@ Bei Zusatz-, Teilzusatz- und Gesamtstrafenurteilen sind die Daten derjenigen Ent
 
 <sup>5</sup> Bei ausländischen Grundurteilen, die vor dem Inkrafttreten des StReG in VOSTRA eingetragen wurden, wird keine Referenzkategorie angegeben.
 
-[^art_19-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_19-2]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_19-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_19-2]: [SR **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 #### Art. 20 Eintragung von Sanktionen (Art. 20 Abs. 1 Bst. f StReG) <a id="art-20"></a>
 
@@ -261,9 +261,9 @@ Bei Zusatz-, Teilzusatz- und Gesamtstrafenurteilen sind die Daten derjenigen Ent
 
 <sup>4</sup> Erfüllt ein Grundurteil die Eintragungsvoraussetzungen, so ist auch eintragungspflichtig, dass ein Schuldspruch mit Absehen von Strafe oder keine Zusatzstrafe ausgesprochen wurde; ausgenommen sind die in Artikel 16 genannten Schuldsprüche.
 
-[^art_20-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_20-2]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_20-3]: [SR **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
+[^art_20-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_20-2]: [SR **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_20-3]: [SR **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
 
 #### Art. 21 Detaillierte Datenstruktur bei Grundurteilen (Art. 20 Abs. 5 StReG) <a id="art-21"></a>
 
@@ -323,9 +323,9 @@ Die Datensätze und die dazugehörigen Datenfelder zu eintragungspflichtigen Gru
   - 10. die Aufhebung einer Weisung (Art. 46 Abs. 4 i. V. m. Art. 95 Abs. 4 Bst. c StGB, Art. 95 Abs. 4 Bst. c StGB, Art. 54 MStG),
   - 11. die Änderung einer Weisung (Art. 46 Abs. 4 i. V. m. Art. 95 Abs. 4 Bst. c StGB, Art. 95 Abs. 4 Bst. c StGB, Art. 54 MStG);
 - f.
-- g. die Aufhebung einer therapeutischen Massnahme, einer Verwahrung oder einer eintragungspflichtigen Schutzmassnahme nach JStG (Art. 56 Abs. 6 StGB, Art. 61 Abs. 4 dritter Satz StGB, Art. 62*a* Abs. 1 Bst. b StGB, Art. 62*a* Abs. 1 Bst. c StGB, Art. 62*c* Abs. 1 Bst. a–c StGB, Art. 63*a* Abs. 2 Bst. a–c StGB, Art. 63*a* Abs. 3 StGB, Art. 64 Abs. 3 StGB, Art. 64*c* Abs. 6 StGB, Art. 47 Abs. 1 MStG, Art. 19 Abs. 1 zweiter Satz JStG, Art. 19 Abs. 2 JStG);
-- h. die Änderung einer therapeutischen Massnahme, einer Verwahrung oder einer eintragungspflichtigen Schutzmassnahme nach JStG (Art. 62*a* Abs. 1 Bst. b StGB, Art. 62*c* Abs. 3 StGB, Art. 62*c* Abs. 4 StGB, Art. 62*c* Abs. 6 StGB, Art. 63*b* Abs. 5 StGB, Art. 64*c* Abs. 3 StGB, Art. 65 Abs. 1 erster Satz StGB, Art. 47 Abs. 1 MStG, Art. 18 Abs. 1 erster Satz JStG);
-- i. die nachträgliche Anordnung einer therapeutischen Massnahme oder einer Verwahrung (Art. 65 Abs. 1 erster und zweiter Satz StGB, Art. 65 Abs. 2 StGB, Art. 47 Abs. 1 MStG);
+- g.[^art_22-4] die Aufhebung einer therapeutischen Massnahme, einer Verwahrung oder einer eintragungspflichtigen Schutzmassnahme nach JStG (Art. 56 Abs. 6 StGB, Art. 61 Abs. 4 dritter Satz StGB, Art. 62*a* Abs. 1 Bst. b StGB, Art. 62*a* Abs. 1 Bst. c StGB, Art. 62*c* Abs. 1 Bst. a–c StGB, Art. 63*a* Abs. 2 Bst. a–c StGB, Art. 63*a* Abs. 3 StGB, Art. 64 Abs. 3 StGB, Art. 64*c* Abs. 6 StGB, Art. 47 Abs. 1 MStG, Art. 19 Abs. 1 zweiter Satz JStG, Art. 19 Abs. 2 JStG, Art. 19*c* Abs. 3 JStG);
+- h.[^art_22-5] die Änderung einer therapeutischen Massnahme, einer Verwahrung oder einer eintragungspflichtigen Schutzmassnahme nach JStG (Art. 62*a* Abs. 1 Bst. b StGB, Art. 62*c* Abs. 3 StGB, Art. 62*c* Abs. 4 StGB, Art. 62*c* Abs. 6 StGB, Art. 63*b* Abs. 5 StGB, Art. 64*c* Abs. 3 StGB, Art. 65 Abs. 1 erster Satz StGB, Art. 47 Abs. 1 MStG, Art. 15 Abs. 5 JStG, Art. 18 Abs. 1 erster Satz JStG, Art. 19*c* Abs. 1 und 3 JStG);
+- i.[^art_22-6] die nachträgliche Anordnung einer therapeutischen Massnahme oder einer Verwahrung (Art. 65 Abs. 1 erster und zweiter Satz StGB, Art. 65 Abs. 2 StGB, Art. 47 Abs. 1 MStG, Art. 19*c* Abs. 1 JStG, Art. 27*a* Abs. 1 JStG);
   folgende flankierende Anordnungen während einer laufendenambulanten Behandlung:
   - 1. die Anordnung von Bewährungshilfe (Art. 63*a* Abs. 4 i. V. m. Art. 95 Abs. 4 Bst. b StGB),
   - 2. die Aufhebung der Bewährungshilfe (Art. 63*a* Abs. 4 i. V. m. Art. 95 Abs. 4 Bst. b StGB),
@@ -343,9 +343,9 @@ Die Datensätze und die dazugehörigen Datenfelder zu eintragungspflichtigen Gru
   - 1. die Aufhebung des Verbots (Art. 67*c* Abs. 4–6 StGB, Art. 50*c* Abs. 4–6 MStG, Art. 19 Abs. 1 zweiter Satz JStG, Art. 19 Abs. 2 JStG),
   - 2. die inhaltliche Einschränkung des Verbots (Art. 67*c* Abs. 4 und 5 StGB, Art. 50*c* Abs. 4 und 5 MStG, Art. 18 Abs. 1 erster Satz JStG),
   - 3. die zeitliche Einschränkung des Verbots (Art. 67*c* Abs. 4 und 5 StGB, Art. 50*c* Abs. 4 und 5 MStG, Art. 18 Abs. 1 erster Satz JStG),
-  - 4. die inhaltliche Erweiterung des Verbots (Art. 67*d* Abs. 1 StGB, Art. 50*d* Abs. 1 MStG, Art. 18 Abs. 1 erster Satz JStG),
-  - 5. die Verlängerung des Verbots (Art. 67 Abs. 2<sup>bis</sup> und Art. 67*b* Abs. 5 StGB, Art. 50 Abs. 2<sup>bis</sup> und Art. 50*b* Abs. 5 MStG, Art. 18 Abs. 1 erster Satz JStG),
-  - 6. die Anordnung eines neuen Verbots (Art. 67*d* Abs. 1 und 2 StGB, Art. 50*d* Abs. 1 und 2 MStG, Art. 18 Abs. 1 erster Satz JStG, Art. 19 Abs. 4 JStG),
+  - 4.[^art_22-7] die inhaltliche Erweiterung des Verbots (Art. 67*d* Abs. 1 StGB, Art. 50*d* Abs. 1 MStG, Art. 18 Abs. 1 erster Satz JStG, Art. 19*b* Abs. 3 JStG),
+  - 5.[^art_22-8] die Verlängerung des Verbots (Art. 67 Abs. 2<sup>bis</sup> und Art. 67*b* Abs. 5 StGB, Art. 50 Abs. 2<sup>bis</sup> und Art. 50*b* Abs. 5 MStG, Art. 18 Abs. 1 erster Satz JStG, Art. 19*b* Abs. 2 JStG),
+  - 6.[^art_22-9] die Anordnung eines neuen Verbots (Art. 67*d* Abs. 1 und 2 StGB, Art. 50*d* Abs. 1 und 2 MStG, Art. 18 Abs. 1 erster Satz JStG, Art. 19*b* Abs. 1 und 3 JStG),
   - 7. der Widerruf des bedingten oder teilbedingten Vollzugs einer Sanktion oder einer bedingten Entlassung (Art. 67*c* Abs. 8 i. V. m. Art. 95 Abs. 5 StGB, Art. 50*c* Abs. 8 MStG i. V. m. Art. 95 Abs. 5 StGB),
   - 8. die Verlängerung der Probezeit des bedingten oder teilbedingten Vollzugs einer Sanktion oder einer bedingten Entlassung (Art. 67*c* Abs. 8 i. V. m. Art. 95 Abs. 4 Bst. a StGB, Art. 50*c* Abs. 8 MStG i. V. m. Art. 95 Abs. 4 Bst. a StGB),
   - 9. die Anordnung der Bewährungshilfe (Art. 67*c* Abs. 7 und 7<sup>bis</sup> StGB, Art. 50*c* Abs. 7 und 7<sup>bis</sup> MStG),
@@ -355,12 +355,13 @@ Die Datensätze und die dazugehörigen Datenfelder zu eintragungspflichtigen Gru
   - 13. die Änderung einer Weisung (Art. 67*c* Abs. 8 i. V. m. Art. 95 Abs. 4 Bst. c StGB, Art. 50*c* Abs. 8 MStG i. V. m. Art. 95 Abs. 4 Bst. c StGB);
 - l.
 - m. die Begnadigung (Art. 383 StGB, Art. 232*a* MStG) und die Amnestie (Art. 384 StGB, Art. 232*e* MStG);
-- n. die Erklärung zur Vollstreckbarkeit des Grundurteils in der Schweiz (Art. 106 des Rechtshilfegesetzes vom 20. März 1981[^art_22-4]);
+- n. die Erklärung zur Vollstreckbarkeit des Grundurteils in der Schweiz (Art. 106 des Rechtshilfegesetzes vom 20. März 1981[^art_22-10]);
   folgende Entscheide im Zusammenhang mit der Landesverweisung:
   - 1. der Aufschub des Vollzugs der Landesverweisung (Art. 66*d* StGB),
   - 2. die Aufhebung des Aufschubs des Vollzugs der Landesverweisung (Art. 66*d* StGB);
 - o.
-- p. die nachträgliche Anordnung einer Strafe nach Artikel 100<sup>ter</sup> Ziffer 4 StGB in der Fassung vom 18. März 1971[^art_22-5].
+- p. die nachträgliche Anordnung einer Strafe nach Artikel 100<sup>ter</sup> Ziffer 4 StGB in der Fassung vom 18. März 1971[^art_22-11];
+- q.[^art_22-12] die Aufhebung des Verwahrungsvorbehalts (Art. 25a Abs. 4 JStG).
 
 <sup>2</sup> Die Datensätze und die dazugehörigen Datenfelder von eintragungspflichtigen nachträglichen Entscheiden, die in einem Zugangsprofil sichtbar sind, sind in Anhang 3 geregelt.
 
@@ -368,11 +369,18 @@ Die Datensätze und die dazugehörigen Datenfelder zu eintragungspflichtigen Gru
 
 <sup>4</sup> Bei den nachträglichen Entscheiden wird auch die Festlegung eines fiktiven Vollzugsende-Datums nach Artikel 44 eingetragen, sofern das tatsächliche Vollzugsende nicht durch einen echten nachträglichen Entscheid belegt werden kann.
 
-[^art_22-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_22-2]: [SR **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
-[^art_22-3]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_22-4]: [SR **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
-[^art_22-5]: [AS **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777)
+[^art_22-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_22-2]: [SR **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
+[^art_22-3]: [SR **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_22-4]: Fassung gemäss Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 ([AS **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
+[^art_22-5]: Fassung gemäss Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 ([AS **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
+[^art_22-6]: Fassung gemäss Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 ([AS **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
+[^art_22-7]: Fassung gemäss Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 ([AS **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
+[^art_22-8]: Fassung gemäss Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 ([AS **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
+[^art_22-9]: Fassung gemäss Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 ([AS **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
+[^art_22-10]: [SR **351.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6277)
+[^art_22-11]: [AS **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777)
+[^art_22-12]: Eingefügt durch Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 ([AS **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
 
 #### Art. 23 Speicherung von elektronischen Kopien von Grundurteilen und nachträglichen Entscheiden (Art. 22 Abs. 1 StReG) <a id="art-23"></a>
 
@@ -427,8 +435,8 @@ Die Datensätze und die dazugehörigen Datenfelder von Systemdaten, die in einem
 
 <sup>4</sup> Die aufbereiteten Systemmeldungen werden von den registerführenden Behörden an die Adressatinnen und Adressaten in ihrem Zuständigkeitsbereich verschickt.
 
-[^art_25-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_25-2]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_25-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_25-2]: [SR **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 #### Art. 26 Einzutragende Daten bei hängigen Strafverfahren (Art. 24 Abs. 3 StReG) <a id="art-26"></a>
 
@@ -494,8 +502,8 @@ Die folgenden Grundurteile, nachträglichen Entscheide und Vollzugsdaten sind in
 | - h. Vollzugsdaten nach Artikel 20 Absatz 3 Buchstabe a StReG, die zur Berechnung der Dauer einer schweizerischen Landesverweisung benötigt werden: | innerhalb von 10 Arbeitstagen, nachdem die zuständige Behörde vom Ausreisegrund Kenntnis erhalten hat; |
 | - i. die Gutheissung eines Gesuchs um Berechnung der Frist für die Entfernung des Grundurteils nach Artikel 30 Absatz 2 Buchstabe n zweiter Teilsatz StReG: | unverzüglich. |
 
-[^art_33-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_33-2]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_33-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_33-2]: [SR **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 #### Art. 34 Fristen für die Eintragung von hängigen Strafverfahren <a id="art-34"></a>
 
@@ -662,7 +670,7 @@ In welche automatisch generierten Systemdaten nach Artikel 24 die jeweiligen Zug
 
 Auf Wunsch des Bestellers wird anstelle eines gedruckten Privat- oder Sonderprivatauszuges ein Auszug übermittelt, der mit einer geregelten elektronischen Signatur oder mit einem geregelten elektronischen Siegel nach dem Bundesgesetz vom 18. März 2016[^art_48-1] über die elektronische Signatur versehen ist.
 
-[^art_48-1]: [SR **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_48-1]: [SR **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
 
 #### Art. 49 Validierung von Privat- und Sonderprivatauszügen, die keine Grundurteile enthalten <a id="art-49"></a>
 
@@ -693,10 +701,10 @@ Auf Wunsch des Bestellers wird anstelle eines gedruckten Privat- oder Sonderpriv
 
 <sup>3</sup> Die in den Absätzen 1 und 2 erwähnten Zwecke gelten auch für Verarbeitung von Meldungen nach Artikel 62 Absatz 2 StReG.
 
-[^art_50-1]: [SR **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_50-2]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_50-3]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_50-4]: [SR **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
+[^art_50-1]: [SR **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
+[^art_50-2]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_50-3]: [SR **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_50-4]: [SR **142.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4878)
 
 #### Art. 51 Prüfung der Erhältlichkeit von Auszügen aus einem ausländischen Strafregister (Art. 49 Abs. 2 StReG) <a id="art-51"></a>
 
@@ -756,8 +764,8 @@ Auf Wunsch des Bestellers wird anstelle eines gedruckten Privat- oder Sonderpriv
 
 <sup>6</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^art_54-2].
 
-[^art_54-1]: [SR **172.041.0**](https://fedlex.data.admin.ch/eli/cc/1969/760_780_777)
-[^art_54-2]: [SR **172.041.1**](https://fedlex.data.admin.ch/eli/cc/2004/677)
+[^art_54-1]: [SR **172.041.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5066)
+[^art_54-2]: [SR **172.041.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5068)
 
 ### 4. Abschnitt: Automatische Weiterleitung von Daten aus VOSTRA an Behörden
 
@@ -791,8 +799,8 @@ Auf Wunsch des Bestellers wird anstelle eines gedruckten Privat- oder Sonderpriv
 - a. bei Grundurteilen der zivilen Strafbehörden: an die Strassenverkehrsbehörden des Kantons, in dem die urteilende Behörde ihren Sitz hat;
 - b. bei Grundurteilen der Militärjustizbehörden: an die Strassenverkehrsbehörde des Kantons, in dem die Koordinationsstelle der Militärjustiz ihren Sitz hat.
 
-[^art_56-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_56-2]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_56-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_56-2]: [SR **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 #### Art. 57 Meldung von Einziehungen (Art. 61 StReG) <a id="art-57"></a>
 
@@ -844,7 +852,7 @@ VOSTRA meldet dem SEM über eine elektronische Schnittstelle zum ZEMIS täglich 
   - 2. im PDF-Format die in der PDF-Ansicht des Behördenauszugs 1 sichtbaren Daten nach Anhang 1, mit Ausnahme der Bearbeitungsvermerke (Anhang 1 Ziff. 2) aber einschliesslich der AHV-Nummer (Anhang 1 Ziff. 1.1.1).
 - c.
 
-[^art_60-1]: [SR **514.54**](https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535)
+[^art_60-1]: [SR **514.54**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7530)
 
 #### Art. 61 Meldung an den Heimatstaat (Art. 64 StReG) <a id="art-61"></a>
 
@@ -896,7 +904,7 @@ VOSTRA meldet dem SEM über eine elektronische Schnittstelle zum ZEMIS täglich 
 - b.
 
 [^art_61a-1]: Eingefügt durch Anhang der V vom 25. Okt. 2023, in Kraft seit 1. Jan. 2025 ([AS **2023** 634](https://fedlex.data.admin.ch/eli/oc/2023/634)).
-[^art_61a-2]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_61a-2]: [SR **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ## 7. Kapitel: Meldung von Todesfällen an VOSTRA (Art. 66 StReG)
 
@@ -1186,10 +1194,10 @@ Diese Verordnung tritt am 23. Januar 2023 in Kraft.
 | - 3.4.5 Bei der Landesverweisung: |  |  |  |
 | - 3.4.5.1 Dauer gemäss Urteilsdispositiv<br> <br>   auf Lebenszeit oder mit Anzahl Jahre, Monate, Wochen, Tage | — | B1–B4 | alle Auszüge |
 
-[^datensätze_und_datenfelder_von_eintragun-1]: [SR **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
+[^datensätze_und_datenfelder_von_eintragun-1]: [SR **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
 [^datensätze_und_datenfelder_von_eintragun-2]: [AS **1951** 1](https://fedlex.data.admin.ch/eli/oc/1951/1_1_1)
 [^datensätze_und_datenfelder_von_eintragun-3]: [AS **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777)
-[^datensätze_und_datenfelder_von_eintragun-4]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^datensätze_und_datenfelder_von_eintragun-4]: [SR **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 | **Daten von Grundurteilen (GU)** | Diese Datenfelder sind automatisch (aus anderen Daten) generierte **Systemdaten**<br>(Art. 24 Bst. b): | Diese Datenfelder erscheinen in der**Online-Ansicht** folgender Behördenauszüge<br>(Art. 45 Abs. 1): | Diese Datenfelder erscheinen in der **PDF-Ansicht** folgender (gedruckter) Auszüge<br>(Art. 45 Abs. 1): |
 |---|---|---|---|
@@ -1232,6 +1240,10 @@ Diese Verordnung tritt am 23. Januar 2023 in Kraft.
 | - 5.6 Voraussichtliches Datum des Nichterscheinens im SPA | X | — | SPA |
 
 ## Anhang 3
+
+[^annex-334-1]
+
+[^annex-334-1]: Bereinigt gemäss Ziff. II der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 ([AS **2025** 775](https://fedlex.data.admin.ch/eli/oc/2025/775)).
 
 (Art. 22, 24 Bst. c, 45 Abs. 1 und 47)
 
@@ -1300,8 +1312,9 @@ Diese Verordnung tritt am 23. Januar 2023 in Kraft.
 | - 8.1 Vermerk, falls NEN nicht wegen einer Nichtbewährung ausgesprochen wurde | — | B1–B4 | alle Auszüge |
 | - 9. **Beim NEN «Anordnung eines neuen Verbots»:**<br> <br>   (bezieht sich auf ein Tätigkeitsverbot oder Kontakt- und Rayonverbot) |  |  |  |
 | - 9.1 Bezeichnung des neu angeordneten Verbots | — | B1–B4 | alle Auszüge |
-| - 9.2 Alle Felder nach Anhang 2 Ziff. 3.4.4 | (siehe Anhang 2<br>Ziff. 3.4.4) | (siehe Anhang 2<br>Ziff. 3.4.4) | (siehe Anhang 2<br>Ziff. 3.4.4) |
-| - 10. **Beim NEN «Aufhebung der Zuteilung der Begleitperson»:**<br> <br>   (Es sind keine zusätzlichen Felder vorhanden.) |  |  |  |
+| - 9.2 Alle Felder nach Anhang 2 Ziff. 3.4.4 | (siehe Anhang 2 <br>Ziff. 3.4.4) | (siehe Anhang 2 <br>Ziff. 3.4.4) | (siehe Anhang 2 <br>Ziff. 3.4.4) |
+| - 9<sup>bis</sup>. **Beim NEN «Aufhebung des Verwahrungsvorbehalts»:** <br> <br>   (Es sind keine zusätzlichen Felder vorhanden.) |  |  |  |
+| - 10. **Beim NEN «Aufhebung der Zuteilung der Begleitperson»:** <br> <br>   (Es sind keine zusätzlichen Felder vorhanden.) |  |  |  |
 | - 11. **Beim NEN «Aufhebung der Bewährungshilfe»:** |  |  |  |
 | - 11.1 Vermerk, falls NEN nicht wegen einer Nichtbewährung ausgesprochen wurde | — | B1–B4 | alle Auszüge |
 |  |  |  |  |
@@ -1417,7 +1430,7 @@ Diese Verordnung tritt am 23. Januar 2023 in Kraft.
 | - 36.2 Umfang der Verlängerung:<br> <br>   mit Dauer (und Angabe von Jahren, Monaten, Wochen, Tagen),<br> <br>   mit Vermerk unbestimmte Dauer oder mit Vermerk lebenslänglich | — | B1–B4 | alle Auszüge |
 | - 36.3 Rechtskraftdatum des NEN<br> <br>   (Datum, ab dem die Verlängerung wirksam ist, sofern Verbot bereits vor Rechtskraft abgelaufen ist) | — | B1–B4 | alle Auszüge |
 
-[^datensätze_und_datenfelder_von_eintragun-5]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^datensätze_und_datenfelder_von_eintragun-5]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 [^datensätze_und_datenfelder_von_eintragun-6]: [AS **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777)
 
 ## Anhang 4
