@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2025-06-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GG)
 
-vom 04.05.2004 (Stand 01.06.2025)
+vom 04.05.2004 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -294,11 +294,11 @@ beschliesst:
 
 <sup>4</sup> Der Gemeinderat kann dem Gemeindeschreiber oder der Gemeindeschreiberin durch Verordnung abweichende Funktionen übertragen, wenn die rechtsstaatlich und verwaltungstechnisch korrekten Verwaltungsabläufe gewährleistet bleiben.
 
-##### § 31 Wahl und Voraussetzungen <a id="art-31"></a>
+##### § 31 Anstellung und Voraussetzungen <a id="art-31"></a>
 
-<sup>1</sup> Der Gemeinderat wählt den Gemeindeschreiber oder die Gemeindeschreiberin.
+<sup>1</sup> Der Gemeinderat stellt den Gemeindeschreiber oder die Gemeindeschreiberin an.
 
-<sup>2</sup> Als Gemeindeschreiber oder -schreiberin ist wählbar, wer das Fähigkeitszeugnis als Gemeindeschreiber oder -schreiberin des Kantons Luzern erworben oder eine vergleichbare Ausbildung abgeschlossen hat.
+<sup>2</sup> Als Gemeindeschreiber oder -schreiberin kann angestellt werden, wer das Fähigkeitszeugnis als Gemeindeschreiber oder -schreiberin des Kantons Luzern erworben oder eine vergleichbare Ausbildung abgeschlossen hat.
 
 <sup>3</sup> Der Regierungsrat regelt das Nähere zur Ausbildung als Gemeindeschreiber oder ‑schreiberin und zur Erteilung des Fähigkeitszeugnisses.
 
