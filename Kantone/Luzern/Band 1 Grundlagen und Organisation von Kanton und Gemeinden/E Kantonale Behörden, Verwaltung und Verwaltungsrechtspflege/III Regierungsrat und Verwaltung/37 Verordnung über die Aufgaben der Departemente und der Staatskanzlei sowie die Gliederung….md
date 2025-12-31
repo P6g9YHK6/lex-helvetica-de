@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2024-01-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.01.2024)
+vom 06.05.2003 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -106,7 +106,7 @@ beschliesst:
 - h. Gesellschaftsfragen in den Bereichen Jugend, Alter, Familie, Gleichstellung und Integration , soweit nicht andere Departemente zuständig sind,
 - i. Sozialhilfe,
 - j. Asylwesen,
-- k. soziale Einrichtungen, soweit nicht andere Departemente zuständig sind,
+- k. soziale Einrichtungen und familienergänzende Kinderbetreuung, soweit nicht andere Departemente zuständig sind,
 - l. Opferhilfe,
 - m. Sozialversicherungen,
 - n. Arbeitsmarkt und Arbeitnehmerschutz.
@@ -284,3 +284,4 @@ G 2003 127
 | 15.11.2022 | 01.11.2023 | § 8 Abs. 1, b., 5. | geändert | G 2022-067 |
 | 14.11.2023 | 01.01.2024 | § 6 Abs. 1, k. | geändert | G 2023-089 |
 | 14.11.2023 | 01.01.2024 | § 7 Abs. 1, h. | geändert | G 2023-089 |
+| 09.12.2025 | 01.01.2026 | § 5 Abs. 1, k. | geändert | G 2025-096 |
