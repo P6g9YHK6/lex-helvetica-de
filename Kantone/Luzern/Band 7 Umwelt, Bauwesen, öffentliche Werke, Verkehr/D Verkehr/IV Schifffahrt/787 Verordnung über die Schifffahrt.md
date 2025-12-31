@@ -3,7 +3,7 @@ canton: "LU"
 nr: "787"
 title: "Verordnung über die Schifffahrt"
 link: "https://srl.lu.ch/app/de/texts_of_law/787"
-version_date: "2024-05-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2011-02-18"
 in_force_since: "2004-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Schifffahrt
 
-vom 18.02.2011 (Stand 01.05.2024)
+vom 18.02.2011 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -292,7 +292,7 @@ beschliesst:
 
 #### § 29 Zulassungsbewilligung <a id="art-29"></a>
 
-<sup>1</sup> Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person und ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten oder die Ehegattin, den eingetragenen Partner oder die eingetragene Partnerin oder auf eine einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Bootsgewerbe mit Geschäftsübergabe.
+<sup>1</sup> Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person und ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten oder die Ehegattin, den eingetragenen Partner oder die eingetragene Partnerin, den Lebenspartner oder die Lebenspartnerin, der oder die mit der eingetragenen Person seit mindestens fünf Jahren ununterbrochen einen gemeinsamen Haushalt führt, oder auf eine einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Boots- und Fischereigewerbe mit Geschäftsübergabe.
 
 <sup>2</sup> Die Zulassungsbewilligung für Schiffe mit Verbrennungsmotoren, welche zahlenmässig beschränkt sind, wird mit der Zuteilung des Kontrollschildes und der Abgabe des Schiffsausweises erteilt.
 
@@ -377,7 +377,7 @@ beschliesst:
 
 #### § 37 Zulassungsbewilligung <a id="art-37"></a>
 
-<sup>1</sup> Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person und ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten oder die Ehegattin, den eingetragenen Partner oder die eingetragene Partnerin oder auf eine einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Bootsgewerbe mit Geschäftsübergabe.
+<sup>1</sup> Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person und ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten oder die Ehegattin, den eingetragenen Partner oder die eingetragene Partnerin, den Lebenspartner oder die Lebenspartnerin, der oder die mit der eingetragenen Person seit mindestens fünf Jahren ununterbrochen einen gemeinsamen Haushalt führt, oder auf eine einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Boots- und Fischereigewerbe mit Geschäftsübergabe.
 
 <sup>2</sup> Die Zulassungsbewilligung für Schiffe mit Verbrennungsmotoren, welche zahlenmässig beschränkt sind, wird mit der Zuteilung des Kontrollschildes und der Abgabe des Schiffsausweises erteilt.
 
@@ -492,3 +492,5 @@ G 2011 87
 | 12.03.2024 | 01.05.2024 | § 27 Abs. 1, f. | geändert | G 2024-013 |
 | 12.03.2024 | 01.05.2024 | § 35 Abs. 1, b. | geändert | G 2024-013 |
 | 12.03.2024 | 01.05.2024 | § 40 Abs. 2<sup>bis</sup> | eingefügt | G 2024-013 |
+| 09.12.2025 | 01.01.2026 | § 29 Abs. 1 | geändert | G 2025-101 |
+| 09.12.2025 | 01.01.2026 | § 37 Abs. 1 | geändert | G 2025-101 |
