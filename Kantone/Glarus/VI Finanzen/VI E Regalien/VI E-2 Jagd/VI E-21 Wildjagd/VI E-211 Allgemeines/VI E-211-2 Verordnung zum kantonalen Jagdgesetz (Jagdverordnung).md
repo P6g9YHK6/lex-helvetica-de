@@ -4,7 +4,7 @@ nr: "VI E/211/2"
 title: "Verordnung zum kantonalen Jagdgesetz"
 short: "Jagdverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.211.2"
-version_date: "2025-07-01"
+version_date: "2026-01-01"
 type: "Dekret"
 adopted: "1990-06-27"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Jagdverordnung)
 
-Vom 27.06.1990 (Stand 01.07.2025)
+Vom 27.06.1990 (Stand 01.01.2026)
 
 Der Landrat,
 
@@ -129,15 +129,17 @@ verordnet:
 
 ### Art. 9 Grundsatz <a id="art-9"></a>
 
-<sup>1</sup> Die Grundtaxen betragen für das Jahrespatent 560 Franken und für das Zusatzpatent 60 Franken. Sie können jeweils vom Regierungsrat dem Landeskostenindex für Konsumentenpreise angepasst werden (Basis April 2002).
+<sup>1</sup> Die Grundtaxen betragen für das Jahrespatent 725 Franken und für das Zusatzpatent 60 Franken.
+
+<sup>2</sup> Der Regierungsrat kann die Grundtaxen jeweils dem Landesindex für Konsumentenpreise anpassen (Basis Januar 2025). Er macht die Anpassungen öffentlich bekannt.
 
 ### Art. 10 Taxen und Gebühren <a id="art-10"></a>
 
 <sup>1</sup> Beim Erwerb des Jagdpatentes sind folgende Taxen zu bezahlen:
 
 - a. Personen, die seit dem 1. Januar des laufenden Jahres den Wohnsitz im Kanton Glarus haben, Grundtaxe für das Jahrespatent;
-- b. in der übrigen Schweiz wohnhafte Personen oder solche, die noch nicht seit dem 1. Januar des laufenden Jahres im Kanton Glarus wohnen, die vierfache Grundtaxe des Jahrespatentes;
-- c. im Ausland wohnhafte Personen oder solche, die noch nicht seit dem 1. Januar des laufenden Jahres den Wohnsitz in der Schweiz haben, die sechsfache Grundtaxe des Jahrespatentes;
+- b. ausserhalb des Kantons Glarus wohnhafte Personen oder solche, die noch nicht seit dem 1. Januar des laufenden Jahres im Kanton Glarus wohnen, die dreieinhalbfache Grundtaxe des Jahrespatentes;
+- c. …
 - d. Zusatzpatent für Nacht- und Passjagd auf Haarraubwild, Grundtaxe.
 
 <sup>2</sup> Zur Verhütung und Vergütung von Wildschäden wird ein jährlicher Zuschlag von maximal 10 Prozent der einfachen Grundtaxe des Jahrespatentes erhoben, welcher in den Wildschadenfonds zu legen ist.
@@ -583,3 +585,7 @@ SBE IV/4 297
 | 19.02.2025 | 01.07.2025 | Art. 43a | eingefügt | SBE 2025 11 |
 | 19.02.2025 | 01.07.2025 | Art. 43b | eingefügt | SBE 2025 11 |
 | 19.02.2025 | 01.07.2025 | Art. 43c | eingefügt | SBE 2025 11 |
+| 18.02.2026 | 01.01.2026 | Art. 9 Abs. 1 | geändert | SBE 2026 07 |
+| 18.02.2026 | 01.01.2026 | Art. 9 Abs. 2 | eingefügt | SBE 2026 07 |
+| 18.02.2026 | 01.01.2026 | Art. 10 Abs. 1, b. | geändert | SBE 2026 07 |
+| 18.02.2026 | 01.01.2026 | Art. 10 Abs. 1, c. | aufgehoben | SBE 2026 07 |
