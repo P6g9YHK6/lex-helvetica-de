@@ -4,7 +4,7 @@ nr: "548"
 title: "Gesetz über die Erhebung einer Gasttaxe"
 short: "Gasttaxengesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/548"
-version_date: "2014-01-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 adopted: "2012-11-29"
 in_force_since: "2014-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gasttaxengesetz)
 
-Vom 29.11.2012 (Stand 01.01.2014)
+Vom 29.11.2012 (Stand 01.01.2026)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -55,7 +55,9 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die Gasttaxe beträgt pro Logiernacht CHF 3.50.
 
-<sup>2</sup> Der Regierungsrat wird beauftragt, den Betrag der Gasttaxe periodisch der Teuerung anzupassen.
+<sup>2</sup> Der Regierungsrat wird beauftragt, den Betrag der Gasttaxe periodisch der Teuerung anzupassen.[^art_4-1]
+
+[^art_4-1]: Vom Regierungsrat am 10. Juni 2025 mit RRB Nr. 2025-847 auf CHF 3.80 pro Person und Nacht erhöht mit Inkrafttreten per 1. Januar 2026.
 
 ## § 5 Erhebungspflichtige <a id="art-5"></a>
 
@@ -103,10 +105,12 @@ Fundstelle: GS 38.0134
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/24048)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/24050)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 29.11.2012 | 01.01.2014 | Erlass | Erstfassung | GS 38.0134 |
+| 10.06.2025 | 01.01.2026 | § 4 Abs. 2 | geändert | GS 2025.023 |
+| 10.06.2025 | 01.01.2026 | Anhang 1 | Inhalt geändert | GS 2025.023 |
