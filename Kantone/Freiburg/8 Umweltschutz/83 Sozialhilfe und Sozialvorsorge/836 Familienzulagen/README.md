@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [836.14](836.14%20Verordnung%20%C3%BCber%20die%20H%C3%B6he%20der%20Familienzulagen.md) | Verordnung über die Höhe der Familienzulagen |  | 2005-01-01 | 2020-01-01 ([FR 2019_099](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5813/pdf_file)) |
 | [836.3](836.3%20Gesetz%20%C3%BCber%20die%20Mutterschaftsbeitr%C3%A4ge%20%28MBG%29.md) | Gesetz über die Mutterschaftsbeiträge | MBG | 2003-01-01 | 2013-01-01 ([FR 2012_052](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3437/pdf_file)) |
 | [836.31](836.31%20Reglement%20%C3%BCber%20die%20Mutterschaftsbeitr%C3%A4ge%20%28MBR%29.md) | Reglement über die Mutterschaftsbeiträge | MBR | 2003-01-01 | 2014-01-01 ([FR 2013_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3845/pdf_file)) |
+| [836.4](836.4%20Gesetz%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20f%C3%BCr%20Familien%20%28FamELG%29.md) | Gesetz über die Ergänzungsleistungen für Familien | FamELG | 2026-01-01 | 2026-01-01 ([FR 2024_024](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9401/pdf_file)) |
