@@ -3,7 +3,7 @@ canton: "LU"
 nr: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 link: "https://srl.lu.ch/app/de/texts_of_law/778"
-version_date: "2025-01-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2001-10-30"
 in_force_since: "2006-05-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Gebührenbezug des Strassenverkehrsamtes
 
-vom 30.10.2001 (Stand 01.01.2025)
+vom 30.10.2001 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -212,7 +212,8 @@ beschliesst:
 - a. Namensänderungen natürlicher Personen,
 - b. Namensänderungen von Einzelunternehmen sowie von Kollektiv- und Kommanditgesellschaften ohne Änderung der Rechtsform,
 - c. Firmenänderungen von Einzelunternehmen sowie von juristischen Personen ohne Änderung der Rechtsform,
-- d. Erbgang auf den überlebenden Ehegatten oder die überlebende Ehegattin beziehungsweise auf den überlebenden eingetragenen Partner oder die überlebende eingetragene Partnerin.
+- d. Erbgang auf den überlebenden Ehegatten oder die überlebende Ehegattin beziehungsweise auf den überlebenden eingetragenen Partner oder die überlebende eingetragene Partnerin,
+- e. Erbgang auf den überlebenden Lebenspartner oder die überlebende Lebenspartnerin, der oder die mit dem bisherigen Halter oder der bisherigen Halterin während mindestens fünf Jahren bis zu dessen oder deren Tod ununterbrochen einen gemeinsamen Haushalt geführt hat.
 
 <sup>4</sup> Für die Zuteilung einer bestimmten Kontrollschildnummer mit weissem Grund und schwarzer Schrift für Motorwagen, Motorräder, Klein- und dreirädrige Motorfahrzeuge gemäss dem Wunsch des Halters oder der Halterin verlangt das Strassenverkehrsamt eine Zusatzgebühr, welche sich an der Nachfrage orientiert.
 
