@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [730.001](730.001%20Vollziehungsverordnung%20zum%20Bundesbeschluss%20f%C3%BCr%20eine%20sparsame%20und%20rationelle%20Energienutzung%20%28ENVV%29.md) | Vollziehungsverordnung zum Bundesbeschluss für eine sparsame und rationelle Energienutzung | ENVV | 1992-03-20 | 1992-03-20 |
+| [730.100](730.100%20Energiegesetz.md) | Energiegesetz |  | 2026-01-01 | 2026-01-01 |
 | [730.101](730.101%20Energieverordnung%20%28Energieverordnung%2C%20EnerV%29.md) | Energieverordnung | Energieverordnung, EnerV | 2024-01-01 | 2026-01-01 ([SH 2025-19](https://rechtsbuch.sh.ch/api/de/change_documents/file_dictionaries/51/pdf_file)) |
 | [731.100](731.100%20Elektrizit%C3%A4tsgesetz.md) | Elektrizitätsgesetz |  | 2000-06-15 | 2024-10-01 |
 | [731.110](731.110%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Gr%C3%BCndungsstatuten%20des%20Elektrizit%C3%A4tswerkes%20des%20Kantons%E2%80%A6.md) | Beschluss über die Genehmigung der Gründungsstatuten des Elektrizitätswerkes des Kantons Schaffhausen |  | 2000-12-11 | 2000-12-11 |
