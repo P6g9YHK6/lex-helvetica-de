@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.100](814.100%20Kantonales%20Umweltschutzgesetz%20%28USG%20SH%29.md) | Kantonales Umweltschutzgesetz | USG SH | 2008-05-01 | 2017-01-01 |
+| [814.100](814.100%20Kantonales%20Umweltschutzgesetz%20%28USG%20SH%29.md) | Kantonales Umweltschutzgesetz | USG SH | 2008-05-01 | 2026-01-01 |
 | [814.101](814.101%20Kantonale%20Umweltschutzverordnung%20%28USV%20SH%29.md) | Kantonale Umweltschutzverordnung | USV SH | 2003-01-01 | 2018-10-01 |
 | [814.102](814.102%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Schutz%20vor%20Gef%C3%A4hrdungen%20durch%E2%80%A6.md) | Einführungsverordnung zur Bundesgesetzgebung über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall |  | 2023-07-01 | 2023-07-01 |
