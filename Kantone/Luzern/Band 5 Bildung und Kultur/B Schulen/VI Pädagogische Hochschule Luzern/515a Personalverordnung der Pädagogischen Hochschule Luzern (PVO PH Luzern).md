@@ -4,7 +4,7 @@ nr: "515a"
 title: "Personalverordnung der Pädagogischen Hochschule Luzern"
 short: "PVO PH Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/515a"
-version_date: "2022-08-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2022-05-31"
 in_force_since: "2022-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PVO PH Luzern)
 
-vom 31.05.2022 (Stand 01.08.2022)
+vom 31.05.2022 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -113,9 +113,9 @@ beschliesst:
 
 ## 5 Zuständigkeit
 
-### § 11 Wahl, Beendigung und Umgestaltung des Arbeitsverhältnisses <a id="art-11"></a>
+### § 11 Begründung, Änderung und Beendigung des Arbeitsverhältnisses <a id="art-11"></a>
 
-<sup>1</sup> Zuständig für die Wahl, die Beendigung und die Umgestaltung des Arbeitsverhältnisses ist
+<sup>1</sup> Zuständig für die Begründung, die Änderung und die Beendigung des Arbeitsverhältnisses ist
 
 - a. der Rat der Pädagogischen Hochschule für die Rektorin oder den Rektor,
 - b. die Rektorin oder der Rektor für das übrige Personal.
@@ -128,4 +128,4 @@ G 2022-034
 
 ## Anhänge
 
-- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/3533)
+- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/6129)

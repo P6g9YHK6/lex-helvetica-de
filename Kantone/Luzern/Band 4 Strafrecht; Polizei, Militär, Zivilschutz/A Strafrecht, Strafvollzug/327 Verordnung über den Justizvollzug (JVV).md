@@ -4,7 +4,7 @@ nr: "327"
 title: "Verordnung über den Justizvollzug"
 short: "JVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/327"
-version_date: "2024-10-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2016-03-24"
 in_force_since: "1975-05-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (JVV)
 
-vom 24.03.2016 (Stand 01.10.2024)
+vom 24.03.2016 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -397,7 +397,7 @@ beschliesst:
 
 <sup>2</sup> Er sorgt dafür, dass der Vollzug der ambulanten Behandlung in die Vollzugsplanung der verurteilten Person aufgenommen wird.
 
-#### § 45 Wahl der Fachperson <a id="art-45"></a>
+#### § 45 Bestimmung der Fachperson <a id="art-45"></a>
 
 <sup>1</sup> Der Vollzugs- und Bewährungsdienst bestimmt die geeignete Fachperson zur Durchführung der angeordneten Therapie.
 
@@ -590,7 +590,7 @@ beschliesst:
 
 <sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug sorgt in den Justizvollzugsanstalten Wauwilermoos und Grosshof für die seelsorgerische Betreuung der eingewiesenen Personen. Sie kann Leistungsvereinbarungen mit Dritten abschliessen.
 
-<sup>3</sup> Sie wählt je einen Seelsorger oder eine Seelsorgerin der katholischen sowie der reformierten Konfession, die mit den eingewiesenen Personen frei verkehren können.
+<sup>3</sup> Sie bestimmt je einen Seelsorger oder eine Seelsorgerin der katholischen sowie der reformierten Konfession, die mit den eingewiesenen Personen frei verkehren können.
 
 <sup>4</sup> Seelsorgerinnen und Seelsorger anderer Bekenntnisse können von der Leitung der Vollzugsanstalt zugelassen werden.
 
