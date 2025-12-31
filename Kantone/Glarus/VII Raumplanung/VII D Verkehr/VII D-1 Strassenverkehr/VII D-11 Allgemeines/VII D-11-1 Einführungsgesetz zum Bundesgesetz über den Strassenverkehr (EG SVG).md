@@ -4,7 +4,7 @@ nr: "VII D/11/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 short: "EG SVG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.11.1"
-version_date: "2018-07-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 adopted: "1985-05-05"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG SVG)
 
-Vom 05.05.1985 (Stand 01.07.2018)
+Vom 05.05.1985 (Stand 01.01.2026)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1985)
 
@@ -57,6 +57,16 @@ Vom 05.05.1985 (Stand 01.07.2018)
 <sup>3</sup> Verfügungen über Administrativmassnahmen im Strassenverkehr unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht; es kann auch die Angemessenheit einer Verfügung überprüfen.
 
 [^art_5-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
+
+## 1a. Verkehrsbeschränkung im Klöntal
+
+### Art. 5a Fahrverbot im Klöntal <a id="art-5a"></a>
+
+<sup>1</sup> Für Motorfahrzeuge besteht im Klöntal jeweils am letzten Sonntag der Monate Juni, Juli und August von 07.00 Uhr bis 19.00 Uhr ein Fahrverbot.
+
+<sup>2</sup> Der Regierungsrat sieht begründete Ausnahmen vom Fahrverbot vor.
+
+<sup>3</sup> Der Regierungsrat regelt den Vollzug. Er kann diesen an die Gemeinde Glarus delegieren.
 
 ## 2. Strassenverkehrsabgaben
 
@@ -209,3 +219,5 @@ SBE II/9 438
 | 06.05.2018 | 01.07.2018 | Art. 10 Abs. 2, a. | eingefügt | SBE 2018 28 |
 | 06.05.2018 | 01.07.2018 | Art. 10 Abs. 2, b. | eingefügt | SBE 2018 28 |
 | 06.05.2018 | 01.07.2018 | Art. 10 Abs. 3 | geändert | SBE 2018 28 |
+| 04.05.2025 | 01.01.2026 | Titel 1a. | eingefügt | SBE 2025 41 |
+| 04.05.2025 | 01.01.2026 | Art. 5a | eingefügt | SBE 2025 41 |
