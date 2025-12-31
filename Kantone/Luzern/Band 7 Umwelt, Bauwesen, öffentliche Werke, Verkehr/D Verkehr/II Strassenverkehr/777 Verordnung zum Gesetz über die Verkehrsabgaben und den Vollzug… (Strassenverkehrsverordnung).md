@@ -4,7 +4,7 @@ nr: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 short: "Strassenverkehrsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/777"
-version_date: "2025-09-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "1986-12-09"
 in_force_since: "2006-05-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Strassenverkehrsverordnung)
 
-vom 09.12.1986 (Stand 01.09.2025)
+vom 09.12.1986 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -243,8 +243,9 @@ beschliesst:
 
 <sup>2</sup> Davon ausgenommen ist die Übertragung von solchen Kontrollschildern
 
-- a. auf Geschwister sowie auf Personen, die in gerader Linie mit dem alten Halter oder der alten Halterin verwandt sind,
-- b. auf Ehegatten und auf eingetragene Partner,
+- a. auf Geschwister sowie auf Personen, die in gerader Linie mit dem bisherigen Halter oder der bisherigen Halterin verwandt sind,
+- b. auf den Ehegatten oder die Ehegattin sowie auf den eingetragenen Partner oder die eingetragene Partnerin,
+- b<sup>bis</sup>. auf den Lebenspartner oder die Lebenspartnerin, der oder die mit dem bisherigen Halter oder der bisherigen Halterin seit mindestens fünf Jahren ununterbrochen einen gemeinsamen Haushalt führt,
 - c. bei Übernahme von Geschäftsfahrzeugen infolge Kauf, Umstrukturierung, Namensänderung eines Unternehmens und dergleichen, sofern der neue Halter oder die neue Halterin im Handelsregister eingetragen ist,
 - d. bei Firmengründungen, wenn der Gründer oder die Gründerin das private Fahrzeug in die Firma einbringt und diese im Handelsregister eingetragen ist.
 
@@ -508,3 +509,6 @@ G 1986 262
 | 10.12.2024 | 01.01.2025 | § 26d Abs. 1 | geändert | G 2024-094 |
 | 01.07.2025 | 01.09.2025 | Titel 7.1a | eingefügt | G 2025-057 |
 | 01.07.2025 | 01.09.2025 | § 22a | eingefügt | G 2025-057 |
+| 09.12.2025 | 01.01.2026 | § 16c Abs. 2, a. | geändert | G 2025-101 |
+| 09.12.2025 | 01.01.2026 | § 16c Abs. 2, b. | geändert | G 2025-101 |
+| 09.12.2025 | 01.01.2026 | § 16c Abs. 2, b<sup>bis</sup>. | eingefügt | G 2025-101 |
