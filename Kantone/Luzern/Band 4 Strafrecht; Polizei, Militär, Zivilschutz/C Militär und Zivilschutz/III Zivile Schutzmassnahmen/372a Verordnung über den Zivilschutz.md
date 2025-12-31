@@ -3,7 +3,7 @@ canton: "LU"
 nr: "372a"
 title: "Verordnung über den Zivilschutz"
 link: "https://srl.lu.ch/app/de/texts_of_law/372a"
-version_date: "2023-01-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2008-04-08"
 in_force_since: "2007-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Zivilschutz
 
-vom 08.04.2008 (Stand 01.01.2023)
+vom 08.04.2008 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -50,7 +50,7 @@ beschliesst:
 - d. die notfallpsychologische Betreuung,
 - e. weitere Aufgaben, die in einem Leistungsauftrag zwischen dem Justiz- und Sicherheitsdepartement und weiteren Behörden oder Organisationen enthalten sind.
 
-<sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug wählt den Kommandanten oder die Kommandantin der kantonalen Zivilschutzformation und eine Stellvertretung.
+<sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug stellt den Kommandanten oder die Kommandantin der kantonalen Zivilschutzformation und bestimmt eine Stellvertretung.
 
 <sup>3</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug ist für die Administration zuständig.
 
@@ -166,7 +166,7 @@ beschliesst:
 
 <sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug bestimmt, ob Schutzräume gebaut oder Ersatzbeiträge entrichtet werden müssen.
 
-<sup>2</sup> Die Höhe der Ersatzbeiträge richtet sich nach dem Anhang dieser Verordnung.
+<sup>2</sup> …
 
 <sup>3</sup> Die Gemeinde stellt bei der Dienststelle Militär, Zivilschutz und Justizvollzug mit den erforderlichen Unterlagen ein Gesuch über die Verwendung der bis zum 31. Dezember 2011 verfügten und von den Gemeinden verwalteten Ersatzbeiträge. Sie erstattet der zuständigen kantonalen Behörde auf deren Verlangen Bericht über die Verwendung der Ersatzbeiträge.
 
@@ -224,4 +224,4 @@ G 2008 148
 
 ## Anhänge
 
-- [Anhang 1: Schutzraumbaupflicht-Ersatzbeiträge](https://srl.lu.ch/api/annex_document_dictionaries/3874)
+- [Anhang 1: Ausser Kraft](#)
