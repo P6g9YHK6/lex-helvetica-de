@@ -3,7 +3,7 @@ canton: "LU"
 nr: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/438"
-version_date: "2024-08-01"
+version_date: "2026-01-01"
 type: "Reglement"
 adopted: "2004-12-14"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern
 
-vom 14.12.2004 (Stand 01.08.2024)
+vom 14.12.2004 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -123,7 +123,7 @@ beschliesst:
 <sup>3</sup> Sie hat namentlich folgende Aufgaben: Sie
 
 - a. ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Aufnahme- und Abschlussprüfungen an Fachmittelschulen,
-- b. wählt auf Antrag der Schulleitung die Prüfungsexpertinnen und -experten und
+- b. bestimmt auf Antrag der Schulleitung die Prüfungsexpertinnen und -experten und
 - c. erlässt Weisungen über das Verfassen der selbständigen Abschlussarbeit und der Fachmaturitätsarbeit.
 
 <sup>4</sup> In personellen und betrieblichen Belangen ist für die Schulstandorte Baldegg und Sursee die Dienststelle Gymnasialbildung und für den Schulstandort Luzern die Dienststelle Berufs- und Weiterbildung zuständig.
@@ -571,3 +571,4 @@ G 2004 612
 | 19.09.2023 | 01.08.2024 | § 16 Abs. 1<sup>ter</sup> | eingefügt | G 2023-081 |
 | 19.09.2023 | 01.08.2024 | § 16 Abs. 1<sup>quater</sup> | eingefügt | G 2023-081 |
 | 19.09.2023 | 01.08.2024 | Titel 4a | eingefügt | G 2023-081 |
+| 18.11.2025 | 01.01.2026 | § 10 Abs. 3, b. | geändert | G 2025-084 |
