@@ -4,7 +4,7 @@ nr: "865"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EGKVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/865"
-version_date: "2021-09-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 adopted: "1998-03-23"
 in_force_since: "1998-08-01"
@@ -13,7 +13,9 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
-vom 23.03.1998 (Stand 01.09.2021)
+(EGKVG)
+
+vom 23.03.1998 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -81,7 +83,7 @@ beschliesst:
 
 <sup>1</sup> Das Sozialversicherungszentrum des Kantons Luzern führt eine Stelle für ausstehende Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung.
 
-<sup>2</sup> Die Versicherer melden der Stelle die Schuldnerinnen und Schuldner, die von ihnen wegen ausstehender Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung sowie Verzugszinsen betrieben werden. Die Stelle orientiert die zuständige Gemeinde über die Meldung.
+<sup>2</sup> …
 
 <sup>3</sup> Die Stelle
 
@@ -91,36 +93,7 @@ beschliesst:
 
 <sup>4</sup> Die Differenz der bezahlten Forderungen gemäss Absatz 3b und der eingegangenen Beträge gemäss Absatz 3c sowie die Verwaltungskosten der Stelle werden je zur Hälfte vom Kanton und von den Gemeinden getragen. Der Anteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern.
 
-### § 5a Liste säumiger Prämienzahlerinnen und -zahler <a id="art-5a"></a>
-
-<sup>1</sup> Die Stelle gemäss § 5 Absatz 1 führt eine elektronische Liste, in die obligatorisch versicherte Personen aufgenommen werden, die ihrer Prämienpflicht trotz Betreibung nicht nachkommen. Nicht in der Liste aufgeführt werden dürfen
-
-- a. Personen, die Ergänzungsleistungen zur AHV/IV, wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes vom 24. Oktober 1989[^art_5a-1] beziehen,
-- b. Kinder bis zum vollendeten 18. Lebensjahr.
-
-<sup>2</sup> Die zuständige Gemeinde teilt der Stelle aufgrund der Meldung gemäss § 5 Absatz 2 mit, ob die versicherte Person wirtschaftliche Sozialhilfe oder Mutterschaftsbeihilfe im Sinn von § 5a Absatz 1a bezieht. Die Ausgleichskasse Luzern teilt der Stelle mit, ob die versicherte Person Ergänzungsleistungen der AHV/IV bezieht.
-
-<sup>3</sup> Die Liste enthält
-
-- a. Name, Vorname und Adresse der versicherten Person,
-- b. die AHV-Versichertennummer der versicherten Person,
-- c. Name und Adresse des Versicherers sowie dessen Aufsichtsnummer des Bundesamtes für Gesundheit,
-- d. den vom Versicherer verfügten Leistungsaufschub mit Datum des Beginns.
-
-<sup>4</sup> Die Stelle informiert den zuständigen Versicherer und die versicherte Person über den Eintrag in die Liste. Meldet der Versicherer die Aufhebung des Leistungsaufschubs, streicht die Stelle die versicherte Person von der Liste und informiert sie darüber.
-
-<sup>5</sup> Die Luzerner Gemeinden, die Leistungserbringer nach KVG und der Kanton sind berechtigt, im Einzelfall die in Absatz 3 aufgeführten Daten einer bestimmten Person einzusehen. Die Einsichtnahmen sind zu protokollieren.
-
-<sup>6</sup> Die Leistungserbringer können ihre Leistungen für versicherte Personen, die auf der Liste aufgeführt sind, auf Notfallbehandlungen beschränken.
-
-<sup>7</sup> Der Regierungsrat regelt das Nähere zur Liste, insbesondere das Zugriffsrecht, durch Verordnung. Er kann das Einsichtsrecht nach Absatz 5 einschränken und die Einsicht in die Liste für kostenpflichtig erklären.
-
-<sup>8</sup> Im Übrigen gelten die §§ 15 und 17–20 des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^art_5a-2].
-
-<sup>9</sup> Für die Kosten, die aus der Führung der Liste entstehen, gilt sinngemäss der Kostenteiler gemäss § 5 Absatz 4.
-
-[^art_5a-1]: SRL Nr. [892](https://srl.lu.ch/data/892/de)
-[^art_5a-2]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
+### § 5a … <a id="art-5a"></a>
 
 ## 3 Rechtspflege
 
@@ -204,3 +177,6 @@ K 1998 799 | G 1998 125
 | 07.11.2016 | 01.02.2017 | § 8 Abs. 1 | geändert | G 2017-008 |
 | 10.09.2018 | 01.01.2019 | § 5 Abs. 1 | geändert | G 2018-066 |
 | 10.05.2021 | 01.09.2021 | § 5a Abs. 8 | geändert | G 2021-054 |
+| 08.09.2025 | 01.01.2026 | Erlasstitel | geändert | G 2025-083 |
+| 08.09.2025 | 01.01.2026 | § 5 Abs. 2 | aufgehoben | G 2025-083 |
+| 08.09.2025 | 01.01.2026 | § 5a | aufgehoben | G 2025-083 |
