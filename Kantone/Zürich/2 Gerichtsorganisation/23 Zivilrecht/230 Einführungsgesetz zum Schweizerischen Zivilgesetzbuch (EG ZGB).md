@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2024-12-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -82,7 +82,11 @@ Der Präsident des Gemeindevorstands[^n78] oder die durch Gemeindebeschluss beze
 
 <sup>1</sup> Der Gemeindevorstand[^n78] ist die zuständige Behörde:
 
-1.[^n53] 2.[^n83] für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der Gemeinde angehören (Art. 84 ZGB[^n21], wenn der Gemeindevorstand gemäss § 2 a des Gesetzes über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (BVSG[^n15] beschliesst, die Aufsicht selber wahrzunehmen, und ist in diesem Fall Kantonsbehörde gemäss Art. 88 ZGB; §§ 13 und 14 BVSG gelten in diesem Fall sinngemäss. 3.[^n53]
+1.[^n53]
+
+2.[^n87]
+
+3.[^n53]
 
 4.[^n53]
 
@@ -104,11 +108,7 @@ Im Fall von § 34 Ziff. 5 ist sowohl der Gemeindevorstand[^n78] des Wohnsitzes 
 
 ### III. Bezirksrat
 
-#### § 37. <a id="art-37"></a>
-
-<sup>1</sup> Stiftungen, die nach ihrer Bestimmung dem Bezirk oder mehreren Gemeinden desselben angehören, stehen unter Aufsicht des Bezirksrates (Art. 84 ZGB). Dieser ist Kantonsbehörde gemäss Art. 88 ZGB.[^n83]
-
-<sup>2</sup> §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 2011[^n15] gelten sinngemäss.[^n68]
+#### § 37.[^n87] <a id="art-37"></a>
 
 #### § 38. <a id="art-38"></a>
 
@@ -1284,3 +1284,5 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 [^n85]: Fassung gemäss G vom 8. April 2024 (OS 79, 420; ABl 2022-09-30). In Kraft seit 1. Dezember 2024.
 
 [^n86]: Aufgehoben durch G vom 8. April 2024 (OS 79, 420; ABl 2022-09-30). In Kraft seit 1. Dezember 2024.
+
+[^n87]: Aufgehoben durch Gesetz über die BVG- und Stiftungsaufsicht vom 30. Juni 2025 (OS 80, 228; ABl 2024-06-21). In Kraft seit 1. Januar 2026.
