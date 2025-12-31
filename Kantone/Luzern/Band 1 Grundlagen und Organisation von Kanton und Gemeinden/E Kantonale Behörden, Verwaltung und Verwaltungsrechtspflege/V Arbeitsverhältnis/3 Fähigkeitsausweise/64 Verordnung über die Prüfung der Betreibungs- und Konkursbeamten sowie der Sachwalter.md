@@ -3,7 +3,7 @@ canton: "LU"
 nr: "64"
 title: "Verordnung über die Prüfung der Betreibungs- und Konkursbeamten sowie der Sachwalter"
 link: "https://srl.lu.ch/app/de/texts_of_law/64"
-version_date: "2013-06-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "1996-11-11"
 in_force_since: "2005-03-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Prüfung der Betreibungs- und Konkursbeamten sowie der Sachwalter
 
-vom 11.11.1996 (Stand 01.06.2013)
+vom 11.11.1996 (Stand 01.01.2026)
 
 Das Obergericht des Kantons Luzern,
 
@@ -48,7 +48,7 @@ beschliesst:
 - b. eine Bescheinigung der Handlungsfähigkeit,
 - c. ein Auszug aus dem Strafregister,
 - d. ein Auszug aus dem Betreibungsregister über die letzten fünf Jahre,
-- e. die Quittung der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
+- e. die Quittung des Finanz- und Rechnungswesens Gerichte (FRG) über die Bezahlung der Prüfungsgebühr.
 
 <sup>5</sup> Das Kantonsgericht entscheidet über das Gesuch und überweist bei Zulassung die Akten dem Präsidenten oder der Präsidentin der Prüfungskommission.
 
