@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
@@ -27,7 +27,6 @@
 | [172.220](172.220%20Reglement%20%C3%BCber%20die%20Weiterbildung%20des%20Personals%20der%20kantonalen%20Verwaltung%20%28Weiterbildungsreglement%29.md) | Reglement über die Weiterbildung des Personals der kantonalen Verwaltung | Weiterbildungsreglement | 2012-01-01 | 2021-01-01 ([VS 2020-061](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/886/pdf_file)) |
 | [172.224](172.224%20Reglement%20%C3%BCber%20die%20Legitimationskarten%20f%C3%BCr%20Staatsangestellte%20mit%20polizeilichen%20Aufgaben.md) | Reglement über die Legitimationskarten für Staatsangestellte mit polizeilichen Aufgaben |  | 2021-07-01 | 2021-07-01 ([VS 2020-078](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/924/pdf_file)) |
 | [172.230](172.230%20Verordnung%20zur%20Anerkennung%20der%20Diensttreue%2C%20Grundausbildung%20und%20Pensionierung.md) | Verordnung zur Anerkennung der Diensttreue, Grundausbildung und Pensionierung |  | 2012-01-01 | 2021-01-01 ([VS 2021-072](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1460/pdf_file)) |
-| [172.240](172.240%20Reglement%20%C3%BCber%20das%20Management%20von%20Konflikten%20und%20Gewalt%20am%20Arbeitsplatz.md) | Reglement über das Management von Konflikten und Gewalt am Arbeitsplatz |  | 2013-01-01 | 2013-01-01 |
 | [172.4](172.4%20Gesetz%20betreffend%20die%20Besoldung%20der%20Angestellten%20des%20Staates%20Wallis.md) | Gesetz betreffend die Besoldung der Angestellten des Staates Wallis |  | 1999-01-01 | 2020-01-01 ([VS 2019-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/750/pdf_file)) |
 | [172.410](172.410%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Angestellten%20des%20Staates%20Wallis%20%28VBes%29.md) | Verordnung über die Besoldung der Angestellten des Staates Wallis | VBes | 2005-08-01 | 2025-01-01 ([VS RO/AGS 2024-132](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2626/pdf_file)) |
 | [172.420](172.420%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Erwerbsausfall%20bei%20Krankheit%20und%20Nichtberufsunfall%E2%80%A6%20%28VEEA%29.md) | Verordnung über die Entschädigung für Erwerbsausfall bei Krankheit und Nichtberufsunfall des Personals des Kantons Wallis | VEEA | 2025-01-01 | 2025-01-01 ([VS RO/AGS 2024-132](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2626/pdf_file)) |
