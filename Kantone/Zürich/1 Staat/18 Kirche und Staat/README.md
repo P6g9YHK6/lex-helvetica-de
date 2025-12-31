@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
+![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
 
 ## Bereiche
 
@@ -19,4 +19,3 @@
 |---|---|---|---|---|
 | [180.1](180.1%20Kirchengesetz%20%28KiG%29.md) | Kirchengesetz | KiG | 2008-01-01 | 2021-01-01 |
 | [180.11](180.11%20Verordnung%20zum%20Kirchengesetz%20und%20zum%20Gesetz%20%C3%BCber%20die%20anerkannten%20j%C3%BCdischen%20Gemeinden.md) | Verordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden |  | 2010-01-01 | 2012-07-01 |
-| [180.7](180.7%20Kirchliches%20Datenschutz-Reglement.md) | Kirchliches Datenschutz-Reglement |  | 2000-07-01 | 2000-07-01 |
