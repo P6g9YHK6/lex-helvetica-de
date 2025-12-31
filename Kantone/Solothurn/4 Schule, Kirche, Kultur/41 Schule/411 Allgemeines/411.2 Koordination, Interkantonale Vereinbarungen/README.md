@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -14,3 +14,9 @@
 | [411.26](411.26%20Hochschulen%2C%20Fachschulen%20%28Interkantonale%20Vereinbarungen%29/) | Hochschulen, Fachschulen (Interkantonale Vereinbarungen) | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📄 <a href="411.26%20Hochschulen%2C%20Fachschulen%20%28Interkantonale%20Vereinbarungen%29/411.261%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20von%20universit%C3%A4ren%20Hochschulen.md">411.261</a> Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen<br>📄 <a href="411.26%20Hochschulen%2C%20Fachschulen%20%28Interkantonale%20Vereinbarungen%29/411.263.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md">411.263.2</a> Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen<br>📄 <a href="411.26%20Hochschulen%2C%20Fachschulen%20%28Interkantonale%20Vereinbarungen%29/411.264%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20ab%202005.md">411.264</a> Interkantonale Fachhochschulvereinbarung (FHV) ab 2005<br>📄 <a href="411.26%20Hochschulen%2C%20Fachschulen%20%28Interkantonale%20Vereinbarungen%29/411.264.1%20Beitritt%20des%20Kantons%20Solothurn%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20ab%202005.md">411.264.1</a> Beitritt des Kantons Solothurn zur Interkantonalen Fachhochschulvereinbarung ab 2005<br>📄 <a href="411.26%20Hochschulen%2C%20Fachschulen%20%28Interkantonale%20Vereinbarungen%29/411.265%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%20Hochschulbereich%20%28Hochschulkonkordat%29.md">411.265</a> Interkantonale Vereinbarung über den schweizerischen Hochschulbereich<br>📄 <a href="411.26%20Hochschulen%2C%20Fachschulen%20%28Interkantonale%20Vereinbarungen%29/411.265.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%20Hochschulbereich%3B%20Beitritt%E2%80%A6%20%28Hochschulkonkordat%29.md">411.265.1</a> Interkantonale Vereinbarung über den schweizerischen Hochschulbereich; Beitritt des Kantons Solothurn</details> |
 | [411.27](411.27%20Lehrmittelkoordination/) | Lehrmittelkoordination | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="411.27%20Lehrmittelkoordination/411.271%20Statut%20der%20Interkantonalen%20Lehrmittelzentrale%20ilz%20%28ilz-Statut%29.md">411.271</a> Statut der Interkantonalen Lehrmittelzentrale ilz</details> |
 | [411.28](411.28%20Schweizerische%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%E2%80%A6/) | Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK) | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="411.28%20Schweizerische%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%E2%80%A6/411.281%20Erlasse%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29.md">411.281</a> Erlasse der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)</details> |
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [411.29](411.29%20Interkantonale%20Vereinbarung%20f%C3%BCr%20schulische%20Angebote%20in%20Spit%C3%A4lern.md) | Interkantonale Vereinbarung für schulische Angebote in Spitälern | Interkantonale Spitalschulvereinbarung, ISV | 2026-01-01 | 2026-01-01 ([SO GS 2026, 7](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1690/pdf_file)) |
