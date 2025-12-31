@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -21,7 +21,6 @@
 | [651.21](651.21%20Fischereiverordnung%20%28FiV%29.md) | Fischereiverordnung | FiV | 2005-07-01 | 2019-01-01 ([OW OGS 2018, 048 - ABl 2018, 1978](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4233/pdf_file)) |
 | [651.211](651.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischerei.md) | Ausführungsbestimmungen über die Fischerei |  | 2003-01-01 | 2023-01-01 ([OW OGS 2022, 032 - ABl 2022, 1793](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4455/pdf_file)) |
 | [651.212](651.212%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischerei%20im%20Eugenisee%20in%20Engelberg.md) | Ausführungsbestimmungen über die Fischerei im Eugenisee in Engelberg |  | 2006-05-01 | 2026-01-01 ([OW OGS 2025, 030 - ABl 2025, 1831](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4579/pdf_file)) |
-| [651.213](651.213%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischfangstatistik.md) | Ausführungsbestimmungen über die Fischfangstatistik |  | 1993-01-01 | 2019-01-01 |
 | [651.214](651.214%20Schonvorschriften%20%C3%BCber%20die%20Fischerei.md) | Schonvorschriften über die Fischerei |  | 2004-12-01 | 2021-01-01 ([OW OGS 2020, 061 - ABl 2020, 1843](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4362/pdf_file)) |
 | [651.215](651.215%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischerei%20im%20Lungerersee.md) | Ausführungsbestimmungen über die Fischerei im Lungerersee |  | 2011-01-01 | 2026-01-01 ([OW OGS 2025, 030 - ABl 2025, 1831](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4579/pdf_file)) |
 | [651.3](651.3%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-02-19 | 1979-12-12 ([OW OGS 1980, 007 - LB XVII, 029](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2237/pdf_file)) |
