@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 101](https://img.shields.io/badge/Erlasse-101-A3261F)
+![Erlasse: 102](https://img.shields.io/badge/Erlasse-102-A3261F)
 
 ## Erlasse
 
@@ -109,3 +109,4 @@
 | [0.741.621](0.741.621%20%C3%9Cbereinkommen%20%C3%BCber%20die%20internationale%20Bef%C3%B6rderung%20gef%C3%A4hrlicher%20G%C3%BCter%20auf%20der%20Strasse%20%28ADR%29.md) | Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR) | ADR | 1972-07-20 | 2025-03-20 ([AS 2025 200](https://fedlex.data.admin.ch/eli/oc/2025/200)) |
 | [0.741.751.4](0.741.751.4%20Notenaustausch-19.%20Februar%201996%20mit%20Liechtenstein%20%C3%BCber%20die%20Erhebung%20einer%20Schwerverkehrsabgabe%E2%80%A6%20%281996%29.md) | Notenaustausch vom 22. Dezember 1995 /19. Februar 1996 zwischen der Schweiz und Liechtenstein über die Erhebung einer Schwerverkehrsabgabe und die Abgabe für die Benützung der Nationalstrassen |  | 1996-02-19 | 2019-10-01 ([AS 2020 143](https://fedlex.data.admin.ch/eli/oc/2020/24)) |
 | [0.741.826.8](0.741.826.8%20Kooperationsabkommen%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%20einerseits%E2%80%A6%20%282013%29.md) | Kooperationsabkommen vom 18. Dezember 2013 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Union und ihren Mitgliedstaaten andererseits über die europäischen Satellitennavigationsprogramme (mit Anhängen) |  | 2014-01-01 | 2025-12-01 ([AS 2025 757](https://fedlex.data.admin.ch/eli/oc/2025/757)) |
+| [0.741.826.81](0.741.826.81%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Union%20%C3%BCber%20die%20Modalit%C3%A4ten%20und%20Bedingungen%20f%C3%BCr%20die%20Beteiligung%E2%80%A6%20%282026%29.md) | Abkommen vom 2. März 2026 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union über die Modalitäten und Bedingungen für die Beteiligung der Schweizerischen Eidgenossenschaft an der Agentur der Europäischen Union für das Weltraumprogramm |  | 2026-01-01 | 2026-01-01 ([AS 2026 123](https://fedlex.data.admin.ch/eli/oc/2026/123)) |
