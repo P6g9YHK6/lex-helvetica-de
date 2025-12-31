@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [RiE 782.420](RiE%20782.420%20Reglement%20betreffend%20Strassenmusik%20und%20Strassenkunst%20in%20Riehen.md) | Reglement betreffend Strassenmusik und Strassenkunst in Riehen |  | 2026-01-01 | 2026-01-01 ([BS RS-BS65-0000000371](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1876/pdf_file)) |
 | [RiE 786.100](RiE%20786.100%20Ordnung%20der%20Abfallbehandlung%20in%20der%20Gemeinde%20Riehen%20%28Abfallordnung%29.md) | Ordnung der Abfallbehandlung in der Gemeinde Riehen | Abfallordnung | 2008-07-01 | 2020-11-12 ([BS RS-BS10-0000000034](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/956/pdf_file)) |
 | [RiE 786.150](RiE%20786.150%20Geb%C3%BChrenreglement%20f%C3%BCr%20die%20Abfuhr%20und%20Vernichtung%20von%20Hauskehricht%20und%20Sperrgut.md) | Gebührenreglement für die Abfuhr und Vernichtung von Hauskehricht und Sperrgut |  | 2009-07-01 | 2009-07-01 |
 | [RiE 786.180](RiE%20786.180%20Reglement%20%C3%BCber%20die%20Verwendung%20von%20Mehrweggeschirr%20%28Reglement%20Mehrweggeschirr%29.md) | Reglement über die Verwendung von Mehrweggeschirr | Reglement Mehrweggeschirr | 2024-01-01 | 2024-01-01 ([BS RS-BS65-0000000268](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1505/pdf_file)) |
