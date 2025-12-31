@@ -4,7 +4,7 @@ nr: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 short: "Bildungsgesetz, BiG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.1.3"
-version_date: "2025-06-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 adopted: "2001-05-06"
 in_force_since: "2004-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Bildungsgesetz)
 
-Vom 06.05.2001 (Stand 01.06.2025)
+Vom 06.05.2001 (Stand 01.01.2026)
 
 Erlassen von der Landsgemeinde am 6. Mai 2001
 
@@ -516,7 +516,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>1</sup> Die Schulkommission ist zuständig für die strategische Führung und die Aufsicht über die Schule in der Gemeinde. Sie erfüllt die ihr durch dieses Gesetz und seine kantonalen und kommunalen Ausführungsbestimmungen übertragenen Aufgaben.
 
-<sup>2</sup> Sie kann bestimmte Aufgaben anderen Kommissionen zuweisen. Artikel 93 des Gemeindegesetzes gilt sinngemäss. Entscheidbefugnisse können nur dann delegiert werden, wenn dies vom kantonalen Recht ausdrücklich vorgesehen ist und von der Gemeindeordnung nicht ausgeschlossen wird.
+<sup>2</sup> Sie kann bestimmte Aufgaben anderen Kommissionen oder einer Verwaltungseinheit zuweisen. Entscheidbefugnisse können nur dann delegiert werden, wenn dies vom kantonalen Recht ausdrücklich vorgesehen ist und von der Gemeindeordnung nicht ausgeschlossen wird.
 
 <sup>3</sup> Bei kantonalen Schulen sowie Privatschulen mit öffentlicher Aufgabenerfüllung (Art. 8) tritt die in den entsprechenden Spezialvorschriften bestimmte Behörde an die Stelle der Schulkommission.
 

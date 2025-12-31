@@ -4,7 +4,7 @@ nr: "IV G/3/2"
 title: "Einführungsgesetz zum Tierschutzgesetz und zum Tierseuchengesetz"
 short: "Kantonales Tierschutz- und Tierseuchengesetz, EG zum TSchG und TSG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.3.2"
-version_date: "2018-07-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 adopted: "2012-05-06"
 in_force_since: "1987-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonales Tierschutz- und Tierseuchengesetz, EG zum TSchG und TSG)
 
-Vom 06.05.2012 (Stand 01.07.2018)
+Vom 06.05.2012 (Stand 01.01.2026)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -239,7 +239,9 @@ Vom 06.05.2012 (Stand 01.07.2018)
 
 <sup>2</sup> Für Hunde mit erhöhtem Gefährdungspotenzial, die der Bewilligungspflicht gemäss Artikel 27 wegen auswärtigen Wohnsitzes des Hundehalters nicht unterstehen, gilt im öffentlich zugänglichen Raum eine generelle Leinen- und Maulkorbpflicht.
 
-<sup>3</sup> Die Gemeinde kann die Übertretung der Leinen- und der Maulkorbpflicht mit einer Ordnungsbusse nach Artikel 89 Absatz 2 Gemeindegesetz bestrafen.
+<sup>3</sup> Die Gemeinde kann die Übertretung der Leinen- und der Maulkorbpflicht mit einer Ordnungsbusse nach Artikel 81 des Gemeindegesetzes[^art_31-1] bestrafen.
+
+[^art_31-1]: GS [II E/2](https://gesetze.gl.ch/data/II-E.2/de)
 
 ### Art. 32 Massnahmen bei verhaltensauffälligen Hunden <a id="art-32"></a>
 
