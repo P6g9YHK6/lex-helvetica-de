@@ -3,7 +3,7 @@ canton: "LU"
 nr: "539a"
 title: "Personalverordnung der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/539a"
-version_date: "2025-10-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2005-10-25"
 in_force_since: "2006-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Personalverordnung der Universität Luzern
 
-vom 25.10.2005 (Stand 01.10.2025)
+vom 25.10.2005 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -37,9 +37,9 @@ beschliesst:
 
 ## 2 Zuständigkeiten
 
-### § 3 Wahl sowie Beendigung und Umgestaltung des Arbeitsverhältnisses <a id="art-3"></a>
+### § 3 Begründung, Änderung und Beendigung des Arbeitsverhältnisses <a id="art-3"></a>
 
-<sup>1</sup> Zuständig für die Wahl sowie für die Beendigung und die Umgestaltung des Arbeitsverhältnisses ist
+<sup>1</sup> Zuständig für die Begründung, die Änderung und die Beendigung des Arbeitsverhältnisses ist
 
 - a. der Universitätsrat für die durch den Senat berufenen Professorinnen und Professoren sowie für die Universitätsmanagerin oder den Universitätsmanager auf Antrag der Rektorin oder des Rektors,
 - b. die Rektorin oder der Rektor für das übrige Personal, soweit im Statut der Universität Luzern vom 12. Dezember 2001[^art_3-1] keine andere Zuständigkeit vorgesehen ist.
@@ -237,7 +237,7 @@ G 2005 368
 
 ## Anhänge
 
-- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/5956)
+- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/6252)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -280,3 +280,5 @@ G 2005 368
 | 16.09.2025 | 01.10.2025 | § 11 Abs. 2 | geändert | G 2025-069 |
 | 16.09.2025 | 01.10.2025 | § 11d Abs. 1 | geändert | G 2025-069 |
 | 16.09.2025 | 01.10.2025 | § 18a | eingefügt | G 2025-069 |
+| 18.11.2025 | 01.01.2026 | § 3 | Titel geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 3 Abs. 1 | geändert | G 2025-084 |

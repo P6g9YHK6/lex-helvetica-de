@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2025-12-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.12.2025)
+vom 06.04.2004 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -210,9 +210,9 @@ beschliesst:
 
 <sup>2</sup> Jede Abteilung wird von einem Leiter oder einer Leiterin geführt.
 
-### § 8a Wahl der Abteilungsleiterinnen und -leiter sowie des stellvertretenden Kommandanten oder der stellvertretenden Kommandantin <a id="art-8a"></a>
+### § 8a Anstellung der Abteilungsleiterinnen und -leiter sowie des stellvertretenden Kommandanten oder der stellvertretenden Kommandantin <a id="art-8a"></a>
 
-<sup>1</sup> Der Vorsteher oder die Vorsteherin des Justiz- und Sicherheitsdepartementes wählt auf Antrag des Kommandanten oder der Kommandantin die Abteilungsleiterinnen und -leiter sowie aus ihrem Kreis den stellvertretenden Kommandanten oder die stellvertretende Kommandantin.
+<sup>1</sup> Der Vorsteher oder die Vorsteherin des Justiz- und Sicherheitsdepartementes stellt auf Antrag des Kommandanten oder der Kommandantin die Abteilungsleiterinnen und -leiter an und bestimmt aus ihrem Kreis den stellvertretenden Kommandanten oder die stellvertretende Kommandantin.
 
 ### § 9 Polizeiregionen und Postenkreise <a id="art-9"></a>
 
@@ -281,7 +281,7 @@ beschliesst:
 - o. Oberstleutnant
 - p. Oberst
 
-<sup>3</sup> Soweit keine besondere Regelung besteht, ist die Wahlbehörde für die Zuweisung der Dienstgrade zuständig.
+<sup>3</sup> Soweit keine besondere Regelung besteht, weist die für die Anstellung zuständige Behörde die Dienstgrade zu.
 
 ### § 11 Zuordnung der Dienstgrade <a id="art-11"></a>
 
@@ -295,7 +295,7 @@ beschliesst:
 | Leitung Teilbereich Polizei: | Wachtmeister mbV, Feldweibel, Feldweibel mbV, Adjutant, Leutnant |
 | Leitung spezialisierter Fachbereich: | Oberleutnant, Hauptmann, Major, Oberstleutnant |
 
-<sup>2</sup> Ist zur Ausübung einer Tätigkeit ein höherer Dienstgrad angezeigt, kann die zuständige Wahlbehörde in Einzelfällen nach eigenem Ermessen einen höheren Dienstgrad zuweisen.
+<sup>2</sup> Ist zur Ausübung einer Tätigkeit ein höherer Dienstgrad angezeigt, kann die zuständige Anstellungsbehörde in Einzelfällen nach eigenem Ermessen einen höheren Dienstgrad zuweisen.
 
 <sup>3</sup> Der Dienstgrad der Kommandantin oder des Kommandanten wird von der Vorsteherin oder vom Vorsteher des Justiz- und Sicherheitsdepartementes festgelegt.
 
@@ -426,3 +426,7 @@ G 2004 293
 | 18.08.2025 | 01.12.2025 | § 9 Abs. 1, b., 4. | aufgehoben | G 2025-073 |
 | 18.08.2025 | 01.09.2025 | § 9 Abs. 1, g., 1. | geändert | G 2025-066 |
 | 18.08.2025 | 01.09.2025 | § 9 Abs. 1, g., 3. | aufgehoben | G 2025-066 |
+| 18.11.2025 | 01.01.2026 | § 8a | Titel geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 8a Abs. 1 | geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 10 Abs. 3 | geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 11 Abs. 2 | geändert | G 2025-084 |

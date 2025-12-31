@@ -3,7 +3,7 @@ canton: "LU"
 nr: "950"
 title: "Verordnung zum Bundesgesetz über das Messwesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/950"
-version_date: "2025-01-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2001-12-11"
 in_force_since: "2004-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Bundesgesetz über das Messwesen
 
-vom 11.12.2001 (Stand 01.01.2025)
+vom 11.12.2001 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -36,7 +36,7 @@ beschliesst:
 
 ### § 2 Eichmeisterinnen und Eichmeister <a id="art-2"></a>
 
-<sup>1</sup> Für jeden Eichkreis wird eine Eichmeisterin oder ein Eichmeister gewählt. Sie oder er ist der Luzerner Polizei[^art_2-1] angegliedert.
+<sup>1</sup> Für jeden Eichkreis wird ein Eichmeister oder eine Eichmeisterin angestellt. Er oder sie ist der Luzerner Polizei[^art_2-1] angegliedert.
 
 <sup>2</sup> Die Eichmeisterinnen und -meister erfüllen alle sich aus dem Bundesrecht ergebenden Aufgaben.
 
@@ -241,3 +241,4 @@ G 2001 481
 | 26.11.2024 | 01.01.2025 | § A1-2 Abs. 1 | geändert | G 2024-088 |
 | 26.11.2024 | 01.01.2025 | § A1-3 Abs. 1 | geändert | G 2024-088 |
 | 07.01.2025 | 01.01.2025 | § A1-2 Abs. 1 | geändert | G 2025-002 |
+| 18.11.2025 | 01.01.2026 | § 2 Abs. 1 | geändert | G 2025-084 |
