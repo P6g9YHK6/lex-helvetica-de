@@ -3,7 +3,7 @@ canton: "LU"
 nr: "844"
 title: "Kantonale Fleischhygieneverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/844"
-version_date: "2025-01-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "1996-06-21"
 in_force_since: "1996-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonale Fleischhygieneverordnung
 
-vom 21.06.1996 (Stand 01.01.2025)
+vom 21.06.1996 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -83,7 +83,7 @@ beschliesst:
 
 ### § 6 Leitender amtlicher Tierarzt/leitende amtliche Tierärztin <a id="art-6"></a>
 
-<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin kann einen leitenden amtlichen Tierarzt oder eine leitende amtliche Tierärztin wählen.
+<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin kann einen leitenden amtlichen Tierarzt oder eine leitende amtliche Tierärztin anstellen.
 
 <sup>2</sup> Der leitende amtliche Tierarzt oder die leitende amtliche Tierärztin erfüllt die ihm oder ihr vom Kantonstierarzt oder der Kantonstierärztin zugewiesenen Aufgaben.
 
@@ -131,11 +131,11 @@ beschliesst:
 
 ### § 12 … <a id="art-12"></a>
 
-## 5 Wahl der Kontrollorgane
+## 5 Anstellung der Kontrollorgane
 
-### § 13 Wahl der Kontrollorgane <a id="art-13"></a>
+### § 13 Anstellung der Kontrollorgane <a id="art-13"></a>
 
-<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin wählt die amtlichen Tierärztinnen und Tierärzte sowie die amtlichen Fachassistentinnen und Fachassistenten. Werden pro Betrieb mehrere amtliche Tierärztinnen oder Tierärzte eingesetzt, ist einer Person die verantwortliche Leitung zu übertragen.
+<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin stellt die amtlichen Tierärztinnen und Tierärzte sowie die amtlichen Fachassistentinnen und Fachassistenten an. Werden pro Betrieb mehrere amtliche Tierärztinnen oder Tierärzte eingesetzt, ist einer Person die verantwortliche Leitung zu übertragen.
 
 ### § 14 … <a id="art-14"></a>
 
@@ -223,3 +223,7 @@ G 1996 144
 | 15.10.2024 | 01.01.2025 | § 8 Abs. 1 | geändert | G 2024-061 |
 | 15.10.2024 | 01.01.2025 | § 15 Abs. 1 | geändert | G 2024-061 |
 | 15.10.2024 | 01.01.2025 | § 17 Abs. 1 | geändert | G 2024-061 |
+| 18.11.2025 | 01.01.2026 | § 6 Abs. 1 | geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | Titel 5 | geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 13 | Titel geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 13 Abs. 1 | geändert | G 2025-084 |
