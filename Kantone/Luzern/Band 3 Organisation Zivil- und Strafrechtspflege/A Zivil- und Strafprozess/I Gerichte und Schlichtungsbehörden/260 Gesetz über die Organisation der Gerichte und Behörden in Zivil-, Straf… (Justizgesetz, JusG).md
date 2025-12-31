@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2025-06-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Justizgesetz, JusG)
 
-vom 10.05.2010 (Stand 01.06.2025)
+vom 10.05.2010 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -316,7 +316,7 @@ beschliesst:
 - a. den Erlass der Geschäftsordnung,
 - b. den Erlass der von der Rechtsordnung vorgesehenen Verordnungen,
 - c. die Wahlvorschläge nach § 7,
-- d. die Wahl des Generalsekretärs oder der Generalsekretärin und des Stellvertreters oder der Stellvertreterin,
+- d. die Anstellung des Generalsekretärs oder der Generalsekretärin und des Stellvertreters oder der Stellvertreterin,
 - e. die Konstituierung des Kantonsgerichtes,
 - f. weitere, in der Geschäftsordnung bezeichnete Aufgaben.
 
@@ -1222,3 +1222,4 @@ K 2010 1415 | G 2010 129
 | 10.09.2018 | 01.01.2019 | § 79 Abs. 1, d. | geändert | G 2018-063 |
 | 10.09.2018 | 01.01.2019 | § 82 | aufgehoben | G 2018-063 |
 | 21.10.2024 | 01.06.2025 | § 22 Abs. 5 | eingefügt | G 2025-001 |
+| 20.10.2025 | 01.01.2026 | § 22c Abs. 2, d. | geändert | G 2026-004 |
