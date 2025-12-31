@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [916.201](916.201%20Verordnung%20des%20WBF%20und%20des%20UVEK%20zur%20Pflanzengesundheitsverordnung%20%28PGesV-WBF-UVEK%29.md) | Verordnung des WBF und des UVEK vom 14. November 2019 zur Pflanzengesundheitsverordnung (PGesV-WBF-UVEK) | PGesV-WBF-UVEK | 2020-01-01 | 2025-01-01 ([AS 2024 662](https://fedlex.data.admin.ch/eli/oc/2024/662)) |
 | [916.202.1](916.202.1%20Verordnung%20des%20BLW%20%C3%BCber%20phytosanit%C3%A4re%20Massnahmen%20f%C3%BCr%20die%20Landwirtschaft%E2%80%A6%20%28VpM-BLW%29.md) | Verordnung des BLW vom 29. November 2019 über phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden Gartenbau (VpM-BLW) | VpM-BLW | 2020-01-01 | 2025-07-01 ([AS 2025 397](https://fedlex.data.admin.ch/eli/oc/2025/397)) |
 | [916.202.2](916.202.2%20Verordnung%20des%20BAFU%20%C3%BCber%20phytosanit%C3%A4re%20Massnahmen%20f%C3%BCr%20den%20Wald%20%28VpM-BAFU%29.md) | Verordnung des BAFU vom 29. November 2017 über phytosanitäre Massnahmen für den Wald (VpM-BAFU) | VpM-BAFU | 2018-01-01 | 2023-05-15 ([AS 2023 183](https://fedlex.data.admin.ch/eli/oc/2023/183)) |
+| [916.23](916.23%20Verordnung%20%C3%BCber%20koordinierte%20Massnahmen%20zur%20Bek%C3%A4mpfung%20von%20Schadorganismen%20der%20Kulturpflanzen.md) | Verordnung vom 29. Oktober 2025 über koordinierte Massnahmen zur Bekämpfung von Schadorganismen der Kulturpflanzen |  | 2026-01-01 | 2026-01-01 ([AS 2025 722](https://fedlex.data.admin.ch/eli/oc/2025/722)) |
