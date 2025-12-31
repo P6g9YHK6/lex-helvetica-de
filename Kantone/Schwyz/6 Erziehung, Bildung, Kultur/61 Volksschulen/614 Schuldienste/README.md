@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [614.111](614.111%20Weisungen%20%C3%BCber%20die%20Gesundheitspflege.md) | Weisungen über die Gesundheitspflege |  | 1991-10-30 | 2007-01-01 |
+| [614.111](614.111%20Weisungen%20%C3%BCber%20die%20Gesundheitspflege.md) | Weisungen über die Gesundheitspflege |  | 1991-10-30 | 2026-01-01 |
 | [614.211](614.211%20Verordnung%20%C3%BCber%20die%20kantonalen%20Spezialdienste%20der%20Volksschule.md) | Verordnung über die kantonalen Spezialdienste der Volksschule |  | 2003-01-01 | 2025-08-01 |
