@@ -4,7 +4,7 @@ nr: "III B/7/1"
 title: "Verordnung über die Gebühren im Zivilrecht"
 short: "Gebührentarif ZGB, GebT ZGB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.7.1"
-version_date: "2022-01-01"
+version_date: "2026-01-01"
 type: "Dekret"
 adopted: "2022-02-09"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gebührentarif ZGB, GebT ZGB)
 
-Vom 09.02.2022 (Stand 01.01.2022)
+Vom 09.02.2022 (Stand 01.01.2026)
 
 Der Landrat,
 
@@ -213,11 +213,13 @@ erlässt:
 
 [^art_13-1]: SR 221.301
 
-### Art. 14 Kanzlei <a id="art-14"></a>
+### Art. 14 Beglaubigungen und Bescheinigungen <a id="art-14"></a>
 
 <sup>1</sup> Für Beglaubigungen und Bescheinigungen der Staatskanzlei betragen die Gebühren:
 
-- a. Ausstellung einer Überbeglaubigung (Apostille): · 25 Fr.
+- a. Ausstellung einer Überbeglaubigung (Apostille): · 35 Fr.
+- a1. Ausstellung einer Überbeglaubigung (Legalisation): · 30 Fr.
+- a2. Ausstellung einer einfachen Beglaubigung: · 25 Fr.
 - b. andere Bescheinigungen und Bestätigungen: · 20 bis 100 Fr.
 
 SBE 2022 05
