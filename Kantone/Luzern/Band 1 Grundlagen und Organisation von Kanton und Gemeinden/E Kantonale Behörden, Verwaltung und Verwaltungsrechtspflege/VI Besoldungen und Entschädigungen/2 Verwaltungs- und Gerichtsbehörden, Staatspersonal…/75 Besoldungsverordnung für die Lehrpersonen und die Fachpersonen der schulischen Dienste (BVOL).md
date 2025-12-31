@@ -4,7 +4,7 @@ nr: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BVOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/75"
-version_date: "2025-08-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2005-06-17"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BVOL)
 
-vom 17.06.2005 (Stand 01.08.2025)
+vom 17.06.2005 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -44,7 +44,7 @@ beschliesst:
 - b. § 5: über den anteilmässigen Besoldungsanspruch,
 - c. § 11: über die strukturellen Lohnanpassungen,
 - d. § 14a: über die Anerkennung in Form von Naturalleistungen,
-- e. § 15: über die besondere Sozialzulage,
+- e. §§ 15 und 15a: über die besondere Sozialzulage und den Soziallohn,
 - f. § 20: über die Vergütung für Verbesserungsvorschläge,
 - g. §§ 22–30: über den Spesenersatz,
 - h. §§ 32 und 32a: über die Abfindung und deren Rückforderung,
@@ -215,8 +215,8 @@ G 2005 153
 
 ## Anhänge
 
-- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/5867)
-- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/5868)
+- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/6154)
+- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/6155)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -268,3 +268,4 @@ G 2005 153
 | 20.10.2020 | 01.01.2021 | Anhang 1 | Inhalt geändert | G 2020-077 |
 | 04.02.2025 | 01.08.2025 | Anhang 2 | Inhalt geändert | G 2025-020 |
 | 18.02.2025 | 01.07.2025 | § 2 Abs. 3 | eingefügt | G 2025-025 |
+| 18.11.2025 | 01.01.2026 | § 2 Abs. 1, e. | geändert | G 2025-084 |
