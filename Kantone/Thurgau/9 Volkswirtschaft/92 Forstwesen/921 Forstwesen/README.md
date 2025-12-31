@@ -9,6 +9,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [921.1](921.1%20Waldgesetz.md) | Waldgesetz | WaldG | 1996-04-01 | 2026-01-01 ([TG 20/2024](https://www.rechtsbuch.tg.ch/api/de/change_documents/file_dictionaries/84/pdf_file)) |
-| [921.11](921.11%20Waldverordnung.md) | Waldverordnung | WaldV | 2004-10-30 | 2014-04-01 |
-| [921.13](921.13%20Revierf%C3%B6rsterverordnung.md) | Revierförsterverordnung |  | 2013-11-02 | 2020-06-01 |
+| [921.11](921.11%20Waldverordnung.md) | Waldverordnung | WaldV | 2004-10-30 | 2026-01-01 ([TG 46/2025](https://www.rechtsbuch.tg.ch/api/de/change_documents/file_dictionaries/83/pdf_file)) |
+| [921.13](921.13%20Revierf%C3%B6rsterverordnung.md) | Revierförsterverordnung |  | 2013-11-02 | 2026-01-01 ([TG 46/2025](https://www.rechtsbuch.tg.ch/api/de/change_documents/file_dictionaries/83/pdf_file)) |
 | [921.141](921.141%20Forstliche%20Planungsvorschriften%20des%20Departementes%20f%C3%BCr%20Bau%20und%20Umwelt.md) | Forstliche Planungsvorschriften des Departementes für Bau und Umwelt |  | 2005-02-26 | 2018-04-07 |
