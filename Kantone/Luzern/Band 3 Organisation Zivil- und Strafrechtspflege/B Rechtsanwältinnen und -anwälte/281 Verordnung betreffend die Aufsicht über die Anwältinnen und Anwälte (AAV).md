@@ -4,7 +4,7 @@ nr: "281"
 title: "Verordnung betreffend die Aufsicht über die Anwältinnen und Anwälte"
 short: "AAV"
 link: "https://srl.lu.ch/app/de/texts_of_law/281"
-version_date: "2013-06-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2002-05-16"
 in_force_since: "2002-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (AAV)
 
-vom 16.05.2002 (Stand 01.06.2013)
+vom 16.05.2002 (Stand 01.01.2026)
 
 Das Obergericht des Kantons Luzern,
 
@@ -79,7 +79,7 @@ beschliesst:
 
 ### § 6 Kanzleiorganisation <a id="art-6"></a>
 
-<sup>1</sup> Die Kanzleiarbeiten, namentlich auch die administrative Führung des Anwaltsregisters, der öffentlichen Liste und des Patentverzeichnisses, obliegen der Kantonsgerichtskanzlei, das Rechnungswesen der kantonalen Gerichtskasse.
+<sup>1</sup> Die Kanzleiarbeiten, namentlich auch die administrative Führung des Anwaltsregisters, der öffentlichen Liste und des Patentverzeichnisses, obliegen der Kantonsgerichtskanzlei, das Rechnungswesen dem Finanz- und Rechnungswesen Gerichte (FRG).
 
 ## 3 Verfahren
 
@@ -188,3 +188,4 @@ G 2002 149
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 16.05.2002 | 01.06.2002 | Erlass | Erstfassung | G 2002 149 |
+| 11.11.2025 | 01.01.2026 | § 6 Abs. 1 | geändert | G 2025-089 |
