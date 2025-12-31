@@ -4,7 +4,7 @@ nr: "20"
 title: "Gesetz über die Organisation von Regierung und Verwaltung"
 short: "Organisationsgesetz, OG"
 link: "https://srl.lu.ch/app/de/texts_of_law/20"
-version_date: "2025-06-01"
+version_date: "2026-01-01"
 type: "Gesetz"
 adopted: "1995-03-13"
 in_force_since: "2003-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Organisationsgesetz, OG)
 
-vom 13.03.1995 (Stand 01.06.2025)
+vom 13.03.1995 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -630,6 +630,14 @@ beschliesst:
 
 <sup>1</sup> Entscheide über den Zugang zu amtlichen Informationen können mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden.
 
+### § 68h Anwendung bei Übertragung kantonaler Aufgaben <a id="art-68h"></a>
+
+<sup>1</sup> Die Anstalten des kantonalen öffentlichen Rechts haben den Zugang zu Informationen nach den Bestimmungen dieses Titels zu gewähren.
+
+<sup>2</sup> Die weiteren Personen und Organisationen des öffentlichen und des privaten Rechts, denen kantonale Aufgaben übertragen sind, gewähren den Zugang zu Informationen, soweit sie kantonale Aufgaben erfüllen.
+
+<sup>3</sup> Soweit die Anstalten und die weiteren Personen und Organisationen, denen kantonale Aufgaben übertragen sind, am wirtschaftlichen Wettbewerb teilnehmen und nicht hoheitlich handeln, ist der Zugang ausgeschlossen.
+
 ## 6 Übergangs- und Schlussbestimmungen
 
 ### § 69 Organisationsverordnung <a id="art-69"></a>
@@ -799,5 +807,6 @@ K 1995 739 | G 1995 263
 | 21.10.2024 | 01.06.2025 | § 68e | eingefügt | G 2025-001 |
 | 21.10.2024 | 01.06.2025 | § 68f | eingefügt | G 2025-001 |
 | 21.10.2024 | 01.06.2025 | § 68g | eingefügt | G 2025-001 |
+| 21.10.2024 | 01.01.2026 | § 68h | eingefügt | G 2025-001 |
 | 21.10.2024 | 01.06.2025 | § 69 Abs. 1 | geändert | G 2025-001 |
 | 21.10.2024 | 01.06.2025 | § 70a | eingefügt | G 2025-001 |
