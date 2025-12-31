@@ -4,7 +4,7 @@ nr: "72"
 title: "Besoldungsordnung für die Magistratspersonen und den Staatsschreiber oder die Staatsschreiberin"
 short: "BOM"
 link: "https://srl.lu.ch/app/de/texts_of_law/72"
-version_date: "2024-03-01"
+version_date: "2026-01-01"
 type: "Anderes"
 adopted: "1989-09-11"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BOM)
 
-vom 11.09.1989 (Stand 01.03.2024)
+vom 11.09.1989 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -96,9 +96,9 @@ beschliesst:
 [^art_5c-1]: SRL Nr. [52](https://srl.lu.ch/data/52/de)
 [^art_5c-2]: SRL Nr. [130](https://srl.lu.ch/data/130/de)
 
-## § 6 Sozialzulagen, Dienstaltersgeschenk und Leistungen im Todesfall <a id="art-6"></a>
+## § 6 Weitere Leistungen <a id="art-6"></a>
 
-<sup>1</sup> Für die Sozialzulagen, das Dienstaltersgeschenk und die Leistungen im Todesfall gelten die Bestimmungen für das Staatspersonal.
+<sup>1</sup> Für die Sozialzulagen, das Dienstaltersgeschenk, die überobligatorischen Leistungen bei Berufsunfällen und Berufskrankheiten sowie für die Leistungen im Todesfall gelten die Bestimmungen für das Staatspersonal.
 
 ## § 7 Aufhebung eines Erlasses <a id="art-7"></a>
 
