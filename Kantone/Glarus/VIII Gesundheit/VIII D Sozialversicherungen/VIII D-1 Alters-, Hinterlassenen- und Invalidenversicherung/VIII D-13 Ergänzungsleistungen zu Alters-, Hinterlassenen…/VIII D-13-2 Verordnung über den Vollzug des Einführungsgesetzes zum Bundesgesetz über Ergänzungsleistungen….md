@@ -4,7 +4,7 @@ nr: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 short: "Kantonale Ergänzungsleistungsverordnung, KELV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.2"
-version_date: "2025-02-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2007-11-27"
 in_force_since: "1990-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Ergänzungsleistungsverordnung, KELV)
 
-Vom 27.11.2007 (Stand 01.02.2025)
+Vom 27.11.2007 (Stand 01.01.2026)
 
 Der Regierungsrat,
 
@@ -158,7 +158,24 @@ verordnet:
 
 [^art_13-1]: GS [VIII A/1/6](https://gesetze.gl.ch/data/VIII-A.1.6/de)
 
-#### Art. 14–15 … <a id="art-14"></a> <a id="art-15"></a>
+#### Art. 14 … <a id="art-14"></a>
+
+#### Art. 14a Kosten für direkt angestelltes Pflegepersonal und von Leistungen Familienangehöriger <a id="art-14a"></a>
+
+<sup>1</sup> Zu Hause wohnenden Bezügern mit einer Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit werden die Kosten nur für den Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitexorganisation im Sinne von Artikel 51 KVV erbracht werden kann.
+
+<sup>2</sup> Erbringen Familienangehörige derartige Pflege- und Betreuungsleistungen, werden diese nur vergütet, wenn die betreffenden Familienangehörigen:
+
+- a. nicht in der EL-Berechnung eingeschlossen sind; und
+- b. durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
+
+<sup>3</sup> Der Spitex-Kantonalverband Glarus legt den Umfang der Pflege und Betreuung sowie das Anforderungsprofil der Betreuungsperson im konkreten Fall fest. Wird dieser Verband nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, werden die Kosten nicht vergütet.
+
+<sup>4</sup> Je Stunde werden 25 Franken vergütet. Die Kosten werden im ausgewiesenen Umfang, höchstens aber in der Höhe des Erwerbsausfalls berücksichtigt.
+
+<sup>5</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht diesen Ansprüchen vor.
+
+#### Art. 15 … <a id="art-15"></a>
 
 #### Art. 16 Kosten für Hilfe, Pflege und Betreuung von behinderten Personen in Tagesstrukturen <a id="art-16"></a>
 
@@ -273,15 +290,15 @@ verordnet:
 
 | EL-Maxima in Franken | APGS | APG | Salem | APGN |
 |---|---|---|---|---|
-| Pension | 139.00 | 140.42 | 132.00 | 139.00 |
-| Pension Pflegeabteilung Schwanden | 148.00 |  |  |  |
-| Pension Wohngruppe Schwanden / Demenz | 158.00 |  |  |  |
+| Pension | 135.00 | 144.52 | 139.00 | 141.00 |
+| Pension Pflegeabteilung Schwanden | 153.00 |  |  |  |
+| Pension Wohngruppe Schwanden / Demenz | 163.00 |  |  |  |
 | Pension Salem Hospiz |  |  | 157.85 |  |
-| Betreuung | 36.00 | 34.66 | 36.80 | 34.30 |
+| Betreuung | 40.05 | 36.40 | 40.55 | 37.50 |
 | Betreuung Salem Hospiz |  |  | 64.80 |  |
 | Pflege |  |  |  |  |
-| Pflegestufe 1 | 3.54 | 2.84 | 1.85 | 3.58 |
-| Pflegestufe 2 | 18.95 | 16.93 | 14.05 | 19.07 |
+| Pflegestufe 1 | 3.96 | 4.33 | 3.18 | 3.67 |
+| Pflegestufe 2 | 20.16 | 21.25 | 17.92 | 19.32 |
 | ab Pflegestufe 3 | 23.00 | 23.00 | 23.00 | 23.00 |
 
 <sup>2</sup> Dabei gilt:
@@ -319,8 +336,8 @@ verordnet:
 <sup>1</sup> Die EL-Beiträge pro Stunde entsprechen den jeweiligen Restkosten, maximal jedoch:
 
 - a. Pflegeleistungen · 15.35 Franken
-- b. hauswirtschaftliche Leistungen · 41.64 Franken
-- c. Betreuungsleistungen · 38.82 Franken
+- b. hauswirtschaftliche Leistungen · 43.19 Franken
+- c. Betreuungsleistungen · 55.14 Franken
 
 ## A2.
 
