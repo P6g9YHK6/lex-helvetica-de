@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 230](https://img.shields.io/badge/Erlasse-230-A3261F)
+![Erlasse: 229](https://img.shields.io/badge/Erlasse-229-A3261F)
 
 ## Erlasse
 
@@ -81,7 +81,6 @@
 | [412.101.220.87](412.101.220.87%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Mechanikpraktikerin%20EBA-Mechanikpraktiker%20EBA.md) | Verordnung des SBFI vom 29. August 2025 über die berufliche Grundbildung Mechanikpraktikerin EBA / Mechanikpraktiker EBA |  | 2026-01-01 | 2026-01-01 ([AS 2025 571](https://fedlex.data.admin.ch/eli/oc/2025/571)) |
 | [412.101.220.88](412.101.220.88%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Polymechanikerin%20EFZ-Polymechaniker%20EFZ.md) | Verordnung des SBFI vom 29. August 2025 über die berufliche Grundbildung Polymechanikerin EFZ / Polymechaniker EFZ |  | 2026-01-01 | 2026-01-01 ([AS 2025 572](https://fedlex.data.admin.ch/eli/oc/2025/572)) |
 | [412.101.220.90](412.101.220.90%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Elektronikerin%20EFZ-Elektroniker%20EFZ.md) | Verordnung des SBFI vom 29. August 2025 über die berufliche Grundbildung Elektronikerin EFZ / Elektroniker EFZ |  | 2026-01-01 | 2026-01-01 ([AS 2025 574](https://fedlex.data.admin.ch/eli/oc/2025/574)) |
-| [412.101.220.91](412.101.220.91%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Automatikerin-Automatiker%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 3. November 2008 über die berufliche Grundbildung Automatikerin/Automatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.92](412.101.220.92%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Automatikmonteurin-Automatikmonteur%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 3. November 2008 über die berufliche Grundbildung Automatikmonteurin/Automatikmonteur mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.93](412.101.220.93%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Hufschmiedin-Hufschmied%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 11. November 2008 über die berufliche Grundbildung Hufschmiedin/Hufschmied mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.94](412.101.220.94%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Buchh%C3%A4ndlerin-Buchh%C3%A4ndler%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 14. November 2008 über die berufliche Grundbildung Buchhändlerin/Buchhändler mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
