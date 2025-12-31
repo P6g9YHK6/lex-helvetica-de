@@ -4,7 +4,7 @@ nr: "III A/5"
 title: "Verordnung zu den Kosten im Zivil- und Strafprozess"
 short: "Zivil- und Strafprozesskostenverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-A.5"
-version_date: "2011-01-01"
+version_date: "2026-01-01"
 type: "Dekret"
 adopted: "2010-12-22"
 in_force_since: "2002-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Zivil- und Strafprozesskostenverordnung)
 
-Vom 22.12.2010 (Stand 01.01.2011)
+Vom 22.12.2010 (Stand 01.01.2026)
 
 Der Landrat,
 
@@ -23,7 +23,7 @@ gestützt auf Artikel 424 der Schweizerischen Strafprozessordnung (StPO), Artike
 
 verordnet:
 
-[^preamble-1]: GS [III A/2](https://gesetze.gl.ch/data/III-A.2/de)
+[^preamble-1]: GS [III A/2](https://gesetze.gl.ch/data/III-A.2/de); GOG vom 5. September 2021 Art. 48
 
 ## 1. Zivilprozess
 
@@ -80,12 +80,12 @@ verordnet:
 <sup>1</sup> Im Strafuntersuchungsverfahren betragen die Gebühren:
 
 - a. bei Erledigung ohne Untersuchungsverfahren:
-  - 1. mit Nichtanhandnahmeverfügung: 50 bis 1000 Franken,
-  - 2. mit Strafbefehl: 50 bis 1500 Franken;
+  - 1. mit Nichtanhandnahmeverfügung: 200 bis 1000 Franken,
+  - 2. mit Strafbefehl: 200 bis 1500 Franken;
 - b. bei Durchführung des Untersuchungsverfahrens:
-  - 1. mit Einstellungsverfügung: 100 bis 40'000 Franken,
-  - 2. mit Strafbefehl: 100 bis 40'000 Franken,
-  - 3. mit Anklageerhebung: 100 bis 80'000 Franken.
+  - 1. mit Einstellungsverfügung: 200 bis 40'000 Franken,
+  - 2. mit Strafbefehl: 200 bis 40'000 Franken,
+  - 3. mit Anklageerhebung: 200 bis 80'000 Franken.
 
 ### Art. 8 Gebühren für das Gerichtsverfahren <a id="art-8"></a>
 
