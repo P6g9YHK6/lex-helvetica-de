@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [642.118.2](642.118.2%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Quellensteuer%20bei%20der%20direkten%20Bundessteuer%20%28Quellensteuerverordnung%2C%20QStV%29.md) | Verordnung des EFD vom 11. April 2018 über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV) | QStV | 2021-01-01 | 2025-01-10 ([AS 2025 8](https://fedlex.data.admin.ch/eli/oc/2025/8)) |
 | [642.118.3](642.118.3%20Verordnung%20des%20EFD%20%C3%BCber%20den%20Abzug%20besonderer%20Berufskosten%E2%80%A6%20%28Expatriates-Verordnung%2C%20ExpaV%29.md) | Verordnung des EFD vom 3. Oktober 2000 über den Abzug besonderer Berufskosten von Expatriates bei der direkten Bundessteuer (Expatriates-Verordnung, ExpaV) | ExpaV | 2001-01-01 | 2021-01-01 ([AS 2018 1829](https://fedlex.data.admin.ch/eli/oc/2018/274)) |
 | [642.119.2](642.119.2%20Verordnung%20des%20EFD%20%C3%BCber%20den%20Ausgleich%20der%20Folgen%20der%20kalten%20Progression%20f%C3%BCr%20die%20nat%C3%BCrlichen%20Personen%E2%80%A6%20%282024%29.md) | Verordnung des EFD vom 22. August 2024 über den Ausgleich der Folgen der kalten Progression für die natürlichen Personen bei der direkten Bundessteuer (Verordnung über die kalte Progression, VKP) | VKP | 2025-01-01 | 2025-01-01 ([AS 2024 479](https://fedlex.data.admin.ch/eli/oc/2024/479)) |
+| [642.119.2](642.119.2%20Verordnung%20des%20EFD%20%C3%BCber%20den%20Ausgleich%20der%20Folgen%20der%20kalten%20Progression%20f%C3%BCr%20die%20nat%C3%BCrlichen%20Personen%E2%80%A6%20%282025%29.md) | Verordnung des EFD vom 10. September 2025 über den Ausgleich der Folgen der kalten Progression für die natürlichen Personen bei der direkten Bundessteuer (Verordnung über die kalte Progression, VKP) | VKP | 2026-01-01 | 2026-01-01 ([AS 2025 579](https://fedlex.data.admin.ch/eli/oc/2025/579)) |
 | [642.121](642.121%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Behandlung%20von%20Gesuchen%20um%20Erlass%20der%20direkten%E2%80%A6%20%28Steuererlassverordnung%29.md) | Verordnung des EFD vom 12. Juni 2015 über die Behandlung von Gesuchen um Erlass der direkten Bundessteuer (Steuererlassverordnung) |  | 2016-01-01 | 2016-01-01 ([AS 2015 1895](https://fedlex.data.admin.ch/eli/oc/2015/364)) |
 | [642.123](642.123%20Verordnung%20%C3%BCber%20die%20Besteuerung%20nach%20dem%20Aufwand%20bei%20der%20direkten%20Bundessteuer.md) | Verordnung vom 20. Februar 2013 über die Besteuerung nach dem Aufwand bei der direkten Bundessteuer |  | 2016-01-01 | 2016-01-01 ([AS 2013 787](https://fedlex.data.admin.ch/eli/oc/2013/157)) |
 | [642.124](642.124%20Verordnung%20des%20EFD%20%C3%BCber%20F%C3%A4lligkeit%20und%20Verzinsung%20der%20direkten%20Bundessteuer.md) | Verordnung des EFD vom 10. Dezember 1992 über Fälligkeit und Verzinsung der direkten Bundessteuer |  | 1995-01-01 | 2022-01-01 ([AS 2021 432](https://fedlex.data.admin.ch/eli/oc/2021/432)) |
