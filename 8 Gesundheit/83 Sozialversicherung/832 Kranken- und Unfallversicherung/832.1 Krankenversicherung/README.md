@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 57](https://img.shields.io/badge/Erlasse-57-A3261F)
+![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [832.102.15](832.102.15%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Reserven%20in%20der%20sozialen%20Krankenversicherung%20%28ResV-EDI%29.md) | Verordnung des EDI vom 18. Oktober 2011 über die Reserven in der sozialen Krankenversicherung (ResV-EDI) | ResV-EDI | 2012-01-01 | 2025-01-01 ([AS 2024 593](https://fedlex.data.admin.ch/eli/oc/2024/593)) |
 | [832.102.2](832.102.2%20Verordnung%20des%20EDI%20%C3%BCber%20den%20Datenaustausch%20betreffend%20die%20Nichtbezahlung%20von%20Pr%C3%A4mien%E2%80%A6.md) | Verordnung des EDI vom 7. März 2025 über den Datenaustausch betreffend die Nichtbezahlung von Prämien und Kostenbeteiligungen sowie betreffend die Prämienverbilligung |  | 2025-07-01 | 2025-07-01 ([AS 2025 172](https://fedlex.data.admin.ch/eli/oc/2025/172)) |
 | [832.102.4](832.102.4%20Verordnung%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20Programmen%20zur%20Fr%C3%BCherkennung%20von%20Brustkrebs%20durch%E2%80%A6.md) | Verordnung vom 23. Juni 1999 über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammographie |  | 1999-07-01 | 1999-07-01 ([AS 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
+| [832.102.5](832.102.5%20Verordnung%20%C3%BCber%20die%20Festlegung%20von%20Tarifstrukturen%20in%20der%20Krankenversicherung.md) | Verordnung vom 30. April 2025 über die Festlegung von Tarifstrukturen in der Krankenversicherung |  | 2026-01-01 | 2026-01-01 ([AS 2025 315](https://fedlex.data.admin.ch/eli/oc/2025/315)) |
 | [832.103](832.103%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%20zu%20Lasten%E2%80%A6%20%28VEZL%29%20%282002%29.md) | Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung (VEZL) | VEZL | 2002-07-04 | 2010-01-01 ([AS 2009 5339](https://fedlex.data.admin.ch/eli/oc/2009/638)) |
 | [832.103](832.103%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%20zulasten%E2%80%A6%20%28VEZL%29.md) | Verordnung vom 3. Juli 2013 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (VEZL) | VEZL | 2013-07-05 | 2019-07-01 ([AS 2019 1623](https://fedlex.data.admin.ch/eli/oc/2019/313)) |
 | [832.104](832.104%20Verordnung%20%C3%BCber%20die%20Kostenermittlung%20und%20die%20Leistungserfassung%20durch%20Spit%C3%A4ler%2C%20Geburtsh%C3%A4user%E2%80%A6%20%28VKL%29.md) | Verordnung vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL) | VKL | 2003-01-01 | 2025-06-01 ([AS 2025 318](https://fedlex.data.admin.ch/eli/oc/2025/318)) |
