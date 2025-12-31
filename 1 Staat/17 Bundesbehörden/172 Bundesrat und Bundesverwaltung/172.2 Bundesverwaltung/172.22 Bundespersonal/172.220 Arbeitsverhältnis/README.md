@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,6 @@
 | [172.220.111.31](172.220.111.31%20Verordnung%20des%20EFD%20zur%20Bundespersonalverordnung%20%28VBPV%29.md) | Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV) | VBPV | 2002-01-01 | 2026-01-01 ([AS 2025 796](https://fedlex.data.admin.ch/eli/oc/2025/796)) |
 | [172.220.111.310.1](172.220.111.310.1%20Verordnung%20des%20EDA%20%C3%BCber%20die%20den%20Bundesangestellten%20bei%20ihrem%20Einsatz%20in%20internationalen%E2%80%A6.md) | Verordnung des EDA vom 8. März 2002 über die den Bundesangestellten bei ihrem Einsatz in internationalen Organisationen ausgerichteten Leistungen |  | 2002-01-01 | 2002-01-01 ([AS 2002 1890](https://fedlex.data.admin.ch/eli/oc/2002/278)) |
 | [172.220.111.310.2](172.220.111.310.2%20Verordnung%20des%20VBS%20%C3%BCber%20das%20milit%C3%A4rische%20Personal%20%28V%20Mil%20Pers%29.md) | Verordnung des VBS vom 26. November 2024 über das militärische Personal (V Mil Pers) | V Mil Pers | 2025-01-01 | 2025-01-01 ([AS 2024 751](https://fedlex.data.admin.ch/eli/oc/2024/751)) |
-| [172.220.111.323.2](172.220.111.323.2%20Verordnung%20des%20EFD%20%C3%BCber%20einen%20Pilotversuch%20des%20BBL%20zum%20Ferienkauf.md) | Verordnung des EFD vom 30. November 2023 über einen Pilotversuch des BBL zum Ferienkauf |  | 2024-01-01 | 2024-01-01 ([AS 2023 787](https://fedlex.data.admin.ch/eli/oc/2023/787)) |
 | [172.220.111.331](172.220.111.331%20Verordnung%20des%20VBS%20%C3%BCber%20die%20K%C3%BCrzung%20der%20Lohnfortzahlung%20im%20Vorruhestandsurlaub.md) | Verordnung des VBS vom 25. April 2013 über die Kürzung der Lohnfortzahlung im Vorruhestandsurlaub |  | 2013-05-15 | 2013-05-15 ([AS 2013 1249](https://fedlex.data.admin.ch/eli/oc/2013/278)) |
 | [172.220.111.332](172.220.111.332%20Verordnung%20des%20EFD%20%C3%BCber%20die%20K%C3%BCrzung%20der%20Lohnfortzahlung%20im%20Vorruhestandsurlaub.md) | Verordnung des EFD vom 24. November 2014 über die Kürzung der Lohnfortzahlung im Vorruhestandsurlaub |  | 2015-01-01 | 2015-01-01 ([AS 2014 4337](https://fedlex.data.admin.ch/eli/oc/2014/712)) |
 | [172.220.111.342.1](172.220.111.342.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Zulagen%20im%20Flug-%20und%20Fallschirmsprungdienst%E2%80%A6%20%28Flugzulagenverordnung%20VBS%29.md) | Verordnung des VBS vom 15. Februar 2019 über die Zulagen im Flug- und Fallschirmsprungdienst des VBS (Flugzulagenverordnung VBS) |  | 2019-04-01 | 2025-01-01 ([AS 2024 442](https://fedlex.data.admin.ch/eli/oc/2024/442)) |
