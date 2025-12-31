@@ -15,6 +15,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [792.1](792.1%20Vertrag%20%C3%BCber%20die%20R%C3%B6merstadt%20Augusta%20Raurica%20%28R%C3%B6mervertrag%29.md) | Vertrag über die Römerstadt Augusta Raurica | Römervertrag | 1999-01-01 | 1999-01-01 |
+| [792.1](792.1%20Vertrag%20%C3%BCber%20die%20R%C3%B6merstadt%20Augusta%20Raurica%20%28R%C3%B6mervertrag%29.md) | Vertrag über die Römerstadt Augusta Raurica | Römervertrag | 1999-01-01 | 2026-01-01 ([BL 2025.055](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1232/pdf_file)) |
 | [793](793%20Gesetz%20%C3%BCber%20den%20Schutz%20und%20die%20Erforschung%20von%20arch%C3%A4ologischen%20St%C3%A4tten%E2%80%A6%20%28Arch%C3%A4ologiegesetz%2C%20ArchG%29.md) | Gesetz über den Schutz und die Erforschung von archäologischen Stätten und Objekten | Archäologiegesetz, ArchG | 2003-03-01 | 2007-01-01 |
 | [793.11](793.11%20Verordnung%20zum%20Arch%C3%A4ologiegesetz%20%28ArchVo%29.md) | Verordnung zum Archäologiegesetz | ArchVo | 2005-11-01 | 2005-11-01 |
