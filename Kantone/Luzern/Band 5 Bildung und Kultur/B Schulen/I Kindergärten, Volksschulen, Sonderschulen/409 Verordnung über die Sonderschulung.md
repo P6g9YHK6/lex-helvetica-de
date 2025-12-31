@@ -3,7 +3,7 @@ canton: "LU"
 nr: "409"
 title: "Verordnung über die Sonderschulung"
 link: "https://srl.lu.ch/app/de/texts_of_law/409"
-version_date: "2022-08-01"
+version_date: "2026-01-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2005-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Sonderschulung
 
-vom 11.12.2007 (Stand 01.08.2022)
+vom 11.12.2007 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -30,7 +30,7 @@ beschliesst:
 
 <sup>1</sup> Als Sonderschulung gelten
 
-- a. heilpädagogische Früherziehung sowie Betreuung und Förderung von Kindern mit Behinderung in familienergänzenden Betreuungsangeboten (KITAplus),
+- a. heilpädagogische Früherziehung,
 - b. Unterricht und pädagogisch-therapeutische Massnahmen in Sonderschulen,
 - c. integrative Sonderschulung und pädagogisch-therapeutische Massnahmen in Regelklassen,
 - d. sonderpädagogischer Einzelunterricht und psychotherapeutische Massnahmen.
@@ -292,9 +292,7 @@ beschliesst:
 
 <sup>3</sup> Wird die maximale Klassengrösse überschritten, wird pro Kind eine zusätzliche Lektion abgegolten. Es werden maximal 4 Lektionen entschädigt.
 
-### § 30b Beiträge für die familienergänzenden Betreuungsangebote <a id="art-30b"></a>
-
-<sup>1</sup> Kanton und Gemeinden bezahlen je hälftig die behinderungsbedingten Mehrkosten für die Betreuung von Kindern in familienergänzenden Betreuungsangeboten (KITAplus) sowie die Kosten der Beratung der Fachpersonen in solchen Betreuungsangeboten. Die Aufteilung des Gemeindebeitrages richtet sich nach § 29.
+### § 30b … <a id="art-30b"></a>
 
 ### § 31 Abgeltung für die Sonderschulung in Privatschulen <a id="art-31"></a>
 
