@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Erlasse
 
@@ -38,6 +38,7 @@
 | [672.934.9](672.934.9%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Zusatzabkommens%20zum%20Doppelbesteuerungsabkommen%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Zusatzabkommens zum Doppelbesteuerungsabkommen zwischen der Schweiz und Frankreich |  | 2010-11-04 | 2010-11-04 ([AS 2010 5681](https://fedlex.data.admin.ch/eli/oc/2010/804)) |
 | [672.934.90](672.934.90%20Bundesbeschluss%20%C3%BCber%20eine%20Erg%C3%A4nzung%20des%20Doppelbesteuerungsabkommens%20mit%20Frankreich.md) | Bundesbeschluss vom 23. Dezember 2011 über eine Ergänzung des Doppelbesteuerungsabkommens zwischen der Schweiz und Frankreich |  | 2016-03-30 | 2016-03-30 ([AS 2016 1193](https://fedlex.data.admin.ch/eli/oc/2016/227)) |
 | [672.934.91](672.934.91%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20und%20die%20Umsetzung%20eines%20Zusatzabkommens%E2%80%A6.md) | Bundesbeschluss vom 14. Juni 2024 über die Genehmigung und die Umsetzung eines Zusatzabkommens zum Doppelbesteuerungsabkommen zwischen der Schweiz und Frankreich |  | 2026-01-01 | 2026-01-01 ([AS 2025 504](https://fedlex.data.admin.ch/eli/oc/2025/504)) |
+| [672.934.911](672.934.911%20Verordnung%20%C3%BCber%20die%20Ausgleichszahlungen%20f%C3%BCr%20Telearbeit%20nach%20dem%20Doppelbesteuerungsabkommen%E2%80%A6.md) | Verordnung vom 13. August 2025 über die Ausgleichszahlungen für Telearbeit nach dem Doppelbesteuerungsabkommen zwischen der Schweiz und Frankreich |  | 2026-01-01 | 2026-01-01 ([AS 2025 524](https://fedlex.data.admin.ch/eli/oc/2025/524)) |
 | [672.936.7](672.936.7%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und dem Vereinigten Königreich von Grossbritannien und Nordirland |  | 2010-12-15 | 2010-12-15 ([AS 2011 51](https://fedlex.data.admin.ch/eli/oc/2011/11)) |
 | [672.936.71](672.936.71%20Verordnung%20zum%20schweizerisch-britischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 15. Oktober 2008 zum schweizerisch-britischen Doppelbesteuerungsabkommen |  | 2008-12-22 | 2022-01-01 ([AS 2021 704](https://fedlex.data.admin.ch/eli/oc/2021/704)) |
 | [672.937.2](672.937.2%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Griechenland |  | 2011-12-27 | 2011-12-27 ([AS 2012 635](https://fedlex.data.admin.ch/eli/oc/2012/97)) |
