@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 152](https://img.shields.io/badge/Erlasse-152-A3261F)
+![Erlasse: 153](https://img.shields.io/badge/Erlasse-153-A3261F)
 
 ## Erlasse
 
@@ -160,3 +160,4 @@
 | [790.549](790.549%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBuechholde%C2%BB%2C%20Lausen.md) | Verordnung über das Naturschutzgebiet «Buechholde», Lausen |  | 2025-05-27 | 2025-05-27 ([BL 2025.021](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1197/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 2024-09-28 ([BL 2024.057](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1151/pdf_file)) |
 | [790.551](790.551%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABD%C3%BCrstel%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Dürstel», Langenbruck |  | 2026-01-07 | 2026-01-07 ([BL 2026.007](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1264/pdf_file)) |
+| [790.552](790.552%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRehhagweid-Lauchweid%C2%BB%2C%20Langenbruck%20und%20Eptingen.md) | Verordnung über das Naturschutzgebiet «Rehhagweid-Lauchweid», Langenbruck und Eptingen |  | 2026-01-07 | 2026-01-07 ([BL 2026.008](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1266/pdf_file)) |
