@@ -4,7 +4,7 @@ nr: "539p"
 title: "Reglement zur Gewährleistung der Integrität von Studienteilnehmenden"
 short: "Ethik-Board-Reglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/539p"
-version_date: "2023-08-01"
+version_date: "2026-02-01"
 type: "Reglement"
 adopted: "2023-06-23"
 in_force_since: "2023-08-01"
@@ -17,15 +17,16 @@ Nr. 539p
 
 (Ethik-Board-Reglement)
 
-vom 23.06.2023 (Stand 01.08.2023)
+vom 23.06.2023 (Stand 01.02.2026)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 5 Absatz 2 und § 16 Absatz 1n des Universitätsgesetzes vom 17. Januar 2000[^preamble-1],
+gestützt auf § 5 Absatz 2 und § 16 Absatz 1n des Universitätsgesetzes vom 17. Januar 2000[^preamble-1] und § 18 Absatz 2f des Statuts der Universität Luzern vom 13. Dezember 2023 (Universitätsstatut[^preamble-2]),
 
 beschliesst:
 
 [^preamble-1]: SRL Nr. [539](https://srl.lu.ch/data/539/de)
+[^preamble-2]: SRL Nr. [539c](https://srl.lu.ch/data/539c/de)
 
 ## 1 Allgemeine Bestimmungen
 
@@ -43,8 +44,11 @@ beschliesst:
 
 <sup>2</sup> Das Reglement ist nicht anwendbar auf Forschungsprojekte, die dem Geltungsbereich des Bundesgesetzes vom 30. September 2011 über die Forschung am Menschen (Humanforschungsgesetz, HFG)[^art_2-1] oder dem Geltungsbereich der Tierschutzverordnung vom 23. April 2008 (TSchV)[^art_2-2] unterstehen.
 
+<sup>3</sup> Auf die Stellungnahmen des Ethik-Boards (§ 3) findet das Reglement betreffend Ausstand in Berufungs- und Beförderungsverfahren sowie in Verfahren auf Verleihung von Titeln (Reglement Ausstand UniLU[^art_2-3]) sinngemäss Anwendung.
+
 [^art_2-1]: SR [810.30](https://db.clex.ch/link/Bund/810.30/de)
 [^art_2-2]: SR [455.1](https://db.clex.ch/link/Bund/455.1/de)
+[^art_2-3]: SRL Nr. [539u](https://srl.lu.ch/data/539u/de)
 
 ## 2 Überprüfung und Stellungnahme
 
@@ -92,9 +96,11 @@ beschliesst:
 
 <sup>1</sup> Das Ethik-Board ist eine ständige Kommission der Universität Luzern.
 
-<sup>2</sup> Es besteht aus drei bis sechs Professorinnen und Professoren oder habilitierten Mitgliedern aus verschiedenen Fakultäten, einer Vertreterin oder einem Vertreter des Mittelbaus sowie einer Vertreterin oder einem Vertreter der Studierenden.
+<sup>2</sup> Es besteht aus mindestens drei Professorinnen und Professoren oder habilitierten Mitgliedern aus verschiedenen Fakultäten, einer Vertreterin oder einem Vertreter des Mittelbaus sowie einer Vertreterin oder einem Vertreter der Studierenden.
 
-<sup>3</sup> Der Senat wählt die Mitglieder des Ethik-Boards auf Vorschlag der Fakultäten sowie der Mittelbauorganisation (MOL) und der Studierendenorganisation (SOL) für eine Amtsdauer von vier Jahren. Wiederwahl ist möglich.
+<sup>2<sup>bis</sup></sup> Dem Ethik-Board können zudem bis zu zwei externe fachkundige Personen angehören, die auf Vorschlag der Rektorin oder des Rektors vom Senat gewählt werden.
+
+<sup>3</sup> Der Senat wählt die Mitglieder des Ethik-Boards auf Vorschlag der Fakultäten sowie der Mittelbauorganisation (MOL) und der Studierendenorganisation (SOL) sowie gegebenenfalls auf Vorschlag der Rektorin oder des Rektors (Abs. 2<sup>bis</sup>) für eine Amtsdauer von vier Jahren. Wiederwahl ist möglich.
 
 <sup>4</sup> Das Ethik-Board konstituiert sich selbst. Es wählt eine Präsidentin oder einen Präsidenten für eine Amtszeit von zwei Jahren. Einmalige Wiederwahl ist möglich.
 
@@ -132,3 +138,8 @@ G 2023-066
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 23.06.2023 | 01.08.2023 | Erlass | Erstfassung | G 2023-066 |
+| 10.12.2025 | 01.02.2026 | Ingress | geändert | G 2026-007 |
+| 10.12.2025 | 01.02.2026 | § 2 Abs. 3 | eingefügt | G 2026-007 |
+| 10.12.2025 | 01.02.2026 | § 6 Abs. 2 | geändert | G 2026-007 |
+| 10.12.2025 | 01.02.2026 | § 6 Abs. 2<sup>bis</sup> | eingefügt | G 2026-007 |
+| 10.12.2025 | 01.02.2026 | § 6 Abs. 3 | geändert | G 2026-007 |
