@@ -3,7 +3,7 @@ canton: "LU"
 nr: "290a"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 link: "https://srl.lu.ch/app/de/texts_of_law/290a"
-version_date: "2025-07-01"
+version_date: "2026-02-01"
 type: "Verordnung"
 adopted: "2010-12-17"
 in_force_since: "2003-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 
-vom 17.12.2010 (Stand 01.07.2025)
+vom 17.12.2010 (Stand 01.02.2026)
 
 Das Obergericht des Kantons Luzern,
 
@@ -28,25 +28,25 @@ beschliesst:
 
 #### § 1 Organisationsform der Konkursämter <a id="art-1"></a>
 
-<sup>1</sup> Auf Rechnung des Staates werden geführt:
+<sup>1</sup> Die Konkursämter des Kantons Luzern werden auf Rechnung des Staates geführt.
 
-- a. das Konkursamt Luzern,
-- b. das Konkursamt Hochdorf,
-- c. das Konkursamt Kriens.
+- a. …
+- b. …
+- c. …
 
-<sup>2</sup> Das Konkursamt Luzern West wird im Sportelsystem geführt.
+<sup>2</sup> …
 
-### 1.2 Konkursämter im Sportelsystem
+### 1.2 Konkursverfahren im Sportelsystem
 
 #### § 2 Gebührenbezug <a id="art-2"></a>
 
-<sup>1</sup> Die Konkursbeamtinnen und -beamten führen das Konkursamt auf eigene Rechnung. Sie beziehen die Gebühren gemäss Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^art_2-1].
+<sup>1</sup> Die ausserordentlichen Konkursbeamtinnen und -beamten können im Sportelsystem eingesetzt werden. Sie beziehen die Gebühren gemäss Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^art_2-1].
 
 [^art_2-1]: SR [281.35](https://db.clex.ch/link/Bund/281.35/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 #### § 3 Zulagen <a id="art-3"></a>
 
-<sup>1</sup> Die Konkursbeamtinnen und -beamten erhalten vom Kanton für jeden Konkurs und für jede Grundpfandverwertung eine Zulage von 65 Prozent zu den ordentlichen Gebühren.
+<sup>1</sup> Werden die Konkursverfahren auf eigene Rechnung geführt, erhalten die ausserordentlichen Konkursbeamtinnen und -beamten vom Kanton für jeden Konkurs und für jede Grundpfandverwertung eine Zulage von 65 Prozent zu den ordentlichen Gebühren.
 
 <sup>2</sup> Die ausserordentlichen Gebühren nach Artikel 1 Absatz 2 GebV SchKG sowie die Gebühren für anspruchsvolle Verfahren nach Artikel 47 GebV SchKG sowie die Auslagen sind nicht zulagenberechtigt.
 
@@ -94,6 +94,10 @@ beschliesst:
 
 [^art_7-1]: G 1996 343 (SRL Nr. 290a)
 
+### § 7a Übergangsbestimmung zur Änderung vom 14. Mai 2025 <a id="art-7a"></a>
+
+<sup>1</sup> Das Konkursamt Luzern West, Amtsstelle Sursee, wird längstens bis zum 29. Februar 2028 im Sportelsystem geführt.
+
 ### § 8 Inkrafttreten <a id="art-8"></a>
 
 <sup>1</sup> Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
@@ -107,3 +111,12 @@ G 2010 461
 | 17.12.2010 | 01.01.2011 | Erlass | Erstfassung | G 2010 461 |
 | 28.08.2012 | 01.01.2013 | § 1 | geändert | G 2012 229 |
 | 04.02.2025 | 01.07.2025 | § 5 Abs. 1, b. | geändert | G 2025-021 |
+| 14.05.2025 | 01.02.2026 | § 1 Abs. 1 | geändert | G 2025-064 |
+| 14.05.2025 | 01.02.2026 | § 1 Abs. 1, a. | aufgehoben | G 2025-064 |
+| 14.05.2025 | 01.02.2026 | § 1 Abs. 1, b. | aufgehoben | G 2025-064 |
+| 14.05.2025 | 01.02.2026 | § 1 Abs. 1, c. | aufgehoben | G 2025-064 |
+| 14.05.2025 | 01.02.2026 | § 1 Abs. 2 | aufgehoben | G 2025-064 |
+| 14.05.2025 | 01.02.2026 | Titel 1.2 | geändert | G 2025-064 |
+| 14.05.2025 | 01.02.2026 | § 2 Abs. 1 | geändert | G 2025-064 |
+| 14.05.2025 | 01.02.2026 | § 3 Abs. 1 | geändert | G 2025-064 |
+| 14.05.2025 | 01.02.2026 | § 7a | eingefügt | G 2025-064 |
