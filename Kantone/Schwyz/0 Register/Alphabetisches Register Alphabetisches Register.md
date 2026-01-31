@@ -3,7 +3,7 @@ canton: "SZ"
 nr: "Alphabetisches Register"
 title: "Alphabetisches Register"
 link: "https://www.lexfind.ch/fe/de/tol/32680"
-version_date: "2025-02-01"
+version_date: "2026-02-01"
 type: "Anderes"
 in_force_since: "2020-02-01"
 source_format: "pdf"
@@ -101,7 +101,10 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge, KVV  363.111
 
 Berufsbildung, Berufsberatung und Weiterbildung – G (BBWG)  622.110 – VVzG  622.111
 
-Berufsfachschulvereinbarung, Interkantonale (Berufsfachschulvereinbarung, BFSV) 620.311.1
+| Berufsfachschulvereinbarung, | Interkantonale | (Berufsfachschulvereinbarung, |
+|---|---|---|
+
+BFSV)  620.311.1
 
 Berufsmaturität, Reglement  622.211
 
@@ -129,7 +132,7 @@ Bibliotheken, G  672.110
 
 Bistum Chur – Übereinkunft  160.110 – Päpstliche Bulle  160.110.1
 
-Blaulichtorganisationen, Gesamtleitung bei gemeinsamen Einsätzen (GELV), VO 520.112
+Blaulichtorganisationen, Gesamtleitung bei gemeinsamen Einsätzen (GELV), VO  520.112
 
 Bodenverbesserungen siehe Landwirtschaftsgesetz, Landwirtschaftsverordnung und Flurgenossenschaften
 
@@ -146,8 +149,6 @@ BVG-Aufsicht siehe Zentralschweizer BVG- und Stiftungsaufsicht
 Campingplätze siehe Zeltplätze
 
 Collegium Germanicum in Rom, Freiplatz, Breve Papst Gregor XVI.  160.110.2
-
-Covid-19-Epidemie, VO  571.212
 
 ## D
 
@@ -171,9 +172,9 @@ Eichwesen siehe Messgesetz
 
 Eid oder Handgelübde der Bezirks- und Gemeindebehörden, RRB  150.211
 
-Eigentumsbeschränkungen siehe Kataster über die öffentlich-rechtliche Eigentumsbeschränkung Einführungsgesetz zum schweizerischen Zivilgesetzbuch (EGzZGB)  210.100
+Eigentumsbeschränkungen siehe Kataster über die öffentlich-rechtliche Eigentumsbeschränkung
 
-Einigungsamt, Verfahren, VO  351.210
+Einführungsgesetz zum schweizerischen Zivilgesetzbuch (EGzZGB)  210.100 Einigungsamt, Verfahren, VO  351.210
 
 Einwohnermeldewesen – G (EMG)  111.110 – VO (EMV)  111.111
 
@@ -193,7 +194,7 @@ Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentar
 
 Entwicklungsschwerpunkte – Mitfinanzierung (MESP), VO  311.111
 
-Epidemien – Covid-19-Epidemie, VO  571.212 – KVVzBG  571.211
+Epidemien, KVVzBG  571.211
 
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung – G  362.200 – VVzG  362.211
 
@@ -209,7 +210,7 @@ Expropriation siehe Enteignung
 
 ## F
 
-Fachhochschulen – Interkantonale Fachhochschulvereinbarung ab 2005, KRB  631.110 – Interkantonale Fachhochschulvereinbarung (IFHV) ab 2005  631.110.1 – Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat), KRB  631.510 – Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat)  631.510.1 – Vereinbarung über den Beitritt zur OST, Ostschweizer Fachhochschule, KRB 631.130 – Vereinbarung über die OST, Ostschweizer Fachhochschule  631.130.1 – Zentralschweizer Fachhochschul-Vereinbarung, KRB  631.120 – Zentralschweizer Fachhochschul-Vereinbarung  631.120.1
+Fachhochschulen – Interkantonale Fachhochschulvereinbarung ab 2005, KRB  631.110 – Interkantonale Fachhochschulvereinbarung (IFHV) ab 2005  631.110.1 – Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat), KRB  631.510 – Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat)  631.510.1 – Vereinbarung über den Beitritt zur OST, Ostschweizer Fachhochschule, – KRB  631.130 – Vereinbarung über die OST, Ostschweizer Fachhochschule  631.130.1 – Zentralschweizer Fachhochschul-Vereinbarung, KRB  631.120 – Zentralschweizer Fachhochschul-Vereinbarung  631.120.1
 
 Fachmittelschulen – Abschlussprüfungen, Reglement  624.413 – Aufnahme, Reglement  624.411 – Notengebung und die Promotion, Reglement  624.412
 
@@ -289,7 +290,7 @@ Gleichstellung, Kantonales Gleichstellungsgesetz (KGIG)  140.310
 
 Grenzbereinigung und Landumlegung, G  400.210
 
-Grundbuch – Anmerkung von Sondernutzungsrechten und von öffentlich-rechtlichen – Eigentumsbeschränkungen im Grundbuch, VO  213.421 – Aufnahme der Grundstücke des Kantons, der Bezirke und der Gemeinden sowie der Kirchengüter ins Grundbuch, G  213.420 – Bereinigung der dinglichen Rechte, Anlage und Führung des eidg. Grundbuchs, G  213.410 – Einführung des eidgenössischen Grundbuchs, G  213.400 – Ersterfassung und Führung des Grundbuchs mittels Informatik (Ik-GBV), VO 213.401 – Gebührentarif für die Bereinigung der dinglichen Rechte und die Anlage des eidg. Grundbuches  213.411
+Grundbuch – Anmerkung von Sondernutzungsrechten und von öffentlich-rechtlichen – Eigentumsbeschränkungen im Grundbuch, VO  213.421 – Aufnahme der Grundstücke des Kantons, der Bezirke und der Gemeinden sowie der Kirchengüter ins Grundbuch, G  213.420 – Bereinigung der dinglichen Rechte, Anlage und Führung des eidg. Grundbuchs, G  213.410 – Einführung des eidgenössischen Grundbuchs, G  213.400 – Ersterfassung und Führung des Grundbuchs mittels Informatik (Ik-GBV), VO  213.401 – Gebührentarif für die Bereinigung der dinglichen Rechte und die Anlage des eidg. Grundbuches  213.411
 
 Grundbuchverwalter, Gebührentarif  213.512
 
@@ -297,7 +298,12 @@ Grunddienstbarkeiten alten Rechts, Ablösung, G  213.310
 
 Grundeigentümerbeiträge an Verkehrsanlagen, G  400.220
 
-Grundpfandschulden alten Rechts, Zinsfuss und Ablösung, G  213.300 Grundstücke – Erwerb durch Personen im Ausland, EGzBG  213.700 – Veröffentlichung von Eigentumsübertragungen von Grundstücken, VO 213.211
+Grundpfandschulden alten Rechts, Zinsfuss und Ablösung, G  213.300 Grundstücke – Erwerb durch Personen im Ausland, EGzBG  213.700
+
+| – |  | Veröffentlichung | von | Eigentumsübertragungen | von | Grundstücken, |
+|---|---|---|---|---|---|---|
+
+VO  213.211
 
 Gymnasien siehe Mittelschulen
 
@@ -319,11 +325,16 @@ Heimarbeit, KVVzBG  351.311
 
 Heimatscheine und Heimatausweise siehe Einwohnermeldewesen
 
-Hochschule – Hochschulgesetz (HSG)  631.410 – Pädagogische Hochschule Schwyz, VO  631.411 – Personalreglement der Pädagogischen Hochschule Schwyz  631.412 – Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz 631.413 – Studien- und Prüfungsreglement des Masterstudiengangs in Fachdidaktik Medien und Informatik  631.414
+Hochschule – Hochschulgesetz (HSG)  631.410 – Pädagogische Hochschule Schwyz, VO  631.411 – Personalreglement der Pädagogischen Hochschule Schwyz  631.412
 
-Hochschule für Heilpädagogik Zürich – Interkantonale Vereinbarung, KRB  631.230 – Interkantonale Vereinbarung  631.230.1 Hochschule Rapperswil – Vereinbarung über den Beitritt zur OST, Ostschweizer Fachhochschule, KRB 631.130 – Vereinbarung über die OST, Ostschweizer Fachhochschule  631.130.1
+| – |  | Studien- | und | Prüfungsreglement | der | Pädagogischen | Hochschule |
+|---|---|---|---|---|---|---|---|
 
-Hochschulkonkordat – Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat), KRB  631.510 – Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat)  631.510.1
+Schwyz  631.413 – Studien- und Prüfungsreglement des Masterstudiengangs in Fachdidaktik Medien und Informatik  631.414
+
+Hochschule für Heilpädagogik Zürich – Interkantonale Vereinbarung, KRB  631.230 – Interkantonale Vereinbarung  631.230.1
+
+Hochschule Rapperswil – Vereinbarung über den Beitritt zur OST, Ostschweizer Fachhochschule, KRB  631.130 – Vereinbarung über die OST, Ostschweizer Fachhochschule  631.130.1 Hochschulkonkordat – Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat), KRB  631.510 – Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat)  631.510.1
 
 Hochwasserschutz – Hüttenseeabfluss, Übereinkunft  453.311.1 – Linthwerk  453.120, 453.120.1 – Riemenstaldnerbach  453.110, 453.110.1 – Vierwaldstättersee  453.210, 453.210.1 – Zürichsee, Regulierung, provisorisches Reglement  453.411.1
 
@@ -379,15 +390,20 @@ Katastrophenhilfe, Massnahmen bei schweren Unglücksfällen und Katastrophen –
 
 Kinderbetreuung – G (KiBeG)  370.300 – VO (KiBeV)  370.311
 
-Kinderzulagen siehe Familienzulagen Kindes- und Erwachsenenschutzrecht – VV zum Kindes- und Erwachsenenschutzrecht  211.311
+Kinderzulagen siehe Familienzulagen
+
+Kindes- und Erwachsenenschutzrecht – VV zum Kindes- und Erwachsenenschutzrecht  211.311
 
 Kitesurfen, VO  784.331
 
 Kommunikations-Technologie siehe Informations- und Kommunikations-Technologie
 
-Konkurs siehe Schuldbetreibung und Konkurs
+Konkurs siehe Schuldbetreibung und Konkurs Krankenversicherung – EGzBG über die Krankenversicherung  361.100 – EGzBG über die Krankenversicherung, KRB  361.110 – Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich (HöVV), VVzVO  572.211
 
-Krankenversicherung – EGzBG über die Krankenversicherung  361.100 – EGzBG über die Krankenversicherung, KRB  361.110 – Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich (HöVV), VVzVO  572.211 – Kostenübernahme bei ausserkantonaler stationärer Spitalbehandlung, VO 361.411 – Pflegefinanzierungsverordnung  361.511 – Kostenübernahme bei elektiven Eingriffen, VO 361.211 – VVzEGzBG über die Krankenversicherung  361.111
+| – |  | Kostenübernahme | bei | ausserkantonaler | stationärer | Spitalbehandlung, |
+|---|---|---|---|---|---|---|
+
+VO  361.411 – Pflegefinanzierungsverordnung  361.511 – Kostenübernahme bei elektiven Eingriffen, VO  361.211 – VVzEGzBG über die Krankenversicherung  361.111
 
 Kunstdenkmäler siehe Denkmalschutz
 
@@ -405,15 +421,15 @@ Landumlegung und Grenzbereinigung, G  400.210
 
 Landwirtschaft – Familienzulagen, EGzBG  370.200 – G (LG)  312.100 – Grundstückschätzungen (LSchätzG), G  172.220 – Landwirtschaftsverordnung (LV)  312.111 – Normalarbeitsvertrag für Arbeitnehmer in der Landwirtschaft  217.112
 
-Landschafts- und Naturschutz, G  721.110 Landwirtschaftliche Flurgenossenschaften siehe Flurgenossenschaften
+Landschafts- und Naturschutz, G  721.110
+
+Landwirtschaftliche Flurgenossenschaften siehe Flurgenossenschaften
 
 Lauerzersee, Schutzverordnung  722.211
 
 Lebensmittelkontrolle siehe Laboratorium der Urkantone
 
-Lebensmittelgesetz, kantonales (KLMG)  580.110
-
-Lehrpersonen – Besoldung, G  612.110 – Besoldung, VO  612.111 – Pensionskassengesetz (PKG)  145.210 – Rechte und Pflichten, Schulreglement  611.212 – Weiterbildung der Volksschullehrpersonen, Weisungen  612.211 – Zusatzqualifikation von Kindergartenlehrpersonen für den Unterricht in der ersten und zweiten Klasse der Primarschule, VO  625.315
+Lebensmittelgesetz, kantonales (KLMG)  580.110 Lehrpersonen – Besoldung, G  612.110 – Besoldung, VO  612.111 – Pensionskassengesetz (PKG)  145.210 – Rechte und Pflichten, Schulreglement  611.212 – Weiterbildung der Volksschullehrpersonen, Weisungen  612.211 – Zusatzqualifikation von Kindergartenlehrpersonen für den Unterricht in der ersten und zweiten Klasse der Primarschule, VO  625.315
 
 Lieferungsausschreibungen siehe Beschaffungswesen
 
@@ -431,9 +447,7 @@ Luftseilbahnen und Skilifte – Konkordat über die nicht eidgenössisch konzess
 
 Magistratspersonen – Rechtsstellung der Mitglieder des Regierungsrates und der kantonalen Gerichte (MaG), G  140.500
 
-Mass siehe Messgesetz
-
-Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen – Konkordat, KRB  520.230 – Konkordat  520.230.1
+Mass siehe Messgesetz Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen – Konkordat, KRB  520.230 – Konkordat  520.230.1
 
 Materialentnahmen aus öffentlichen Gewässern, VO  454.110
 
@@ -453,7 +467,9 @@ Miete und Pacht, EGzOR  217.110
 
 Migrationsgesetz siehe Ausländerinnen und Ausländer
 
-Mittelschulen – Aufnahme in die gymnasialen Maturitätsschulen, Reglement  624.111 – G  623.100 – Maturitätsprüfungen, Reglement  624.113 – Mittelschulgesetz (MSG)  623.110 – Mittelschulverordnung (MSV)  623.111 – Notengebung und Promotion an den gymnasialen Maturitätsschulen, Reglement  624.112 – Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen  145.112 – Qualitätssicherung und Qualitätsentwicklung an den kantonalen und privaten Mittelschulen, Weisungen  623.113 Motorfahrzeuge – Gebührenordnung für Motorfahrzeuge und Motorfahrzeugführer  782.311 – Motorfahrzeugabgaben, G  782.300 – Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege, G  782.120
+Mittelschulen – Aufnahme in die gymnasialen Maturitätsschulen, Reglement  624.111 – G  623.100 – Maturitätsprüfungen, Reglement  624.113 – Mittelschulgesetz (MSG)  623.110 – Mittelschulverordnung (MSV)  623.111 – Notengebung und Promotion an den gymnasialen Maturitätsschulen, Reglement  624.112 – Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen  145.112 – Qualitätssicherung und Qualitätsentwicklung an den kantonalen und privaten Mittelschulen, Weisungen  623.113
+
+Motorfahrzeuge – Gebührenordnung für Motorfahrzeuge und Motorfahrzeugführer  782.311 – Motorfahrzeugabgaben, G  782.300 – Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege, G  782.120
 
 Musikschule – G (MuSG)  671.100 – VO (MuSV)  671.111
 
@@ -475,15 +491,18 @@ Nuoler Ried, Schutzverordnung  722.113
 
 Nutzungsplan, Anschluss Steinerstrasse, Schwyz, VO  400.314
 
-Nutzungsplanung, Entwicklungsachse Urmiberg, Teil Brunnen Nord, VO  400.313 Nutzungsplanung Entwicklungsachse Urmiberg, Teil Seewen Schwyz, VO 400.315
+Nutzungsplanung, Entwicklungsachse Urmiberg, Teil Brunnen Nord, VO  400.313
+
+| Nutzungsplanung | Entwicklungsachse | Urmiberg, | Teil | Seewen | Schwyz, |
+|---|---|---|---|---|---|
+
+VO  400.315
 
 ## O
 
 Obligationenrecht, EGzOR  217.110
 
-Öffentliche Wege siehe Wege
-
-Öffentlicher Verkehr, Förderung (GöV), G  781.100
+Öffentliche Wege siehe Wege Öffentlicher Verkehr, Förderung (GöV), G  781.100
 
 Öffentlichkeit der Verwaltung und Datenschutz – G (ÖDSG)  140.410 – VO (ÖDSV)  140.411
 
@@ -499,15 +518,15 @@ Pädagogische Hochschule Schwyz – Hochschulgesetz (HSG)  631.410 – Interka
 
 Pensionskassengesetz (PKG), G  145.210
 
-Personal- und Besoldung – Personalgesetz (PG)  145.110 – Personalverordnung (PV)  145.111 Personal- und Besoldung (Volksschule) – Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule (PGL)  612.110 – Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule (PVL)  612.111
+Personal- und Besoldung – Personalgesetz (PG)  145.110 – Personalverordnung (PV)  145.111
+
+Personal- und Besoldung (Volksschule) – Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule (PGL)  612.110 – Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule (PVL)  612.111
 
 Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen  145.112
 
 Personenbeförderungskonzession, VVzVO  781.211
 
-Pfandleihgewerbe, VO  213.811
-
-Pflege, Förderung der Ausbildung – EGzFGA  572.100 – VVzEGzFGA  572.111
+Pfandleihgewerbe, VO  213.811 Pflege, Förderung der Ausbildung – EGzFGA  572.100 – VVzEGzFGA  572.111
 
 Pflegefinanzierung, VO  361.511
 
@@ -533,9 +552,7 @@ Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich, I
 
 Rechtsanwälte siehe Anwälte
 
-Regierungsrat – Besoldung, G  140.500 – Geschäftsordnung (GORR), VO  143.112 – Organisation (RVOG), G  143.110
-
-Register über die Gesundheitsfachpersonen NAREG, VO  620.111
+Regierungsrat – Besoldung, G  140.500 – Geschäftsordnung (GORR), VO  143.112 – Organisation (RVOG), G  143.110 Register über die Gesundheitsfachpersonen NAREG, VO  620.111
 
 Reisenden- und Marktgewerbe, EGzOR  217.110
 
@@ -565,9 +582,7 @@ Schulabkommen Zentralschweiz, Regionales (RSZ)  620.211.1
 
 Schulcontrolling, kantonales, Weisungen  611.214
 
-Schuldbetreibung und Konkurs, EGzSchKG  270.110
-
-Schülerinnen- und Schülerbeurteilung an der Volksschule, Reglement  613.211
+Schuldbetreibung und Konkurs, EGzSchKG  270.110 Schülerinnen- und Schülerbeurteilung an der Volksschule, Reglement  613.211
 
 Schulkoordination – Konkordat, KRB  611.110 – Konkordat  611.110.1
 
@@ -577,16 +592,13 @@ Schulsport siehe Turnen und Sport
 
 Schwantenau, Roblosen, Breitried usw., Schutzverordnung  722.313
 
-Schwarzarbeit, KVVzBG  351.411 Schwyzer Kantonalbank siehe Kantonalbank
+Schwarzarbeit, KVVzBG  351.411
+
+Schwyzer Kantonalbank siehe Kantonalbank
 
 Seedammumbau, Vertrag  442.411.1
 
-Seeregulierungen – Sihl und Hüttenseeabfluss  453.311.1
-
-| – |  | Vierwaldstättersee, | Interkantonale | Vereinbarung | (IVRV)  453.210, |
-|---|---|---|---|---|---|
-
-453.210.1 – Zürichsee, provisorisches Reglement  453.411.1
+Seeregulierungen – Sihl und Hüttenseeabfluss  453.311.1 – Vierwaldstättersee, Interkantonale Vereinbarung (IVRV)  453.210, 453.210.1 – Zürichsee, provisorisches Reglement  453.411.1
 
 Seilbahnen siehe Luftseilbahnen und Skilifte
 
@@ -596,13 +608,13 @@ Skilifte siehe Luftseilbahnen und Skilifte
 
 Sonderpädagogisches Angebot, Weisungen  613.131
 
-Sonderschulung, Weisungen  613.141 Sonn- und Feiertagsruhe siehe Ruhetage
+Sonderschulung, Weisungen  613.141
+
+Sonn- und Feiertagsruhe siehe Ruhetage
 
 Soziale Einrichtungen – Betreuungseinrichtungen (BetreuVO), VO  380.313 – G (SEG)  380.300 – Interkantonale Vereinbarung (IVSE)  380.311.1 – Interkantonale Vereinbarung (IVSE, Teilbereich C), KRB  380.310
 
-Sozialhilfe – G  380.100 – VV  380.111
-
-Sozialversicherung siehe Alters- und Hinterlassenenversicherung, Erwerbsersatz, Invalidenversicherung, Kinderzulagen, Krankenversicherung
+Sozialhilfe – G  380.100 – VV  380.111 Sozialversicherung siehe Alters- und Hinterlassenenversicherung, Erwerbsersatz, Invalidenversicherung, Kinderzulagen, Krankenversicherung
 
 Spezialdienste der Volksschule, kantonale, VO  614.211
 
@@ -616,15 +628,15 @@ Staatsanwaltschaft, Organisation (VOSta), VO  231.111
 
 Staatspersonal siehe Personal und Besoldung, Dienstverhältnis
 
-Steuern – Anrechnung ausländischer Quellensteuern (KVStA), Kantonale VO  171.311 – Direkte Bundessteuer (VVDBG), KVVzBG  171.111 – Grundstückgewinnsteuerverordnung (GGStV)  172.213 – Grundstückschätzungen, landwirtschaftliche (LSchätzG), G  172.220 – Grundstückschätzungen, nichtlandwirtschaftliche, G  172.230 – Hundesteuer, G über das Halten von Hunden (HuG)  546.100 – Kurtaxe (KTG), G  314.100 – Motorfahrzeuge, Gebührenordnung  782.311 – Quellensteuerverordnung (KQStV)  172.311 – Rückerstattung des zusätzlichen Steuerrückbehalts der Vereinigten Staaten von Amerika (KRV-USA), VO  171.411 – Schiffsabgaben, G  784.100 – Steuerabkommen, Ausschluss, Konkordate  172.410, 172.410.1, 172.411 – Steuerbezugsverordnung (BezV)  172.212 – Steuergesetz (StG)  172.200 – Steuergesetz (VVStG), VVzStG  172.211 – Verrechnungssteuer (KVStV), KVVzBG  171.211 – Vorläufige Anpassung des kantonalen Steuerrechts an das Steuerharmonisierungsgesetz (ÜVStHG), VO  172.214 Stiftungsaufsicht siehe Zentralschweizer BVG- und Stiftungsaufsicht bzw. Aufsicht über die Stiftungen der Gemeinden
+Steuern – Anrechnung ausländischer Quellensteuern (KVStA), Kantonale VO  171.311 – Direkte Bundessteuer (VVDBG), KVVzBG  171.111 – Grundstückgewinnsteuerverordnung (GGStV)  172.213 – Grundstückschätzungen, landwirtschaftliche (LSchätzG), G  172.220 – Grundstückschätzungen, nichtlandwirtschaftliche, G  172.230 – Hundesteuer, G über das Halten von Hunden (HuG)  546.100 – Kurtaxe (KTG), G  314.100 – Motorfahrzeuge, Gebührenordnung  782.311 – Quellensteuerverordnung (KQStV)  172.311 – Rückerstattung des zusätzlichen Steuerrückbehalts der Vereinigten Staaten von Amerika (KRV-USA), VO  171.411 – Schiffsabgaben, G  784.100 – Steuerabkommen, Ausschluss, Konkordate  172.410, 172.410.1, 172.411 – Steuerbezugsverordnung (BezV)  172.212 – Steuergesetz (StG)  172.200 – Steuergesetz (VVStG), VVzStG  172.211 – Verrechnungssteuer (KVStV), KVVzBG  171.211 – Vorläufige Anpassung des kantonalen Steuerrechts an das Steuerharmonisierungsgesetz (ÜVStHG), VO  172.214
+
+Stiftungsaufsicht siehe Zentralschweizer BVG- und Stiftungsaufsicht bzw. Aufsicht über die Stiftungen der Gemeinden
 
 Stipendien siehe Ausbildungsbeiträge
 
 Strafrecht – G über das kantonale Strafrecht (StrafG)  220.100 – VO über die vorübergehende Anpassung der Zuständigkeitsordnung in Strafsachen  220.111
 
-Strafregister, VO  220.211
-
-Strafvollzug – Haft-, Straf- und Massnahmenvollzugsverordnung (HSMV)  250.311 – Sicherheitsstützpunkt Biberbrugg, G  250.100 – Vollzug von Strafen und Massnahmen (Kantone der Nordwest- und Innerschweiz), Konkordat  250.210, 250.210.1
+Strafregister, VO  220.211 Strafvollzug – Haft-, Straf- und Massnahmenvollzugsverordnung (HSMV)  250.311 – Sicherheitsstützpunkt Biberbrugg, G  250.100 – Vollzug von Strafen und Massnahmen (Kantone der Nordwest- und Innerschweiz), Konkordat  250.210, 250.210.1
 
 Strandboden, VO  454.110
 
@@ -642,7 +654,9 @@ Südostbahn – Elektrifikationsdarlehen  781.310, 781.310.1, 781.310.2, 781.3
 
 ## T
 
-Technikum Rapperswil – Vereinbarung über den Beitritt zur OST, Ostschweizer Fachhochschule, KRB 631.130 – Vereinbarung über die OST, Ostschweizer Fachhochschule  631.130.1 Terravis, Nutzung durch kantonale und kommunale Behörden, VO  213.402
+Technikum Rapperswil – Vereinbarung über den Beitritt zur OST, Ostschweizer Fachhochschule, KRB  631.130 – Vereinbarung über die OST, Ostschweizer Fachhochschule  631.130.1
+
+Terravis, Nutzung durch kantonale und kommunale Behörden, VO  213.402
 
 Transparenzgesetz (TPG)  140.700
 
@@ -674,7 +688,9 @@ Verantwortlichkeit der Funktionäre, Haftung des Gemeinwesens (Staatshaftungsges
 
 Verfassung  100.100
 
-Verkehr, Förderung des öffentlichen (GöV), G  781.100 – siehe auch Luftfahrt, Luftseilbahnen, Schifffahrt, Strassenverkehr Vermessung, amtliche (KVAV), VO  214.121
+Verkehr, Förderung des öffentlichen (GöV), G  781.100 – siehe auch Luftfahrt, Luftseilbahnen, Schifffahrt, Strassenverkehr
+
+Vermessung, amtliche (KVAV), VO  214.121
 
 Verrechnungssteuer (KVStV), KVVzBG  171.211
 
@@ -682,9 +698,7 @@ Versicherungskasse siehe Pensionskasse
 
 Versteigerung, freiwillige öffentliche, EGzOR  217.110
 
-Verwaltung, kantonale – Aufgaben und die Gliederung der Departemente und der Staatskanzlei, VV  143.111 – Organisation (RVOG), G  143.110
-
-Verwaltungsrechtspflege (VRP), G  234.110
+Verwaltung, kantonale – Aufgaben und die Gliederung der Departemente und der Staatskanzlei, VV  143.111 – Organisation (RVOG), G  143.110 Verwaltungsrechtspflege (VRP), G  234.110
 
 Veterinär – Veterinärgesetz (VetG)  312.420 – Veterinärverordnung (VetV)  312.421
 
@@ -708,9 +722,7 @@ Wald siehe Forstwirtschaft
 
 Walensee siehe Zürichsee
 
-Wanderwege siehe Fuss- und Wanderwege
-
-Wappen des Standes Schwyz, Festlegung der Grösse, RRB  100.111
+Wanderwege siehe Fuss- und Wanderwege Wappen des Standes Schwyz, Festlegung der Grösse, RRB  100.111
 
 Wasserrecht – Wasserrechtsgesetz (KWRG)  451.100 – Wasserverordnung  451.111
 
@@ -724,11 +736,11 @@ Weinbau (WBV), VO  312.711
 
 Wetten – Beitritt zum gesamtschweizerischen Geldspielkonkordat, KRB  542.210 – Beitritt zur interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen, KRB  542.220 – Geldspiele, EGzBG  542.100 – Geldspiele, VOzEGzBG  542.111 – Gesamtschweizerisches Geldspielkonkordat (GSK)  542.210.1 – Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020)  542.220.1
 
-Wildwachsende Pflanzen siehe Natur- und Landschaftsschutz Wirtschaftsförderung, G  311.100
+Wildwachsende Pflanzen siehe Natur- und Landschaftsschutz
+
+Wirtschaftsförderung, G  311.100
 
 Wirtschaftliche Landesversorgung, KVVzBG  514.211
-
-Wohnverhältnisse in Berggebieten, Verbesserung, G  390.300
 
 Wohnwagen siehe Planungs- und Baugesetz, Zeltplätze
 
@@ -736,7 +748,7 @@ Wohnwagen siehe Planungs- und Baugesetz, Zeltplätze
 
 Zeltplätze, Errichtung und Betrieb, G  543.110
 
-Zentralschweizer BVG- und Stiftungsaufsicht – Ausführungsbestimmungen betreffend die Aufsicht über die Stiftungen 211.210.3 – Ausführungsbestimmungen über die berufliche Vorsorge  211.210.2 – Konkordat  211.210, 211.210.1
+Zentralschweizer BVG- und Stiftungsaufsicht – Ausführungsbestimmungen betreffend die Aufsicht über die Stiftungen  211.210.3 – Ausführungsbestimmungen über die berufliche Vorsorge  211.210.2 – Konkordat  211.210, 211.210.1
 
 Zentralschweizer Fachhochschul-Vereinbarung  631.120, 631.120.1
 
