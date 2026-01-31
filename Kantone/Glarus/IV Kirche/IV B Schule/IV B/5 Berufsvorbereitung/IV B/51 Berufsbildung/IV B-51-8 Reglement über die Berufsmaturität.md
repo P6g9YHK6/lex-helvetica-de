@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/51/8"
 title: "Reglement über die Berufsmaturität"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.51.8"
-version_date: "2025-01-01"
+version_date: "2026-02-01"
 type: "Reglement"
 adopted: "2015-03-09"
 in_force_since: "2000-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über die Berufsmaturität
 
-Vom 09.03.2015 (Stand 01.01.2025)
+Vom 09.03.2015 (Stand 01.02.2026)
 
 Die Berufsbildungskommission,
 
@@ -58,13 +58,13 @@ verordnet:
 
 <sup>1</sup> Die Prüfungsfächer werden je nach Ausrichtung der Berufsmaturität wie folgt gewichtet:
 
-| Fächer | Technik, Architektur und Life Sciences | Natur, Landschaft und Lebensmittel | Gesundheit und Soziales | Wirtschaft und Dienstleistungen (nur BM1) | Wirtschaft und Dienstleistungen (nur BM2) |
+| Fächer | Technik, Architektur und Life Sciences | Natur, Landschaft und Lebensmittel | Gesundheit und Soziales | Wirtschaft und Dienstleistungen | Gestaltung und Kunst |
 |---|---|---|---|---|---|
-| Mathematik | 2 | 2 | 2 | 2 |  |
+| Mathematik | 2 | 2 | 2 | 2 | 2 |
 | Deutsch | 1 | 1 | 1 | 1 | 1 |
 | Französisch |  |  | 1 | 1 | 1 |
-| Englisch |  |  |  |  | 1 |
-| Wirtschaft |  |  |  |  | 1 |
+| Englisch |  |  |  |  |  |
+| Wirtschaft |  |  |  |  |  |
 
 ## Art. 5 Zulassungsentscheid <a id="art-5"></a>
 
@@ -73,6 +73,14 @@ verordnet:
 <sup>2</sup> …
 
 <sup>3</sup> Die bestandene Aufnahmeprüfung berechtigt zum Eintritt in den Berufsmaturitätsunterricht des kommenden oder des darauf folgenden Schuljahres.
+
+## Art. 5a Semesterzeugnisse <a id="art-5a"></a>
+
+<sup>1</sup> Grober Betrug, Betrugsversuch oder andere grobe Verstösse in Prüfungen während des Semesters werden als «schlechte Leistung» mit der Note 1,0 bewertet.
+
+<sup>2</sup> Die Schulen erstellen nur dann eine Semesternote, wenn der Unterricht regelmässig besucht wurde sowie eine ausreichende Anzahl Prüfungen abgelegt wurde.
+
+<sup>3</sup> Die Berufsbildungskommission erlässt dazu in Rücksprache mit den Schulleitungen eine Weisung.
 
 ## Art. 6 Berufsmaturitätsprüfung Teildispensationen <a id="art-6"></a>
 
