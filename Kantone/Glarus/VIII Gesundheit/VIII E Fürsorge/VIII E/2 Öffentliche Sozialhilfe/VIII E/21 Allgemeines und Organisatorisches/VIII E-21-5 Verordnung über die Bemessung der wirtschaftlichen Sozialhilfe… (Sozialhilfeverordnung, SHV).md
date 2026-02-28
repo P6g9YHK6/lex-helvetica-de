@@ -4,7 +4,7 @@ nr: "VIII E/21/5"
 title: "Verordnung über die Bemessung der wirtschaftlichen Sozialhilfe und der Hilfe in Notlagen in Ausnahme der Richtlinien der Schweizerischen Konferenz für Sozialhilfe"
 short: "Sozialhilfeverordnung, SHV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.5"
-version_date: "2022-06-01"
+version_date: "2026-03-01"
 type: "Anderes"
 adopted: "2022-05-19"
 in_force_since: "2022-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sozialhilfeverordnung, SHV)
 
-Vom 19.05.2022 (Stand 01.06.2022)
+Vom 19.05.2022 (Stand 01.03.2026)
 
 Das Departement Volkswirtschaft und Inneres des Kantons Glarus,
 
@@ -68,14 +68,14 @@ erlässt:
 
 <sup>1</sup> An das Unterstützungsbudget sind höchstens folgende Mietzinsen anrechenbar:
 
-| Haushaltgrösse | Nettomiete | Bruttomiete |
-|---|---|---|
-| 1 | 600 Fr. | 690 Fr. |
-| 2 | 868 Fr. | 988 Fr. |
-| 3 | 1108 Fr. | 1249 Fr. |
-| 4 | 1238 Fr. | 1410 Fr. |
-| 5 | 1364 Fr. | 1553 Fr. |
-| 6 | 1490 Fr. | 1696 Fr. |
+| Haushaltgrösse | Glarus Nord Nettomiete | Glarus Nord Bruttomiete | Glarus Nettomiete | Glarus Bruttomiete | Glarus Süd Nettomiete | Glarus Süd Bruttomiete |
+|---|---|---|---|---|---|---|
+| 1 Person | 888 Fr. | 978 Fr. | 744 Fr. | 834 Fr. | 672 Fr. | 762 Fr. |
+| 2 Personen | 1032 Fr. | 1152 Fr. | 888 Fr. | 1008 Fr. | 868 Fr. | 988 Fr. |
+| 3 Personen | 1108 Fr. | 1249 Fr. | 1108 Fr. | 1249 Fr. | 1108 Fr. | 1249 Fr. |
+| 4 Personen | 1238 Fr. | 1410 Fr. | 1238 Fr. | 1410 Fr. | 1238 Fr. | 1410 Fr. |
+| 5 Personen | 1364 Fr. | 1553 Fr. | 1364 Fr. | 1553 Fr. | 1364 Fr. | 1553 Fr. |
+| 6 Personen | 1490 Fr. | 1696 Fr. | 1490 Fr. | 1696 Fr. | 1490 Fr. | 1696 Fr. |
 
 <sup>2</sup> Die Maximalbeträge erhöhen sich um jeweils 50 Franken für jede weitere, im entsprechenden Haushalt lebende Person.
 
