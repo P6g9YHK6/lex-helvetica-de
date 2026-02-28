@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [786.11](786.11%20Verordnung%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28Naturschutzverordnung%2C%20NSV%29.md) | Verordnung über den Natur- und Landschaftsschutz | Naturschutzverordnung, NSV | 1997-08-01 | 2017-06-01 ([OW OGS 2016, 079 - ABl 2016, 2071](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4105/pdf_file)) |
+| [786.11](786.11%20Verordnung%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28Naturschutzverordnung%2C%20NSV%29.md) | Verordnung über den Natur- und Landschaftsschutz | Naturschutzverordnung, NSV | 1997-08-01 | 2026-03-01 ([OW 2026, 002](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4586/pdf_file)) |
 | [786.111](786.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20%C3%B6kologische%20Ausgleichszahlungen.md) | Ausführungsbestimmungen über ökologische Ausgleichszahlungen |  | 2002-09-01 | 2026-01-01 ([OW OGS 2025, 031 - ABl 2025, 1835](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4580/pdf_file)) |
 | [786.112](786.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20gesch%C3%BCtzte%20Tier-%20und%20Pflanzenarten.md) | Ausführungsbestimmungen über geschützte Tier- und Pflanzenarten |  | 1991-01-01 | 2018-10-01 ([OW OGS 2018, 030 - ABl 2018, 1346](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4213/pdf_file)) |
 | [786.21](786.21%20Pilzschutzverordnung.md) | Pilzschutzverordnung |  | 1997-07-01 | 1997-07-01 ([OW OGS 1997, 073 - LB XXIV, 295](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1347/pdf_file)) |
