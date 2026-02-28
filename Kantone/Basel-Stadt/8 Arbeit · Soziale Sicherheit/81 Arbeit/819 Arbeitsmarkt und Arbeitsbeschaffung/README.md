@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [819.410](819.410%20Gesetz%20%C3%BCber%20die%20steuerbeg%C3%BCnstigten%20Arbeitsbeschaffungsreserven.md) | Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven |  | 1989-01-01 | 2009-12-29 |
 | [819.510](819.510%20Verordnung%20%C3%BCber%20die%20Arbeitsvermittlung%20und%20den%20Personalverleih.md) | Verordnung über die Arbeitsvermittlung und den Personalverleih |  | 2000-07-01 | 2012-07-09 |
 | [819.600](819.600%20Verordnung%20%C3%BCber%20die%20Meldepflicht%20der%20Arbeitgeber%20bei%20bevorstehenden%20Entlassungen.md) | Verordnung über die Meldepflicht der Arbeitgeber bei bevorstehenden Entlassungen |  | 1979-04-01 | 1979-04-01 |
+| [819.610](819.610%20Verordnung%20%C3%BCber%20die%20Kontrolle%20und%20Finanzierung%20der%20Stellenmeldepflicht.md) | Verordnung über die Kontrolle und Finanzierung der Stellenmeldepflicht |  | 2026-03-01 | 2026-03-01 ([BS RS-BS45-0000001216](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1907/pdf_file)) |
 | [819.850](819.850%20Reglement%20betreffend%20Gew%C3%A4hrung%20von%20B%C3%BCrgschaften.md) | Reglement betreffend Gewährung von Bürgschaften |  | 1976-03-02 | 1976-03-02 |
 | [819.870](819.870%20Verordnung%20betreffend%20Gew%C3%A4hrung%20von%20B%C3%BCrgschaften%20im%20Zusammenhang%E2%80%A6%20%28COVID-19%20B%C3%BCrgschaftsverordnung%29.md) | Verordnung betreffend Gewährung von Bürgschaften im Zusammenhang mit der COVID-19-Pandemie | COVID-19 Bürgschaftsverordnung | 2020-03-25 | 2020-12-16 ([BS RS-BS45-0000000359](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1000/pdf_file)) |
 | [819.872](819.872%20Verordnung%202%20betreffend%20Gew%C3%A4hrung%20von%20kantonalen%E2%80%A6%20%28COVID-19%20Start-up-B%C3%BCrgschaftsverordnung%202%29.md) | Verordnung 2 betreffend Gewährung von kantonalen Start-up-Bürgschaften infolge COVID-19-Pandemie | COVID-19 Start-up-Bürgschaftsverordnung 2 | 2020-12-01 | 2020-12-01 ([BS RS-BS45-0000000330](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/977/pdf_file)) |
