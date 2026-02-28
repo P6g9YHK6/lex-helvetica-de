@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [414.252.4](414.252.4%20Rahmenordnung%20f%C3%BCr%20die%20Weiterbildung%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6%20%28RO%20WB%20ZHAW%29.md) | Rahmenordnung für die Weiterbildung an der Zürcher Hochschule für Angewandte Wissenschaften | RO WB ZHAW | 2025-06-01 | 2025-06-01 |
 | [414.253.111](414.253.111%20Studienordnung%20f%C3%BCr%20die%20Bachelorstudieng%C3%A4nge%20Architektur%20und%20Bauingenieurwesen%20an%20der%20Z%C3%BCrcher%E2%80%A6.md) | Studienordnung für die Bachelorstudiengänge Architektur und Bauingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2010-04-01 | 2023-01-01 |
 | [414.253.115](414.253.115%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Architektur%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6.md) | Studienordnung für den Masterstudiengang Architektur an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2010-04-01 | 2023-01-01 |
+| [414.253.125](414.253.125%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Integrierte%20Bau-%20und%20Energiesysteme%20an%20der%20Z%C3%BCrcher%E2%80%A6.md) | Studienordnung für den Masterstudiengang Integrierte Bau- und Energiesysteme an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2026-03-01 | 2026-03-01 |
 | [414.253.211](414.253.211%20Studienordnung%20f%C3%BCr%20die%20Bachelorstudieng%C3%A4nge%20Ergotherapie%2C%20Gesundheitsf%C3%B6rderung%20und%20Pr%C3%A4vention%E2%80%A6.md) | Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2008-10-01 | 2023-04-01 |
 | [414.253.215](414.253.215%20Studienordnung%20f%C3%BCr%20den%20Europ%C3%A4ischen%20Masterstudiengang%20in%20Ergotherapie%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2014-01-01 | 2023-01-01 |
 | [414.253.225](414.253.225%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20in%20Physiotherapie%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6.md) | Studienordnung für den Masterstudiengang in Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2010-06-01 | 2023-01-01 |
