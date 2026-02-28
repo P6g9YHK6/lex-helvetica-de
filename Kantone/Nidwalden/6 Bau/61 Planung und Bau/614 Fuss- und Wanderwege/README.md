@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [614.1](614.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20Fuss-%20und%20Wanderwege.md) | Einführungsgesetz zur Bundesgesetzgebung über Fuss- und Wanderwege | Kantonales Fuss- und Wanderweggesetz, kFWG | 1999-01-01 | 2016-01-01 |
+| [614.1](614.1%20Gesetz%20%C3%BCber%20die%20Fuss-%2C%20Wander-%2C%20und%20Mountainbikewege.md) | Gesetz über die Fuss-, Wander-, und Mountainbikewege | Fuss-, Wander- und Mountainbikeweggesetz, FWMG | 1999-01-01 | 2026-03-01 ([NW 2026-011](https://gesetze.nw.ch/api/de/change_documents/file_dictionaries/270/pdf_file)) |
