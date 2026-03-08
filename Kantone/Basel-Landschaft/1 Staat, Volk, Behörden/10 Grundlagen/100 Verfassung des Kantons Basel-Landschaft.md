@@ -3,7 +3,7 @@ canton: "BL"
 nr: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/100"
-version_date: "2023-11-20"
+version_date: "2026-03-09"
 type: "Verfassung"
 adopted: "1984-05-17"
 in_force_since: "2005-06-06"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 20.11.2023)
+Vom 17.05.1984 (Stand 09.03.2026)
 
 Das Baselbieter Volk,
 
@@ -1050,11 +1050,17 @@ medizinischen Lehre und ordnet die Ausübung der Heilberufe.
 
 <sup>4</sup> Der Kanton fördert die Anwendung umweltgerechter Technologien.
 
-#### § 113 Abwässer und Abfälle <a id="art-113"></a>
+#### § 113 Rohstoffe, Abfälle, Abwasser <a id="art-113"></a>
 
-<sup>1</sup> Kanton und Gemeinden sorgen für eine umweltgerechte Ableitung der Abwässer und Abfallbeseitigung. Der Verursacher ist mitverantwortlich.
+<sup>1</sup> Kanton und Gemeinden schaffen günstige Rahmenbedingungen, die:
 
-<sup>2</sup> Abfälle sind der Wiederverwertung zuzuführen, sofern dies möglich und sinnvoll ist.
+- a. einen schonenden Umgang mit Rohstoffen, Materialien und Gütern fördern und zur Schliessung von Stoffkreisläufen führen;
+- b. eine umweltgerechte Abwasserwirtschaft und -behandlung gewährleisten.
+
+<sup>2</sup> Sie treffen Massnahmen, damit:
+
+- a. Abfälle vermieden sowie die Wiederverwendung und die stoffliche Verwertung von Materialien und Gütern gefördert werden;
+- b. Abwasser möglichst vermieden wird und das anfallende, verschmutzte Abwasser stofflich und energetisch genutzt sowie Nährstoffkreisläufe sinnvoll geschlossen werden können.
 
 #### § 114 Wasserversorgung <a id="art-114"></a>
 
@@ -1425,7 +1431,7 @@ Fundstelle: GS 29.276
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19894)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/27390)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1570,3 +1576,10 @@ Fundstelle: GS 29.276
 | 19.11.2023 | 20.11.2023 | § 131 Abs. 1, Bst. i. | geändert | GS 2023.111 |
 | 19.11.2023 | 20.11.2023 | § 131 Abs. 1, Bst. j. | eingefügt | GS 2023.111 |
 | 19.11.2023 | 20.11.2023 | Anhang 1 | Inhalt geändert | GS 2023.111 |
+| 08.03.2026 | 09.03.2026 | § 113 | Titel geändert | 2026.028 |
+| 08.03.2026 | 09.03.2026 | § 113 Abs. 1 | geändert | 2026.028 |
+| 08.03.2026 | 09.03.2026 | § 113 Abs. 1, Bst. a. | eingefügt | 2026.028 |
+| 08.03.2026 | 09.03.2026 | § 113 Abs. 1, Bst. b. | eingefügt | 2026.028 |
+| 08.03.2026 | 09.03.2026 | § 113 Abs. 2 | geändert | 2026.028 |
+| 08.03.2026 | 09.03.2026 | § 113 Abs. 2, Bst. a. | eingefügt | 2026.028 |
+| 08.03.2026 | 09.03.2026 | § 113 Abs. 2, Bst. b. | eingefügt | 2026.028 |
