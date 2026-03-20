@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [312.4](312.4%20Bundesgesetz%20%C3%BCber%20die%20Teilung%20eingezogener%20Verm%C3%B6genswerte%20%28TEVG%29.md) | Bundesgesetz vom 19. März 2004 über die Teilung eingezogener Vermögenswerte (TEVG) | TEVG | 2004-08-01 | 2023-01-23 ([AS 2022 600](https://fedlex.data.admin.ch/eli/oc/2022/600)) |
 | [312.5](312.5%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28Opferhilfegesetz%2C%20OHG%29.md) | Bundesgesetz vom 23. März 2007 über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) | OHG | 2009-01-01 | 2025-01-01 ([AS 2024 163](https://fedlex.data.admin.ch/eli/oc/2024/163)) |
 | [312.51](312.51%20Verordnung%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28Opferhilfeverordnung%2C%20OHV%29.md) | Verordnung vom 27. Februar 2008 über die Hilfe an Opfer von Straftaten (Opferhilfeverordnung, OHV) | OHV | 2009-01-01 | 2025-01-01 ([AS 2024 537](https://fedlex.data.admin.ch/eli/oc/2024/537)) |
+| [312.53](312.53%20Bundesgesetz%20%C3%BCber%20die%20Unterst%C3%BCtzung%20der%20Opfer%20der%20Brandkatastrophe%20in%20Crans-Montana.md) | Bundesgesetz vom 20. März 2026 über die Unterstützung der Opfer der Brandkatastrophe in Crans-Montana vom 1. Januar 2026 |  | 2026-03-21 | 2026-03-21 ([AS 2026 124](https://fedlex.data.admin.ch/eli/oc/2026/124)) |
 | [312.81](312.81%20Verordnung%20%C3%BCber%20die%20verdeckte%20Ermittlung%20%28VVE%29.md) | Verordnung vom 10. November 2004 über die verdeckte Ermittlung (VVE) | VVE | 2005-01-01 | 2011-01-01 ([AS 2010 5999](https://fedlex.data.admin.ch/eli/oc/2010/862)) |
