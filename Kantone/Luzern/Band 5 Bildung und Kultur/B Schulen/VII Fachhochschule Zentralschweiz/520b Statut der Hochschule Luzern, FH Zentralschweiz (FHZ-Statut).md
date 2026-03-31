@@ -4,7 +4,7 @@ nr: "520b"
 title: "Statut der Hochschule Luzern, FH Zentralschweiz"
 short: "FHZ-Statut"
 link: "https://srl.lu.ch/app/de/texts_of_law/520b"
-version_date: "2026-01-01"
+version_date: "2026-04-01"
 type: "Anderes"
 adopted: "2021-08-26"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FHZ-Statut)
 
-vom 26.08.2021 (Stand 01.01.2026)
+vom 26.08.2021 (Stand 01.04.2026)
 
 Der Fachhochschulrat,
 
@@ -327,6 +327,12 @@ beschliesst:
 
 <sup>2</sup> Der Fachhochschulrat regelt die Einzelheiten zu den Zuständigkeiten und zum Verfahren.
 
+#### Art. 28c Assoziierte Institute <a id="art-28c"></a>
+
+<sup>1</sup> Die Hochschule Luzern kann ein in einem bestimmten Wissenschaftsbereich tätiges Institut einer hochschulexternen Trägerschaft als «assoziiertes Institut» anerkennen.
+
+<sup>2</sup> Der Fachhochschulrat regelt die Anforderungen an assoziierte Institute in einem Reglement.
+
 ## 3 Angehörige der Hochschule Luzern
 
 ### 3.1 Allgemeines
@@ -432,5 +438,5 @@ G 2021-070
 
 ## Anhänge
 
-- [Anhang 1: Kompetenzenregelung der Führungsorgane und ‑personen der Hochschule Luzern](https://srl.lu.ch/api/annex_document_dictionaries/5198)
-- [Anhang 2: Kompetenzenmatrix sowie Formen der Mitwirkung der Angehörigen der HSLU](https://srl.lu.ch/api/annex_document_dictionaries/5199)
+- [Anhang 1: Kompetenzenregelung der Führungsorgane und ‑personen der Hochschule Luzern](https://srl.lu.ch/api/annex_document_dictionaries/6497)
+- [Anhang 2: Kompetenzenmatrix sowie Formen der Mitwirkung der Angehörigen der HSLU](https://srl.lu.ch/api/annex_document_dictionaries/6498)
