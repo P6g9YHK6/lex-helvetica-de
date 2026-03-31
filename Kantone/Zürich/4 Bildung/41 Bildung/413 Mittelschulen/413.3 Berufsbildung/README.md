@@ -8,8 +8,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.31](413.31%20Einf%C3%BChrungsgesetz%20zum%20Berufsbildungsgesetz%20%28EG%20BBG%29.md) | Einführungsgesetz zum Berufsbildungsgesetz | EG BBG | 2005-05-01 | 2024-08-01 |
-| [413.311](413.311%20Verordnung%20zum%20EG%20BBG%20%28VEG%20BBG%29.md) | Verordnung zum EG BBG | VEG BBG | 1988-01-01 | 2014-08-18 |
+| [413.31](413.31%20Einf%C3%BChrungsgesetz%20zum%20Berufsbildungsgesetz%20%28EG%20BBG%29.md) | Einführungsgesetz zum Berufsbildungsgesetz | EG BBG | 2005-05-01 | 2026-04-01 |
+| [413.311](413.311%20Verordnung%20zum%20EG%20BBG%20%28VEG%20BBG%29.md) | Verordnung zum EG BBG | VEG BBG | 1988-01-01 | 2026-04-01 |
 | [413.311.1](413.311.1%20Verordnung%20%C3%BCber%20die%20Zulassungsvoraussetzungen%20und%20die%20Abschlussbeurteilung%E2%80%A6%20%28ZABV%29.md) | Verordnung über die Zulassungsvoraussetzungen und die Abschlussbeurteilung der Berufsvorbereitungsjahre | ZABV | 2014-02-01 | 2024-08-01 |
 | [413.311.5](413.311.5%20Verordnung%20%C3%BCber%20die%20Anforderungen%20an%20Lehrpersonen%20in%20Berufsvorbereitungsjahren%20%28ALBV%29.md) | Verordnung über die Anforderungen an Lehrpersonen in Berufsvorbereitungsjahren | ALBV | 2014-08-18 | 2024-08-01 |
 | [413.312](413.312%20Verordnung%20%C3%BCber%20die%20Finanzierung%20von%20Leistungen%20der%20Berufsbildung%20%28VFin%20BBG%29.md) | Verordnung über die Finanzierung von Leistungen der Berufsbildung | VFin BBG | 2004-08-16 | 2025-09-01 |
