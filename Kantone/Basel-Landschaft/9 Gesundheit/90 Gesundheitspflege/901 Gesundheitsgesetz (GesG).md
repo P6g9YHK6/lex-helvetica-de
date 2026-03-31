@@ -4,7 +4,7 @@ nr: "901"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://bl.clex.ch/app/de/texts_of_law/901"
-version_date: "2024-09-23"
+version_date: "2026-04-01"
 type: "Gesetz"
 adopted: "2008-02-21"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GesG)
 
-Vom 21.02.2008 (Stand 23.09.2024)
+Vom 21.02.2008 (Stand 01.04.2026)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -650,6 +650,26 @@ beschliesst:[^preamble-2]
 - c. Bereitstellung von niederschwelligen Angeboten der Kinder-, Jugend- und Elternhilfe;
 - d. Koordination und Vernetzung der Aktivitäten im Bereich Gesundheitsförderung und Prävention im Kanton.
 
+### § 58a Krebsregister <a id="art-58a"></a>
+
+<sup>1</sup> Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt der Kanton vorbehältlich bundesrechtlicher Bewilligungen ein Krebsregister. Er strebt eine kantonsübergreifende Trägerschaft an. Der Regierungsrat kann entsprechende Verträge mit anderen Kantonen abschliessen.
+
+<sup>2</sup> Das Krebsregister gibt den Früherkennungsprogrammen auf Anfrage folgende für die Qualitätssicherung erforderlichen Daten über die in der Zeitspanne zwischen 2 Screening-Zeitpunkten erkrankten Personen bekannt:
+
+- a. amtlicher Name und Vornamen;
+- b. Versichertennummer nach Art. 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^art_58a-1];
+- c. Wohnadresse;
+- d. Geburtsdatum;
+- e. Geschlecht;
+- f. diagnostische Daten zur Krebserkrankung;
+- g. Daten zur Erstbehandlung.
+
+<sup>3</sup> Die Bekanntgabe der Daten gemäss Abs. 2 setzt voraus, dass die betroffene Person am Früherkennungsprogramm teilgenommen und eine Bekanntgabe nicht ausdrücklich verweigert hat.
+
+<sup>4</sup> Die Bekanntgabe der Daten gemäss Abs. 3 setzt voraus, dass die erforderlichen Daten aus dem Krebsregister nur mit Betreibern von Screeningprogrammen geteilt werden dürfen, die nachweislich über ein geprüftes, gesichertes Datenschutzkonzept verfügen.
+
+[^art_58a-1]: [SR 831.10](https://db.clex.ch/link/Bund/831.10/de)
+
 ### § 59 Aufgaben der Gemeinden <a id="art-59"></a>
 
 <sup>1</sup> Die Gemeinden sorgen für Gesundheitsförderung und Prävention in ihrem Zuständigkeitsbereich.
@@ -877,7 +897,7 @@ Fundstelle: GS 36.0808
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/22560)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/26327)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1011,3 +1031,4 @@ Fundstelle: GS 36.0808
 | 11.04.2024 | 23.09.2024 | Anhang 1 | Inhalt geändert | GS 2024.056 |
 | 27.06.2024 | 01.07.2024 | § 35c | eingefügt | GS 2024.037 |
 | 27.06.2024 | 01.07.2024 | Anhang 1 | Inhalt geändert | GS 2024.037 |
+| 15.01.2026 | 01.04.2026 | § 58a | eingefügt | 2026.017 |
