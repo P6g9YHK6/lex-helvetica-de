@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [700](700%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung%20%28Raumplanungsgesetz%2C%20RPG%29.md) | Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG) | RPG | 1980-01-01 | 2026-01-01 ([AS 2024 679](https://fedlex.data.admin.ch/eli/oc/2024/679)) |
+| [700](700%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung%20%28Raumplanungsgesetz%2C%20RPG%29.md) | Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG) | RPG | 1980-01-01 | 2026-04-01 ([AS 2026 99](https://fedlex.data.admin.ch/eli/oc/2026/99)) |
 | [700.1](700.1%20Raumplanungsverordnung%20%28RPV%29.md) | Raumplanungsverordnung vom 28. Juni 2000 (RPV) | RPV | 2000-09-01 | 2026-01-01 ([AS 2025 659](https://fedlex.data.admin.ch/eli/oc/2025/659)) |
 | [701](701%20Vereinbarung%20zwischen%20dem%20Bund%2C%20den%20Kantonen%20sowie%20den%20St%C3%A4dten%20und%20Gemeinden%20%C3%BCber%20die%20Tripartite%E2%80%A6%20%28TK%29.md) | Vereinbarung vom 28. Oktober 2020 zwischen dem Bund, den Kantonen sowie den Städten und Gemeinden über die Tripartite Konferenz (TK) |  | 2020-12-30 | 2020-12-30 ([AS 2020 6441](https://fedlex.data.admin.ch/eli/oc/2020/1056)) |
 | [702](702%20Bundesgesetz%20%C3%BCber%20Zweitwohnungen%20%28Zweitwohnungsgesetz%2C%20ZWG%29.md) | Bundesgesetz vom 20. März 2015 über Zweitwohnungen (Zweitwohnungsgesetz, ZWG) | ZWG | 2016-01-01 | 2024-10-01 ([AS 2024 501](https://fedlex.data.admin.ch/eli/oc/2024/501)) |
