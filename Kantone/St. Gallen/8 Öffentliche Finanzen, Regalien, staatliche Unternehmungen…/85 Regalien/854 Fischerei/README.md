@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [854.1](854.1%20Gesetz%20%C3%BCber%20die%20Fischerei%20sowie%20den%20Schutz%20der%20im%20Wasser%20lebenden%20Tiere%20und%20deren%E2%80%A6%20%28Fischereigesetz%29.md) | Gesetz über die Fischerei sowie den Schutz der im Wasser lebenden Tiere und deren Lebensgrundlagen (Fischereigesetz) | Fischereigesetz | 1927-06-13 | 2017-10-01 ([SG 2017-049](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1736/pdf_file)) |
-| [854.11](854.11%20Fischereiverordnung%20%28FV%29.md) | Fischereiverordnung | FV | 2002-01-01 | 2018-02-01 ([SG 2018-027](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1782/pdf_file)) |
+| [854.11](854.11%20Fischereiverordnung%20%28FV%29.md) | Fischereiverordnung | FV | 2002-01-01 | 2026-04-01 ([SG 2026-009](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2504/pdf_file)) |
 | [854.2](854.2%20Taxtarif%20f%C3%BCr%20die%20Fischerei.md) | Taxtarif für die Fischerei |  | 2004-01-01 | 2018-01-01 ([SG 2018-015](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1758/pdf_file)) |
 | [854.311](854.311%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Interkantonale Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über die Fischerei in den Grenzgewässern |  | 1995-09-26 | 1995-09-26 |
 | [854.312](854.312%20Verordnung%20%C3%BCber%20die%20Fischerei%20im%20Bodensee-Obersee.md) | Verordnung über die Fischerei im Bodensee-Obersee |  | 2003-09-01 | 2018-01-01 ([SG 2018-016](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1772/pdf_file)) |
