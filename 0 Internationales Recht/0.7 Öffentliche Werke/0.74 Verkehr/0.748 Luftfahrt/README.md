@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 201](https://img.shields.io/badge/Erlasse-201-A3261F)
+![Erlasse: 202](https://img.shields.io/badge/Erlasse-202-A3261F)
 
 ## Erlasse
 
@@ -32,6 +32,7 @@
 | [0.748.127.191.58](0.748.127.191.58%20Abkommen%20mit%20der%20Regierung%20von%20Australien%20%C3%BCber%20den%20Luftverkehr%20%282008%29.md) | Abkommen vom 28. November 2008 zwischen dem Schweizerischen Bundesrat und der Regierung von Australien über den Luftverkehr (mit Anhang) |  | 2011-05-10 | 2011-05-10 ([AS 2012 531](https://fedlex.data.admin.ch/eli/oc/2012/83)) |
 | [0.748.127.191.63](0.748.127.191.63%20Vereinbarung%20mit%20%C3%96sterreich%20%C3%BCber%20den%20Luftverkehr%20%281949%29.md) | Vereinbarung vom 19. Dezember 1949 zwischen der Schweiz und Österreich über den Luftverkehr |  | 1949-12-19 | 1949-12-19 ([AS 1950 40](https://fedlex.data.admin.ch/eli/oc/1950/40_40_40)) |
 | [0.748.127.191.64](0.748.127.191.64%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Aserbaidschan%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%282007%29.md) | Abkommen vom 9. Oktober 2007 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Aserbaidschan über den regelmässigen Luftverkehr (mit Anhang) |  | 2010-11-30 | 2010-11-30 ([AS 2011 1223](https://fedlex.data.admin.ch/eli/oc/2011/182)) |
+| [0.748.127.191.65](0.748.127.191.65%20Abkommen%20mit%20der%20Regierung%20des%20Commonwealth%20der%20Bahamas%20%C3%BCber%20den%20Luftlinienverkehr%20%282018%29.md) | Abkommen vom 13. Dezember 2018 zwischen dem Schweizerischen Bundesrat und der Regierung des Commonwealth der Bahamas über den Luftlinienverkehr |  | 2026-04-17 | 2026-04-17 ([AS 2026 259](https://fedlex.data.admin.ch/eli/oc/2026/259)) |
 | [0.748.127.191.66](0.748.127.191.66%20Abkommen%20mit%20dem%20Staat%20Bahrain%20%C3%BCber%20den%20Luftlinienverkehr%20%281986%29.md) | Abkommen vom 4. Februar 1986 zwischen der Schweizerischen Eidgenossenschaft und dem Staat Bahrain über den Luftlinienverkehr (mit Anhang) |  | 1993-12-25 | 2011-07-07 ([AS 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.191.67](0.748.127.191.67%20Abkommen%20mit%20der%20Regierung%20der%20Volksrepublik%20Bangladesch%20%C3%BCber%20den%20Luftlinienverkehr%20%282024%29.md) | Abkommen vom 4. Juni 2024 zwischen dem Schweizerischen Bundesrat und der Regierung der Volksrepublik Bangladesch über den Luftlinienverkehr |  | 2024-06-04 | 2024-06-04 ([AS 2025 190](https://fedlex.data.admin.ch/eli/oc/2025/190)) |
 | [0.748.127.191.68](0.748.127.191.68%20Abkommen%20mit%20der%20Regierung%20von%20Barbados%20%C3%BCber%20den%20Luftlinienverkehr%20%282009%29.md) | Abkommen vom 27. Oktober 2009 zwischen dem Schweizerischen Bundesrat und der Regierung von Barbados über den Luftlinienverkehr (mit Anhang) |  | 2011-06-29 | 2011-06-29 ([AS 2011 3761](https://fedlex.data.admin.ch/eli/oc/2011/529)) |
