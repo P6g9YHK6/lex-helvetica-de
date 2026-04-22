@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [149.41](149.41%20Vereinbarung%20%C3%BCber%20die%20Nordwestschweizer%20Regierungskonferenz.md) | Vereinbarung über die Nordwestschweizer Regierungskonferenz |  | 2004-07-01 | 2025-07-01 ([BL 2025.025](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1201/pdf_file)) |
 | [149.5](149.5%20Vereinbarung%20%C3%BCber%20die%20Organisation%20und%20die%20F%C3%BChrung%20der%20Regionalplanung%20beider%20Basel.md) | Vereinbarung über die Organisation und die Führung der Regionalplanung beider Basel |  | 2004-07-01 | 2004-07-01 |
 | [149.61](149.61%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Kantone%20Basel-Stadt%20und%20Basel-Landschaft%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit der Kantone Basel-Stadt und Basel-Landschaft in der projektorientierten Kunst- und Kulturförderung |  | 2008-08-01 | 2024-07-01 ([BL 2024.027](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1121/pdf_file)) |
-| [149.71](149.71%20Reglement%20der%20Umweltschutzkommission%20Nordwestschweiz.md) | Reglement der Umweltschutzkommission Nordwestschweiz |  | 1991-06-14 | 1991-06-14 |
 | [149.72](149.72%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2010-08-02 | 2010-08-02 |
 | [149.91](149.91%20Rahmenvereinbarung%20f%C3%BCr%20die%20interkantonale%20Zusammenarbeit%20mit%20Lastenausgleich%20%28Rahmenvereinbarung%2C%20IRV%29.md) | Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich | Rahmenvereinbarung, IRV | 2007-05-11 | 2007-05-11 |
 | [149.95](149.95%20Vereinbarung%20der%20Kantone%20Basel-Landschaft%20und%20Bern%20%C3%BCber%20den%20Vollzug%20der%20Bundesgesetzgebung%E2%80%A6.md) | Vereinbarung der Kantone Basel-Landschaft und Bern über den Vollzug der Bundesgesetzgebung über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten |  | 2014-01-01 | 2014-01-01 |
