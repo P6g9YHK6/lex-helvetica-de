@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [173.200](173.200%20Justizgesetz%20%28JG%29.md) | Justizgesetz | JG | 2011-01-01 | 2024-05-01 |
+| [173.200](173.200%20Justizgesetz%20%28JG%29.md) | Justizgesetz | JG | 2011-01-01 | 2026-05-01 |
