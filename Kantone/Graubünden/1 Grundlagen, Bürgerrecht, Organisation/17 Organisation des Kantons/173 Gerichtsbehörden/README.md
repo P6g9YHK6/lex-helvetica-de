@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [173.000](173.000%20Gerichtsorganisationsgesetz%20%28GOG%29.md) | Gerichtsorganisationsgesetz | GOG | 2007-01-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
+| [173.000](173.000%20Gerichtsorganisationsgesetz%20%28GOG%29.md) | Gerichtsorganisationsgesetz | GOG | 2007-01-01 | 2026-05-01 ([GR 2026-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37655/pdf_file)) |
 | [173.010](173.010%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20Gesch%C3%A4ftsf%C3%BChrung%20des%20Obergerichts%20%28OGV%29.md) | Verordnung über die Organisation und Geschäftsführung des Obergerichts | OGV | 2024-02-15 | 2025-01-01 ([GR 2024-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37331/pdf_file)) |
 | [173.020](173.020%20Gesch%C3%A4ftsordnung%20des%20Justizgerichts.md) | Geschäftsordnung des Justizgerichts |  | 2025-01-01 | 2025-01-01 ([GR 2024-032](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37334/pdf_file)) |
 | [173.120](173.120%20Gesch%C3%A4ftsordnung%20des%20Regionalgerichts%20Albula.md) | Geschäftsordnung des Regionalgerichts Albula |  | 2025-01-01 | 2025-01-01 ([GR 2025-006](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37388/pdf_file)) |
