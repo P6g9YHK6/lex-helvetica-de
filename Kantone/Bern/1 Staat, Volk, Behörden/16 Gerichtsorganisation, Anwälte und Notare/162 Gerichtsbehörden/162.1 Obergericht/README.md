@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,6 @@
 | [162.122](162.122%20Gesch%C3%A4ftsreglement%20des%20Wirtschaftsstrafgerichts%20%28GeschR%20WSG%29.md) | Geschäftsreglement des Wirtschaftsstrafgerichts | GeschR WSG | 2011-01-01 | 2024-01-01 ([BE 23-106](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4515/pdf_file)) |
 | [162.13](162.13%20Informationsreglement%20der%20Zivil-%20und%20Strafgerichtsbarkeit%20%28IR%20ZSG%29.md) | Informationsreglement der Zivil- und Strafgerichtsbarkeit | IR ZSG | 1997-02-24 | 2026-01-01 ([BE 25-136](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4985/pdf_file)) |
 | [162.14](162.14%20Reglement%20%C3%BCber%20die%20Aufgaben%20und%20Kompetenzen%20der%20als%20Gerichtsschreiberinnen%20und%20Gerichtsschreiber%E2%80%A6.md) | Reglement über die Aufgaben und Kompetenzen der als Gerichtsschreiberinnen und Gerichtsschreiber tätigen Personen der Zivil- und Strafgerichtsbarkeit |  | 2011-01-01 | 2024-01-01 ([BE 23-108](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4519/pdf_file)) |
-| [162.15](162.15%20Reglement%20%C3%BCber%20die%20Zuweisung%20der%20Laienrichterinnen%20und%20Laienrichter%E2%80%A6%20%28Zuweisungsreglement%2C%20ZuwR%20OG%29.md) | Reglement über die Zuweisung der Laienrichterinnen und Laienrichter und Fachrichterinnen und Fachrichter auf die Regionalgerichte und die regionalen Schlichtungsbehörden | Zuweisungsreglement, ZuwR OG | 2011-01-01 | 2013-01-01 |
 | [162.16](162.16%20Reglement%20%C3%BCber%20die%20Aufbewahrung%20der%20Unterlagen%20der%20erst%E2%80%A6%20%28Aufbewahrungsreglement%2C%20AR%20ZSG%29.md) | Reglement über die Aufbewahrung der Unterlagen der erst- und oberinstanzlichen Zivil- und Strafgerichte | Aufbewahrungsreglement, AR ZSG | 2011-01-01 | 2026-04-01 ([BE 26-009](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5005/pdf_file)) |
 | [162.17](162.17%20Reglement%20%C3%BCber%20die%20Delegation%20von%20Personalbefugnissen%20des%20Obergerichts%20%28DelR%20OG%29.md) | Reglement über die Delegation von Personalbefugnissen des Obergerichts | DelR OG | 2015-04-01 | 2025-01-01 ([BE 25-005](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4717/pdf_file)) |
 | [162.18](162.18%20Reglement%20%C3%BCber%20das%20Tragen%20sichtbarer%20religi%C3%B6ser%20Symbole%20und%20religi%C3%B6ser%20Kleidung%20in%20der%20Zivil%E2%80%A6%20%28RSR%20ZSG%29.md) | Reglement über das Tragen sichtbarer religiöser Symbole und religiöser Kleidung in der Zivil- und Strafgerichtsbarkeit | RSR ZSG | 2025-01-01 | 2025-01-01 ([BE 25-006](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4719/pdf_file)) |
