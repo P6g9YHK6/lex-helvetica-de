@@ -4,7 +4,7 @@ nr: "736"
 title: "Planungs- und Bauverordnung"
 short: "PBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/736"
-version_date: "2025-06-01"
+version_date: "2026-05-01"
 type: "Verordnung"
 adopted: "2013-10-29"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PBV)
 
-vom 29.10.2013 (Stand 01.06.2025)
+vom 29.10.2013 (Stand 01.05.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -37,9 +37,9 @@ beschliesst:
 
 <sup>1</sup> Die Richt- und Nutzungspläne (bestehend aus Plan und Vorschriften) sind der Dienststelle Raum und Wirtschaft zur Vorprüfung, beim Beginn der öffentlichen Auflage, zur Genehmigung und nach ihrer Bereinigung gemäss den Anordnungen und Korrekturen im Entscheid des Regierungsrates in elektronischer Form als Datei einzureichen. Die Richtplantexte und die Vorschriften sind so aufzubereiten, dass die Verbindung und Verlinkung der Textinhalte mit den Plandaten gewährleistet ist. Die Dienststelle Raum und Wirtschaft legt die Modalitäten sowie die zu nutzenden Datenmodelle, Transferformate und Standards fest.
 
-<sup>1<sup>bis</sup></sup> Genehmigte Richt- und Zonenpläne sind in elektronischer Form gemäss Absatz 1 rechtsverbindlich. Wenn Differenzen zwischen den bisher in Papierform genehmigten Plänen und den Plänen in elektronischer Form festgestellt werden, kann die Dienststelle Raum und Wirtschaft von Amtes wegen oder auf Gesuch der Gemeinde eine Berichtigung vornehmen. Im Streitfall erlässt die Dienststelle Raum und Wirtschaft eine anfechtbare Verfügung.
+<sup>1<sup>bis</sup></sup> Genehmigte Zonenpläne sind in elektronischer Form gemäss Absatz 1 rechtsverbindlich. Wenn Differenzen zwischen den bisher in Papierform genehmigten Plänen und den Plänen in elektronischer Form festgestellt werden, kann die Dienststelle Raum und Wirtschaft von Amtes wegen oder auf Gesuch der Gemeinde eine Berichtigung vornehmen. Im Streitfall erlässt die Dienststelle Raum und Wirtschaft eine anfechtbare Verfügung.
 
-<sup>1<sup>ter</sup></sup> Genehmigte Bebauungs- und Gestaltungspläne sind der Dienststelle Raum und Wirtschaft nach ihrer Bereinigung gemäss den Anordnungen und Korrekturen im Entscheid des Regierungsrates zusätzlich in Papierform einzureichen. Diese legt in Richtlinien die Modalitäten fest.
+<sup>1<sup>ter</sup></sup> Genehmigte Richt- und Sondernutzungspläne sind in Papierform verbindlich. Sie sind der Dienststelle Raum und Wirtschaft nach ihrer Bereinigung gemäss den Anordnungen und Korrekturen im Entscheid des Regierungsrates einzureichen. Die Dienststelle Raum und Wirtschaft legt in Richtlinien die Modalitäten fest.
 
 <sup>2</sup> Werden Richt- und Nutzungspläne oder Bau- und Zonenreglemente geändert, gelten die Absätze 1, 1<sup>bis</sup> und 1<sup>ter</sup> sinngemäss.
 
@@ -219,9 +219,11 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinde kann im Bau- und Zonenreglement oder im Bebauungsplan für folgende Bauten eine zusätzliche, nur für diese Bauten verwendbare Überbauungsziffer festlegen:
 
-- a. Bauten mit einer geringeren als der zulässigen Gesamthöhe,
+- a. Bauten mit einer geringeren als der zulässigen Gesamthöhe (Nebenbauten),
 - b. Kleinbauten und Anbauten,
 - c. Unterniveaubauten.
+
+<sup>2</sup> Bei Anbauten ist eine bauliche Selbständigkeit durch eine Abtrennung von der Hauptbaute mit einer Innenwand erforderlich, nicht dagegen bei Nebenbauten und Unterniveaubauten.
 
 [^art_12-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
@@ -1218,3 +1220,7 @@ G 2013 523
 | 15.04.2025 | 01.06.2025 | § 57 Abs. 3 | aufgehoben | G 2025-042 |
 | 15.04.2025 | 01.06.2025 | § 68 Abs. 3, b., 2. | geändert | G 2025-042 |
 | 15.04.2025 | 01.06.2025 | § 68 Abs. 3<sup>bis</sup> | eingefügt | G 2025-042 |
+| 31.03.2026 | 01.05.2026 | § 1 Abs. 1<sup>bis</sup> | geändert | G 2026-015 |
+| 31.03.2026 | 01.05.2026 | § 1 Abs. 1<sup>ter</sup> | geändert | G 2026-015 |
+| 31.03.2026 | 01.05.2026 | § 13 Abs. 1, a. | geändert | G 2026-015 |
+| 31.03.2026 | 01.05.2026 | § 13 Abs. 2 | eingefügt | G 2026-015 |
