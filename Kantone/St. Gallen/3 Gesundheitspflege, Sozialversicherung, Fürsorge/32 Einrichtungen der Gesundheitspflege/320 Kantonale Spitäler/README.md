@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,6 @@
 | [320.204](320.204%20Kantonsratsbeschluss%20%C3%BCber%20den%20Ausgleich%20von%20Ertragsausf%C3%A4llen%20der%20Spit%C3%A4ler%20und%20Kliniken%20aufgrund%E2%80%A6.md) | Kantonsratsbeschluss über den Ausgleich von Ertragsausfällen der Spitäler und Kliniken aufgrund der COVID-19-Pandemie |  | 2021-04-01 | 2021-04-01 ([SG 2021-029](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2092/pdf_file)) |
 | [320.22](320.22%20Gesetz%20%C3%BCber%20das%20Zentrum%20f%C3%BCr%20Labormedizin%20%28GZL%29.md) | Gesetz über das Zentrum für Labormedizin | GZL | 2011-01-01 | 2025-01-01 ([SG 2024-028](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2368/pdf_file)) |
 | [320.220](320.220%20Statut%20des%20Zentrums%20f%C3%BCr%20Labormedizin%20%28SZL%29.md) | Statut des Zentrums für Labormedizin | SZL | 2011-01-01 | 2022-06-01 ([SG 2022-002](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2171/pdf_file)) |
-| [320.221](320.221%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%9Cbertragung%20der%20Immobilien%20an%20das%20Zentrum%20f%C3%BCr%20Labormedizin.md) | Kantonsratsbeschluss über die Übertragung der Immobilien an das Zentrum für Labormedizin |  | 2020-01-01 | 2020-01-01 |
 | [320.30](320.30%20Statut%20des%20Spitalverbundes%20%28SSV%29.md) | Statut des Spitalverbundes | SSV | 2006-01-01 | 2025-01-01 ([SG 2024-042](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2385/pdf_file)) |
 | [320.33](320.33%20Taxordnung%20des%20Spitalverbundes%20%C2%ABHOCH%C2%BB%20%28TO-SV%29.md) | Taxordnung des Spitalverbundes «HOCH» | TO-SV | 2025-01-01 | 2025-01-01 ([SG 2024-073](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2415/pdf_file)) |
 | [320.5](320.5%20Gesetz%20%C3%BCber%20den%20Psychiatrieverbund%20%28GPV%29.md) | Gesetz über den Psychiatrieverbund | GPV | 2012-01-01 | 2025-01-01 ([SG 2024-028](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2368/pdf_file)) |
