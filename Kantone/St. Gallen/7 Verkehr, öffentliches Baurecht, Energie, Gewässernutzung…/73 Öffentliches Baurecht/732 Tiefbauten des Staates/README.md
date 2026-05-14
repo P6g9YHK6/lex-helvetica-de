@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [732.46](732.46%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20Wattwil%20%282.%20Etappe%29.md) | Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Wattwil (2. Etappe) |  | 2010-01-26 | 2010-01-26 |
 | [732.47](732.47%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20B%C3%BCtschwil.md) | Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Bütschwil |  | 2010-01-26 | 2010-01-26 |
 | [732.51](732.51%20Kantonsratsbeschluss%20%C3%BCber%20den%20Ersatz%20der%20Br%C3%BCcke%20Luteren%20Ennetb%C3%BChl%20der%20Kantonsstrasse%20Nr.%2055%E2%80%A6.md) | Kantonsratsbeschluss über den Ersatz der Brücke Luteren Ennetbühl der Kantonsstrasse Nr. 55 in Nesslau |  | 2021-07-01 | 2021-07-01 ([SG 2021-047](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2113/pdf_file)) |
+| [732.52](732.52%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20des%20St%C3%BCtzbauwerks%20Valurrank%20der%20Kantonsstrasse%20Nr.%2076%20in%20Bad%20Ragaz.md) | Kantonsratsbeschluss über den Bau des Stützbauwerks Valurrank der Kantonsstrasse Nr. 76 in Bad Ragaz |  | 2026-05-15 | 2026-05-15 ([SG 2026-016](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2514/pdf_file)) |
