@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 107](https://img.shields.io/badge/Erlasse-107-A3261F)
+![Erlasse: 105](https://img.shields.io/badge/Erlasse-105-A3261F)
 
 ## Erlasse
 
@@ -31,9 +31,7 @@
 | [539o](539o%20Reglement%20%C3%BCber%20die%20Einwerbung%20und%20Entgegennahme%20von%20Spenden%E2%80%A6%20%28Fundraising%20Policy%20UniLU%29.md) | Reglement über die Einwerbung und Entgegennahme von Spenden und Sponsoringbeiträgen (Fundraising) an der Universität Luzern | Fundraising Policy UniLU | 2023-08-01 | 2025-02-01 ([LU 2025-004](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2936/pdf_file)) |
 | [539p](539p%20Reglement%20zur%20Gew%C3%A4hrleistung%20der%20Integrit%C3%A4t%20von%20Studienteilnehmenden%20%28Ethik-Board-Reglement%29.md) | Reglement zur Gewährleistung der Integrität von Studienteilnehmenden | Ethik-Board-Reglement | 2023-08-01 | 2026-02-01 ([LU 2026-007](https://srl.lu.ch/api/de/change_documents/file_dictionaries/3045/pdf_file)) |
 | [539q](539q%20Organisationsreglement%20zur%20Ermittlung%20des%20Antrages%20f%C3%BCr%20die%20Wahl%20der%20Rektorin%20oder%20des%20Rektors.md) | Organisationsreglement zur Ermittlung des Antrages für die Wahl der Rektorin oder des Rektors |  | 2024-02-01 | 2024-02-01 ([LU 2023-106](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2811/pdf_file)) |
-| [539r](539r%20Organisationsreglement%20Universit%C3%A4res%20Forschungszentrum%20%C2%ABGesundheit%20und%20Gesellschaft%C2%BB.md) | Organisationsreglement Universitäres Forschungszentrum «Gesundheit und Gesellschaft» |  | 2024-04-01 | 2024-04-01 |
 | [539s](539s%20Reglement%20zur%20Verleihung%20von%20Titeln%20an%20der%20Universit%C3%A4t%20Luzern.md) | Reglement zur Verleihung von Titeln an der Universität Luzern |  | 2024-04-01 | 2025-12-01 ([LU 2025-075](https://srl.lu.ch/api/de/change_documents/file_dictionaries/3011/pdf_file)) |
-| [539t](539t%20Organisationsreglement%20Universit%C3%A4res%20Forschungszentrum%20%C2%ABDigitale%20Transformation%C2%BB.md) | Organisationsreglement Universitäres Forschungszentrum «Digitale Transformation» |  | 2024-07-01 | 2024-07-01 |
 | [539u](539u%20Reglement%20betreffend%20Ausstand%20in%20Berufungs-%20und%20Bef%C3%B6rderungsverfahren%20sowie%E2%80%A6%20%28Reglement%20Ausstand%20UniLU%29.md) | Reglement betreffend Ausstand in Berufungs- und Beförderungsverfahren sowie in Verfahren auf Verleihung von Titeln einer Professorin oder eines Professors | Reglement Ausstand UniLU | 2024-08-01 | 2026-02-01 ([LU 2026-006](https://srl.lu.ch/api/de/change_documents/file_dictionaries/3044/pdf_file)) |
 | [540a](540a%20Reglement%20der%20Rechtswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern%20%28Fakult%C3%A4tsreglement%20RF%29.md) | Reglement der Rechtswissenschaftlichen Fakultät der Universität Luzern | Fakultätsreglement RF | 2006-01-01 | 2024-08-01 ([LU 2024-033](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2851/pdf_file)) |
 | [540b](540b%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Rechtswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Rechtswissenschaftlichen Fakultät der Universität Luzern |  | 2006-10-01 | 2024-08-01 ([LU 2024-034](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2852/pdf_file)) |
