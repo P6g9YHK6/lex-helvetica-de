@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -26,3 +26,4 @@
 | [108.31](108.31%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20sexuellen%20Integrit%C3%A4t%20am%20Arbeitsplatz.md) | Verordnung über den Schutz der sexuellen Integrität am Arbeitsplatz |  | 2003-03-01 | 2021-10-01 ([BL 2021.075](https://bl.clex.ch/api/de/change_documents/file_dictionaries/818/pdf_file)) |
 | [109](109%20Gesetz%20%C3%BCber%20die%20Rechte%20von%20Menschen%20mit%20Behinderungen%20%28Behindertenrechtegesetz%20BL%2C%20BRG%20BL%29.md) | Gesetz über die Rechte von Menschen mit Behinderungen | Behindertenrechtegesetz BL, BRG BL | 2024-01-01 | 2024-01-01 ([BL 2023.088](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1070/pdf_file)) |
 | [109.11](109.11%20Verordnung%20zum%20Behindertenrechtegesetz%20Basel-Landschaft%20%28Vo%20BRG%20BL%29.md) | Verordnung zum Behindertenrechtegesetz Basel-Landschaft | Vo BRG BL | 2024-01-01 | 2024-01-01 ([BL 2023.091](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1073/pdf_file)) |
+| [109.21](109.21%20Verordnung%20%C3%BCber%20die%20Fachstelle%20Behindertenrechte%20%28Vo%20BehiF%29.md) | Verordnung über die Fachstelle Behindertenrechte | Vo BehiF | 2026-06-01 | 2026-06-01 ([BL 2026.021](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1279/pdf_file)) |
