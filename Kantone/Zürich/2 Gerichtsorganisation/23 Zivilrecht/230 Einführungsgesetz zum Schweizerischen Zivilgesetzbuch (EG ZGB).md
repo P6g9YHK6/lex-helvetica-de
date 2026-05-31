@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2026-01-01"
+version_date: "2026-06-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -674,11 +674,11 @@ a. zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§
 
 b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des genannten Gesetzes,
 
-c.<sup>42</sup> zugunsten des Staates oder der Gemeinden für Forderungen, die ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz<sup>13</sup>),
+c.<sup>88</sup> zugunsten des Staates oder der Gemeinden gemäss § 118 des Wassergesetzes vom 12. Dezember 2022 (WsG)<sup>13</sup>,
 
 d. e.<sup>47</sup> zugunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz<sup>9</sup>),
 
-f.<sup>42</sup> zugunsten des Staates, der Gemeinden und der Werkträger für Beiträge und Anschlussgebühren für öffentliche Unternehmungen und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz<sup>10</sup>) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz<sup>13</sup>),
+f.<sup>88</sup> zugunsten des Staates, der Gemeinden und der Werkträger Beiträge und Anschlussgebühren für öffentliche Unternehmungen und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen und für Ersatzabgaben aus der Befreiung von der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz<sup>10</sup>),
 
 g. zugunsten der öffentlichrechtlichen Genossenschaften und der vertraglich zusammengeschlossenen Grundeigentümer, welche gemeinschaftlich eine Verbesserungsmassnahme im Sinne der §§ 45 bis 140 des Landwirtschaftsgesetzes<sup>18</sup> durchführen oder ein geschaffenes Werk unterhalten oder betreiben, für die Ansprüche gegen die Beteiligten, h.<sup>81</sup> zugunsten des Kantons und der Gemeinden für den Mehrwertausgleich (§§ 9 und 24 Mehrwertausgleichsgesetz<sup>11</sup>).
 
@@ -1139,7 +1139,7 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 
 <sup>12</sup> LS 722.1.
 
-<sup>13</sup> LS 724.11.
+<sup>13</sup> LS 724.1.
 
 <sup>14</sup> LS 781.
 
@@ -1294,3 +1294,5 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 <sup>86</sup> Aufgehoben durch G vom 8. April 2024 (OS 79, 420; ABl 2022-09-30). In Kraft seit 1. Dezember 2024.
 
 <sup>87</sup> Aufgehoben durch Gesetz über die BVG- und Stiftungsaufsicht vom 30. Juni 2025 (OS 80, 228; ABl 2024-06-21). In Kraft seit 1. Januar 2026.
+
+<sup>88</sup> Fassung gemäss Wassergesetz vom 12. Dezember 2022 (OS 81, 145; ABl 2020- 02-28). In Kraft seit 1. Juni 2026.
