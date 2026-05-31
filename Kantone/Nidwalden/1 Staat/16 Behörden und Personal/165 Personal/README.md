@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [165.1](165.1%20Gesetz%20%C3%BCber%20das%20%C3%B6ffentlich-rechtliche%20Arbeitsverh%C3%A4ltnis%20%28Personalgesetz%2C%20PersG%29.md) | Gesetz über das öffentlich-rechtliche Arbeitsverhältnis | Personalgesetz, PersG | 2006-03-01 | 2026-01-01 ([NW 2025-052](https://gesetze.nw.ch/api/de/change_documents/file_dictionaries/251/pdf_file)) |
+| [165.1](165.1%20Gesetz%20%C3%BCber%20das%20%C3%B6ffentlich-rechtliche%20Arbeitsverh%C3%A4ltnis%20%28Personalgesetz%2C%20PersG%29.md) | Gesetz über das öffentlich-rechtliche Arbeitsverhältnis | Personalgesetz, PersG | 2006-03-01 | 2026-06-01 ([NW 2026-023](https://gesetze.nw.ch/api/de/change_documents/file_dictionaries/290/pdf_file)) |
 | [165.111](165.111%20Verordnung%20zum%20Personalgesetz%20%28Personalverordnung%2C%20PersV%29.md) | Verordnung zum Personalgesetz | Personalverordnung, PersV | 2006-07-01 | 2026-01-01 ([NW 2025-041](https://gesetze.nw.ch/api/de/change_documents/file_dictionaries/238/pdf_file)) |
 | [165.115](165.115%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20die%20Ben%C3%BCtzung%E2%80%A6%20%28Parkplatzben%C3%BCtzungsverordnung%2C%20ParkBV%29.md) | Vollzugsverordnung zum Personalgesetz betreffend die Benützung von Parkplätzen | Parkplatzbenützungsverordnung, ParkBV | 1999-01-01 | 2016-01-01 |
 | [165.116](165.116%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%E2%80%A6%20%28Verordnung%20%C3%BCber%20das%20Vorschlagswesen%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Vorschlagswesen | Verordnung über das Vorschlagswesen | 1999-01-01 | 2008-01-01 |
