@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 105](https://img.shields.io/badge/Erlasse-105-A3261F)
+![Erlasse: 106](https://img.shields.io/badge/Erlasse-106-A3261F)
 
 ## Erlasse
 
@@ -113,3 +113,4 @@
 | [547d](547d%20Reglement%20zum%20Weiterbildungsangebot%20%C2%ABCertificate%20of%20Advanced%20Studies%20%28CAS%29%E2%80%A6%20%28Reglement%20CAS%20TGT%29.md) | Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Tiergestützter Therapie» der Universität Luzern | Reglement CAS TGT | 2025-02-01 | 2025-02-01 ([LU 2025-003](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2935/pdf_file)) |
 | [547e](547e%20Organisationsreglement%20Institut%20f%C3%BCr%20Verhaltensforschung%20%28Institute%20for%20Behavioural%20Research%29.md) | Organisationsreglement Institut für Verhaltensforschung (Institute for Behavioural Research) |  | 2025-06-01 | 2025-06-01 ([LU 2025-039](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2975/pdf_file)) |
 | [547f](547f%20Organisationsreglement%20Zentrum%20f%C3%BCr%20Psychotherapie%20%28Center%20for%20Psychotherapy%29.md) | Organisationsreglement Zentrum für Psychotherapie (Center for Psychotherapy) |  | 2026-02-01 | 2026-02-01 |
+| [547g](547g%20Reglement%20zum%20Weiterbildungsangebot%20%C2%ABMaster%20of%20Advanced%20Studies%20%28MAS%29%20in%20Kognitiver%E2%80%A6%20%28Reglement%20MAS%20KVT%29.md) | Reglement zum Weiterbildungsangebot «Master of Advanced Studies (MAS) in Kognitiver Verhaltenstherapie mit Schwerpunkt Kinder, Jugendliche und junge Erwachsene der Universitäten Freiburg, Bern, Luzern und Zürich» | Reglement MAS KVT | 2026-06-01 | 2026-06-01 ([LU 2026-018](https://srl.lu.ch/api/de/change_documents/file_dictionaries/3069/pdf_file)) |
