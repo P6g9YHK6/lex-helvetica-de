@@ -17,6 +17,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [230](230%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | EG ZGB | 2005-06-01 | 2026-01-01 |
+| [230](230%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | EG ZGB | 2005-06-01 | 2026-06-01 |
 | [230.31](230.31%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Voraussetzungen%20und%20Verfahren%20bei%20Sterilisationen.md) | Vollziehungsverordnung zum Bundesgesetz über Voraussetzungen und Verfahren bei Sterilisationen |  | 2008-10-01 | 2013-01-01 |
 | [230.5](230.5%20Verordnung%20%C3%BCber%20die%20elektronische%20%C3%9Cberwachung%20zum%20Schutz%20gewaltbetroffener%20Personen%20%28Ve%C3%9C%29.md) | Verordnung über die elektronische Überwachung zum Schutz gewaltbetroffener Personen | VeÜ | 2022-01-01 | 2022-01-01 |
