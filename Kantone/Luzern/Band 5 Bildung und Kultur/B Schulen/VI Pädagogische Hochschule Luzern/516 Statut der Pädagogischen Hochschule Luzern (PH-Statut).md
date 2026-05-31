@@ -4,7 +4,7 @@ nr: "516"
 title: "Statut der Pädagogischen Hochschule Luzern"
 short: "PH-Statut"
 link: "https://srl.lu.ch/app/de/texts_of_law/516"
-version_date: "2024-08-01"
+version_date: "2026-06-01"
 type: "Anderes"
 adopted: "2013-09-20"
 in_force_since: "2002-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PH-Statut)
 
-vom 20.09.2013 (Stand 01.08.2024)
+vom 20.09.2013 (Stand 01.06.2026)
 
 Der Rat der Pädagogischen Hochschule Luzern,
 
@@ -81,7 +81,7 @@ beschliesst:
 
 #### Art. 7 Vorbereitungskurse <a id="art-7"></a>
 
-<sup>1</sup> Die PH Luzern bietet im Rahmen des erweiterten Aufnahmeverfahrens Kurse für die Vorbereitung der Aufnahmeprüfung in die Studiengänge Kindergarten und Unterstufe der Primarschule, Primarstufe und Sekundarstufe I an.
+<sup>1</sup> Die PH Luzern bietet im Rahmen des erweiterten Aufnahmeverfahrens Kurse für die Vorbereitung der Aufnahmeprüfung in die Studiengänge Kindergarten/Unterstufe, Primarstufe und Sekundarstufe I an.
 
 ## 2 Organisation und Aufgaben der Organe
 
@@ -98,7 +98,7 @@ beschliesst:
 - g. erlässt einheitliche Rahmenvorgaben zur Organisation,
 - h. regelt die Voraussetzungen für die Verleihung von Titeln einer Professorin oder eines Professors an Dozierende und verleiht diese Titel auf Antrag der Hochschulleitung durch Beschluss,
 - i. schliesst im Rahmen seiner Entscheidungs- und Finanzkompetenz Vereinbarungen mit Dritten ab,
-- j. wählt die Rektorin oder den Rektor und genehmigt auf deren Antrag die Wahl der Mitglieder der Hochschulleitung.
+- j. stellt die Rektorin oder den Rektor an und genehmigt auf deren Antrag die Anstellung der Leitenden der Leistungsbereiche und der Leiterin oder des Leiters Verwaltung.
 
 <sup>2</sup> Der PH-Rat regelt seine Organisation und Geschäftstätigkeit.
 
@@ -147,7 +147,7 @@ beschliesst:
 
 <sup>2</sup> Die Bereichsleiterin oder der Bereichsleiter führt die Geschäfte ihres oder seines Bereichs und nimmt alle Aufgaben des Bereichs wahr, die keinem anderen Organ übertragen sind. Sie oder er hat insbesondere
 
-- a. das Personal in ihrem oder seinem Bereich anzustellen, zu führen und zu fördern,
+- a. das Personal in ihrem oder seinem Bereich zu führen und zu fördern,
 - b. ihren oder seinen Bereich nach innen und in Absprache mit der Rektorin oder dem Rektor nach aussen zu vertreten,
 - c. das Budget ihres oder seines Bereichs zuhanden der Rektorin oder des Rektors zu erstellen,
 - d. die Organisation und Geschäftstätigkeit in ihrem oder seinem Bereich zu regeln,
@@ -172,7 +172,7 @@ beschliesst:
 
 #### Art. 14 Dozentinnen oder Dozenten <a id="art-14"></a>
 
-<sup>1</sup> Dozentinnen oder Dozenten sind angestellt für verschiedene Tätigkeiten der Leistungsbereiche der PH Luzern, insbesondere für Lehrtätigkeiten und wissenschaftlich qualifizierte Arbeiten. Sie sind verantwortlich für die Erfüllung der ihnen gemäss individueller Wahlurkunde übertragenen Aufgaben.
+<sup>1</sup> Dozentinnen oder Dozenten sind angestellt für verschiedene Tätigkeiten der Leistungsbereiche der PH Luzern, insbesondere für Lehrtätigkeiten und wissenschaftlich qualifizierte Arbeiten. Sie sind verantwortlich für die Erfüllung der ihnen gemäss individuellem öffentlich-rechtlichem Vertrag übertragenen Aufgaben.
 
 <sup>2</sup> Die PH Luzern kann Gastdozentinnen oder Gastdozenten sowie Gastprofessorinnen oder Gastprofessoren berufen.
 
@@ -283,3 +283,7 @@ G 2013 443
 | 26.06.2024 | 01.08.2024 | Art. 12 Abs. 1 | geändert | G 2024-031 |
 | 26.06.2024 | 01.08.2024 | Art. 17 Abs. 1 | geändert | G 2024-031 |
 | 26.06.2024 | 01.08.2024 | Art. 18 Abs. 1 | geändert | G 2024-031 |
+| 18.05.2026 | 01.06.2026 | Art. 7 Abs. 1 | geändert | 2026-030 |
+| 18.05.2026 | 01.06.2026 | Art. 8 Abs. 1, j. | geändert | 2026-030 |
+| 18.05.2026 | 01.06.2026 | Art. 11 Abs. 2, a. | geändert | 2026-030 |
+| 18.05.2026 | 01.06.2026 | Art. 14 Abs. 1 | geändert | 2026-030 |
