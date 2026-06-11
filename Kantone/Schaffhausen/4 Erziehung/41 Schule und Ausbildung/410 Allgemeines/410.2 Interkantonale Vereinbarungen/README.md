@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [410.240](410.240%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Sonderp%C3%A4dagogik.md) | Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik |  | 2011-01-01 | 2011-01-01 |
 | [410.260](410.260%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
 | [410.270](410.270%20Interkantonale%20Vereinbarung%20f%C3%BCr%20schulische%20Angebote%E2%80%A6%20%28Interkantonale%20Spitalschulvereinbarung%2C%20ISV%29.md) | Interkantonale Vereinbarung für schulische Angebote in Spitälern | Interkantonale Spitalschulvereinbarung, ISV | 2026-01-01 | 2026-01-01 ([SH 2026-18](https://rechtsbuch.sh.ch/api/de/change_documents/file_dictionaries/97/pdf_file)) |
+| [410.271](410.271%20Beschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Schaffhausen%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20schulische%E2%80%A6.md) | Beschluss über den Beitritt des Kantons Schaffhausen zur Interkantonalen Vereinbarung für schulische Angebote in Spitälern (Interkantonale Spitalschulvereinbarung, ISV) vom 28. Oktober 2022 |  | 2026-06-12 | 2026-06-12 ([SH 2026-17](https://rechtsbuch.sh.ch/api/de/change_documents/file_dictionaries/96/pdf_file)) |
