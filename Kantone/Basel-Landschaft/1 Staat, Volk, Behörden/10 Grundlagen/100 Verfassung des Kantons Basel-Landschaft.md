@@ -3,7 +3,7 @@ canton: "BL"
 nr: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/100"
-version_date: "2026-03-09"
+version_date: "2026-06-15"
 type: "Verfassung"
 adopted: "1984-05-17"
 in_force_since: "2005-06-06"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 09.03.2026)
+Vom 17.05.1984 (Stand 15.06.2026)
 
 Das Baselbieter Volk,
 
@@ -49,6 +49,10 @@ gibt sich folgende Verfassung:[^preamble-1]
 <sup>4</sup> Es sind Regeln für die wirksame Zusammenarbeit der Behörden aufzustellen. Dazu kann der Regierungsrat – gegebenenfalls auch gemeinsam mit Behörden betroffener Kantone und Gebietskörperschaften – geeignete Massnahmen ergreifen und insbesondere auch Studien in Auftrag geben, die dazu dienen, den Zusammenarbeitsauftrag gemäss den Absätzen 1 bis 3 zu simulieren.
 
 <sup>5</sup> Die demokratischen Mitwirkungsrechte sind zu gewährleisten.
+
+### § 3a <a id="art-3a"></a>
+
+<sup>1</sup> Der Kanton setzt sich für gute und stabile Beziehungen der Schweiz mit der Europäischen Union und den Nachbarländern ein.
 
 ### § 4 Bindung an Recht und Gesetz <a id="art-4"></a>
 
@@ -1431,7 +1435,7 @@ Fundstelle: GS 29.276
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/27390)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/28821)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1583,3 +1587,4 @@ Fundstelle: GS 29.276
 | 08.03.2026 | 09.03.2026 | § 113 Abs. 2 | geändert | 2026.028 |
 | 08.03.2026 | 09.03.2026 | § 113 Abs. 2, Bst. a. | eingefügt | 2026.028 |
 | 08.03.2026 | 09.03.2026 | § 113 Abs. 2, Bst. b. | eingefügt | 2026.028 |
+| 14.06.2026 | 15.06.2026 | § 3a | eingefügt | 2026.048 |
