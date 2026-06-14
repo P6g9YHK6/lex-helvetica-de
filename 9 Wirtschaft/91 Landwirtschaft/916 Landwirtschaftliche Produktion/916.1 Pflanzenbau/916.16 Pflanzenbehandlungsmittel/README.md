@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.161](916.161%20Pflanzenschutzmittelverordnung%20%28PSMV%29.md) | Pflanzenschutzmittelverordnung vom 20. August 2025 (PSMV) | PSMV | 2025-12-01 | 2025-12-01 ([AS 2025 565](https://fedlex.data.admin.ch/eli/oc/2025/565)) |
+| [916.161](916.161%20Pflanzenschutzmittelverordnung%20%28PSMV%29.md) | Pflanzenschutzmittelverordnung vom 20. August 2025 (PSMV) | PSMV | 2025-12-01 | 2026-06-15 ([AS 2026 205](https://fedlex.data.admin.ch/eli/oc/2026/205)) |
