@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -21,7 +21,6 @@
 | [414.417](414.417%20Reglement%20%C3%BCber%20die%20Erweiterungsstudien%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Erweiterungsstudien an der Pädagogischen Hochschule Zürich |  | 2006-10-23 | 2021-03-01 |
 | [414.418](414.418%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
 | [414.419](414.419%20Rahmenordnung%20zu%20den%20Weiterbildungsangeboten%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Rahmenordnung zu den Weiterbildungsangeboten an der Pädagogischen Hochschule Zürich |  | 2009-04-01 | 2019-09-01 |
-| [414.421.1](414.421.1%20Diplomreglement%20zum%20Master%20of%20Advanced%20Studies%20P%C3%A4dagogische%20Hochschule%20Z%C3%BCrich%20in%20Bildungsmanagement%E2%80%A6.md) | Diplomreglement zum Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsmanagement sowie zum Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsinnovation |  | 2007-10-01 | 2019-09-01 |
 | [414.422.1](414.422.1%20Reglement%20zum%20Joint%20Degree%20Masterstudiengang%20Fachdidaktik%20Naturwissenschaften%20an%20der%20P%C3%A4dagogischen%E2%80%A6.md) | Reglement zum Joint Degree Masterstudiengang Fachdidaktik Naturwissenschaften an der Pädagogischen Hochschule Zürich, an der Philosophischen Fakultät der Universität Zürich und am Departement Geistes-, Sozial- und Staatswissenschaften der Eidgenössischen Technischen Hochschule Zürich |  | 2011-09-01 | 2026-06-01 |
 | [414.422.2](414.422.2%20Reglement%20%C3%BCber%20den%20Joint%20Degree%20Masterstudiengang%20Fachdidaktik%20Schulsprache%20Deutsch%E2%80%A6.md) | Reglement über den Joint Degree Masterstudiengang Fachdidaktik Schulsprache Deutsch an der Pädagogischen Hochschule Zürich und an der Universität Züric |  | 2012-08-01 | 2025-06-01 |
 | [414.422.3](414.422.3%20Reglement%20zum%20Joint%20Degree%20Masterstudiengang%20Fachdidaktik%20Mathematik%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Reglement zum Joint Degree Masterstudiengang Fachdidaktik Mathematik an der Pädagogischen Hochschule Zürich und am Departement Geistes-, Sozial- und Staatswissenschaften an der Eidgenössischen Technischen Hochschule Zürich |  | 2017-03-01 | 2024-09-01 |
