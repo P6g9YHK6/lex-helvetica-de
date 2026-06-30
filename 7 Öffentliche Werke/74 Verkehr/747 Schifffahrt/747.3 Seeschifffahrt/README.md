@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [747.30](747.30%20Bundesgesetz%20%C3%BCber%20die%20Seeschifffahrt%20unter%20der%20Schweizer%20Flagge%20%28Seeschifffahrtsgesetz%2C%20SSG%29.md) | Bundesgesetz vom 23. September 1953 über die Seeschifffahrt unter der Schweizer Flagge (Seeschifffahrtsgesetz) | SSG | 1957-01-01 | 2023-07-01 ([AS 2023 259](https://fedlex.data.admin.ch/eli/oc/2023/259)) |
+| [747.30](747.30%20Bundesgesetz%20%C3%BCber%20die%20Seeschifffahrt%20unter%20der%20Schweizer%20Flagge%20%28Seeschifffahrtsgesetz%2C%20SSG%29.md) | Bundesgesetz vom 23. September 1953 über die Seeschifffahrt unter der Schweizer Flagge (Seeschifffahrtsgesetz) | SSG | 1957-01-01 | 2026-07-01 ([AS 2026 256](https://fedlex.data.admin.ch/eli/oc/2026/256)) |
 | [747.301](747.301%20Seeschifffahrtsverordnung.md) | Seeschifffahrtsverordnung vom 20. November 1956 |  | 1957-01-01 | 2025-01-01 ([AS 2024 574](https://fedlex.data.admin.ch/eli/oc/2024/574)) |
 | [747.312.4](747.312.4%20Verordnung%20%C3%BCber%20die%20Seeschifffahrtsgeb%C3%BChren.md) | Verordnung vom 14. Dezember 2007 über die Seeschifffahrtsgebühren |  | 2008-02-01 | 2025-01-01 ([AS 2024 566](https://fedlex.data.admin.ch/eli/oc/2024/566)) |
 | [747.321.7](747.321.7%20Verordnung%20%C3%BCber%20die%20schweizerischen%20Jachten%20zur%20See%20%28Jachtenverordnung%29.md) | Verordnung vom 15. März 1971 über die schweizerischen Jachten zur See (Jachtenverordnung) |  | 1971-04-01 | 2025-01-01 ([AS 2024 567](https://fedlex.data.admin.ch/eli/oc/2024/567)) |
