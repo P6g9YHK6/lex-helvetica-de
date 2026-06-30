@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2026-01-01"
+version_date: "2026-07-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.01.2026)
+vom 06.04.2004 (Stand 01.07.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -221,8 +221,8 @@ beschliesst:
 - a. Polizeiregion Stadt Luzern
 - b. Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
   - 1. …
-  - 2. Ebikon: Ebikon, Buchrain, Dierikon, Gisikon, Root
-  - 3. Meggen: Meggen, Adligenswil, Meierskappel, Udligenswil
+  - 2. Ebikon: Ebikon, Adligenswil, Buchrain, Dierikon, Gisikon, Meggen, Meierskappel, Root, Udligenswil
+  - 3. …
   - 4. …
   - 5. Weggis: Weggis, Greppen, Vitznau
 - c. Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden und Gemeindeteilen:
@@ -430,3 +430,5 @@ G 2004 293
 | 18.11.2025 | 01.01.2026 | § 8a Abs. 1 | geändert | G 2025-084 |
 | 18.11.2025 | 01.01.2026 | § 10 Abs. 3 | geändert | G 2025-084 |
 | 18.11.2025 | 01.01.2026 | § 11 Abs. 2 | geändert | G 2025-084 |
+| 26.05.2026 | 01.07.2026 | § 9 Abs. 1, b., 2. | geändert | 2026-031 |
+| 26.05.2026 | 01.07.2026 | § 9 Abs. 1, b., 3. | aufgehoben | 2026-031 |
