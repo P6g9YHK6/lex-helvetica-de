@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [115.1](115.1%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20politischen%20Rechte%20%28PRG%29.md) | Gesetz über die Ausübung der politischen Rechte | PRG | 2001-08-01 | 2024-01-01 ([FR 2023_083](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9193/pdf_file)) |
+| [115.1](115.1%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20politischen%20Rechte%20%28PRG%29.md) | Gesetz über die Ausübung der politischen Rechte | PRG | 2001-08-01 | 2026-07-01 ([FR 2025_018](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10939/pdf_file)) |
 | [115.11](115.11%20Reglement%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20politischen%20Rechte%20%28PRR%29.md) | Reglement über die Ausübung der politischen Rechte | PRR | 2001-08-01 | 2024-12-01 ([FR 2024_087](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10791/pdf_file)) |
 | [115.5](115.5%20Gesetz%20%C3%BCber%20die%20Politikfinanzierung%20%28PolFiG%29.md) | Gesetz über die Politikfinanzierung | PolFiG | 2021-01-01 | 2023-06-01 ([FR 2023_038](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9027/pdf_file)) |
 | [115.51](115.51%20Verordnung%20%C3%BCber%20die%20Politikfinanzierung%20%28PolFiV%29.md) | Verordnung über die Politikfinanzierung | PolFiV | 2025-03-01 | 2025-03-01 ([FR 2025_008](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10901/pdf_file)) |
