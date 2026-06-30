@@ -4,7 +4,7 @@ nr: "736"
 title: "Planungs- und Bauverordnung"
 short: "PBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/736"
-version_date: "2026-05-01"
+version_date: "2026-07-01"
 type: "Verordnung"
 adopted: "2013-10-29"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PBV)
 
-vom 29.10.2013 (Stand 01.05.2026)
+vom 29.10.2013 (Stand 01.07.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -746,7 +746,8 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 - i. detaillierte Berechnungen zum Nachweis der Einhaltung der vorgeschriebenen Bauziffern,
 - j. Nachweis der Bodenverwertung gemäss eidgenössischer Abfallverordnung[^art_55-2],
 - k. Angaben über die Art, die Qualität und die Menge der anfallenden Abfälle und über die vorgesehene Verwertung und Entsorgung nach den Vorgaben der Dienststelle Umwelt und Energie,
-- l. die zur Beurteilung der Abstimmung von Siedlung und Verkehr gemäss den Vorgaben des Bau-, Umwelt- und Wirtschaftsdepartementes notwendigen Unterlagen (Verkehrsgutachten, Mobilitätskonzept usw.).
+- l. die zur Beurteilung der Abstimmung von Siedlung und Verkehr gemäss den Vorgaben des Bau-, Umwelt- und Wirtschaftsdepartementes notwendigen Unterlagen (Verkehrsgutachten, Mobilitätskonzept usw.),
+- m. für die Führung der Veränderungsbilanz nach Artikel 25c der Raumplanungsverordnung[^art_55-3] ein Plan und die Flächenbilanz der zonenkonformen und zonenfremden Bodenbefestigung und -versiegelungen ausserhalb der Bauzonen.
 
 <sup>3</sup> Die Gemeinde kann weitere für die Prüfung und Beurteilung des Bauvorhabens notwendige Unterlagen (Fotografien, Grundbuchauszüge, Modelle usw.) einverlangen.
 
@@ -756,6 +757,7 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 [^art_55-1]: SRL Nr. [773](https://srl.lu.ch/data/773/de)
 [^art_55-2]: SR [814.600](https://db.clex.ch/link/Bund/814.600/de)
+[^art_55-3]: SR [700.1](https://db.clex.ch/link/Bund/700.1/de)
 
 #### § 56 Unterzeichnung des Baugesuchs <a id="art-56"></a>
 
@@ -1224,3 +1226,5 @@ G 2013 523
 | 31.03.2026 | 01.05.2026 | § 1 Abs. 1<sup>ter</sup> | geändert | G 2026-015 |
 | 31.03.2026 | 01.05.2026 | § 13 Abs. 1, a. | geändert | G 2026-015 |
 | 31.03.2026 | 01.05.2026 | § 13 Abs. 2 | eingefügt | G 2026-015 |
+| 09.06.2026 | 01.07.2026 | § 55 Abs. 2, l. | geändert | 2026-035 |
+| 09.06.2026 | 01.07.2026 | § 55 Abs. 2, m. | eingefügt | 2026-035 |
