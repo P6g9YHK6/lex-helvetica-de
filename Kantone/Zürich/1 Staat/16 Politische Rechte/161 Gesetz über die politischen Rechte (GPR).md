@@ -4,7 +4,7 @@ nr: "161"
 title: "Gesetz über die politischen Rechte"
 short: "GPR"
 link: "https://www.lexfind.ch/fe/de/tol/22647"
-version_date: "2026-01-01"
+version_date: "2026-07-01"
 type: "Gesetz"
 in_force_since: "2005-04-01"
 source_format: "pdf"
@@ -789,7 +789,7 @@ a. ob sie den einzelnen Vorlagen zustimmen (Hauptfragen),
 
 b. welche der beiden Vorlagen in Kraft treten soll, falls beide Vorlagen mehr zustimmende als ablehnende Stimmen erhalten (Stichfrage).
 
-##### c. Beiblatt21
+##### c. Beiblatt[^n21]
 
 ###### § 61.[^n50] <a id="art-61"></a>
 
@@ -797,7 +797,7 @@ b. welche der beiden Vorlagen in Kraft treten soll, falls beide Vorlagen mehr zu
 
 <sup>2</sup> Auf dem Beiblatt werden die Namen der gültig vorgeschlagenen Personen in alphabetischer Reihenfolge aufgeführt. Die Namen der bisherigen Amtsinhaberinnen und Amtsinhaber werden mit dem Zusatz «bisher» ergänzt.
 
-##### d. Zustellung21
+##### d. Zustellung[^n21]
 
 ###### § 62. <a id="art-62"></a>
 
@@ -805,7 +805,7 @@ b. welche der beiden Vorlagen in Kraft treten soll, falls beide Vorlagen mehr zu
 
 <sup>2</sup> Die Wahl- und Stimmzettel und der Stimmrechtsausweis dürfen frühestens vier Wochen vor dem Abstimmungstag zugestellt werden.
 
-##### e. Veröffentlichung21
+##### e. Veröffentlichung[^n21]
 
 ###### § 63. <a id="art-63"></a>
 
@@ -1059,6 +1059,8 @@ Die Ergebnisse der Wahl oder Abstimmung werden in einem Protokoll festgehalten, 
 <sup>2</sup> Sie veröffentlicht das Ergebnis der Wahl oder Abstimmung mit der entsprechenden Rechtsmittelbelehrung.
 
 <sup>3</sup> Bei kommunalen Wahlen und Abstimmungen kann die wahlleitende Behörde diese Aufgaben dem Wahlbüro übertragen.
+
+<sup>4</sup> Bei der Wahl des Regierungsrates werden die Ergebnisse von der Direktion veröffentlicht.[^n55]
 
 ##### Nichtbesetzung eines Amtes
 
@@ -1338,7 +1340,7 @@ a. wenigstens eine ihrer Listen mindestens 5% aller Parteistimmen des betreffend
 
 b. jede Listengruppe die ihr gemäss Oberzuteilung zustehende Zahl von Sitzen erhält.
 
-#### e. Sitzverteilung innerhalb der Listen15
+#### e. Sitzverteilung innerhalb der Listen[^n15]
 
 ##### § 105. <a id="art-105"></a>
 
@@ -1356,11 +1358,13 @@ b. jede Listengruppe die ihr gemäss Oberzuteilung zustehende Zahl von Sitzen er
 
 Die Direktion teilt den Gewählten die Wahl mit und veröffentlicht die Wahlergebnisse (§ 81).
 
-#### b. Bericht und Antrag
+#### b. Erwahrung und Bericht
 
-##### § 107. <a id="art-107"></a>
+##### § 107.[^n56] <a id="art-107"></a>
 
-Auf die konstituierende Sitzung des Kantonsrates hin stellt der Regierungsrat Bericht und Antrag über die Ergebnisse der Wahl und über die Beurteilung von Stimmrechtsrekursen.
+<sup>1</sup> Nach Ablauf der Rechtsmittelfrist erwahrt der Regierungsrat die rechtskräftigen Ergebnisse der Wahl.
+
+<sup>2</sup> Der Regierungsrat berichtet dem Kantonsrat auf dessen konstituierende Sitzung hin über die Ergebnisse der Wahl und die Beurteilung von Stimmrechtsrekursen.
 
 #### c. Nachrücken, Ersatz- und Nachwahl
 
@@ -1474,7 +1478,9 @@ c. das Datum der Veröffentlichung im Amtsblatt,
 
 d. eine vorbehaltlose Rückzugsklausel,
 
-e. die Namen und Adressen der Mitglieder des Initiativkomitees, f. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestechen lässt (Art. 281 und 282 StGB[^n12].
+e. die Namen und Adressen der Mitglieder des Initiativkomitees,
+
+f. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestechen lässt (Art. 281 und 282 StGB[^n12].
 
 <sup>2</sup> Der Titel und die Begründung der Initiative dürfen nicht irreführend, ehrverletzend oder übermässig lang sein, keine kommerzielle oder persönliche Werbung enthalten und zu keinen Verwechslungen Anlass geben.
 
@@ -1660,7 +1666,7 @@ Der Gegenstand einer Umsetzungsvorlage oder eines Gegenvorschlags muss dem Gegen
 
 ##### Gegenvorschlag
 
-###### § 138 b.[^n20]<sup>,</sup><sup>41</sup> <a id="art-138b"></a>
+###### § 138 b.[^n20][^n41] <a id="art-138b"></a>
 
 Der Gegenvorschlag muss
 
@@ -1672,7 +1678,7 @@ c. eine selbstständige, von der Initiative unabhängige Vorlage bilden.
 
 ##### Begründung durch das Initiativkomitee
 
-###### § 138 c.[^n20]<sup>,</sup><sup>41</sup> <a id="art-138c"></a>
+###### § 138 c.[^n20][^n41] <a id="art-138c"></a>
 
 <sup>1</sup> Das Initiativkomitee kann die Initiative zuhanden des Kantonsrates in schriftlicher Form begründen.
 
@@ -1684,7 +1690,7 @@ c. eine selbstständige, von der Initiative unabhängige Vorlage bilden.
 
 ##### a. Im Allgemeinen
 
-###### § 138 d.[^n20]<sup>,</sup><sup>41</sup> <a id="art-138d"></a>
+###### § 138 d.[^n20][^n41] <a id="art-138d"></a>
 
 <sup>1</sup> Die Mehrheit der Mitglieder des Initiativkomitees kann die Volksinitiative mit schriftlicher Erklärung an die Direktion zurückziehen.
 
@@ -1696,13 +1702,13 @@ c. eine selbstständige, von der Initiative unabhängige Vorlage bilden.
 
 ##### b. Bedingter Rückzug
 
-###### § 138 e.[^n20]<sup>,</sup><sup>41</sup> <a id="art-138e"></a>
+###### § 138 e.[^n20][^n41] <a id="art-138e"></a>
 
 Liegt eine ausformulierte Initiative vor und hat der Kantonsrat dazu einen dem fakultativen Referendum unterstehenden Gegenvorschlag beschlossen, kann das Komitee die Initiative unter der Bedingung zurückziehen, dass gegen den Gegenvorschlag kein Referendum zustande kommt.
 
 ### 3. Abschnitt: Einzel- und Behördeninitiativen
 
-#### Vorläufige Unterstützung20
+#### Vorläufige Unterstützung[^n20]
 
 ##### § 139.[^n21] <a id="art-139"></a>
 
@@ -1740,7 +1746,7 @@ b. bei Initiativen in der Form der allgemeinen Anregung: Ablehnung der Initiativ
 
 ## IV. Teil: Kantonales Referendum
 
-### Gegenstand, Urheberschaft,
+### Gegenstand, Urheberschaft, Fristen
 
 #### § 140.[^n30] <a id="art-140"></a>
 
@@ -1788,7 +1794,7 @@ c. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftens
 
 #### Gemeindereferendum
 
-##### § 143 a.[^n20]<sup>,</sup><sup>32</sup> <a id="art-143a"></a>
+##### § 143 a.[^n20][^n32] <a id="art-143a"></a>
 
 Die Direktion stellt innert einem Monat nach Einreichung eines Gemeindereferendums fest, ob es zustande gekommen ist, und veröffentlicht den Entscheid.
 
@@ -1992,7 +1998,9 @@ Für die Behandlung des fakultativen Referendums gelten §§ 141–143, 144 und
 
 a. An die Stelle der Direktion tritt der Verbandsvorstand, an die Stelle des Kantonsrates die Delegiertenversammlung.
 
-b. An die Stelle des Kantonsratsreferendums tritt das Delegiertenreferendum. c. An die Stelle eines Kantonsratsbeschlusses tritt ein Beschluss der Delegiertenversammlung.
+b. An die Stelle des Kantonsratsreferendums tritt das Delegiertenreferendum.
+
+c. An die Stelle eines Kantonsratsbeschlusses tritt ein Beschluss der Delegiertenversammlung.
 
 ## VII.[^n36] Teil: Rechtsschutz und Strafbestimmungen
 
@@ -2012,9 +2020,7 @@ Mit Busse bis zu 500 Franken wird bestraft,
 
 a. wer unbefugt eine Wahlurne oder ein verschlossenes Stimmkuvert öffnet,
 
-b. wer als Mitglied oder Hilfsperson des Wahlbüros vorsätzlich seine Pflichten verletzt,
-
-c. wer als Angehörige oder Angehöriger der Gemeindeverwaltung vorsätzlich ihre oder seine Pflichten bei der Prüfung von Unterschriften und bei der vorzeitigen oder brieflichen Stimmabgabe verletzt,
+b. wer als Mitglied oder Hilfsperson des Wahlbüros vorsätzlich seine Pflichten verletzt, c. wer als Angehörige oder Angehöriger der Gemeindeverwaltung vorsätzlich ihre oder seine Pflichten bei der Prüfung von Unterschriften und bei der vorzeitigen oder brieflichen Stimmabgabe verletzt,
 
 d. wer den Anordnungen der verantwortlichen Organe des Wahlbüros zwecks Wahrung von Ruhe und Ordnung in und um die Abstimmungslokalitäten keine Folge leistet.
 
@@ -2040,7 +2046,9 @@ b. Verwaltungsrechtspflegegesetz: § 34 Abs. 4,
 
 c. Gesetz über die evangelisch-reformierte Landeskirche: §§ 15 Abs. 2 und 28 Abs. 4,
 
-d. Gesetz über das katholische Kirchenwesen: § 16 Abs. 3, e. Gerichtsverfassungsgesetz: § 1,
+d. Gesetz über das katholische Kirchenwesen: § 16 Abs. 3,
+
+e. Gerichtsverfassungsgesetz: § 1,
 
 f. Gesetz über das Sozialversicherungsgericht: § 5 b Abs. 4,
 
@@ -2109,39 +2117,22 @@ Im Zeitpunkt des Inkrafttretens der Änderung vom 30. November 2020 gewählte Mi
 [^n3]: ABl 2002, 1507.
 [^n4]: ABl 2003, 517.
 [^n5]: LS 101.
-
 [^n6]: LS 131.1.
-
 [^n7]: LS 175.2.
-
 [^n8]: LS 182.1.
-
 [^n9]: SR 101.
-
 [^n10]: SR 161.1.
-
 [^n11]: SR 195.1.
-
 [^n12]: SR 311.0.
-
 [^n13]: Text siehe OS 58, 289.
-
 [^n14]: Eingefügt durch G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
-
 [^n15]: Fassung gemäss G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
-
 [^n16]: Fassung gemäss G vom 25. Oktober 2004 (OS 60, 68). In Kraft seit 1. April 2005 (OS 60, 70).
-
 [^n17]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
-
 [^n18]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
-
 [^n19]: Aufgehoben durch Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
-
 [^n20]: Eingefügt durch G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-
 [^n21]: Fassung gemäss G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-
 [^n22]: Aufgehoben durch G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 
 [^n23]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
@@ -2207,3 +2198,7 @@ Im Zeitpunkt des Inkrafttretens der Änderung vom 30. November 2020 gewählte Mi
 [^n53]: Fassung gemäss G vom 12. Mai 2025 (OS 80, 289; ABl 2023-11-10). In Kraft seit 1. Januar 2026.
 
 [^n54]: Fassung gemäss G vom 30. Juni 2025 (OS 80, 292; ABl 2024-04-12). In Kraft seit 1. Januar 2026.
+
+[^n55]: Eingefügt durch G vom 24. November 2025 (OS 81, 261; ABl 2025-07-18). In Kraft seit 1. Juli 2026.
+
+[^n56]: Fassung gemäss G vom 24. November 2025 (OS 81, 261; ABl 2025-07-18). In Kraft seit 1. Juli 2026.
