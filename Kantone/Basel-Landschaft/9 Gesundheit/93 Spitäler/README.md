@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,8 @@
 | [931.11](931.11%20Verordnung%20zum%20Spitalversorgungsgesetz%20%28SpiVV%29.md) | Verordnung zum Spitalversorgungsgesetz | SpiVV | 2019-10-01 | 2019-10-01 ([BL 2019.049](https://bl.clex.ch/api/de/change_documents/file_dictionaries/573/pdf_file)) |
 | [932.4](932.4%20Staatsvertrag%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%E2%80%A6%20%28Kinderspitalvertrag%29.md) | Staatsvertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft über das Universitäts-Kinderspital beider Basel | Kinderspitalvertrag | 2003-07-01 | 2013-01-01 |
 | [932.41](932.41%20Statuten%20des%20Universit%C3%A4ts-Kinderspitals%20beider%20Basel%20%28Spitalstatut%20UKBB%29.md) | Statuten des Universitäts-Kinderspitals beider Basel | Spitalstatut UKBB | 2004-02-06 | 2004-02-06 |
-| [934.11](934.11%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Kranken-%2C%20Rettungs-%20und%20Leichentransports.md) | Verordnung über die Organisation des Kranken-, Rettungs- und Leichentransports |  | 2000-03-01 | 2018-03-06 ([BL 2018.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/435/pdf_file)) |
+| [934.11](934.11%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Kranken-%20und%20Rettungstransports.md) | Verordnung über die Organisation des Kranken- und Rettungstransports |  | 2000-03-01 | 2026-07-01 ([BL 2026.024](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1282/pdf_file)) |
 | [934.12](934.12%20Vereinbarung%20%C3%BCber%20Dienstleistungen%20der%20Sanit%C3%A4t%20Basel%20auf%20dem%20Gebiet%E2%80%A6%20%28Vereinbarung%20Sanit%C3%A4tsdienst%29.md) | Vereinbarung über Dienstleistungen der Sanität Basel auf dem Gebiet des Kantons Basel-Landschaft | Vereinbarung Sanitätsdienst | 2001-01-01 | 2015-01-01 ([BL 2014.109](https://bl.clex.ch/api/de/change_documents/file_dictionaries/124/pdf_file)) |
 | [934.13](934.13%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%20%C3%BCber%20die%20gegenseitige%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt über die gegenseitige Benützung von Einrichtungen des koordinierten Sanitätsdienstes |  | 1978-02-01 | 1978-02-01 |
+| [934.21](934.21%20Verordnung%20%C3%BCber%20die%20Leichentransporte.md) | Verordnung über die Leichentransporte |  | 2026-07-01 | 2026-07-01 ([BL 2026.024](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1282/pdf_file)) |
 | [934.400](934.400%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Patientinnen%20und%20Patienten%20aus%E2%80%A6%20%28Vereinbarung%20Chrischonaklinik%29.md) | Vereinbarung über die Aufnahme von Patientinnen und Patienten aus dem Kanton Basel-Landschaft in die Chrischonaklinik | Vereinbarung Chrischonaklinik | 2009-01-01 | 2009-01-01 |
