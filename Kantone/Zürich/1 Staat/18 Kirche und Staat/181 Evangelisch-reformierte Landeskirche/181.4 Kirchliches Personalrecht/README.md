@@ -19,4 +19,4 @@
 | [181.415](181.415%20Gesch%C3%A4ftsordnung%20%28GO%29.md) | Geschäftsordnung | GO | 2019-01-01 | 2019-01-01 |
 | [181.416](181.416%20Rekursverordnung%20%28RVO%29.md) | Rekursverordnung | RVO | 2024-01-01 | 2024-01-01 |
 | [181.43](181.43%20Verordnung%20%C3%BCber%20die%20Aufsicht%20und%20die%20Visitation%20in%20den%20Kirchgemeinden%20%28Visitationsverordnung%29.md) | Verordnung über die Aufsicht und die Visitation in den Kirchgemeinden | Visitationsverordnung | 1993-08-01 | 2026-06-01 |
-| [181.44](181.44%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20Pfarrarchivs%20und%20der%20kirchlichen%E2%80%A6%20%28Archiv-%20und%20Registerverordnung%2C%20ARVO%29.md) | Verordnung über die Führung des Pfarrarchivs und der kirchlichen Register | Archiv- und Registerverordnung, ARVO | 1973-10-01 | 2016-09-01 |
+| [181.44](181.44%20Verordnung%20%C3%BCber%20das%20Kirchgemeindearchiv%2C%20das%20Pfarrarchiv%E2%80%A6%20%28Archiv-%20und%20Registerverordnung%2C%20ARVO%29.md) | Verordnung über das Kirchgemeindearchiv, das Pfarrarchiv und die kirchlichen Register | Archiv- und Registerverordnung, ARVO | 1973-10-01 | 2026-07-01 |
