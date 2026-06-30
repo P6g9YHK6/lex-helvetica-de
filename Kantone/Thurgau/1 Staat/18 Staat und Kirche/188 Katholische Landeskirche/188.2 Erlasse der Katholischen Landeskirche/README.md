@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [188.22](188.22%20Gesetz%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Katholische%20Landeskirche%20des%20Kantons%20Thurgau%20%28LKG%29%20%281970%29.md) | Gesetz der Katholischen Synode über die Katholische Landeskirche des Kantons Thurgau | LKG | 1970-03-07 | 2022-01-01 |
 | [188.23](188.23%20Gesetz%20der%20Katholischen%20Synode%20%C3%BCber%20die%20katholischen%20Kirchgemeinden%20des%20Kantons%20Thurgau%20%28KGG%29.md) | Gesetz der Katholischen Synode über die katholischen Kirchgemeinden des Kantons Thurgau | KGG | 1997-01-23 | 2026-01-01 |
 | [188.24](188.24%20Gesch%C3%A4ftsordnung%20der%20Katholischen%20Synode%20des%20Kantons%20Thurgau%20%28GOKS%29.md) | Geschäftsordnung der Katholischen Synode des Kantons Thurgau | GOKS | 1997-01-01 | 2024-01-01 |
+| [188.241](188.241%20Gesch%C3%A4ftsreglement%20des%20Katholischen%20Kirchenrats%20des%20Kantons%20Thurgau%20%28GRKK%29.md) | Geschäftsreglement des Katholischen Kirchenrats des Kantons Thurgau | GRKK | 2026-07-01 | 2026-07-01 ([TG 33/2026](https://www.rechtsbuch.tg.ch/api/de/change_documents/file_dictionaries/107/pdf_file)) |
 | [188.25](188.25%20Finanzausgleichsgesetz%20der%20Katholischen%20Landeskirche%20Thurgau%20%28FAGKL%29.md) | Finanzausgleichsgesetz der Katholischen Landeskirche Thurgau | FAGKL | 2024-01-01 | 2024-01-01 |
 | [188.251](188.251%20Verordnung%20des%20Katholischen%20Kirchenrats%20%C3%BCber%20das%20Rechnungswesen%20%28RWV%29.md) | Verordnung des Katholischen Kirchenrats über das Rechnungswesen | RWV | 2005-01-01 | 2026-01-01 |
 | [188.252](188.252%20Ausf%C3%BChrungsverordnung%20des%20Katholischen%20Kirchenrats%20zum%20Finanzausgleichsgesetz%20der%20Katholischen%E2%80%A6%20%28AVFA%29.md) | Ausführungsverordnung des Katholischen Kirchenrats zum Finanzausgleichsgesetz der Katholischen Landeskirche Thurgau | AVFA | 2010-08-14 | 2024-07-01 ([TG 40/2024](https://www.rechtsbuch.tg.ch/api/de/change_documents/file_dictionaries/25/pdf_file)) |
