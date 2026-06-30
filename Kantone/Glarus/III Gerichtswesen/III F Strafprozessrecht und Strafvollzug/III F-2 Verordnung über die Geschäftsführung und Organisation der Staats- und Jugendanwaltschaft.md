@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III F/2"
 title: "Verordnung über die Geschäftsführung und Organisation der Staats- und Jugendanwaltschaft"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.2"
-version_date: "2021-07-01"
+version_date: "2026-07-01"
 type: "Verordnung"
 adopted: "2010-11-30"
 in_force_since: "2011-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Geschäftsführung und Organisation der Staats- und Jugendanwaltschaft
 
-Vom 30.11.2010 (Stand 01.07.2021)
+Vom 30.11.2010 (Stand 01.07.2026)
 
 Der Regierungsrat,
 
@@ -109,13 +109,13 @@ verordnet:
 
 <sup>2</sup> Sie erledigen die ihnen übertragenen Aufgaben unter Aufsicht der für das Verfahren zuständigen Staatsanwälte und Jugendanwälte, wozu auch Einvernahmen von Angeschuldigten gehören können.
 
-## Art. 8 Wohnsitzpflicht <a id="art-8"></a>
-
-<sup>1</sup> Die Staatsanwälte und Jugendanwälte sowie das mit Untersuchungshandlungen betraute Sachbearbeitungspersonal haben im Kanton Glarus grundsätzlich Wohnsitz zu nehmen. Ausnahmen sind erlaubt, sofern dies mit der einwandfreien Aufgabenerfüllung vereinbar ist.
+## Art. 8 … <a id="art-8"></a>
 
 ## Art. 9 Pikett <a id="art-9"></a>
 
 <sup>1</sup> Soweit erforderlich, haben die Staatsanwälte und Jugendanwälte sowie das mit Untersuchungshandlungen betraute Sachbearbeitungspersonal Pikettdienst zu leisten.
+
+<sup>1a</sup> Während des Pikettdienstes sind sie jederzeit telefonisch erreichbar und einsatzbereit. Sie müssen nach der Alarmierung zeitnah am Ereignisort eintreffen können.
 
 <sup>2</sup> Der Erste Staatsanwalt regelt die Einzelheiten der Pikettstellung. Er achtet auf eine gleichmässige Verteilung.
 
