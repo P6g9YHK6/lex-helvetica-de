@@ -3,8 +3,8 @@ sr: "272"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20250101/de"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20260701/de"
+version_date: "2026-07-01"
 type: "Bundesgesetz"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Zivilprozessordnung, ZPO)
 
-vom 19. Dezember 2008 (Stand am 1. Januar 2025)
+vom 19. Dezember 2008 (Stand am 1. Juli 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2396,9 +2396,11 @@ Das summarische Verfahren ist anwendbar:
 
 - a. in den vom Gesetz bestimmten Fällen;
 - b. für den Rechtsschutz in klaren Fällen;
-- c. für das gerichtliche Verbot;
+- c.[^art_248-1] für das gerichtliche Verbot und die gerichtliche Verfügung;
 - d. für die vorsorglichen Massnahmen;
 - e. für die Angelegenheiten der freiwilligen Gerichtsbarkeit.
+
+[^art_248-1]: Fassung gemäss Ziff. II des BG vom 20. Juni 2025 (Besitzesschutz bei verbotener Eigenmacht an Grundstücken), in Kraft seit 1. Juli 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
 
 ##### Art. 249 Zivilgesetzbuch <a id="art-249"></a>
 
@@ -2582,23 +2584,49 @@ Das Gericht stellt den Sachverhalt von Amtes wegen fest:
 
 <sup>3</sup> Kann dieser Rechtsschutz nicht gewährt werden, so tritt das Gericht auf das Gesuch nicht ein.
 
-#### 4. Kapitel: Gerichtliches Verbot
+#### 4. Kapitel: Gerichtliches Verbot und gerichtliche Verfügung[^4_kapitel_gerichtliches_verbot_und_geric-1]
 
-##### Art. 258 Grundsatz <a id="art-258"></a>
+[^4_kapitel_gerichtliches_verbot_und_geric-1]: Fassung gemäss Ziff. II des BG vom 20. Juni 2025 (Besitzesschutz bei verbotener Eigenmacht an Grundstücken), in Kraft seit 1. Juli 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+
+##### 1. Abschnitt: Gerichtliches Verbot[^1_abschnitt_gerichtliches_verbot-1]
+
+[^1_abschnitt_gerichtliches_verbot-1]: Eingefügt durch Ziff. II des BG vom 20. Juni 2025 (Besitzesschutz bei verbotener Eigenmacht an Grundstücken), in Kraft seit 1. Juli 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+
+###### Art. 258 Grundsatz <a id="art-258"></a>
 
 <sup>1</sup> Wer an einem Grundstück dinglich berechtigt ist, kann beim Gericht beantragen, dass jede Besitzesstörung zu unterlassen ist und eine Widerhandlung auf Antrag mit einer Busse bis zu 2000 Franken bestraft wird. Das Verbot kann befristet oder unbefristet sein.
 
 <sup>2</sup> Die gesuchstellende Person hat ihr dingliches Recht mit Urkunden zu beweisen und eine bestehende oder drohende Störung glaubhaft zu machen.
 
-##### Art. 259 Bekanntmachung <a id="art-259"></a>
+###### Art. 259 Bekanntmachung <a id="art-259"></a>
 
 Das Verbot ist öffentlich bekannt zu machen und auf dem Grundstück an gut sichtbarer Stelle anzubringen.
 
-##### Art. 260 Einsprache <a id="art-260"></a>
+###### Art. 260 Einsprache <a id="art-260"></a>
 
 <sup>1</sup> Wer das Verbot nicht anerkennen will, hat innert 30 Tagen seit dessen Bekanntmachung und Anbringung auf dem Grundstück beim Gericht Einsprache zu erheben. Die Einsprache bedarf keiner Begründung.
 
 <sup>2</sup> Die Einsprache macht das Verbot gegenüber der einsprechenden Person unwirksam. Zur Durchsetzung des Verbotes ist beim Gericht Klage einzureichen.
+
+##### 2. Abschnitt:[^2_abschnitt_gerichtliche_verfügung-1] Gerichtliche Verfügung
+
+[^2_abschnitt_gerichtliche_verfügung-1]: Eingefügt durch Ziff. II des BG vom 20. Juni 2025 (Besitzesschutz bei verbotener Eigenmacht an Grundstücken), in Kraft seit 1. Juli 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+
+###### Art. 260*a* Grundsatz <a id="art-260a"></a>
+
+<sup>1</sup> Wird der Besitz an einem Grundstück durch verbotene Eigenmacht gestört oder entzogen, so kann der Besitzer beim Gericht beantragen, dass es gegenüber einem unbestimmten Personenkreis die Beseitigung der Störung oder die Rückgabe verfügt und die erforderlichen Massnahmen für die Anbringung der Verfügung auf dem Grundstück sowie für die Vollstreckung durch die zuständige Behörde anordnet.
+
+<sup>2</sup> Die gesuchstellende Person hat ihren Besitz zu beweisen und die rechtswidrige Störung oder Entziehung glaubhaft zu machen.
+
+<sup>3</sup> Das Gericht entscheidet unverzüglich, spätestens aber innert fünf Tagen.
+
+<sup>4</sup> Auf Antrag kann das Gericht die vorzeitige Vollstreckung der Verfügung anordnen. Nötigenfalls ordnet es sichernde Massnahmen oder die Leistung einer Sicherheit an.
+
+###### Art. 260*b* Bekanntmachung und Einsprache <a id="art-260b"></a>
+
+<sup>1</sup> Für die Bekanntmachung und Einsprache gelten die Artikel 259 und 260 sinngemäss. Die Einsprache ist jedoch innert zehn Tagen zu erheben und zu begründen.
+
+<sup>2</sup> Bei Anordnung der vorzeitigen Vollstreckung ist die Einsprache nicht zu begründen. Die Verfügung bleibt gegenüber der einsprechenden Person einstweilen wirksam. Das Gericht setzt ihr eine Frist zur Klage innert zehn Tagen an.
 
 #### 5. Kapitel: Vorsorgliche Massnahmen und Schutzschrift
 
