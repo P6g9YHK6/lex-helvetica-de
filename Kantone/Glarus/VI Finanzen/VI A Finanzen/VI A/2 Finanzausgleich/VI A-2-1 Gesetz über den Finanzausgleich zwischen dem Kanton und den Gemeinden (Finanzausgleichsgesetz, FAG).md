@@ -4,7 +4,7 @@ nr: "VI A/2/1"
 title: "Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden"
 short: "Finanzausgleichsgesetz, FAG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-A.2.1"
-version_date: "2024-01-01"
+version_date: "2026-07-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Finanzausgleichsgesetz, FAG)
 
-Vom 02.05.2010 (Stand 01.01.2024)
+Vom 02.05.2010 (Stand 01.07.2026)
 
 Die Landsgemeinde,
 
@@ -128,6 +128,12 @@ erlässt:
 <sup>2</sup> Die entsprechenden Gutschriften respektive Belastungen erfolgen zusammen mit der Schlusszahlung der Steuerguthaben der Gemeinden.
 
 <sup>3</sup> Die Ausgleichsbeiträge werden den Gemeinden ohne Zweckbindung ausgerichtet.
+
+## 4a. Berichterstattung
+
+### Art. 12a Wirksamkeitsbericht <a id="art-12a"></a>
+
+<sup>1</sup> Der Regierungsrat erstattet dem Landrat alle vier Jahre Bericht über die Wirksamkeit dieses Gesetzes und beantragt nötigenfalls Massnahmen.
 
 ## 5. Übergangs- und Schlussbestimmungen
 
