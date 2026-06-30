@@ -3,8 +3,8 @@ sr: "700"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20260401/de"
-version_date: "2026-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20260701/de"
+version_date: "2026-07-01"
 type: "Bundesgesetz"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,18 +15,18 @@ source_format: "xml"
 
 (Raumplanungsgesetz, RPG)[^preface-1]
 
-vom 22. Juni 1979 (Stand am 1. April 2026)
+vom 22. Juni 1979 (Stand am 1. Juli 2026)
 
 [^preface-1]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 ([AS **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [BBl **1994** III 1075](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)).
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 22<sup>quater</sup> und 34<sup>sexies</sup> der Bundesverfassung[^preamble-1],[^preamble-2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 27. Februar 1978[^preamble-3],
+gestützt auf die Artikel 75, 104*a* und 108 der Bundesverfassung[^preamble-1],[^preamble-2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 27. Februar 1978[^preamble-3],
 
 beschliesst:
 
-[^preamble-1]: [[AS **1969** 1249](https://fedlex.data.admin.ch/eli/oc/1969/1249_1265_1267); [**1972** 1481](https://fedlex.data.admin.ch/eli/oc/1972/1481_1509_1681)]. Den genannten Bestimmungen entsprechen heute die Art. 41, 75, 108 und 147 der BV vom 18. April 1999 ([SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)).
-[^preamble-2]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 ([AS **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [BBl **1994** III 1075](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)).
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
+[^preamble-2]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 [^preamble-3]: [BBl **1978** I 1006](https://fedlex.data.admin.ch/eli/fga/1978/1_1006_1007_959)
 
 ## 1. Titel: Einleitung
@@ -41,16 +41,20 @@ beschliesst:
 - a<sup>bis</sup>.[^art_1-2] die Siedlungsentwicklung nach innen zu lenken, unter Berücksichtigung einer angemessenen Wohnqualität;
 - b.[^art_1-3] kompakte Siedlungen zu schaffen;
 - b<sup>bis</sup>.[^art_1-4] die räumlichen Voraussetzungen für die Wirtschaft zu schaffen und zu erhalten;
+- b<sup>ter</sup>.[^art_1-5] die Zahl der Gebäude im Nichtbaugebiet zu stabilisieren;
+- b<sup>quater</sup>.[^art_1-6] die Bodenversiegelung in den ganzjährig bewirtschafteten Landwirtschaftszonen nach Artikel 16 zu stabilisieren, soweit sie nicht landwirtschaftlich oder zur Ausübung touristischer Aktivitäten bedingt ist;
 - c. das soziale, wirtschaftliche und kulturelle Leben in den einzelnen Landesteilen zu fördern und auf eine angemessene Dezentralisation der Besiedlung und der Wirtschaft hinzuwirken;
 - d. die ausreichende Versorgungsbasis des Landes zu sichern;
 - e. die Gesamtverteidigung zu gewährleisten;
-- f.[^art_1-5] die Integration von Ausländerinnen und Ausländern sowie den gesellschaftlichen Zusammenhalt zu fördern.
+- f.[^art_1-7] die Integration von Ausländerinnen und Ausländern sowie den gesellschaftlichen Zusammenhalt zu fördern.
 
 [^art_1-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 [^art_1-2]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 [^art_1-3]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 [^art_1-4]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
-[^art_1-5]: Eingefügt durch Anhang Ziff. 3 des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 ([AS **2017** 6521](https://fedlex.data.admin.ch/eli/oc/2017/718); [**2018** 3171](https://fedlex.data.admin.ch/eli/oc/2018/509); [BBl **2013** 2397](https://fedlex.data.admin.ch/eli/fga/2013/416); [**2016** 2821](https://fedlex.data.admin.ch/eli/fga/2016/524)).
+[^art_1-5]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
+[^art_1-6]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
+[^art_1-7]: Eingefügt durch Anhang Ziff. 3 des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 ([AS **2017** 6521](https://fedlex.data.admin.ch/eli/oc/2017/718); [**2018** 3171](https://fedlex.data.admin.ch/eli/oc/2018/509); [BBl **2013** 2397](https://fedlex.data.admin.ch/eli/fga/2013/416); [**2016** 2821](https://fedlex.data.admin.ch/eli/fga/2016/524)).
 
 ### Art. 2 Planungspflicht <a id="art-2"></a>
 
@@ -130,6 +134,16 @@ beschliesst:
 [^art_5-5]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 [^art_5-6]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
+### Art. 5*a*[^art_5a-1] Abbruchprämie <a id="art-5a"></a>
+
+<sup>1</sup> Eigentümer von Bauten und Anlagen, die ausserhalb der Bauzonen liegen, erhalten bei deren Abbruch eine Abbruchprämie in der Höhe der Abbruchkosten unter Ausschluss allfälliger Aufwendungen für die Entsorgung von Spezialabfällen oder Altlasten, ausser wenn eine anderweitige gesetzliche Pflicht zur Tragung der Beseitigungskosten besteht. Bei der Beseitigung von Bauten und Anlagen ohne landwirtschaftliche oder touristische Nutzung wird die Abbruchprämie nur ausgerichtet, wenn kein Ersatzneubau erstellt wird.
+
+<sup>2</sup> Die Kantone finanzieren die Abbruchprämie primär mit den Erträgen aus der Abgabe gemäss Artikel 5 Absatz 1, darüber hinaus mit allgemeinen Finanzmitteln.
+
+<sup>3</sup> Der Bund kann Beiträge an die Aufwendungen der Kantone leisten. Der Bundesrat regelt die Einzelheiten. Er berücksichtigt dabei die unterschiedlichen Voraussetzungen der Kantone, insbesondere die Ergiebigkeit der Mehrwertabgabe.
+
+[^art_5a-1]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
+
 ## 2. Titel: Massnahmen der Raumplanung
 
 ### 1. Kapitel: Richtpläne der Kantone
@@ -151,9 +165,11 @@ beschliesst:
 - b.[^art_6-6] des Verkehrs;
 - b<sup>bis</sup>.[^art_6-7] der Versorgung, insbesondere mit Elektrizität aus erneuerbaren Energien;
 - b<sup>ter</sup>.[^art_6-8] der öffentlichen Bauten und Anlagen;
-- c.[^art_6-9] ihres Kulturlandes.
+- c.[^art_6-9] ihres Kulturlandes;
+- d.[^art_6-10] der Anzahl Gebäude ausserhalb der Bauzonen;
+- e.[^art_6-11] der Bodenversiegelung in der ganzjährig bewirtschafteten Landwirtschaftszone nach Artikel 16, soweit sie nicht landwirtschaftlich oder zur Ausübung touristischer Aktivitäten bedingt ist.
 
-<sup>4</sup> Sie berücksichtigen die Konzepte und Sachpläne des Bundes, die Richtpläne der Nachbarkantone sowie regionale Entwicklungskonzepte und Pläne.
+<sup>4</sup> Sie berücksichtigen insbesondere die Konzepte und Sachpläne des Bundes, die Richtpläne der Nachbarkantone, die Bundesinventare sowie regionale Entwicklungskonzepte und Pläne nach Massgabe ihrer Verbindlichkeit.[^art_6-12]
 
 [^art_6-1]: Aufgehoben durch Ziff. I des BG vom 15. Juni 2012, mit Wirkung seit 1. Mai 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 [^art_6-2]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
@@ -164,6 +180,9 @@ beschliesst:
 [^art_6-7]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 6839](https://fedlex.data.admin.ch/eli/oc/2017/762); [BBl **2013** 7561](https://fedlex.data.admin.ch/eli/fga/2013/1476)).
 [^art_6-8]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 6839](https://fedlex.data.admin.ch/eli/oc/2017/762); [BBl **2013** 7561](https://fedlex.data.admin.ch/eli/fga/2013/1476)).
 [^art_6-9]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_6-10]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
+[^art_6-11]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
+[^art_6-12]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 
 #### Art. 7 Zusammenarbeit der Behörden <a id="art-7"></a>
 
@@ -210,6 +229,34 @@ beschliesst:
 Der Richtplan bezeichnet die für die Nutzung erneuerbarer Energien geeigneten Gebiete und Gewässerstrecken.
 
 [^art_8b-1]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 ([AS **2017** 6839](https://fedlex.data.admin.ch/eli/oc/2017/762); [BBl **2013** 7561](https://fedlex.data.admin.ch/eli/fga/2013/1476)).
+
+#### Art. 8*c*[^art_8c-1] Richtplaninhalt im Bereich von Zonen nach Artikel 18<sup>bis</sup> <a id="art-8c"></a>
+
+<sup>1</sup> Die Kantone können im Richtplan bestimmte Gebiete bezeichnen, in denen aufgrund einer räumlichen Gesamtkonzeption ausserhalb der Bauzonen Zonen nach Artikel 18<sup>bis</sup> mit zu kompensierenden Nutzungen zulässig sind, sofern:
+
+- a. die Ausscheidung solcher Zonen im Hinblick auf die Ziele und Grundsätze der Raumplanung zu einer Verbesserung der Gesamtsituation im betreffenden Gebiet führt; und
+- b. Aufträge für die Nutzungsplanung erteilt werden, die erforderlichen Kompensations- und Aufwertungsmassnahmen vorzusehen.
+
+<sup>2</sup> Unter Berücksichtigung der Grundsätze nach Absatz 1 können die Kantone in ihrem Richtplan besondere Gebiete bestimmen, in welchen sie die Umnutzung nicht mehr benötigter landwirtschaftlicher Bauten zur Wohnnutzung vorsehen.
+
+<sup>3</sup> Im Richtplan ist mindestens festzulegen:
+
+- a. welche Verbesserung der Gesamtsituation mit der Ausscheidung solcher Zonen erreicht und welche übergeordneten Ziele damit konkret verfolgt werden sollen und die Gründe dafür;
+- b. wie im jeweiligen Gebiet die Gesamtkonzeption in der Nutzungsplanung konkret umgesetzt wird.
+
+[^art_8c-1]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
+
+#### Art. 8*d*[^art_8d-1] Richtplaninhalt zum Stabilisierungsziel im Nichtbaugebiet <a id="art-8d"></a>
+
+<sup>1</sup> Die Kantone legen in ihrem Richtplan ein Gesamtkonzept zur Erreichung der Stabilisierungsziele nach Artikel 1 Absatz 2 Buchstaben b<sup>ter</sup> und b<sup>quater</sup> fest und erteilen die entsprechenden Aufträge, insbesondere zur Ausrichtung und Finanzierung der Abbruchprämien gemäss Artikel 5*a* Absatz 1. Massgebend für die Beurteilung der Zielerreichung ist der Vergleich mit dem Stand am 29. September 2023.
+
+<sup>2</sup> Bei der Beurteilung der Erreichung des Ziels nach Artikel 1 Absatz 2 Buchstabe b<sup>ter</sup> sind die geschützten Gebäude und die Gebäude, die nach dem 29. September 2023 einer Bauzone zugewiesen worden sind, nicht zu berücksichtigen. Bei der Beurteilung der Erreichung des Ziels nach Artikel 1 Absatz 2 Buchstabe b<sup>quater</sup> ist die Bodenversiegelung, die durch Energieanlagen oder kantonale oder nationale Verkehrsanlagen bedingt ist, nicht zu berücksichtigen.
+
+<sup>3</sup> Die Erreichung der Stabilisierungsziele nach Artikel 1 Absatz 2 Buchstaben b<sup>ter</sup> und b<sup>quater</sup> ist periodisch zu überprüfen und die Richtplaninhalte gemäss Absatz 1 gegebenenfalls anzupassen.
+
+<sup>4</sup> Ergibt die Überprüfung eine Verfehlung der Stabilisierungsziele, ordnet der Bundesrat die sinngemässe Anwendung von Artikel 38*b* an.
+
+[^art_8d-1]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 
 #### Art. 9 Verbindlichkeit und Anpassung <a id="art-9"></a>
 
@@ -368,11 +415,32 @@ Der Richtplan bezeichnet die für die Nutzung erneuerbarer Energien geeigneten G
 
 ##### Art. 18 Weitere Zonen und Gebiete <a id="art-18"></a>
 
-<sup>1</sup> Das kantonale Recht kann weitere Nutzungszonen vorsehen.
+<sup>1</sup> Das kantonale Recht unterscheidet verschiedene Arten von Bauzonen und kann weitere Nutzungszonen ausserhalb der Bauzonen vorsehen.[^art_18-1]
 
-<sup>2</sup> Es kann Vorschriften enthalten über Gebiete, deren Nutzung noch nicht bestimmt ist oder in denen eine bestimmte Nutzung erst später zugelassen wird.
+<sup>1bis</sup> In solchen Nutzungszonen ausserhalb der Bauzonen können Bauten oder Anlagen für standortgebundene Nutzungen sowie andere Bauten und Anlagen, die in einem funktionellen Zusammenhang mit der Hauptnutzung stehen, zugelassen werden. Die Zulassung erlischt für sämtliche Bauten und Anlagen bei Wegfall der Hauptnutzung.[^art_18-2]
+
+<sup>2</sup> Das kantonale Recht kann Vorschriften enthalten über Gebiete, deren Nutzung noch nicht bestimmt ist oder in denen eine bestimmte Nutzung erst später zugelassen wird.[^art_18-3]
 
 <sup>3</sup> Das Waldareal ist durch die Forstgesetzgebung umschrieben und geschützt.
+
+[^art_18-1]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
+[^art_18-2]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
+[^art_18-3]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
+
+##### Art. 18<sup>bis </sup>[^art_18bis-1] Nichtbauzonen mit zu kompensierenden Nutzungen <a id="art-18bis"></a>
+
+<sup>1</sup> Werden gestützt auf Artikel 8*c* Nichtbauzonen für nicht standortgebundene Nutzungen ausgeschieden, so sind die Voraussetzungen zu schaffen, dass diese Nutzungen:
+
+- a. mit den erforderlichen Kompensations- und Aufwertungsmassnahmen verbunden werden; und
+- b. in der Summe zu einer Verbesserung der Gesamtsituation von Siedlungsstruktur, Landschaft, Baukultur, Kulturland und Biodiversität führen.
+
+<sup>2</sup> Keine Kompensations- oder Aufwertungsmassnahmen sind erforderlich, wenn nach geltendem Recht ausserhalb solcher Zonen eine Bewilligung erteilt werden könnte.
+
+<sup>3</sup> In Kleinsiedlungen sind innerhalb von Zonen nach diesem Artikel Bewilligungen von Umnutzungen und Nutzungserweiterungen ohne Kompensations- und Aufwertungsmassnahmen zugelassen.
+
+<sup>4</sup> Im Bewilligungsverfahren ist zu überprüfen und sicherzustellen, dass die Voraussetzungen nach Absatz 1 erfüllt sind.
+
+[^art_18bis-1]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 
 ##### Art. 18*a*[^art_18a-1] Solaranlagen und energetische Sanierungen[^art_18a-2] <a id="art-18a"></a>
 
@@ -628,6 +696,18 @@ Thermische Netze, die für die Reduktion des Verbrauchs nicht erneuerbarer Energ
 [^art_24e-1]: Eingefügt durch Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Mai 2014 ([AS **2014** 905](https://fedlex.data.admin.ch/eli/oc/2014/198); [BBl **2012** 6589](https://fedlex.data.admin.ch/eli/fga/2012/960), [6607](https://fedlex.data.admin.ch/eli/fga/2012/962)).
 [^art_24e-2]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 
+#### 2*b*. Abschnitt:[^2b_abschnitt_berichterstattung-1] Berichterstattung
+
+[^2b_abschnitt_berichterstattung-1]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
+
+##### Art. 24*f* <a id="art-24f"></a>
+
+<sup>1</sup> Die Kantone erstatten dem Bund periodisch Bericht über die Ausrichtung und Finanzierung der Abbruchprämien nach Artikel 5*a* Absätze 1 und 2.
+
+<sup>2</sup> Der Bundesrat erstattet dem Parlament periodisch Bericht über die Erreichung der Stabilisierungsziele nach Artikel 1 Absatz 2 Buchstaben b<sup>ter</sup> und b<sup>quater</sup> und nimmt dabei eine Beurteilung der Wirkung der massgebenden Bestimmungen vor.
+
+<sup>3</sup> Er unterbreitet im Bericht Vorschläge für mögliche Verbesserungen.
+
 #### 3. Abschnitt: Zuständigkeit und Verfahren
 
 ##### Art. 25 Kantonale Zuständigkeiten <a id="art-25"></a>
@@ -638,14 +718,17 @@ Thermische Netze, die für die Reduktion des Verbrauchs nicht erneuerbarer Energ
 
 <sup>2</sup> Die zuständige kantonale Behörde entscheidet bei allen Bauvorhaben ausserhalb der Bauzonen, ob sie zonenkonform sind oder ob für sie eine Ausnahmebewilligung erteilt werden kann.[^art_25-2]
 
-<sup>3 und <sup>4</sup></sup> ...[^art_25-3]
+<sup>3</sup> Sie stellt sicher, dass unbewilligte Nutzungen innert nützlicher Frist festgestellt und anschliessend sofort untersagt und unterbunden werden; Rückbauten zur Wiederherstellung des rechtmässigen Zustands sind ohne Verzug anzuordnen und zu vollziehen.[^art_25-3]
 
-<sup>5</sup> Der Anspruch auf Wiederherstellung des rechtmässigen Zustands verjährt nach 30 Jahren. Die Frist ist gewahrt, wenn die zuständige Behörde vor Ablauf der Frist erstmals einschreitet. Keine Verjährung tritt ein, wenn Polizeigüter, insbesondere die öffentliche Ordnung, Ruhe, Sicherheit oder Gesundheit, gefährdet sind.[^art_25-4]
+<sup>4</sup> Nur die zuständige kantonale Behörde kann gültig den ausnahmsweisen Verzicht auf die Wiederherstellung des rechtmässigen Zustandes beschliessen.[^art_25-4]
+
+<sup>5</sup> Der Anspruch auf Wiederherstellung des rechtmässigen Zustands verjährt nach 30 Jahren. Die Frist ist gewahrt, wenn die zuständige Behörde vor Ablauf der Frist erstmals einschreitet. Keine Verjährung tritt ein, wenn Polizeigüter, insbesondere die öffentliche Ordnung, Ruhe, Sicherheit oder Gesundheit, gefährdet sind.[^art_25-5]
 
 [^art_25-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995 ([AS **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [BBl **1994** III 1075](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)). Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 [^art_25-2]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
-[^art_25-3]: Treten am 1. Juli 2026 in Kraft ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
-[^art_25-4]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
+[^art_25-3]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
+[^art_25-4]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
+[^art_25-5]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Jan. 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 
 ##### Art. 25*a*[^art_25a-1] Grundsätze der Koordination <a id="art-25a"></a>
 
@@ -744,12 +827,12 @@ Fachstelle des Bundes ist das Bundesamt für Raumentwicklung[^art_32-1].
 
 - a. Entschädigungen als Folge von Eigentumsbeschränkungen (Art. 5);
 - b. die Zonenkonformität von Bauten und Anlagen ausserhalb der Bauzonen;
-- c. Bewilligungen im Sinne der Artikel 24–24*d*[^art_34-2] und 37*a*.[^art_34-3]
+- c.[^art_34-2] Bewilligungen im Sinne der Artikel 24–24*e* und 37*a*.[^art_34-3]
 
 <sup>3</sup> Das Bundesamt für Landwirtschaft ist zur Beschwerde berechtigt gegen Entscheide über Vorhaben, die Fruchtfolgeflächen beanspruchen.[^art_34-4]
 
 [^art_34-1]: Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
-[^art_34-2]: Heute: Art. 24–24*e*.
+[^art_34-2]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 [^art_34-3]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
 [^art_34-4]: Eingefügt durch Anhang Ziff. 5 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 ([AS **2013** 3463](https://fedlex.data.admin.ch/eli/oc/2013/646), [3863](https://fedlex.data.admin.ch/eli/oc/2013/710); [BBl **2012** 2075](https://fedlex.data.admin.ch/eli/fga/2012/356)).
 
@@ -789,17 +872,16 @@ Fachstelle des Bundes ist das Bundesamt für Raumentwicklung[^art_32-1].
 
 ### Art. 37*a*[^art_37a-1] Zonenfremde gewerbliche Bauten und Anlagen ausserhalb von Bauzonen <a id="art-37a"></a>
 
-Der Bundesrat regelt, unter welchen Voraussetzungen Zweckänderungen gewerblich genutzter Bauten und Anlagen zulässig sind, die vor dem 1. Januar 1980 erstellt wurden oder seither als Folge von Änderungen der Nutzungspläne zonenwidrig geworden sind.
+<sup>1</sup> Der Bundesrat regelt, unter welchen Voraussetzungen Zweckänderungen gewerblich genutzter Bauten und Anlagen zulässig sind, die vor dem 1. Januar 1980 erstellt wurden oder seither als Folge von Änderungen der Nutzungspläne zonenwidrig geworden sind.
+
+<sup>2</sup> Er legt fest, unter welchen Voraussetzungen altrechtliche Gast- und Beherbergungsbetriebe ausserhalb der Bauzonen zudem abgerissen und wieder aufgebaut werden können und in welchem Ausmass dabei betriebliche Erweiterungen zulässig sind. Er regelt zudem, unter welchen Voraussetzungen gewerbliche Bauten und Anlagen, die andernorts in der gleichen Geländekammer beseitigt werden, zu zusätzlichen Erweiterungen des Betriebs berechtigen.[^art_37a-2]
 
 [^art_37a-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
+[^art_37a-2]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 
-### Art. 38[^art_38-1] Übergangsbestimmung der Änderung vom 17. Dezember 2010 <a id="art-38"></a>
+### Art. 38[^art_38-1] <a id="art-38"></a>
 
-<sup>1</sup> Die betroffenen Kantone passen ihre Richtpläne innerhalb einer Frist von drei Jahren nach dem Inkrafttreten dieser Änderung an deren Anforderungen an und sorgen dafür, dass die betroffenen Gemeinden innerhalb der gleichen Frist geeignete Massnahmen treffen, insbesondere die Festlegung jährlicher Kontingente, die Festlegung von Erstwohnanteilen, die Ausscheidung spezieller Nutzungszonen oder die Erhebung von Lenkungsabgaben.
-
-<sup>2</sup> Nach Ablauf dieser Frist dürfen so lange keine Zweitwohnungen bewilligt werden, bis die Kantone und Gemeinden die nötigen Vorkehrungen getroffen haben.
-
-[^art_38-1]: [AS **2011** 2913](https://fedlex.data.admin.ch/eli/oc/2011/377); [BBl **2007** 5765](https://fedlex.data.admin.ch/eli/fga/2007/793). Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_38-1]: Aufgehoben durch Ziff. I des BG vom 29. Sept. 2023, mit Wirkung seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 
 ### Art. 38*a*[^art_38a-1] Übergangsbestimmungen zur Änderung vom 15. Juni 2012 <a id="art-38a"></a>
 
@@ -814,6 +896,24 @@ Der Bundesrat regelt, unter welchen Voraussetzungen Zweckänderungen gewerblich 
 <sup>5</sup> Nach Ablauf der Frist von Absatz 4 ist die Ausscheidung neuer Bauzonen unzulässig, solange der betreffende Kanton nicht über einen angemessenen Ausgleich nach den Anforderungen von Artikel 5 verfügt. Der Bundesrat bezeichnet nach Anhörung diese Kantone.
 
 [^art_38a-1]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+
+### Art. 38*b*[^art_38b-1] Übergangsbestimmung zur Änderung vom 29. September 2023 <a id="art-38b"></a>
+
+<sup>1</sup> Die Kantone passen innert fünf Jahren nach Inkrafttreten der Änderung vom 29. September 2023 ihre Richtpläne an die Anforderungen von Artikel 8*d* an.
+
+<sup>2</sup> Voraussetzung für eine Genehmigung von Richtplanänderungen gemäss den Artikeln 8*c* und 18<sup>bis</sup> ist eine Richtplanänderung gemäss Artikel 8*d*, die vorgängig oder gleichzeitig vorgenommen werden kann.
+
+<sup>3</sup> Nach Ablauf der Frist nach Absatz 1 ist im betreffenden Kanton jedes weitere neue Gebäude ausserhalb der Bauzone bis zum Vorliegen der Genehmigung kompensationspflichtig.
+
+<sup>4</sup> Bereits bewilligte Gebäude können ohne Kompensation, während einer nicht verlängerbaren Frist von drei Jahren nach Ablauf der Frist nach Absatz 1 weiterhin errichtet werden.
+
+[^art_38b-1]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
+
+### Art. 38*c*[^art_38c-1] Erstmalige Erarbeitung von Richtplangrundlagen zu den Zielen nach Artikel 1 Absatz 2 Buchstaben b<sup>ter</sup> und b<sup>quater</sup> <a id="art-38c"></a>
+
+Bei den erstmaligen Darlegungen über die Anzahl Gebäude ausserhalb der Bauzonen und über die Bodenversiegelung in der ganzjährig bewirtschafteten Landwirtschaftszone nach Artikel 16, soweit sie nicht landwirtschaftlich bedingt ist, im Sinne der Grundlagen nach Artikel 6 Absatz 3 Buchstaben d und e, können die Ausführungen über die bisherige Entwicklung skizzenhaft bleiben.
+
+[^art_38c-1]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Juli 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 
 ### Art. 39 Referendum und Inkrafttreten <a id="art-39"></a>
 
