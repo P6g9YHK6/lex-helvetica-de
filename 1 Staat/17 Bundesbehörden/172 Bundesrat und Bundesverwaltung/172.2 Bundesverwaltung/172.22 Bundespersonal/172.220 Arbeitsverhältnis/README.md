@@ -2,15 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
+![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [172.220.1](172.220.1%20Bundespersonalgesetz%20%28BPG%29.md) | Bundespersonalgesetz vom 24. März 2000 (BPG) | BPG | 2001-01-01 | 2024-01-01 ([AS 2022 232](https://fedlex.data.admin.ch/eli/oc/2022/232)) |
-| [172.220.11](172.220.11%20Rahmenverordnung%20zum%20Bundespersonalgesetz%20%28Rahmenverordnung%20BPG%29.md) | Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG) |  | 2001-01-01 | 2022-01-01 ([AS 2021 405](https://fedlex.data.admin.ch/eli/oc/2021/405)) |
-| [172.220.111.3](172.220.111.3%20Bundespersonalverordnung%20%28BPV%29.md) | Bundespersonalverordnung vom 3. Juli 2001 (BPV) | BPV | 2002-01-01 | 2026-01-01 ([AS 2025 569](https://fedlex.data.admin.ch/eli/oc/2025/569)) |
+| [172.220.11](172.220.11%20Rahmenverordnung%20zum%20Bundespersonalgesetz%20%28Rahmenverordnung%20BPG%29.md) | Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG) |  | 2001-01-01 | 2026-07-01 ([AS 2026 309](https://fedlex.data.admin.ch/eli/oc/2026/309)) |
+| [172.220.111.3](172.220.111.3%20Bundespersonalverordnung%20%28BPV%29.md) | Bundespersonalverordnung vom 3. Juli 2001 (BPV) | BPV | 2002-01-01 | 2026-07-01 ([AS 2026 309](https://fedlex.data.admin.ch/eli/oc/2026/309)) |
 | [172.220.111.31](172.220.111.31%20Verordnung%20des%20EFD%20zur%20Bundespersonalverordnung%20%28VBPV%29.md) | Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV) | VBPV | 2002-01-01 | 2026-01-01 ([AS 2025 796](https://fedlex.data.admin.ch/eli/oc/2025/796)) |
 | [172.220.111.310.1](172.220.111.310.1%20Verordnung%20des%20EDA%20%C3%BCber%20die%20den%20Bundesangestellten%20bei%20ihrem%20Einsatz%20in%20internationalen%E2%80%A6.md) | Verordnung des EDA vom 8. März 2002 über die den Bundesangestellten bei ihrem Einsatz in internationalen Organisationen ausgerichteten Leistungen |  | 2002-01-01 | 2002-01-01 ([AS 2002 1890](https://fedlex.data.admin.ch/eli/oc/2002/278)) |
 | [172.220.111.310.2](172.220.111.310.2%20Verordnung%20des%20VBS%20%C3%BCber%20das%20milit%C3%A4rische%20Personal%20%28V%20Mil%20Pers%29.md) | Verordnung des VBS vom 26. November 2024 über das militärische Personal (V Mil Pers) | V Mil Pers | 2025-01-01 | 2025-01-01 ([AS 2024 751](https://fedlex.data.admin.ch/eli/oc/2024/751)) |
@@ -28,7 +28,6 @@
 | [172.220.111.35](172.220.111.35%20Verordnung%20%C3%BCber%20die%20Pensionierung%20von%20Angeh%C3%B6rigen%20der%20besonderen%20Personalkategorien%20%28VPABP%29.md) | Verordnung vom 20. Februar 2013 über die Pensionierung von Angehörigen der besonderen Personalkategorien (VPABP) | VPABP | 2013-04-01 | 2022-07-01 ([AS 2022 213](https://fedlex.data.admin.ch/eli/oc/2022/213)) |
 | [172.220.111.4](172.220.111.4%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20des%20Bundespersonals%20%28BPDV%29.md) | Verordnung vom 22. November 2017 über den Schutz von Personendaten des Bundespersonals (BPDV) | BPDV | 2018-01-01 | 2025-02-01 ([AS 2025 6](https://fedlex.data.admin.ch/eli/oc/2025/6)) |
 | [172.220.111.42](172.220.111.42%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20im%20Intranet%20und%20im%20Extranet%E2%80%A6%20%28Web-EDA-Verordnung%29.md) | Verordnung vom 5. November 2014 über die Bearbeitung von Personendaten im Intranet und im Extranet des EDA (Web-EDA-Verordnung) |  | 2014-12-01 | 2024-01-01 ([AS 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
-| [172.220.111.7](172.220.111.7%20Verordnung%20%C3%BCber%20das%20Unterhaltsreinigungspersonal.md) | Verordnung vom 30. November 2001 über das Unterhaltsreinigungspersonal |  | 2002-01-01 | 2010-01-01 ([AS 2009 6423](https://fedlex.data.admin.ch/eli/oc/2009/786)) |
 | [172.220.111.71](172.220.111.71%20Verordnung%20des%20EFD%20%C3%BCber%20das%20Unterhaltsreinigungspersonal%20%28Unterhaltsreinigungspersonalverordnung%E2%80%A6.md) | Verordnung des EFD vom 22. Mai 2002 über das Unterhaltsreinigungspersonal (Unterhaltsreinigungspersonalverordnung EFD) |  | 2002-07-01 | 2021-01-01 ([AS 2020 5403](https://fedlex.data.admin.ch/eli/oc/2020/938)) |
 | [172.220.111.8](172.220.111.8%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20einer%20einmaligen%20Zulage%202002%20f%C3%BCr%20das%20Personal%20der%20Bundesverwaltung%20%282001%29.md) | Verordnung vom 7. Dezember 2001 über die Ausrichtung einer einmaligen Zulage 2002 für das Personal der Bundesverwaltung |  | 2002-01-01 | 2002-01-01 ([AS 2002 58](https://fedlex.data.admin.ch/eli/oc/2002/11)) |
 | [172.220.111.8](172.220.111.8%20Verordnung%20%C3%BCber%20eine%20Lohnzulage%20f%C3%BCr%20das%20Bundespersonal%20im%20Jahr%202007%20%282004%29.md) | Verordnung vom 10. Dezember 2004 über eine Lohnzulage für das Bundespersonal im Jahr 2007 |  | 2005-01-01 | 2007-01-01 ([AS 2006 5625](https://fedlex.data.admin.ch/eli/oc/2006/830)) |
