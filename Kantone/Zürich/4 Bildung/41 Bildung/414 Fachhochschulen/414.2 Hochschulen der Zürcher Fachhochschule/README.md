@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,3 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.20](414.20%20Geb%C3%BChrenverordnung%20der%20Z%C3%BCrcher%20Fachhochschulen%20%28GVF%29.md) | Gebührenverordnung der Zürcher Fachhochschulen | GVF | 2005-01-01 | 2024-08-01 |
-| [414.221](414.221%20Rahmenstudienordnung%20f%C3%BCr%20Weiterbildungs-Masterstudieng%C3%A4nge.md) | Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge |  | 2016-05-01 | 2025-06-01 |
