@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -21,3 +21,4 @@
 | [711.1](711.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 1997-07-01 | 2024-10-01 ([SO GS 2024, 4](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1594/pdf_file)) |
 | [711.15](711.15%20Verordnung%20%C3%BCber%20Verfahrenskoordination%20und%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28VVK%29.md) | Verordnung über Verfahrenskoordination und Umweltverträglichkeitsprüfung | VVK | 1994-01-01 | 2020-03-01 ([SO GS 2019, 47](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1335/pdf_file)) |
 | [711.18](711.18%20Gesetz%20%C3%BCber%20den%20Ausgleich%20raumplanungsbedingter%20Vor-%20und%20Nachteile%20%28Planungsausgleichsgesetz%2C%20PAG%29.md) | Gesetz über den Ausgleich raumplanungsbedingter Vor- und Nachteile | Planungsausgleichsgesetz, PAG | 2018-07-01 | 2018-07-01 ([SO GS 2018, 3](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1220/pdf_file)) |
+| [711.181](711.181%20%C3%9Cbergangsverordnung%20zu%20Artikel%205a%20des%20Bundesgesetzes%20%C3%BCber%20die%20Raumplanung%20%28Abbruchpr%C3%A4mie%29.md) | Übergangsverordnung zu Artikel 5a des Bundesgesetzes über die Raumplanung (Abbruchprämie) |  | 2026-07-01 | 2026-07-01 ([SO GS 2026, 22](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1719/pdf_file)) |
