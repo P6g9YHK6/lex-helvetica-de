@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
+![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [672.201.3](672.201.3%20Verordnung%202%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Verordnung 2 vom 12. Februar 1973 über die pauschale Steueranrechnung |  | 1973-03-01 | 1982-01-01 ([AS 1981 1999](https://fedlex.data.admin.ch/eli/oc/1981/1999_1999_1999)) |
 | [672.203](672.203%20Verordnung%20%C3%BCber%20die%20Steuerentlastung%20schweizerischer%20Dividenden%20aus%20wesentlichen%20Beteiligungen%E2%80%A6.md) | Verordnung vom 22. Dezember 2004 über die Steuerentlastung schweizerischer Dividenden aus wesentlichen Beteiligungen ausländischer Gesellschaften |  | 2005-01-01 | 2023-01-01 ([AS 2022 307](https://fedlex.data.admin.ch/eli/oc/2022/307)) |
 | [672.3](672.3%20Bundesgesetz%20%C3%BCber%20die%20Anerkennung%20privater%20Vereinbarungen%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%E2%80%A6.md) | Bundesgesetz vom 17. Juni 2011 über die Anerkennung privater Vereinbarungen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen |  | 2011-11-15 | 2011-11-15 ([AS 2011 4797](https://fedlex.data.admin.ch/eli/oc/2011/685)) |
-| [672.4](672.4%20Bundesgesetz%20%C3%BCber%20die%20internationale%20Quellenbesteuerung%20%28IQG%29.md) | Bundesgesetz vom 15. Juni 2012 über die internationale Quellenbesteuerung (IQG) | IQG | 2012-12-20 | 2016-01-01 ([AS 2015 4009](https://fedlex.data.admin.ch/eli/oc/2015/672)) |
 | [672.45](672.45%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Verzinsung%20ausstehender%20Quellensteuerbetr%C3%A4ge.md) | Verordnung des EFD vom 10. Dezember 2012 über die Verzinsung ausstehender Quellensteuerbeträge |  | 2012-12-20 | 2012-12-20 ([AS 2013 45](https://fedlex.data.admin.ch/eli/oc/2013/7)) |
 | [672.911.81](672.911.81%20Verordnung%20zum%20schweizerisch-s%C3%BCdafrikanischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 14. November 2007 zum schweizerisch-südafrikanischen Doppelbesteuerungsabkommen |  | 2009-01-27 | 2022-01-01 ([AS 2021 704](https://fedlex.data.admin.ch/eli/oc/2021/704)) |
 | [672.913.6](672.913.6%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Deutschland auf dem Gebiet der Steuern vom Einkommen und vom Vermögen |  | 2011-12-21 | 2011-12-21 ([AS 2012 823](https://fedlex.data.admin.ch/eli/oc/2012/128)) |
