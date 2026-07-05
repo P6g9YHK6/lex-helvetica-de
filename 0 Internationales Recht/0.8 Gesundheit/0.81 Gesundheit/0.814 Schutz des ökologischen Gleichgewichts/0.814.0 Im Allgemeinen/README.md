@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [0.814.012.131.9](0.814.012.131.9%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20dem%20Commonwealth%20Dominica%20%282021%29.md) | Durchführungsabkommen vom 11. November 2021 zum Übereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und dem Commonwealth Dominica |  | 2022-01-10 | 2022-01-10 ([AS 2022 3](https://fedlex.data.admin.ch/eli/oc/2022/3)) |
 | [0.814.012.136.0](0.814.012.136.0%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20Georgien%20%282021%29.md) | Durchführungsabkommen vom 18. Oktober 2021 zum Übereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und Georgien |  | 2021-12-17 | 2022-08-16 ([AS 2022 449](https://fedlex.data.admin.ch/eli/oc/2022/449)) |
 | [0.814.012.136.3](0.814.012.136.3%20Kooperationsabkommen%20mit%20der%20Republik%20Ghana%20zur%20Umsetzung%20des%20Klima%C3%BCbereinkommens%20von%20Paris%20%282020%29.md) | Kooperationsabkommen vom 23. November 2020 zwischen der schweizerischen Eidgenossenschaft und der Republik Ghana zur Umsetzung des Klimaübereinkommens von Paris |  | 2021-01-22 | 2021-01-22 ([AS 2020 6589](https://fedlex.data.admin.ch/eli/oc/2020/1068)) |
+| [0.814.012.147.2](0.814.012.147.2%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20der%20Republik%20Kenia%20%282025%29.md) | Durchführungsabkommen vom 2. Mai 2025 zum Übereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und der Republik Kenia |  | 2026-07-06 | 2026-07-06 ([AS 2026 405](https://fedlex.data.admin.ch/eli/oc/2026/405)) |
 | [0.814.012.153.2](0.814.012.153.2%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20der%20Regierung%20der%20Republik%20Malawi%20%282022%29.md) | Durchführungsabkommen vom 16. November 2022 zum Übereinkommen von Paris zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Malawi |  | 2023-01-15 | 2023-01-15 ([AS 2022 860](https://fedlex.data.admin.ch/eli/oc/2022/860)) |
 | [0.814.012.154.9](0.814.012.154.9%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20dem%20K%C3%B6nigreich%20Marokko%20%282022%29.md) | Durchführungsabkommen vom 7. November 2022 zum Übereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Marokko |  | 2023-01-06 | 2023-01-06 ([AS 2022 850](https://fedlex.data.admin.ch/eli/oc/2022/850)) |
 | [0.814.012.157.2](0.814.012.157.2%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20der%20Regierung%20der%20Mongolei%20%282025%29.md) | Durchführungsabkommen vom 21. November 2025 zum Übereinkommen von Paris zwischen dem schweizerischen Bundesrat und der Regierung der Mongolei |  | 2026-01-20 | 2026-01-20 ([AS 2026 58](https://fedlex.data.admin.ch/eli/oc/2026/58)) |
