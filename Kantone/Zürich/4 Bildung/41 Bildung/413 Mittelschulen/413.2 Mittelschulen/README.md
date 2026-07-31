@@ -17,7 +17,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [413.21](413.21%20Mittelschulgesetz%20%28MSG%29.md) | Mittelschulgesetz | MSG | 2004-01-01 | 2026-04-01 |
-| [413.211](413.211%20Mittelschulverordnung%20%28MSV%29.md) | Mittelschulverordnung | MSV | 2005-05-01 | 2026-04-01 |
+| [413.211](413.211%20Mittelschulverordnung%20%28MSV%29.md) | Mittelschulverordnung | MSV | 2005-05-01 | 2026-08-01 |
 | [413.211.1](413.211.1%20Disziplinarreglement%20der%20Mittelschulen.md) | Disziplinarreglement der Mittelschulen |  | 2015-08-01 | 2020-08-01 |
 | [413.211.2](413.211.2%20Reglement%20betreffend%20Unterricht%20an%20den%20kantonalen%20Gymnasien%20%28Unterrichtsreglement%29.md) | Reglement betreffend Unterricht an den kantonalen Gymnasien | Unterrichtsreglement | 2023-08-01 | 2023-08-01 |
 | [413.212](413.212%20Verordnung%20%C3%BCber%20Subventionen%20an%20nichtstaatliche%20Mittelschulen.md) | Verordnung über Subventionen an nichtstaatliche Mittelschulen |  | 2003-08-18 | 2003-08-18 |
