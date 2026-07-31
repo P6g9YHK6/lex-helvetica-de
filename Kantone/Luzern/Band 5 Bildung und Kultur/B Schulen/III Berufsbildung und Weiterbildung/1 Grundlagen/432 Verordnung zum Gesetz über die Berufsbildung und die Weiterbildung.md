@@ -3,7 +3,7 @@ canton: "LU"
 nr: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 link: "https://srl.lu.ch/app/de/texts_of_law/432"
-version_date: "2023-08-01"
+version_date: "2026-08-01"
 type: "Verordnung"
 adopted: "2006-06-06"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.08.2023)
+vom 06.06.2006 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -266,11 +266,11 @@ beschliesst:
 
 [^art_26-1]: SRL Nr. [444](https://srl.lu.ch/data/444/de) (G 2013 296)
 
-##### § 26a Wirtschaftsmittelschulen <a id="art-26a"></a>
+##### § 26a Wirtschaftsmittelschule <a id="art-26a"></a>
 
-<sup>1</sup> Die Ausbildung an den Wirtschaftsmittelschulen führt zum eidgenössischen Fähigkeitszeugnis Kaufmann / Kauffrau mit integrierter Berufsmaturität. Die Dienststelle Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss ohne Berufsmaturität bewilligen.
+<sup>1</sup> Die Ausbildung an der Wirtschaftsmittelschule führt zum eidgenössischen Fähigkeitszeugnis Kaufmann / Kauffrau mit integrierter Berufsmaturität. Die Dienststelle Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss ohne Berufsmaturität bewilligen.
 
-<sup>2</sup> Die Ausbildung an Wirtschaftsmittelschulen dauert vier Jahre. Während des vierten Ausbildungsjahres wird als Voraussetzung für die Zulassung zum Qualifikationsverfahren ein zwölfmonatiges Praktikum absolviert.
+<sup>2</sup> Die Ausbildung an der Wirtschaftsmittelschule dauert vier Jahre. Während des vierten Ausbildungsjahres wird als Voraussetzung für die Zulassung zum Qualifikationsverfahren ein zwölfmonatiges Praktikum absolviert.
 
 ##### § 26b Gesundheitsmittelschule <a id="art-26b"></a>
 
@@ -292,7 +292,7 @@ beschliesst:
 
 ##### § 26d Lehrpläne und Wochenstundentafeln <a id="art-26d"></a>
 
-<sup>1</sup> An Wirtschaftsmittelschulen, an der Gesundheitsmittelschule, an der Informatikmittelschule sowie in der Fachklasse Grafik richten sich die Lehrpläne und Wochenstundentafeln nach den Vorgaben des Bundes. Über zusätzliche Fächerangebote entscheidet auf Antrag der Schule die Dienststelle Berufs- und Weiterbildung.
+<sup>1</sup> An der Wirtschaftsmittelschule, an der Gesundheitsmittelschule, an der Informatikmittelschule sowie in der Fachklasse Grafik richten sich die Lehrpläne und Wochenstundentafeln nach den Vorgaben des Bundes. Über zusätzliche Fächerangebote entscheidet auf Antrag der Schule die Dienststelle Berufs- und Weiterbildung.
 
 ##### § 27 Fachmittelschulen <a id="art-27"></a>
 
@@ -324,7 +324,7 @@ beschliesst:
 
 <sup>2</sup> Lernende mit Lehrvertrag haben den Unterricht an jener Berufsfachschule zu besuchen, welcher der Beruf zugewiesen ist. Über Ausnahmen entscheidet im Einzelfall die Dienststelle Berufs- und Weiterbildung nach Rücksprache mit den betroffenen Schulleitungen und den Anbietern der Bildung in beruflicher Praxis.
 
-<sup>3</sup> Lernende der Wirtschaftsmittelschulen und der Fachmittelschulen können von der zuständigen Dienststelle einem Schulstandort mit einem entsprechenden Schulangebot zugeteilt werden.
+<sup>3</sup> Lernende der Fachmittelschulen können von der zuständigen Dienststelle einem Schulstandort mit einem entsprechenden Schulangebot zugeteilt werden.
 
 ##### § 31 Ausserkantonale Lernende <a id="art-31"></a>
 
@@ -951,3 +951,8 @@ G 2006 116
 | 13.06.2023 | 01.08.2023 | § 22a Abs. 3, Tabelle, "I" | aufgehoben | G 2023-058 |
 | 13.06.2023 | 01.08.2023 | § 22a Abs. 3, Tabelle, "II" | aufgehoben | G 2023-058 |
 | 13.06.2023 | 01.08.2023 | § 22a Abs. 3, Tabelle, "III" | aufgehoben | G 2023-058 |
+| 02.04.2026 | 01.08.2026 | § 26a | Titel geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 26a Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 26a Abs. 2 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 26d Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 30 Abs. 3 | geändert | G 2026-021 |
