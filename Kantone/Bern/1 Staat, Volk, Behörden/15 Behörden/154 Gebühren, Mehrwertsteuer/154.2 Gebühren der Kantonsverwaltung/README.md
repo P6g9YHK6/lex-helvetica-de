@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [154.21](154.21%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Kantonsverwaltung%20%28Geb%C3%BChrenverordnung%3B%20GebV%29.md) | Verordnung über die Gebühren der Kantonsverwaltung | Gebührenverordnung; GebV | 2006-11-01 | 2026-05-01 ([BE 26-010](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5007/pdf_file)) |
+| [154.21](154.21%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Kantonsverwaltung%20%28Geb%C3%BChrenverordnung%3B%20GebV%29.md) | Verordnung über die Gebühren der Kantonsverwaltung | Gebührenverordnung; GebV | 2006-11-01 | 2026-08-01 ([BE 26-027](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5037/pdf_file)) |
