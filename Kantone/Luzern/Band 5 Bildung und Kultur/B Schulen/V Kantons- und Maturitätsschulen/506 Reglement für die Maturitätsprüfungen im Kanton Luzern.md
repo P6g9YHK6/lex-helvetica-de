@@ -3,7 +3,7 @@ canton: "LU"
 nr: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/506"
-version_date: "2024-08-01"
+version_date: "2026-08-01"
 type: "Reglement"
 adopted: "2008-04-15"
 in_force_since: "2006-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement für die Maturitätsprüfungen im Kanton Luzern
 
-vom 15.04.2008 (Stand 01.08.2024)
+vom 15.04.2008 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -36,22 +36,36 @@ beschliesst:
 
 ### § 2 Zulassung zur Prüfung <a id="art-2"></a>
 
-<sup>1</sup> Voraussetzungen für die Zulassung zu den Maturitätsprüfungen sind
+<sup>1</sup> Voraussetzungen für die Zulassung zu den Maturitätsprüfungen an den Gymnasien sind
 
-- a. an den Gymnasien der Besuch der betreffenden Schule mindestens während des ganzen der Maturitätsprüfung vorangehenden Schuljahres,
-- b. an der Maturitätsschule für Erwachsene der ordentliche Besuch der Schule im Kanton Luzern seit Beginn des dritten Semesters.
+- a. der Besuch der betreffenden Schule mindestens während des ganzen der Maturitätsprüfung vorangehenden Schuljahres, und
+- b. …
+- c. in allen für die Maturität relevanten Fächern das Vorliegen der Zeugnisnoten des letzten Schuljahres, in dem das Fach unterrichtet wurde.
+
+<sup>2</sup> Voraussetzung für die Zulassung zu den Maturitätsprüfungen an der Maturitätsschule für Erwachsene ist der ordentliche Besuch der Schule im Kanton Luzern seit Beginn des dritten Semesters. Vorbehalten bleibt § 33a Absatz 4 der Verordnung zum Gesetz über die Gymnasialbildung vom 19. Juni 2001[^art_2-1].
+
+<sup>3</sup> Die Nichtzulassung gilt als nicht bestandener Versuch, die Maturität zu erlangen.
+
+[^art_2-1]: SRL Nr. [502](https://srl.lu.ch/data/502/de)
 
 ## 2 Organe
 
 ### § 3 Maturitätskommission <a id="art-3"></a>
 
-<sup>1</sup> Der Regierungsrat wählt eine kantonale Maturitätskommission mit neun Mitgliedern und bestimmt deren Präsidentin oder deren Präsidenten. Die Schulleitungen der Maturitätsschulen sind mit drei Mitgliedern vertreten.
+<sup>1</sup> Der Regierungsrat wählt eine kantonale Maturitätskommission mit neun Mitgliedern und bestimmt deren Präsidentin oder deren Präsidenten. Die Schulleitungen der Maturitätsschulen sind mit drei Mitgliedern vertreten, die weiteren Mitglieder sind Fachpersonen insbesondere aus der Hochschulbildung.
 
 <sup>2</sup> Die Maturitätskommission koordiniert und beaufsichtigt die Maturitätsprüfung, setzt sich mit Fragen im Zusammenhang mit den Maturitätsschulen auseinander und übt gegenüber dem Bildungs- und Kulturdepartement eine Beratungsfunktion aus. Sie kann bei Bedarf Arbeitsgruppen und Expertengruppen einsetzen.
 
 <sup>3</sup> Sie erlässt Weisungen über die Organisation der Prüfungen, die Prüfungstermine, die Dauer der Prüfungen, die Prüfungsaufgaben, die Maturaarbeit, die Abschlussprüfung im Freifach und die Tätigkeit der Expertinnen und Experten sowie der Examinatorinnen und Examinatoren.
 
 <sup>4</sup> Sie trifft alle Entscheide im Bereich der Maturitätsprüfung, für welche nicht eine andere Behörde zuständig ist.
+
+### § 3a Schulleitung <a id="art-3a"></a>
+
+<sup>1</sup> Die Schulleitung stellt die ordnungsgemässe Durchführung der Maturitätsprüfungen sicher. Sie entscheidet zudem über
+
+- a. die Nichtzulassung zu den Maturitätsprüfungen von Lernenden, welche die Voraussetzungen nach § 2 nicht erfüllen,
+- b. Massnahmen zum Ausgleich behinderungsbedingter Nachteile.
 
 ### § 4 Maturitätskonferenz <a id="art-4"></a>
 
@@ -173,9 +187,9 @@ beschliesst:
 
 ### § 18 Erfahrungsnoten <a id="art-18"></a>
 
-<sup>1</sup> An den Gymnasien wird die Erfahrungsnote in allen Maturitätsfächern aus dem Durchschnitt der Zeugnisnoten der letzten beiden Semester, in denen das Fach unterrichtet wurde, ermittelt.
+<sup>1</sup> Die Erfahrungsnote entspricht in allen Maturitätsfächern der Zeugnisnote des letzten Schuljahres, in dem das Fach unterrichtet wurde.
 
-<sup>2</sup> Bei Schulen mit Jahrespromotion besteht die Erfahrungsnote aus der Zeugnisnote des letzten Schuljahres, in dem das Fach unterrichtet wurde.
+<sup>2</sup> …
 
 ### § 19 Prüfungsnoten <a id="art-19"></a>
 
@@ -234,7 +248,7 @@ beschliesst:
 
 ### § 24a Verhinderung <a id="art-24a"></a>
 
-<sup>1</sup> Wer eine oder mehrere Maturitätsprüfungen aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Schulleitung zu informieren und ein Arztzeugnis oder andere Dokumente, welche die Verhinderung belegen, nachzureichen. Die Schulleitung kann bei begründeter Absenz besondere Nachprüfungen anordnen.
+<sup>1</sup> Wer eine oder mehrere Maturitätsprüfungen aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Schulleitung zu informieren und ein Arztzeugnis oder andere Dokumente, welche die Verhinderung belegen, nachzureichen. Die Schulleitung kann bei begründeter Absenz besondere Nachprüfungen anordnen, die in der Regel bis spätestens am 30. September desselben Jahres absolviert sein müssen.
 
 <sup>2</sup> Ein wichtiger Grund liegt insbesondere vor, wenn mit einem Arztzeugnis nachgewiesen wird, dass die Prüfungen aus gesundheitlichen Gründen nicht angetreten oder zu Ende geführt werden konnten.
 
@@ -273,11 +287,7 @@ beschliesst:
 
 [^art_27-1]: G 1999 158 (SRL Nr. 506)
 
-### § 28 Übergangsbestimmung <a id="art-28"></a>
-
-<sup>1</sup> Lernende, die sich im Schuljahr 2008/09 in der letzten oder vorletzten Klasse eines Gymnasiums befinden, legen die Maturitätsprüfungen nach den Bestimmungen des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999[^art_28-1] ab.
-
-[^art_28-1]: G 1999 158 (SRL Nr. 506)
+### § 28 … <a id="art-28"></a>
 
 ### § 29 Inkrafttreten <a id="art-29"></a>
 
@@ -300,3 +310,15 @@ G 2008 164
 | 14.05.2024 | 01.08.2024 | Titel 8 | geändert | G 2024-023 |
 | 14.05.2024 | 01.08.2024 | § 24a | eingefügt | G 2024-023 |
 | 14.05.2024 | 01.08.2024 | Titel 9 | eingefügt | G 2024-023 |
+| 31.03.2026 | 01.08.2026 | § 2 Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 2 Abs. 1, a. | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 2 Abs. 1, b. | aufgehoben | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 2 Abs. 1, c. | eingefügt | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 2 Abs. 2 | eingefügt | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 2 Abs. 3 | eingefügt | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 3 Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 3a | eingefügt | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 18 Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 18 Abs. 2 | aufgehoben | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 24a Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 28 | aufgehoben | G 2026-016 |
