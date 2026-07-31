@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 82](https://img.shields.io/badge/Erlasse-82-A3261F)
+![Erlasse: 81](https://img.shields.io/badge/Erlasse-81-A3261F)
 
 ## Bereiche
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [IV A](IV%20A%20Kirche/) | Kirche | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20A%20Kirche/IV%20A/">IV A</a>  (7)</details> |
 | [IV B](IV%20B%20Schule/) | Schule | <details><summary>38 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B%20Schule/IV%20B/">IV B</a>  (38)</details> |
-| [IV C](IV%20C%20Lehrpersonen/) | Lehrpersonen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20C%20Lehrpersonen/IV%20C/">IV C</a>  (6)</details> |
+| [IV C](IV%20C%20Lehrpersonen/) | Lehrpersonen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20C%20Lehrpersonen/IV%20C/">IV C</a>  (5)</details> |
 | [IV D](IV%20D%20Turnen%20und%20Sport/) | Turnen und Sport | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20D%20Turnen%20und%20Sport/IV%20D/">IV D</a>  (3)</details> |
 | [IV E](IV%20E%20Stipendien/) | Stipendien | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20E%20Stipendien/IV%20E-1-1%20Gesetz%20%C3%BCber%20die%20Ausbildungs-%20und%20Schulgeldbeitr%C3%A4ge%20%28Stipendiengesetz%29.md">IV E/1/1</a> Gesetz über die Ausbildungs- und Schulgeldbeiträge<br>📄 <a href="IV%20E%20Stipendien/IV%20E-1-3%20Verordnung%20%C3%BCber%20die%20Ausbildungs-%20und%20Schulgeldbeitr%C3%A4ge%20%28Stipendienverordnung%29.md">IV E/1/3</a> Verordnung über die Ausbildungs- und Schulgeldbeiträge<br>📄 <a href="IV%20E%20Stipendien/IV%20E-10%20Interkantonale%20Vereinbarung%20zur%20Harmonisierung%20von%20Ausbildungsbeitr%C3%A4gen.md">IV E/10</a> Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen<br>📄 <a href="IV%20E%20Stipendien/IV%20E-3%20Joh.%20Rudolf%20Marty-Stiftung.md">IV E/3</a> Joh. Rudolf Marty-Stiftung<br>📄 <a href="IV%20E%20Stipendien/IV%20E-5%20Verordnung%20%C3%BCber%20den%20Marty%E2%80%99schen%20Stipendienfonds.md">IV E/5</a> Verordnung über den Marty’schen Stipendienfonds<br>📄 <a href="IV%20E%20Stipendien/IV%20E-6%20Verordnung%20%C3%BCber%20den%20Stipendienfonds%20Friedrich%20Streiff-Thiriet.md">IV E/6</a> Verordnung über den Stipendienfonds Friedrich Streiff-Thiriet</details> |
 | [IV F](IV%20F%20Wissenschaft%20und%20Kultur/) | Wissenschaft und Kultur | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20F%20Wissenschaft%20und%20Kultur/IV%20F-1%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20kulturellen%20Lebens.md">IV F/1</a> Gesetz über die Förderung des kulturellen Lebens<br>📄 <a href="IV%20F%20Wissenschaft%20und%20Kultur/IV%20F-1-1%20Kulturfondsverordnung.md">IV F/1/1</a> Kulturfondsverordnung<br>📄 <a href="IV%20F%20Wissenschaft%20und%20Kultur/IV%20F-2%20Verordnung%20%C3%BCber%20die%20Landesbibliothek.md">IV F/2</a> Verordnung über die Landesbibliothek</details> |
