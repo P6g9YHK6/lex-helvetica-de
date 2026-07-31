@@ -4,7 +4,7 @@ nr: "25a"
 title: "Verordnung zum Registergesetz"
 short: "Registerverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/25a"
-version_date: "2026-01-01"
+version_date: "2026-08-01"
 type: "Verordnung"
 adopted: "2009-11-27"
 in_force_since: "2010-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Registerverordnung)
 
-vom 27.11.2009 (Stand 01.01.2026)
+vom 27.11.2009 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -113,6 +113,6 @@ G 2009 431
 
 ## Anhänge
 
-- [Anhang 1: Zugriffsberechtigungen kantonale Einwohnerplattform (§ 9 Registergesetz; § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/6177)
-- [Anhang 2: Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister (§ 10 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/6178)
-- [Anhang 3: Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister (§ 11 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/6179)
+- [Anhang 1: Zugriffsberechtigungen kantonale Einwohnerplattform (§ 9 Registergesetz; § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/6840)
+- [Anhang 2: Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister (§ 10 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/6841)
+- [Anhang 3: Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister (§ 11 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/6842)
