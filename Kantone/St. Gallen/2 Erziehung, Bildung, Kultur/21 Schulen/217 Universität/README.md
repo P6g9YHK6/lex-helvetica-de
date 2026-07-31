@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [217.14](217.14%20Verordnung%20%C3%BCber%20Berichterstattung%2C%20Rechnung%20und%20Eigenkapital%20der%20Universit%C3%A4t%20St.Gallen.md) | Verordnung über Berichterstattung, Rechnung und Eigenkapital der Universität St.Gallen |  | 2016-01-01 | 2026-01-01 ([SG 2025-025](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2457/pdf_file)) |
 | [217.15](217.15%20Universit%C3%A4tsstatut%20%28US%29.md) | Universitätsstatut | US | 2003-10-01 | 2025-01-01 ([SG 2024-041](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2398/pdf_file)) |
 | [217.17](217.17%20Habilitationsordnung%20der%20Universit%C3%A4t%20St.Gallen%20%28HO%29.md) | Habilitationsordnung der Universität St.Gallen | HO | 1999-10-01 | 2019-04-01 ([SG 2019-034](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1871/pdf_file)) |
+| [217.18](217.18%20Reglement%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Studierendenzahl%20auf%20der%20Master-Stufe%20der%20Universit%C3%A4t%20St.Gallen.md) | Reglement über die Beschränkung der Studierendenzahl auf der Master-Stufe der Universität St.Gallen |  | 2026-08-01 | 2026-08-01 ([SG 2026-023](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2519/pdf_file)) |
 | [217.26](217.26%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erstellung%20des%20Campus%20Platztor%20der%20Universit%C3%A4t%20St.Gallen.md) | Kantonsratsbeschluss über die Erstellung des Campus Platztor der Universität St.Gallen |  | 2019-06-30 | 2019-06-30 ([SG 2019-055](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1892/pdf_file)) |
 | [217.32](217.32%20Personalreglement%20der%20Universit%C3%A4t%20St.Gallen%20%28HSG%29.md) | Personalreglement der Universität St.Gallen (HSG) |  | 2019-01-01 | 2026-01-01 ([SG 2026-015](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2515/pdf_file)) |
 | [217.43](217.43%20Geb%C3%BChrenordnung%20der%20Universit%C3%A4t%20St.Gallen%20%28GebR%29.md) | Gebührenordnung der Universität St.Gallen | GebR | 2003-07-01 | 2026-08-01 ([SG 2025-050](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2464/pdf_file)) |
