@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [172.100](172.100%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Regierungs-%20und%20Verwaltungst%C3%A4tigkeit%20%28Organisationsgesetz%29.md) | Gesetz über die Organisation der Regierungs- und Verwaltungstätigkeit | Organisationsgesetz | 2004-09-01 | 2004-09-01 |
-| [172.101](172.101%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20kantonalen%20Verwaltung%20%28Organisationsverordnung%29.md) | Verordnung über die Organisation der kantonalen Verwaltung | Organisationsverordnung | 2006-02-01 | 2024-03-01 |
+| [172.101](172.101%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20kantonalen%20Verwaltung%20%28Organisationsverordnung%29.md) | Verordnung über die Organisation der kantonalen Verwaltung | Organisationsverordnung | 2006-02-01 | 2026-08-01 ([SH 2026-08](https://rechtsbuch.sh.ch/api/de/change_documents/file_dictionaries/87/pdf_file)) |
 | [172.102](172.102%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20den%20Regierungsrat%20des%20Kantons%20Schaffhausen.md) | Geschäftsordnung für den Regierungsrat des Kantons Schaffhausen |  | 1987-05-01 | 2004-09-01 |
 | [172.103](172.103%20Verordnung%20%C3%BCber%20Sofortmassnahmen%20zur%20Bew%C3%A4ltigung%20der%20Coronavirus-Krise.md) | Verordnung über Sofortmassnahmen zur Bewältigung der Coronavirus-Krise |  | 2020-04-17 | 2020-04-17 |
 | [172.200](172.200%20Gesetz%20%C3%BCber%20den%20Rechtsschutz%20in%20Verwaltungssachen%20%28Verwaltungsrechtspflegegesetz%29.md) | Gesetz über den Rechtsschutz in Verwaltungssachen | Verwaltungsrechtspflegegesetz | 2004-09-01 | 2025-11-01 |
