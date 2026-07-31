@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [415.455.82](415.455.82%20Rahmenverordnung%20zum%20Joint%20Degree%20Masterstudiengang%20%C2%ABFachdidaktik%20Naturwissenschaften%C2%BB%E2%80%A6.md) | Rahmenverordnung zum Joint Degree Masterstudiengang «Fachdidaktik Naturwissenschaften» an der Pädagogischen Hochschule Zürich, an der Philosophischen Fakultät der Universität Zürich und am Departement Geistes-, Sozial- und Staatswissenschaften der Eidgenössischen Technischen Hochschule Zürich |  | 2011-09-01 | 2011-09-01 |
 | [415.455.83](415.455.83%20Rahmenverordnung%20zum%20Joint%20Degree%20Masterstudiengang%20%C2%ABFachdidaktik%20Schulsprache%20Deutsch%C2%BB%E2%80%A6.md) | Rahmenverordnung zum Joint Degree Masterstudiengang «Fachdidaktik Schulsprache Deutsch» an der Pädagogischen Hochschule Zürich und an der Philosophischen Fakultät der Universität Zürich |  | 2012-08-01 | 2012-08-01 |
 | [415.455.84](415.455.84%20Rahmenverordnung%20%C3%BCber%20den%20Joint%20Degree%20Masterstudiengang%20Fachdidaktik%20Ethik%E2%80%A6%20%28RVO%20JD%20ERG%20PhF%29.md) | Rahmenverordnung über den Joint Degree Masterstudiengang Fachdidaktik Ethik, Religionen, Gemeinschaft an der Pädagogischen Hochschule Zürich und an der Philosophischen Fakultät der Universität Zürich | RVO JD ERG PhF | 2024-08-01 | 2024-08-01 |
+| [415.455.9](415.455.9%20Rahmenverordnung%20%C3%BCber%20die%20Double%20Degree%20Masterstudieng%C3%A4nge%20an%20der%20Philosophischen%20Fakult%C3%A4t%E2%80%A6%20%28RVO%20DD%20PhF%29.md) | Rahmenverordnung über die Double Degree Masterstudiengänge an der Philosophischen Fakultät der Universität Zürichund an den ausländischen Partnerhochschulen | RVO DD PhF | 2026-08-01 | 2026-08-01 |
 | [415.456.1](415.456.1%20Rahmenverordnung%20%C3%BCber%20das%20%C2%ABLehrdiplom%20f%C3%BCr%20Maturit%C3%A4tsschulen%C2%BB%20an%20der%20Philosophischen%20Fakult%C3%A4t%E2%80%A6%20%28RVO%20LfM%29.md) | Rahmenverordnung über das «Lehrdiplom für Maturitätsschulen» an der Philosophischen Fakultät der Universität Zürich | RVO LfM | 2010-02-01 | 2025-02-01 |
 | [415.456.2](415.456.2%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Zusammenarbeit%20in%20der%20Lehrerinnen%E2%80%A6%20%28Organisationsverordnung%20LLBM%29.md) | Verordnung über die Organisation der Zusammenarbeit in der Lehrerinnen- und Lehrerbildung für Maturitätsschulen an der Universität Zürich | Organisationsverordnung LLBM | 2016-08-01 | 2016-08-01 |
 | [415.456.21](415.456.21%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20von%20Leistungen%20im%20Rahmen%E2%80%A6%20%28Entsch%C3%A4digungsreglement%20LLBM%29.md) | Reglement über die Entschädigung von Leistungen im Rahmen der Lehrerinnen- und Lehrerbildung für Maturitätsschulen | Entschädigungsreglement LLBM | 2016-08-01 | 2016-08-01 |
