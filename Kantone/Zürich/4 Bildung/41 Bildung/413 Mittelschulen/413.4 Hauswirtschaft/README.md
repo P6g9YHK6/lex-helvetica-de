@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.412](413.412%20Verordnung%20%C3%BCber%20die%20Lehrpersonen%20der%20Hauswirtschaftskurse%20an%20Mittelschulen%20%28VLHM%29.md) | Verordnung über die Lehrpersonen der Hauswirtschaftskurse an Mittelschulen | VLHM | 1999-08-01 | 2016-08-01 |
+| [413.412](413.412%20Verordnung%20%C3%BCber%20die%20Lehrpersonen%20der%20Hauswirtschaftskurse%20an%20Mittelschulen%20%28VLHM%29.md) | Verordnung über die Lehrpersonen der Hauswirtschaftskurse an Mittelschulen | VLHM | 1999-08-01 | 2026-08-01 |
