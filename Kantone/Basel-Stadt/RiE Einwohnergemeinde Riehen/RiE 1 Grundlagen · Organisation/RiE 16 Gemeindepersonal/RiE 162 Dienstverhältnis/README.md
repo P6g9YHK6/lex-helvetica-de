@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [RiE 162.100](RiE%20162.100%20Personalordnung.md) | Personalordnung |  | 2009-01-01 | 2022-01-01 ([BS RS-BS10-0000000047](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1099/pdf_file)) |
-| [RiE 162.110](RiE%20162.110%20Personalreglement.md) | Personalreglement |  | 2009-01-01 | 2026-01-01 ([BS RS-BS65-0000000368](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1864/pdf_file)) |
+| [RiE 162.110](RiE%20162.110%20Personalreglement.md) | Personalreglement |  | 2009-01-01 | 2026-08-01 ([BS RS-BS65-0000000408](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1959/pdf_file)) |
