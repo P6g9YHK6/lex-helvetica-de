@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [422.200](422.200%20Gesetz%20%C3%BCber%20die%20Berufs-%20und%20Weiterbildung%20%28GBW%29.md) | Gesetz über die Berufs- und Weiterbildung | GBW | 2008-01-01 | 2026-01-01 ([AG 2026/05-02](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1939/pdf_file)) |
+| [422.200](422.200%20Gesetz%20%C3%BCber%20die%20Berufs-%20und%20Weiterbildung%20%28GBW%29.md) | Gesetz über die Berufs- und Weiterbildung | GBW | 2008-01-01 | 2026-08-01 ([AG 2026/05-02](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1939/pdf_file)) |
 | [422.211](422.211%20Verordnung%20%C3%BCber%20die%20Berufs-%20und%20Weiterbildung%20%28VBW%29.md) | Verordnung über die Berufs- und Weiterbildung | VBW | 2008-01-01 | 2026-01-01 ([AG 2026/05-10](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1947/pdf_file)) |
 | [422.213](422.213%20Verordnung%20%C3%BCber%20die%20Allgemeinbildung%20in%20der%20beruflichen%20Grundbildung%20%28V%20ABU%29.md) | Verordnung über die Allgemeinbildung in der beruflichen Grundbildung | V ABU | 2022-08-01 | 2025-08-01 |
 | [422.221](422.221%20Verordnung%20%C3%BCber%20die%20Kantonale%20Schule%20f%C3%BCr%20Berufsbildung.md) | Verordnung über die Kantonale Schule für Berufsbildung |  | 2008-01-01 | 2025-09-01 |
