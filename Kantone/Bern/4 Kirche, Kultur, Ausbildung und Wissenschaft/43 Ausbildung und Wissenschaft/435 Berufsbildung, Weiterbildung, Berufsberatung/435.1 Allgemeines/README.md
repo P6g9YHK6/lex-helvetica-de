@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [435.111](435.111%20Verordnung%20%C3%BCber%20die%20Berufsbildung%2C%20die%20Weiterbildung%20und%20die%20Berufsberatung%20%28BerV%29.md) | Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung | BerV | 2006-01-01 | 2025-08-01 ([BE 24-072](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4709/pdf_file)) |
 | [435.111.1](435.111.1%20Direktionsverordnung%20%C3%BCber%20die%20Berufsbildung%2C%20die%20Weiterbildung%20und%20die%20Berufsberatung%20%28BerDV%29.md) | Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung | BerDV | 2006-08-01 | 2026-08-01 ([BE 26-028](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5043/pdf_file)) |
 | [435.111.10](435.111.10%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%20Berufsmaturit%C3%A4t%20Gesundheit%20und%20Soziales%2C%20Variante%20Soziale%E2%80%A6.md) | Direktionsverordnung über den Lehrplan Berufsmaturität Gesundheit und Soziales, Variante Soziale Arbeit |  | 2018-01-01 | 2018-01-01 ([BE 18-029](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3173/pdf_file)) |
+| [435.111.11](435.111.11%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%20Allgemeinbildung%20in%20der%20beruflichen%20Grundbildung.md) | Direktionsverordnung über den Lehrplan Allgemeinbildung in der beruflichen Grundbildung |  | 2026-08-01 | 2026-08-01 ([BE 26-029](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5047/pdf_file)) |
 | [435.111.2](435.111.2%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%20Berufsvorbereitendes%20Schuljahr.md) | Direktionsverordnung über den Lehrplan Berufsvorbereitendes Schuljahr |  | 2016-01-01 | 2019-08-01 ([BE 19-040](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3411/pdf_file)) |
 | [435.111.20](435.111.20%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%20Vorlehre%2022.md) | Direktionsverordnung über den Lehrplan Vorlehre 22 |  | 2018-08-01 | 2022-08-01 ([BE 22-031](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4141/pdf_file)) |
 | [435.111.4](435.111.4%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%20Berufsmaturit%C3%A4t%20Technik%2C%20Architektur%2C%20Life%20Sciences.md) | Direktionsverordnung über den Lehrplan Berufsmaturität Technik, Architektur, Life Sciences |  | 2018-01-01 | 2018-01-01 ([BE 18-023](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3161/pdf_file)) |
