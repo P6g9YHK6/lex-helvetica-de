@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [711.11](711.11%20Dringliche%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung%20%28EV%20RPG%29.md) | Dringliche Einführungsverordnung zum Bundesgesetz über die Raumplanung | EV RPG | 2026-08-01 | 2026-08-01 ([ZG 2026/030](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3262/pdf_file)) |
 | [711.3](711.3%20Kantonsratsbeschluss%20betreffend%20den%20kantonalen%20Richtplan.md) | Kantonsratsbeschluss betreffend den kantonalen Richtplan |  | 2004-02-07 | 2004-02-07 |
 | [711.31](711.31%20Kantonaler%20Richtplan%2C%20Richtplantext.md) | Kantonaler Richtplan, Richtplantext |  | 1988-09-01 | 2025-12-26 ([ZG 2025/068](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3232/pdf_file)) |
 | [711.32](711.32%20Kantonaler%20Richtplan%2C%20Richtplankarte.md) | Kantonaler Richtplan, Richtplankarte |  | 1988-09-01 | 2025-12-26 ([ZG 2025/068](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3232/pdf_file)) |
