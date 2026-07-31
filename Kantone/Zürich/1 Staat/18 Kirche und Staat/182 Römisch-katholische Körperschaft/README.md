@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [182.10](182.10%20Kirchenordnung%20der%20R%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich.md) | Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich |  | 2010-01-01 | 2025-01-01 |
+| [182.10](182.10%20Kirchenordnung%20der%20R%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich.md) | Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich |  | 2010-01-01 | 2026-08-01 |
 | [182.11](182.11%20Beschluss%20des%20Synodalrates%20%C3%BCber%20die%20Festlegung%20der%20Grenzen%20der%20r%C3%B6misch-katholischen%20Kirchgemeinden%E2%80%A6.md) | Beschluss des Synodalrates über die Festlegung der Grenzen der römisch-katholischen Kirchgemeinden im Gebiete der Stadt Zürich |  | 1984-01-01 | 2014-04-01 |
 | [182.14](182.14%20Verordnung%20%C3%BCber%20das%20Register%20der%20Mitglieder%20und%20weiterer%20Personen%20der%20R%C3%B6misch-katholischen%E2%80%A6%20%28RMVO%29.md) | Verordnung über das Register der Mitglieder und weiterer Personen der Römisch-katholischen Körperschaft des Kantons Zürich | RMVO | 2022-05-01 | 2022-05-01 |
 | [182.15](182.15%20Entsch%C3%A4digungsreglement%20der%20R%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%E2%80%A6%20%28Entsch%C3%A4digungsreglement%2C%20ER%29.md) | Entschädigungsreglement der Römisch-katholischen Körperschaft des Kantons Zürich | Entschädigungsreglement, ER | 2010-01-01 | 2023-07-01 |
