@@ -4,7 +4,7 @@ nr: "IV B/31/2"
 title: "Verordnung über den Vollzug der Gesetzgebung zur Volksschule"
 short: "Volksschulvollzugsverordnung, VSVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.31.2"
-version_date: "2023-01-01"
+version_date: "2026-08-01"
 type: "Verordnung"
 adopted: "2010-02-09"
 in_force_since: "2011-08-01"
@@ -15,13 +15,13 @@ source_format: "lexwork"
 
 (Volksschulvollzugsverordnung, VSVV)
 
-Vom 09.02.2010 (Stand 01.01.2023)
+Vom 09.02.2010 (Stand 01.08.2026)
 
 Der Regierungsrat,
 
-gestützt auf die Artikel 49 Absatz 2, 50 Absatz 2, 51 Absatz 2, 54 Absatz 4, 79, 82 Absatz 3, 93 Absatz 2 und 94 Absatz 3 des Gesetzes über Schule und Bildung (Bildungsgesetz)[^preamble-1], Artikel 2 Absatz 2 Buchstabe a der eidgenössischen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) sowie auf Artikel 3 der Volksschulverordnung[^preamble-2],
+gestützt auf das Bildungsgesetz[^preamble-1] sowie auf Artikel 3 der Volksschulverordnung[^preamble-2],
 
-verordnet:
+erlässt:
 
 [^preamble-1]: GS [IV B/1/3](https://gesetze.gl.ch/data/IV-B.1.3/de)
 [^preamble-2]: GS [IV B/31/1](https://gesetze.gl.ch/data/IV-B.31.1/de)
@@ -54,9 +54,7 @@ verordnet:
 - b. 2. Klasse: 34 Lektionen;
 - c. 3. Klasse: 35 Lektionen.
 
-### Art. 3 Altersentlastung der Lehrpersonen bei Teilpensen <a id="art-3"></a>
-
-<sup>1</sup> Die Entlastung (Art. 94 Abs. 3 BiG) beträgt bei einem Pensum von 10-20 Lektionen eine Jahreswochenlektion. Grössere Pensen werden mit zwei Lektionen entlastet, Pensen unter zehn Lektionen erhalten keine Entlastung.
+### Art. 3 … <a id="art-3"></a>
 
 ### Art. 4 Schulweg <a id="art-4"></a>
 
@@ -92,7 +90,7 @@ verordnet:
 
 ### Art. 9 Kurse in heimatlicher Sprache und Kultur (HSK-Kurse) <a id="art-9"></a>
 
-<sup>1</sup> In Zusammenarbeit mit der kantonalen Fachstelle Integration vermitteln die Schulleitungen den Zugang zu Kursen in heimatlicher Sprache und Kultur für fremdsprachige Lernende.
+<sup>1</sup> In Zusammenarbeit mit der kantonalen Fachstelle Gesellschaft vermitteln die Schulleitungen den Zugang zu Kursen in heimatlicher Sprache und Kultur für fremdsprachige Lernende.
 
 ### Art. 10 Bemessung der Angebote <a id="art-10"></a>
 
@@ -148,21 +146,11 @@ verordnet:
 
 ### Art. 20 Ausbildung <a id="art-20"></a>
 
-<sup>1</sup> Mitglieder der Schulleitungen der Volksschulen sollen über eine spezifische, anerkannte Ausbildung oder über eine ausreichende Berufs- und Führungserfahrung verfügen.
+<sup>1</sup> Die Schulleitungen der Volksschulen verfügen über eine spezifische, anerkannte Ausbildung oder über eine ausreichende Berufs- und Führungserfahrung.
 
-<sup>2</sup> Eine Mehrheit der Mitglieder verfügt über eine Lehrbefähigung.
+<sup>2</sup> …
 
-### Art. 21 Organisation <a id="art-21"></a>
-
-<sup>1</sup> Die Gemeinden erlassen über die Organisation und den Geschäftsgang ihrer Schulleitung ein Reglement.
-
-<sup>2</sup> Dieses regelt insbesondere die Zusammensetzung der Schulleitung, die Kompetenzen der hauptverantwortlichen Leitungsperson gegenüber den weiteren Mitgliedern sowie die Abläufe bei förmlichen Entscheiden.
-
-### Art. 22 Qualitätsmanagement <a id="art-22"></a>
-
-<sup>1</sup> Im Rahmen der pädagogischen Führung ist die Schulleitung verantwortlich für das Qualitätsmanagement in ihrer Schule.
-
-<sup>2</sup> Insbesondere ist sie zur internen Evaluation ihrer Schule sowie zur Zusammenarbeit mit der evaluationsbasierten Schulaufsicht des Kantons verpflichtet.
+### Art. 21–22 … <a id="art-21"></a> <a id="art-22"></a>
 
 ## 6. Schlussbestimmungen
 
@@ -270,3 +258,10 @@ SBE XI/5 305
 | 13.12.2022 | 01.01.2023 | Art. 14c | aufgehoben | SBE 2022 63 |
 | 13.12.2022 | 01.01.2023 | Art. 14d | aufgehoben | SBE 2022 63 |
 | 13.12.2022 | 01.01.2023 | Art. 15 | aufgehoben | SBE 2022 63 |
+| 10.03.2026 | 01.08.2026 | Ingress | geändert | SBE 2026 18 |
+| 10.03.2026 | 01.08.2026 | Art. 3 | aufgehoben | SBE 2026 18 |
+| 10.03.2026 | 01.08.2026 | Art. 9 Abs. 1 | geändert | SBE 2026 18 |
+| 10.03.2026 | 01.08.2026 | Art. 20 Abs. 1 | geändert | SBE 2026 18 |
+| 10.03.2026 | 01.08.2026 | Art. 20 Abs. 2 | aufgehoben | SBE 2026 18 |
+| 10.03.2026 | 01.08.2026 | Art. 21 | aufgehoben | SBE 2026 18 |
+| 10.03.2026 | 01.08.2026 | Art. 22 | aufgehoben | SBE 2026 18 |
