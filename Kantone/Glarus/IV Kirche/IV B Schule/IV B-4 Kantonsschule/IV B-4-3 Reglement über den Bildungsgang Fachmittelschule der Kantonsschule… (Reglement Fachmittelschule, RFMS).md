@@ -4,7 +4,7 @@ nr: "IV B/4/3"
 title: "Reglement über den Bildungsgang Fachmittelschule der Kantonsschule Glarus"
 short: "Reglement Fachmittelschule, RFMS"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.4.3"
-version_date: "2026-01-01"
+version_date: "2026-08-01"
 type: "Reglement"
 adopted: "2020-06-12"
 in_force_since: "2020-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Reglement Fachmittelschule, RFMS)
 
-Vom 12.06.2020 (Stand 01.01.2026)
+Vom 12.06.2020 (Stand 01.08.2026)
 
 Der Kantonsschulrat,
 
@@ -71,27 +71,9 @@ erlässt:
 
 <sup>5</sup> Sind die Umstände einer ausserordentlichen Aufnahme nur teilweise klar oder ist die Prognose der schulischen Leistungen schwierig, kann die Schulleitung auch eine provisorische Aufnahme beschliessen.
 
-## 3. Disziplinarrecht
+## 3.
 
-### Art. 6 Disziplinarmassnahmen <a id="art-6"></a>
-
-<sup>1</sup> Verstösse gegen Vorschriften der Schule können insbesondere durch folgende Massnahmen geahndet werden:
-
-- a. Arbeit im Dienste der Schule;
-- b. Nachsitzen;
-- c. Ermahnung oder Verweis durch die Klassenlehrperson oder die Schulleitung;
-- d. vorübergehender Ausschluss vom Unterricht;
-- e. Wegweisung von einer Prüfung.
-
-### Art. 7 Ausschluss <a id="art-7"></a>
-
-<sup>1</sup> Die Schulleitung kann Lernende, welche den Schulbetrieb durch lnteresselosigkeit erschweren oder durch schlechte Disziplin stören, nach erfolgter schriftlicher Verwarnung von der Schule ausschliessen.
-
-<sup>2</sup> Bei schweren Verfehlungen können Lernende ohne vorgängige Verwarnung ausgeschlossen werden.
-
-### Art. 8 Absenzenwesen <a id="art-8"></a>
-
-<sup>1</sup> Das Absenzenwesen richtet sich nach der Weisung der Schulleitung.
+### Art. 6–8 … <a id="art-6"></a> <a id="art-7"></a> <a id="art-8"></a>
 
 ## 4. Promotion
 
@@ -296,3 +278,7 @@ SBE 2020 27
 | 12.06.2025 | 01.01.2026 | Art. 5 Abs. 1 | geändert | SBE 2025 32 |
 | 12.06.2025 | 01.01.2026 | Art. 14 Abs. 1 | geändert | SBE 2025 32 |
 | 12.06.2025 | 01.01.2026 | Art. 14 Abs. 3 | geändert | SBE 2025 32 |
+| 11.06.2026 | 01.08.2026 | Titel 3. | aufgehoben | SBE 2026 33 |
+| 11.06.2026 | 01.08.2026 | Art. 6 | aufgehoben | SBE 2026 33 |
+| 11.06.2026 | 01.08.2026 | Art. 7 | aufgehoben | SBE 2026 33 |
+| 11.06.2026 | 01.08.2026 | Art. 8 | aufgehoben | SBE 2026 33 |
