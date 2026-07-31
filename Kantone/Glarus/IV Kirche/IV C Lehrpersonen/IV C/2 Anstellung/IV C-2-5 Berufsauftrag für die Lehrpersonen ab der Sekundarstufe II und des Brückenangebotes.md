@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV C/2/5"
 title: "Berufsauftrag für die Lehrpersonen ab der Sekundarstufe II und des Brückenangebotes"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-C.2.5"
-version_date: "2013-08-01"
+version_date: "2026-08-01"
 type: "Anderes"
 adopted: "2013-06-04"
 in_force_since: "2013-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Berufsauftrag für die Lehrpersonen ab der Sekundarstufe II und des Brückenangebotes
 
-Vom 04.06.2013 (Stand 01.08.2013)
+Vom 04.06.2013 (Stand 01.08.2026)
 
 Das Departement,
 
@@ -24,7 +24,7 @@ legt fest:
 
 ## Art. 1 Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Der Berufsauftrag umschreibt die Tätigkeitsbereiche für Lehrpersonen der kantonalen Schulen der Sekundarstufe II, der Tertiärstufe, sowie alle Bildungsgänge des schulischen Zusatzangebots und der Kantonsschule.
+<sup>1</sup> Der Berufsauftrag umschreibt die Tätigkeitsbereiche für Lehrpersonen der kantonalen Schulen der Sekundarstufe II, der Tertiärstufe sowie aller Bildungsgänge der Brücken- und Integrationsangebote, der Unterstufe und des ersten Teils der Mittelstufe des Gymnasiums sowie der Sportschule.
 
 ## Art. 2 Zweck <a id="art-2"></a>
 
@@ -36,7 +36,7 @@ legt fest:
 
 ## Art. 3 Auftrag <a id="art-3"></a>
 
-<sup>1</sup> Der Berufsauftrag basiert auf den im Bildungsgesetz aufgeführten Bildungszielen, Rechten und Pflichten der Lehrpersonen, der Weiterbildung und der Gesamtarbeitszeit.
+<sup>1</sup> Der Berufsauftrag basiert auf den im Bildungsgesetz aufgeführten Bildungszielen, Rechten und Pflichten der Lehrpersonen, der Weiterbildung und der Jahresarbeitszeit.
 
 <sup>2</sup> Bei der Erfüllung des Berufsauftrages sind alle Lehrpersonen verpflichtet:
 
@@ -52,15 +52,23 @@ legt fest:
 - b. allgemeine ausserunterrichtliche Tätigkeiten,
 - c. spezifische ausserunterrichtliche Tätigkeiten.
 
-## Art. 5 Gesamtarbeitszeit <a id="art-5"></a>
+## Art. 5 Jahresarbeitszeit <a id="art-5"></a>
 
 <sup>1</sup> Die Jahresarbeitszeit der Lehrpersonen richtet sich nach den personalrechtlichen Vorgaben der Anstellungsinstanz.
 
 <sup>2</sup> Für das Arbeitsfeld gemäss Artikel 4 Absatz 1 Buchstabe a stehen rund 88 Prozent und für das Arbeitsfeld gemäss Artikel 4 Absatz 1 Buchstabe b rund 12 Prozent der Arbeitszeit zur Verfügung.
 
-<sup>3</sup> Zeitlich definierte Verschiebungen der Arbeitszeiten zwischen den Arbeitsfeldern für einzelne Lehrpersonen bleiben vorbehalten.
+<sup>3</sup> Zeitlich definierte Verschiebungen der Arbeitszeiten zwischen den Arbeitsfeldern für einzelne Lehrpersonen können von der Schulleitung bewilligt oder angeordnet werden.
 
 <sup>4</sup> Für spezifische ausserunterrichtliche Tätigkeiten gemäss Artikel 4 Absatz 1 Buchstabe c ist eine angemessene zeitliche Entlastung zu gewähren.
+
+<sup>5</sup> Lehrpersonen können von der Schulleitung ausserhalb der Unterrichtszeit zu zusätzlicher Präsenzzeit verpflichtet werden. Zeitgefässe in den Schulferien sind rechtzeitig anzukündigen.
+
+## Art. 5a Unterrichtszeit <a id="art-5a"></a>
+
+<sup>1</sup> Für die Unterrichtszeit gilt Artikel 11 der Bildungsangebotsverordnung[^art_5a-1].
+
+[^art_5a-1]: GS [IV B/1/5](https://gesetze.gl.ch/data/IV-B.1.5/de)
 
 ## Art. 6 Inkrafttreten <a id="art-6"></a>
 
