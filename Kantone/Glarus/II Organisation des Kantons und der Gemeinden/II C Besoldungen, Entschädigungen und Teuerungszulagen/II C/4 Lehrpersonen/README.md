@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [II C/4/3](II%20C-4-3%20Verordnung%20%C3%BCber%20die%20Einreihung%20der%20Lehrpersonen%E2%80%A6%20%28Lehrpersoneneinreihungsverordnung%2C%20LPEV%29.md) | Verordnung über die Einreihung der Lehrpersonen in die Lohnbänder | Lehrpersoneneinreihungsverordnung, LPEV | 2005-08-01 | 2018-07-01 ([GL SBE 2018 13](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/298/pdf_file)) |
+| [II C/4/3](II%20C-4-3%20Verordnung%20%C3%BCber%20die%20Einreihung%20der%20Lehrpersonen%E2%80%A6%20%28Lehrpersoneneinreihungsverordnung%2C%20LPEV%29.md) | Verordnung über die Einreihung der Lehrpersonen in die Lohnbänder | Lehrpersoneneinreihungsverordnung, LPEV | 2005-08-01 | 2026-08-01 ([GL SBE 2026 15](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/716/pdf_file)) |
