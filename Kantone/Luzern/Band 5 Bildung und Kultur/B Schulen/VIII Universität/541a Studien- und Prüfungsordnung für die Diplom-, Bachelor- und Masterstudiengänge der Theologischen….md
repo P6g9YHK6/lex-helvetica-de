@@ -3,7 +3,7 @@ canton: "LU"
 nr: "541a"
 title: "Studien- und Prüfungsordnung für die Diplom-, Bachelor- und Masterstudiengänge der Theologischen Fakultät der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/541a"
-version_date: "2022-08-01"
+version_date: "2026-08-01"
 type: "Anderes"
 adopted: "2022-03-30"
 in_force_since: "2004-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Studien- und Prüfungsordnung für die Diplom-, Bachelor- und Masterstudiengänge der Theologischen Fakultät der Universität Luzern
 
-vom 30.03.2022 (Stand 01.08.2022)
+vom 30.03.2022 (Stand 01.08.2026)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -286,6 +286,45 @@ beschliesst:
 
 <sup>2</sup> Die Gesamtnote des Masterabschlusses berechnet sich als Durchschnitt aus allen Fächernoten, den doppelt gewichteten Noten der Hauptseminararbeiten und der fünffach gewichteten Note der Masterarbeit.
 
+## 8a Jüdisch-Christliche Beziehungen (Bachelor, Master)
+
+### § 28a Immatrikulation <a id="art-28a"></a>
+
+<sup>1</sup> Voraussetzung für die Zulassung zum Masterstudium Jüdisch-Christliche Beziehungen ist mindestens ein Bachelorabschluss einer anerkannten Universität oder ein äquivalenter Hochschulabschluss.
+
+<sup>2</sup> Die Zulassung zum Masterstudium Jüdisch-Christliche Beziehungen ist aufgrund des interdisziplinären Charakters des Studiengangs aus unterschiedlichen Studienrichtungen möglich. Ohne Bedingungen wird zugelassen, wer über ein anerkanntes Bachelordiplom in den Studienrichtungen «Jüdisch-Christliche Beziehungen», «Judaistik/Jewish Studies», «Religionswissenschaft» oder «Theologie» verfügt, wobei sich die Zuordnung zu einer Studienrichtung daran bemisst, dass der entsprechende Anteil der Studienleistungen mindestens 60 Credits beträgt.
+
+<sup>3</sup> Die Zulassung erfolgt anhand einer fachwissenschaftlichen Überprüfung des Bewerbungsdossiers (Äquivalenzprüfung) durch die Studienleitung in Absprache mit der Studiengangleitung, welche über die fachliche Eignung anhand einer objektiven und dokumentierten Analyse der akademischen Äquivalenzen entscheidet. Die Zulassung kann mit Bedingungen und/oder Auflagen verbunden werden.
+
+<sup>4</sup> Studienbewerberinnen und Studienbewerber mit einem Bachelordiplom einer Fachhochschule oder einer pädagogischen Hochschule können nach Massgabe der Zulassungsrichtlinien zugelassen werden. Die Zulassung ist stets mit Auflagen verbunden.
+
+### § 28b Prüfungszulassung <a id="art-28b"></a>
+
+<sup>1</sup> Die Bachelorprüfung wird im letzten Semester des Bachelorstudiengangs abgelegt. Details sind in der Wegleitung geregelt.
+
+<sup>2</sup> Die Masterprüfung wird im letzten Semester des Masterstudiengangs abgelegt. Details sind in der Wegleitung geregelt.
+
+### § 28c Bachelor- und Masterarbeit <a id="art-28c"></a>
+
+<sup>1</sup> Die Bachelorarbeit befasst sich mit einer Fragestellung aus dem Bereich des jüdisch-christlichen Dialogs oder der Verhältnisbestimmung von Judentum und Christentum. Details sind in der Wegleitung geregelt.
+
+<sup>2</sup> Die Masterarbeit befasst sich mit einer Fragestellung aus dem Bereich des jüdisch-christlichen Dialogs oder der Verhältnisbestimmung von Judentum und Christentum, unter Ausweitung auf neue Gebiete oder Anwendung in Praxisfeldern. Details sind in der Wegleitung geregelt.
+
+### § 28d Gesamtnote <a id="art-28d"></a>
+
+<sup>1</sup> Die Gesamtnote des Bachelorabschlusses berechnet sich wie folgt:
+
+- a. alle benoteten Prüfungen (einfach gewichtet),
+- b. alle Methodenseminar- und Proseminararbeiten (einfach gewichtet),
+- c. alle Hauptseminararbeiten (doppelt gewichtet),
+- d. Bachelorarbeit (dreifach gewichtet).
+
+<sup>2</sup> Die Gesamtnote des Masterabschlusses berechnet sich wie folgt:
+
+- a. alle benoteten Prüfungen (einfach gewichtet),
+- b. alle Hauptseminararbeiten (doppelt gewichtet),
+- c. Masterarbeit (fünffach gewichtet).
+
 ## 9 Religionspädagogik (Diplom, Bachelor)
 
 ### § 29 Immatrikulation <a id="art-29"></a>
@@ -494,3 +533,8 @@ G 2022-021
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 30.03.2022 | 01.08.2022 | Erlass | Erstfassung | G 2022-021 |
+| 25.06.2026 | 01.08.2026 | Titel 8a | eingefügt | 2026-043 |
+| 25.06.2026 | 01.08.2026 | § 28a | eingefügt | 2026-043 |
+| 25.06.2026 | 01.08.2026 | § 28b | eingefügt | 2026-043 |
+| 25.06.2026 | 01.08.2026 | § 28c | eingefügt | 2026-043 |
+| 25.06.2026 | 01.08.2026 | § 28d | eingefügt | 2026-043 |
