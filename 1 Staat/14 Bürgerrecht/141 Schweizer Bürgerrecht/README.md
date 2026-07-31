@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [141.0](141.0%20Bundesgesetz%20%C3%BCber%20das%20Schweizer%20B%C3%BCrgerrecht%20%28B%C3%BCrgerrechtsgesetz%2C%20B%C3%BCG%29.md) | Bundesgesetz vom 20. Juni 2014 über das Schweizer Bürgerrecht (Bürgerrechtsgesetz, BüG) | BüG | 2018-01-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
-| [141.01](141.01%20Verordnung%20%C3%BCber%20das%20Schweizer%20B%C3%BCrgerrecht%20%28B%C3%BCrgerrechtsverordnung%2C%20B%C3%BCV%29.md) | Verordnung vom 17. Juni 2016 über das Schweizer Bürgerrecht (Bürgerrechtsverordnung, BüV) | BüV | 2018-01-01 | 2019-07-09 ([AS 2019 2105](https://fedlex.data.admin.ch/eli/oc/2019/388)) |
+| [141.01](141.01%20Verordnung%20%C3%BCber%20das%20Schweizer%20B%C3%BCrgerrecht%20%28B%C3%BCrgerrechtsverordnung%2C%20B%C3%BCV%29.md) | Verordnung vom 17. Juni 2016 über das Schweizer Bürgerrecht (Bürgerrechtsverordnung, BüV) | BüV | 2018-01-01 | 2026-08-01 ([AS 2026 344](https://fedlex.data.admin.ch/eli/oc/2026/344)) |
