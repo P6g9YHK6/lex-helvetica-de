@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [700.1](700.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2006-01-01 | 2026-06-01 |
+| [700.1](700.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2006-01-01 | 2026-08-01 |
 | [700.11](700.11%20Verordnung%20%C3%BCber%20die%20Kleinsiedlungen%20ausserhalb%20der%20Bauzonen%20%28VKaB%29.md) | Verordnung über die Kleinsiedlungen ausserhalb der Bauzonen | VKaB | 2026-06-01 | 2026-06-01 |
 | [700.2](700.2%20Allgemeine%20Bauverordnung%20%28ABV%29.md) | Allgemeine Bauverordnung | ABV | 2004-01-01 | 2024-12-01 |
 | [700.21](700.21%20Besondere%20Bauverordnung%20I%20%28BBV%20I%29.md) | Besondere Bauverordnung I | BBV I | 2005-07-01 | 2026-06-01 |
@@ -21,5 +21,5 @@
 | [700.7](700.7%20Organisationsverordnung%20des%20Baurekursgerichts%20%28OV%20BRG%29.md) | Organisationsverordnung des Baurekursgerichts | OV BRG | 1998-01-01 | 2011-01-01 |
 | [700.71](700.71%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20den%20Sitz%20des%20Baurekursgerichts%20sowie%20die%20Zahl%E2%80%A6.md) | Beschluss des Kantonsrates über den Sitz des Baurekursgerichts sowie die Zahl und den Beschäftigungsgrad seiner Mitglieder und Ersatzmitglieder |  | 2011-01-01 | 2011-01-01 |
 | [700.8](700.8%20Verordnung%20%C3%BCber%20den%20preisg%C3%BCnstigen%20Wohnraum%20%28PWV%29.md) | Verordnung über den preisgünstigen Wohnraum | PWV | 2019-11-01 | 2022-02-01 |
-| [700.9](700.9%20Mehrwertausgleichsgesetz%20%28MAG%29.md) | Mehrwertausgleichsgesetz | MAG | 2021-01-01 | 2021-01-01 |
+| [700.9](700.9%20Mehrwertausgleichsgesetz%20%28MAG%29.md) | Mehrwertausgleichsgesetz | MAG | 2021-01-01 | 2026-08-01 |
 | [700.91](700.91%20Mehrwertausgleichsverordnung%20%28MAV%29.md) | Mehrwertausgleichsverordnung | MAV | 2021-01-01 | 2021-01-01 |
