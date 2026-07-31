@@ -4,7 +4,7 @@ nr: "IV B/1/6"
 title: "Verordnung über den privaten Einzelunterricht und die Privatschulen"
 short: "Privatbeschulungsverordnung, PSchuV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.1.6"
-version_date: "2023-01-01"
+version_date: "2026-08-01"
 type: "Verordnung"
 adopted: "2022-11-22"
 in_force_since: "2023-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Privatbeschulungsverordnung, PSchuV)
 
-Vom 22.11.2022 (Stand 01.01.2023)
+Vom 22.11.2022 (Stand 01.08.2026)
 
 Der Regierungsrat,
 
@@ -72,7 +72,7 @@ erlässt:
 
 <sup>1</sup> Schülerinnen und Schüler, die eine Privatschule besuchen oder privat unterrichtet werden, können an ihrem Wohnort Logopädie und Psychomotorik einschliesslich der dafür notwendigen Abklärungen besuchen.
 
-<sup>2</sup> Die Schulkommission entscheidet über Art und Umfang dieser Leistungen.
+<sup>2</sup> Die Hauptschulleitung entscheidet über Art und Umfang dieser Leistungen.
 
 <sup>3</sup> Im Übrigen besteht kein Anspruch auf die ausserhalb des ordentlichen Unterrichts von der öffentlichen Volksschule oder im Rahmen der Sonderschulung im Unterricht zur Verfügung gestellten Leistungen.
 
