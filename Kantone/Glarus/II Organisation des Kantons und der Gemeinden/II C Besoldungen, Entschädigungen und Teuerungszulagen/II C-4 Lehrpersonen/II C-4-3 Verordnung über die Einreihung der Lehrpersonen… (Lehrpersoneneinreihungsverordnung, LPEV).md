@@ -4,7 +4,7 @@ nr: "II C/4/3"
 title: "Verordnung über die Einreihung der Lehrpersonen in die Lohnbänder"
 short: "Lehrpersoneneinreihungsverordnung, LPEV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-C.4.3"
-version_date: "2018-07-01"
+version_date: "2026-08-01"
 type: "Dekret"
 adopted: "2018-06-05"
 in_force_since: "2005-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Lehrpersoneneinreihungsverordnung, LPEV)
 
-Vom 05.06.2018 (Stand 01.07.2018)
+Vom 05.06.2018 (Stand 01.08.2026)
 
 Der Regierungsrat,
 
@@ -94,15 +94,11 @@ erlässt:
 
 <sup>1</sup> Schulische Heilpädagoginnen und Heilpädagogen werden unabhängig von der Stufe ihrer Tätigkeit der Funktion Sekundarlehrpersonen zugeordnet.
 
-### Art. 13 Monofachlehrpersonen der Volksschule <a id="art-13"></a>
-
-<sup>1</sup> Lehrpersonen mit einer Lehrbefähigung für weniger als drei Fächer werden im Bereich der Volksschule der Funktion ihrer Schulstufe zugeordnet.
-
-<sup>2</sup> Ihre Einreihung ins Lohnband wird mit einem Abschlag verknüpft.
+### Art. 13 … <a id="art-13"></a>
 
 ### Art. 14 Schulleitungsfunktionen <a id="art-14"></a>
 
-<sup>1</sup> Eine hauptverantwortliche Schulleitung sowie die weiteren Mitglieder der Schulleitung werden nicht als Lehrpersonen, sondern als Führungsfunktion in die Lohnbänder der Staatsangestellten eingereiht.
+<sup>1</sup> Die Schulleitung und die Prorektorate werden nicht als Lehrpersonen, sondern als Angestellte mit Leitungsfunktionen in die Lohnbänder der Staatsangestellten eingereiht.
 
 ## 3. Übergangsbestimmungen
 
@@ -119,3 +115,5 @@ SBE 2018 13
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 05.06.2018 | 01.07.2018 | Erlass | Erstfassung | SBE 2018 13 |
+| 10.03.2026 | 01.08.2026 | Art. 13 | aufgehoben | SBE 2026 15 |
+| 10.03.2026 | 01.08.2026 | Art. 14 Abs. 1 | geändert | SBE 2026 15 |
