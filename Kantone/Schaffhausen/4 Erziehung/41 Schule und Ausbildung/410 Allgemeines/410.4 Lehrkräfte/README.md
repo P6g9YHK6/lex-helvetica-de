@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [410.401](410.401%20Verordnung%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20der%20Lehrpersonen%20an%20den%20%C3%B6ffentlichen%20Schulen%20%28Lehrerverordnung%29.md) | Verordnung über die Arbeitsverhältnisse der Lehrpersonen an den öffentlichen Schulen | Lehrerverordnung | 2005-11-01 | 2025-02-01 |
+| [410.401](410.401%20Verordnung%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20der%20Lehrpersonen%20an%20den%20%C3%B6ffentlichen%20Schulen%20%28Lehrerverordnung%29.md) | Verordnung über die Arbeitsverhältnisse der Lehrpersonen an den öffentlichen Schulen | Lehrerverordnung | 2005-11-01 | 2026-08-01 ([SH 2026-23](https://rechtsbuch.sh.ch/api/de/change_documents/file_dictionaries/105/pdf_file)) |
 | [410.403](410.403%20Verordnung%20des%20Erziehungsrates%20%C3%BCber%20die%20Berufseinf%C3%BChrung%20der%20Lehrpersonen%E2%80%A6%20%28Berufseinf%C3%BChrungsverordnung%29.md) | Verordnung des Erziehungsrates über die Berufseinführung der Lehrpersonen der Primar- und Sekundarstufe I | Berufseinführungsverordnung | 2004-02-01 | 2004-02-01 |
 | [410.404](410.404%20Verordnung%20des%20Erziehungsrates%20%C3%BCber%20die%20Zusatzausbildung%20von%20Primarlehrpersonen%20zu%20Lehrpersonen%E2%80%A6.md) | Verordnung des Erziehungsrates über die Zusatzausbildung von Primarlehrpersonen zu Lehrpersonen der Sekundarstufe I |  | 2005-11-11 | 2021-01-01 |
 | [410.407](410.407%20Verordnung%20%C3%BCber%20die%20Intensivweiterbildung%20der%20Lehrpersonen.md) | Verordnung über die Intensivweiterbildung der Lehrpersonen |  | 2005-11-01 | 2021-08-01 |
