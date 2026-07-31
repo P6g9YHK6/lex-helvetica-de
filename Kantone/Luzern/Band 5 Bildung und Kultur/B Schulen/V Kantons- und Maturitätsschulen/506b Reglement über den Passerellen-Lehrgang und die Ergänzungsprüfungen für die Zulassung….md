@@ -3,7 +3,7 @@ canton: "LU"
 nr: "506b"
 title: "Reglement über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen"
 link: "https://srl.lu.ch/app/de/texts_of_law/506b"
-version_date: "2023-08-01"
+version_date: "2026-08-01"
 type: "Reglement"
 adopted: "2004-11-16"
 in_force_since: "2004-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen
 
-vom 16.11.2004 (Stand 01.08.2023)
+vom 16.11.2004 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -101,7 +101,9 @@ beschliesst:
 
 ### § 11 <a id="art-11"></a>
 
-<sup>1</sup> Zu den Ergänzungsprüfungen an der Maturitätsschule für Erwachsene werden Studierende zugelassen, welche den ganzen Lehrgang an der Maturitätsschule für Erwachsene absolviert haben.
+<sup>1</sup> Zu den Ergänzungsprüfungen an der Maturitätsschule für Erwachsene werden Studierende zugelassen, die den Lehrgang an der Maturitätsschule für Erwachsene vollständig absolviert haben.
+
+<sup>2</sup> Als vollständig absolviert gilt der Lehrgang, wenn mindestens 80 Prozent des Präsenzunterrichts und 80 Prozent der Unterrichtstunden in den einzelnen Fächern besucht wurden. Die Schulleitung kann in begründeten Fällen Ausnahmen bewilligen.
 
 ## 5 Kosten und Rechtsmittel
 
