@@ -4,7 +4,7 @@ nr: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/600a"
-version_date: "2025-12-31"
+version_date: "2026-08-01"
 type: "Verordnung"
 adopted: "2010-12-17"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FLV)
 
-vom 17.12.2010 (Stand 31.12.2025)
+vom 17.12.2010 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -316,7 +316,8 @@ beschliesst:
 - 1. die Luzerner Pensionskasse,
 - 2. die Hochschule Luzern,
 - 3. die Luzerner Kantonalbank AG,
-- 4. die Luzerner Kantonsspital AG.
+- 4. die Luzerner Kantonsspital AG,
+- 5. die Immobilien Campus Luzern-Horw AG.
 
 #### § 27b Intensität der Steuerung <a id="art-27b"></a>
 
@@ -683,8 +684,8 @@ G 2010 371
 
 ## Anhänge
 
-- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/5308)
-- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/5309)
+- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/6875)
+- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/6876)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -755,3 +756,5 @@ G 2010 371
 | 18.03.2025 | 31.12.2025 | § 52 Abs. 2, d. | geändert | G 2025-028 |
 | 18.03.2025 | 31.12.2025 | § 52 Abs. 3 | geändert | G 2025-028 |
 | 18.03.2025 | 31.12.2025 | § 59 | eingefügt | G 2025-028 |
+| 30.06.2026 | 01.08.2026 | § 27a Abs. 3, 4. | geändert | 2026-040 |
+| 30.06.2026 | 01.08.2026 | § 27a Abs. 3, 5. | eingefügt | 2026-040 |
