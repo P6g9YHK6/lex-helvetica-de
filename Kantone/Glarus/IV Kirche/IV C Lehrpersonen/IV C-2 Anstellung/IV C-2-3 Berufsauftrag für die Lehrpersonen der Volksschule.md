@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV C/2/3"
 title: "Berufsauftrag für die Lehrpersonen der Volksschule"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-C.2.3"
-version_date: "2011-08-01"
+version_date: "2026-08-01"
 type: "Anderes"
 adopted: "2011-06-30"
 in_force_since: "2002-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Berufsauftrag für die Lehrpersonen der Volksschule
 
-Vom 30.06.2011 (Stand 01.08.2011)
+Vom 30.06.2011 (Stand 01.08.2026)
 
 Das Departement,
 
@@ -24,7 +24,9 @@ erlässt:[^preamble-1]
 
 ## Art. 1 Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Der Berufsauftrag umschreibt die Tätigkeitsbereiche für Lehrpersonen des Kindergartens, der Primarstufe und der Sekundarstufe I der Volksschule, der Sonderschulen sowie der Sportschule.
+<sup>1</sup> Der Berufsauftrag umschreibt die Tätigkeitsbereiche für Lehrpersonen des Kindergartens, der Primarstufe und der Sekundarstufe I sowie der Sonderschulen. Für die Lehrpersonen der Unterstufe und des ersten Teils der Mittelstufe des Gymnasiums sowie der Sportschule gilt der Berufsauftrag für die Lehrpersonen ab der Sekundarstufe II und des Brückenangebotes[^art_1-1].
+
+[^art_1-1]: GS [IV C/2/5](https://gesetze.gl.ch/data/IV-C.2.5/de)
 
 ## Art. 2 Zweck <a id="art-2"></a>
 
@@ -32,11 +34,11 @@ erlässt:[^preamble-1]
 
 <sup>2</sup> Der Berufsauftrag unterstützt die Lehrpersonen in der Strukturierung ihres Arbeitsalltages und ihrer Jahresarbeitszeit.
 
-<sup>3</sup> Er ist ein wichtiges Führungsinstrument für die Schulleitungen und die Schulkommission.
+<sup>3</sup> Der Berufsauftrag ist ein wichtiges Führungsinstrument für die Hauptschulleitungen und die Schulleitungen.
 
 ## Art. 3 Auftrag <a id="art-3"></a>
 
-<sup>1</sup> Der Berufsauftrag basiert auf den im Bildungsgesetz aufgeführten Bildungszielen, Rechten und Pflichten der Lehrpersonen, der Weiterbildung und der Gesamtarbeitszeit.
+<sup>1</sup> Der Berufsauftrag basiert auf den im Bildungsgesetz aufgeführten Bildungszielen, Rechten und Pflichten der Lehrpersonen, der Weiterbildung und der Jahresarbeitszeit.
 
 <sup>2</sup> Bei der Erfüllung des Berufsauftrages sind alle Lehrpersonen verpflichtet:
 
@@ -55,7 +57,7 @@ erlässt:[^preamble-1]
 
 <sup>2</sup> Mit der Orientierungshilfe «Berufsauftrag und Arbeitszeitmodell für die Lehrpersonen der Volksschule» erläutert das Departement die Vielfalt und Komplexität der beruflichen Aufgaben der Lehrpersonen.
 
-## Art. 5 Gesamtarbeitszeit <a id="art-5"></a>
+## Art. 5 Jahresarbeitszeit <a id="art-5"></a>
 
 <sup>1</sup> Die Jahresarbeitszeit der Lehrpersonen richtet sich nach den personalrechtlichen Vorgaben der Anstellungsinstanz.
 
@@ -71,9 +73,11 @@ erlässt:[^preamble-1]
 
 ## Art. 6 Unterrichtszeit <a id="art-6"></a>
 
-<sup>1</sup> Die Unterrichtszeit beträgt gemäss Artikel 5 der Volksschulverordnung 30 Lektionen und teilt sich grundsätzlich in 28 Unterrichts- und zwei Präsenzlektionen auf.
+<sup>1</sup> Die Unterrichtszeit beträgt vorbehältlich Abweichungen gemäss Absatz 2 28 Lektionen.
 
-<sup>2</sup> Die Gemeinde legt allfällige Abweichungen insbesondere für Lehrpersonengruppen fest (z.B. Schulische Heilpädagogik, Kindergarten, Klassenlehrer) und regelt den Umgang mit den Präsenzlektionen.
+<sup>2</sup> Die Gemeinde legt Abweichungen für Klassenlehrpersonen und allfällige weitere Funktionen fest.
+
+<sup>3</sup> Bei Klassenlehrpersonen beträgt die Abweichung mindestens zwei Lektionen.
 
 ## Art. 7 Inkrafttreten <a id="art-7"></a>
 
