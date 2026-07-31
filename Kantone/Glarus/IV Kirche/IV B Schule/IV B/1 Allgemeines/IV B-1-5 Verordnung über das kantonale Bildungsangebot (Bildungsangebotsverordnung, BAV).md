@@ -4,7 +4,7 @@ nr: "IV B/1/5"
 title: "Verordnung über das kantonale Bildungsangebot"
 short: "Bildungsangebotsverordnung, BAV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.1.5"
-version_date: "2019-08-01"
+version_date: "2026-08-01"
 type: "Verordnung"
 adopted: "2019-06-18"
 in_force_since: "2019-08-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (Bildungsangebotsverordnung, BAV)
 
-Vom 18.06.2019 (Stand 01.08.2019)
+Vom 18.06.2019 (Stand 01.08.2026)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 30 des Regierungs- und Verwaltungsorganisationsgesetzes[^preamble-1], Artikel 22a Absatz 4 des Bildungsgesetzes[^preamble-2], Artikel 6 Absatz 1 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung[^preamble-3] und Artikel 3 der Berufsbildungsverordnung[^preamble-4]
+gestützt auf Artikel 30 des Regierungs- und Verwaltungsorganisationsgesetzes[^preamble-1], Artikel 22a Absatz 4 des Bildungsgesetzes[^preamble-2], Artikel 6 Absatz 1 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung[^preamble-3] und Artikel 3 der Berufsbildungsverordnung[^preamble-4],
 
 erlässt:
 
@@ -42,17 +42,7 @@ erlässt:
 
 <sup>1</sup> Die Berufsbildungskommission und die Aufsichtsgremien der Schulen können zum ausserordentlichen Besuch von Bildungsgängen Regelungen erlassen, namentlich zum Zugang, zum Umfang der Teilnahme und zur allfälligen Tragung von Kosten.
 
-#### Art. 3 Disziplinarrecht <a id="art-3"></a>
-
-<sup>1</sup> Für den Erlass der Disziplinarordnung sind die Aufsichtsgremien zuständig.
-
-<sup>2</sup> Als Mittel zur Ahndung von disziplinarischen Verstössen dienen in einfachen Fällen Ermahnung, Verweis, Geldbusse oder der vorübergehende Ausschluss vom Unterricht sowie die Wegweisung von einer Prüfung.
-
-<sup>3</sup> In schweren Fällen kann, je nach Typ des Bildungsgangs, auch die Auflösung des Ausbildungsverhältnisses als Sanktion vorgesehen werden.
-
-#### Art. 4 Kostenbeteiligung gemäss Artikel 11 Absatz 3 des Bildungsgesetzes <a id="art-4"></a>
-
-<sup>1</sup> Die Aufsichtsgremien bestimmen über die Einzelheiten der Kostentragung für ihre Schule.
+#### Art. 3–4 … <a id="art-3"></a>
 
 #### Art. 5 Mitwirkung der Lernenden <a id="art-5"></a>
 
@@ -84,11 +74,13 @@ erlässt:
 
 #### Art. 9 Aufgaben der Schulleitung <a id="art-9"></a>
 
-<sup>1</sup> Die Schulleitung ist neben den Aufgaben gemäss Artikel 3 der Schulorganisationsverordnung (SOV)[^art_9-1] zuständig für:
+<sup>1</sup> Die Schulleitung ist neben den Aufgaben gemäss Artikel 3 der Schulorganisationsverordnung (SOV)[^art_9-1] insbesondere zuständig für:
 
 - a. Entscheide gegenüber Lernenden und Studierenden;
 - b. den Einsatz der Lehrpersonen;
-- c. die befristete Anstellung von Lehrpersonen.
+- c. die befristete Anstellung von Lehrpersonen;
+- d. die Zuweisung von Aufgaben an den Konvent der Lehrpersonen;
+- e. die Festlegung von internen Zuständigkeiten der Prorektorate.
 
 [^art_9-1]: GS [IV B/1/4](https://gesetze.gl.ch/data/IV-B.1.4/de)
 
@@ -100,7 +92,7 @@ erlässt:
 
 <sup>3</sup> Er wählt eine Vertretung der Lehrerschaft, die mit beratender Stimme an den Sitzungen des Aufsichtsgremiums teilnimmt.
 
-<sup>4</sup> Das zuständige Aufsichtsgremium kann dem Konvent weitere Aufgaben zuweisen.
+<sup>4</sup> …
 
 ### 2.4. Ergänzende personalrechtliche Bestimmungen für Lehrpersonen
 
@@ -109,17 +101,15 @@ erlässt:
 <sup>1</sup> Das Vollzeitpensum für Lehrpersonen beträgt in Lektionen zu 45 Minuten:
 
 - a. am Gymnasium und der Fachmittelschule: · 23 Lektionen;
-- b. an den Berufsfachschulen: · 26 Lektionen.
+- b. an den Berufsfachschulen: · 26 Lektionen;
+- c. an den Brücken- und Integrationsangeboten: · 28 Lektionen;
+- d. an der Sportschule: · 28 Lektionen.
 
-<sup>2</sup> An der Sportschule sowie bei Brücken- und Integrationsangeboten gelten die Bestimmungen für die Volksschule sinngemäss.
+<sup>2</sup> …
 
-<sup>3</sup> Die Schulleitung entscheidet über die Entlastung der Lehrpersonen mit Zusatzaufgaben.
+<sup>3</sup> Die Schulleitung legt allfällige Abweichungen der Lektionenzahl für Lehrpersonen mit Zusatzaufgaben fest.
 
-#### Art. 12 Altersentlastung <a id="art-12"></a>
-
-<sup>1</sup> Lehrpersonen werden ab dem 60. Altersjahr mit zwei Lektionen entlastet, wenn ihr Pensum mindestens zwei Drittel des Vollzeitpensums umfasst.
-
-<sup>2</sup> Bei einem Pensum von mindestens einem Drittel des Vollumfangs wird mit einer Lektion entlastet.
+#### Art. 12 … <a id="art-12"></a>
 
 ### 2.5. Bestimmungen zur Aufsicht
 
@@ -137,9 +127,7 @@ erlässt:
 
 <sup>2</sup> Der Kantonsschulrat kann einen Beirat aus Vertretungen der involvierten Sportverbände einsetzen.
 
-<sup>3</sup> Für die Sportschule wird eine eigene Rechnung geführt.
-
-<sup>4</sup> Die Rechnung wird jährlich durch die Finanzkontrolle revidiert, welche jeweils zuhanden des Departements einen Revisionsbericht erstellt.
+<sup>3–4</sup> …
 
 #### Art. 15 Betrieb der Sportschule <a id="art-15"></a>
 
