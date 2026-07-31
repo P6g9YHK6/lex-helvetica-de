@@ -4,7 +4,7 @@ nr: "IV E/1/1"
 title: "Gesetz über die Ausbildungs- und Schulgeldbeiträge"
 short: "Stipendiengesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-E.1.1"
-version_date: "2012-08-01"
+version_date: "2026-08-01"
 type: "Gesetz"
 adopted: "2012-05-06"
 in_force_since: "2012-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Stipendiengesetz)
 
-Vom 06.05.2012 (Stand 01.08.2012)
+Vom 06.05.2012 (Stand 01.08.2026)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -108,10 +108,13 @@ Vom 06.05.2012 (Stand 01.08.2012)
 
 <sup>1</sup> Der Maximalbetrag für ein Jahresstipendium beträgt:
 
-- a. für eine in Ausbildung stehende Person 16 000 Franken;
-- b. für Personen, die für den Unterhalt von Kindern aufkommen müssen, erhöht sich der Maximalbetrag um 5000 Franken pro Kind.
+- a. für eine in Ausbildung stehende Person 17 000 Franken[^art_12-1];
+- b. für Personen, die für den Unterhalt von Kindern aufkommen müssen, erhöht sich der Maximalbetrag um 5300 Franken pro Kind[^art_12-2].
 
 <sup>2</sup> Für Schul- und Studiengelder werden bei der Berechnung der Stipendien maximal 1500 Franken pro Jahr angerechnet. Der Regierungsrat kann höhere Schul- und Studiengelder berücksichtigen und bestimmen, dass sich der Maximalbetrag für ein Jahresstipendium im Umfang der entsprechenden Differenz erhöht.
+
+[^art_12-1]: Betrag geändert gemäss Artikel 38a Absatz 2 Buchstabe a der Stipendienverordnung (SBE 2026 24)
+[^art_12-2]: Betrag geändert gemäss Artikel 38a Absatz 2 Buchstabe b der Stipendienverordnung (SBE 2026 24)
 
 ### Art. 13 Rückerstattung <a id="art-13"></a>
 
@@ -233,3 +236,5 @@ SBE XII/4 236
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 06.05.2012 | 01.08.2012 | Erlass | Erstfassung | SBE XII/4 236 |
+| 23.06.2026 | 01.08.2026 | Art. 12 Abs. 1, a. | geändert | SBE 2026 25 |
+| 23.06.2026 | 01.08.2026 | Art. 12 Abs. 1, b. | geändert | SBE 2026 25 |
