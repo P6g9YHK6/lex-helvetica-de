@@ -4,7 +4,7 @@ nr: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 short: "Lohnverordnung, LohnV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-C.1.1"
-version_date: "2026-06-01"
+version_date: "2026-08-01"
 type: "Dekret"
 adopted: "2017-06-28"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Lohnverordnung, LohnV)
 
-Vom 28.06.2017 (Stand 01.06.2026)
+Vom 28.06.2017 (Stand 01.08.2026)
 
 Der Landrat,
 
@@ -50,7 +50,7 @@ erlässt:
 
 <sup>2</sup> Als Angestellte des Kantons gemäss Absatz 1 Buchstabe a gelten die nach Personalgesetz angestellten Personen der Verwaltung, der Gerichte sowie der öffentlich-rechtlichen kantonalen Anstalten und Körperschaften, soweit nicht besondere Bestimmungen etwas anderes vorsehen.
 
-<sup>3</sup> Die Gemeinden sind berechtigt, die Ansprüche ihrer Lehrpersonen auf Prämien, Zulagen, Inkonvenienzentschädigungen sowie Leistungen im Todesfall abweichend festzusetzen. Die entsprechenden Bestimmungen dieser Verordnung sind soweit anwendbar, als die Gemeinden keine eigenen Bestimmungen erlassen.
+<sup>3</sup> Für die Lehrpersonen der Gemeinden gelten die Artikel 5, 10 und 11 dieser Verordnung. Im Übrigen gilt das Arbeitsrecht der Anstellungsinstanz.
 
 ### 1.2. Lohnpolitik
 
@@ -512,3 +512,4 @@ SBE 2018 14
 | 22.11.2023 | 01.01.2024 | Art. 32 Abs. 1 | geändert | SBE 2023 41 |
 | 23.04.2025 | 01.06.2025 | Art. 25 Abs. 1 | geändert | SBE 2025 13 |
 | 23.04.2025 | 01.06.2026 | Art. 25 Abs. 1 | geändert | SBE 2025 13 |
+| 25.02.2026 | 01.08.2026 | Art. 2 Abs. 3 | geändert | SBE 2026 11 |
