@@ -4,7 +4,7 @@ nr: "IV B/4/6"
 title: "Reglement über den Bildungsgang Sportschule der Kantonsschule Glarus"
 short: "Sportschulreglement, RSpSch"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.4.6"
-version_date: "2020-08-01"
+version_date: "2026-08-01"
 type: "Reglement"
 adopted: "2020-06-12"
 in_force_since: "2020-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sportschulreglement, RSpSch)
 
-Vom 12.06.2020 (Stand 01.08.2020)
+Vom 12.06.2020 (Stand 01.08.2026)
 
 Der Kantonsschulrat,
 
@@ -64,26 +64,9 @@ erlässt:
 
 <sup>2</sup> Der Übertritt aus der Sportschule an eine Regelschule kann auf Quartalsbeginn erfolgen.
 
-## 3. Disziplinarrecht
+## 3.
 
-### Art. 7 Disziplinarmassnahmen <a id="art-7"></a>
-
-<sup>1</sup> Verstösse gegen Vorschriften der Schule können insbesondere durch folgende Massnahmen geahndet werden:
-
-- a. Arbeit im Dienste der Schule;
-- b. Nachsitzen;
-- c. Ermahnung oder Verweis durch die Schulleitung;
-- d. vorübergehender Ausschluss vom Unterricht.
-
-### Art. 8 Ausschluss <a id="art-8"></a>
-
-<sup>1</sup> Nach erfolgter schriftlicher Verwarnung kann die Schulleitung Lernende aus disziplinarischen Gründen, aufgrund mangelnder Leistungsbereitschaft, bei Nachweis der unerlaubten Einnahme von Suchtmitteln oder bei ausstehendem Elternbeitrag von der Schule weisen.
-
-<sup>2</sup> Bei schweren Verfehlungen können Lernende ohne vorgängige Verwarnung ausgeschlossen werden.
-
-### Art. 9 Absenzenwesen <a id="art-9"></a>
-
-<sup>1</sup> Das Absenzenwesen richtet sich nach der Weisung der Schulleitung.
+### Art. 7–9 … <a id="art-7"></a> <a id="art-8"></a> <a id="art-9"></a>
 
 ## 4. Promotion
 
@@ -100,3 +83,7 @@ SBE 2020 28
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 12.06.2020 | 01.08.2020 | Erlass | Erstfassung | SBE 2020 28 |
+| 11.06.2026 | 01.08.2026 | Titel 3. | aufgehoben | SBE 2026 34 |
+| 11.06.2026 | 01.08.2026 | Art. 7 | aufgehoben | SBE 2026 34 |
+| 11.06.2026 | 01.08.2026 | Art. 8 | aufgehoben | SBE 2026 34 |
+| 11.06.2026 | 01.08.2026 | Art. 9 | aufgehoben | SBE 2026 34 |
