@@ -16,4 +16,4 @@
 |---|---|---|---|---|
 | [662.100](662.100%20Allgemeines%20Geb%C3%BChrengesetz%20%28Geb%C3%BChrG%29.md) | Allgemeines Gebührengesetz | GebührG | 2024-07-01 | 2024-07-01 ([AG 2024/04-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1777/pdf_file)) |
 | [662.110](662.110%20Geb%C3%BChrendekret%20%28Geb%C3%BChrD%29.md) | Gebührendekret | GebührD | 2024-07-01 | 2024-07-01 |
-| [662.111](662.111%20Geb%C3%BChrenverordnung%20%28Geb%C3%BChrV%29.md) | Gebührenverordnung | GebührV | 2024-07-01 | 2025-09-01 ([AG 2025/05-09](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1879/pdf_file)) |
+| [662.111](662.111%20Geb%C3%BChrenverordnung%20%28Geb%C3%BChrV%29.md) | Gebührenverordnung | GebührV | 2024-07-01 | 2026-08-01 ([AG 2026/05-10](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1947/pdf_file)) |
