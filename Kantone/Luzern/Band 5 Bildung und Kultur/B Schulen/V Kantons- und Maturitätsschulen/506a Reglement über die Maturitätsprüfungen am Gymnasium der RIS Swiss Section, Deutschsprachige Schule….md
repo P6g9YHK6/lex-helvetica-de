@@ -3,7 +3,7 @@ canton: "LU"
 nr: "506a"
 title: "Reglement über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok"
 link: "https://srl.lu.ch/app/de/texts_of_law/506a"
-version_date: "2008-08-01"
+version_date: "2026-08-01"
 type: "Reglement"
 adopted: "2008-04-15"
 in_force_since: "2000-03-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok
 
-vom 15.04.2008 (Stand 01.08.2008)
+vom 15.04.2008 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -26,7 +26,7 @@ beschliesst:
 
 ## § 1 Grundsätze <a id="art-1"></a>
 
-<sup>1</sup> Für die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok, gelten sinngemäss die §§ 1, 2, 4–17, 19–24 und 26 des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 15. April 2008[^art_1-1] (Maturitätsreglement).
+<sup>1</sup> Für die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok, gelten sinngemäss die §§ 1, 2, 4–17, 19–24a und 26 des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 15. April 2008[^art_1-1] (Maturitätsreglement).
 
 <sup>2</sup> In Abweichung von den §§ 7 und 8 des Maturitätsreglementes[^art_1-2] kann als moderne Zweitsprache Französisch, Englisch, Thai oder Mandarin gewählt werden.
 
@@ -65,11 +65,7 @@ beschliesst:
 
 [^art_5-1]: G 2000 124 (SRL Nr. 506a)
 
-## § 6 Übergangsbestimmung <a id="art-6"></a>
-
-<sup>1</sup> Für Studierende, die im Schuljahr 2008/09 eine fünfte oder eine höhere Klasse besuchen, gelten die Bestimmungen des Reglementes über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok, vom 22. Februar 2000[^art_6-1].
-
-[^art_6-1]: G 2000 124 (SRL Nr. 506a)
+## § 6 … <a id="art-6"></a>
 
 ## § 7 Inkrafttreten <a id="art-7"></a>
 
@@ -82,3 +78,5 @@ G 2008 172
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 15.04.2008 | 01.08.2008 | Erlass | Erstfassung | G 2008 172 |
+| 31.03.2026 | 01.08.2026 | § 1 Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 6 | aufgehoben | G 2026-016 |
