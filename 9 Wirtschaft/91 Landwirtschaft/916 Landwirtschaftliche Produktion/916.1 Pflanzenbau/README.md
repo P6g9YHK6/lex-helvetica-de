@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [916.11](916.11%20Ackerbau/) | Ackerbau | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="916.11%20Ackerbau/916.111%20Brotgetreide/">916.111</a> Brotgetreide (1)<br>📂 <a href="916.11%20Ackerbau/916.112%20Anderes%20Getreide%2C%20Futter%20und%20Stroh/">916.112</a> Anderes Getreide, Futter und Stroh (2)<br>📂 <a href="916.11%20Ackerbau/916.116%20Tabak/">916.116</a> Tabak (1)</details> |
+| [916.11](916.11%20Ackerbau/) | Ackerbau | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="916.11%20Ackerbau/916.111%20Brotgetreide/">916.111</a> Brotgetreide (1)<br>📂 <a href="916.11%20Ackerbau/916.112%20Anderes%20Getreide%2C%20Futter%20und%20Stroh/">916.112</a> Anderes Getreide, Futter und Stroh (3)<br>📂 <a href="916.11%20Ackerbau/916.116%20Tabak/">916.116</a> Tabak (1)</details> |
 | [916.12](916.12%20Gartenbau/) | Gartenbau | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="916.12%20Gartenbau/916.121%20Gem%C3%BCse%20und%20Schnittblumen/">916.121</a> Gemüse und Schnittblumen (2)</details> |
 | [916.13](916.13%20Obstbau/) | Obstbau | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="916.13%20Obstbau/916.131.11%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Verwertung%20von%20Obst%20%28Obstverordnung%29.md">916.131.11</a> Verordnung vom 23. Oktober 2013 über Massnahmen zur Verwertung von Obst (Obstverordnung)</details> |
 | [916.14](916.14%20Rebbau/) | Rebbau | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="916.14%20Rebbau/916.140%20Verordnung%20%C3%BCber%20den%20Rebbau%20und%20die%20Einfuhr%20von%20Wein%20%28Weinverordnung%29.md">916.140</a> Verordnung vom 14. November 2007 über den Rebbau und die Einfuhr von Wein (Weinverordnung)<br>📄 <a href="916.14%20Rebbau/916.145.211%20Verordnung%20des%20BLW%20%C3%BCber%20die%20Kontrolle%20von%20Traubenmosten%2C%20Traubens%C3%A4ften%20und%20Weinen%20f%C3%BCr%20die%20Ausfuhr.md">916.145.211</a> Verordnung des BLW vom 1. Februar 2019 über die Kontrolle von Traubenmosten, Traubensäften und Weinen für die Ausfuhr<br>📄 <a href="916.14%20Rebbau/916.148%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20des%20WBF%20zur%20%C3%84nderung%20der%20Beilagen%201%20und%202%20des%20Weinhandelsabkommens%E2%80%A6.md">916.148</a> Verordnung vom 1. September 1982 über die Zuständigkeit des WBF zur Änderung der Beilagen 1 und 2 des Weinhandelsabkommens mit Italien</details> |
