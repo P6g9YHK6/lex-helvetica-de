@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2025-09-23"
+version_date: "2026-08-17"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 23.09.2025)
+vom 04.07.2017 (Stand 17.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -84,6 +84,7 @@ beschliesst:
 | Nottwil | 6. Juni 2024 | 18. August 2025 |
 | Eschenbach | 9. Juni 2024 | 2. September 2025 |
 | Zell | 22. August 2024 | 23. September 2025 |
+| Entlebuch | 24. November 2024 | 17. August 2026 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
@@ -151,3 +152,4 @@ K 2017 1947 | G 2017-084
 | 18.08.2025 | 18.08.2025 | Ziff. 1 Abs. 1, Tabelle, "Nottwil" | eingefügt | G 2025-065 |
 | 02.09.2025 | 02.09.2025 | Ziff. 1 Abs. 1, Tabelle, "Eschenbach" | eingefügt | G 2025-067 |
 | 23.09.2025 | 23.09.2025 | Ziff. 1 Abs. 1, Tabelle, "Zell" | eingefügt | G 2025-071 |
+| 17.08.2026 | 17.08.2026 | Ziff. 1 Abs. 1, Tabelle, "Entlebuch" | eingefügt | 2026-049 |
