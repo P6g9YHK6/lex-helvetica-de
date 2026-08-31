@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [432.210](432.210%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 2005-09-01 | 2022-01-01 ([BE 21-102](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4021/pdf_file)) |
+| [432.210](432.210%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 2005-09-01 | 2026-09-01 ([BE 26-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5081/pdf_file)) |
 | [432.211.1](432.211.1%20Volksschulverordnung%20%28VSV%29.md) | Volksschulverordnung | VSV | 2005-08-01 | 2026-08-01 ([BE 26-045](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5049/pdf_file)) |
 | [432.211.10](432.211.10%20Volksschuldirektionsverordnung%20%28VSDV%29.md) | Volksschuldirektionsverordnung | VSDV | 2022-08-01 | 2024-08-01 ([BE 24-022](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4611/pdf_file)) |
 | [432.211.2](432.211.2%20Tagesschulverordnung%20%28TSV%29.md) | Tagesschulverordnung | TSV | 2008-08-01 | 2026-08-01 ([BE 25-075](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4857/pdf_file)) |
