@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -18,9 +18,11 @@
 | [414.412.1](414.412.1%20Reglement%20zum%20Aufnahme-%20und%20Immatrikulationsverfahren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2025-11-01 |
 | [414.414](414.414%20Rahmenordnung%20zu%20den%20Bachelor-%20und%20Masterstudieng%C3%A4ngen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Rahmenordnung zu den Bachelor- und Masterstudiengängen an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2025-09-01 |
 | [414.416.3](414.416.3%20Verordnung%20%C3%BCber%20die%20Berufseinf%C3%BChrung%20der%20Lehrpersonen%20der%20Volksschule%20%28BLVV%29.md) | Verordnung über die Berufseinführung der Lehrpersonen der Volksschule | BLVV | 2002-10-01 | 2023-08-01 |
-| [414.417](414.417%20Reglement%20%C3%BCber%20die%20Erweiterungsstudien%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Erweiterungsstudien an der Pädagogischen Hochschule Zürich |  | 2006-10-23 | 2021-03-01 |
+| [414.417](414.417%20Reglement%20%C3%BCber%20die%20Erweiterungsstudien%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Erweiterungsstudien an der Pädagogischen Hochschule Zürich |  | 2006-10-23 | 2026-09-01 |
 | [414.418](414.418%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
 | [414.419](414.419%20Rahmenordnung%20zu%20den%20Weiterbildungsangeboten%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Rahmenordnung zu den Weiterbildungsangeboten an der Pädagogischen Hochschule Zürich |  | 2009-04-01 | 2026-07-01 |
+| [414.419.1](414.419.1%20Studienordnung%20f%C3%BCr%20den%20Weiterbildungs-Masterstudiengang-Master%20of%20Advanced%20Studies%20Digital%E2%80%A6.md) | Studienordnung für den Weiterbildungs-Masterstudiengang / Master of Advanced Studies Digital Transformation in Education an der Pädagogischen Hochschule Zürich |  | 2026-09-01 | 2026-09-01 |
+| [414.419.2](414.419.2%20Studienordnung%20f%C3%BCr%20den%20Weiterbildungs-Masterstudiengang-Master%20of%20Advanced%20Studies%20in%20Educational%E2%80%A6.md) | Studienordnung für den Weiterbildungs-Masterstudiengang / Master of Advanced Studies in Educational Leadership an der Pädagogischen Hochschule Zürich |  | 2026-09-01 | 2026-09-01 |
 | [414.422.1](414.422.1%20Reglement%20zum%20Joint%20Degree%20Masterstudiengang%20Fachdidaktik%20Naturwissenschaften%20an%20der%20P%C3%A4dagogischen%E2%80%A6.md) | Reglement zum Joint Degree Masterstudiengang Fachdidaktik Naturwissenschaften an der Pädagogischen Hochschule Zürich, an der Philosophischen Fakultät der Universität Zürich und am Departement Geistes-, Sozial- und Staatswissenschaften der Eidgenössischen Technischen Hochschule Zürich |  | 2011-09-01 | 2026-06-01 |
 | [414.422.2](414.422.2%20Reglement%20%C3%BCber%20den%20Joint%20Degree%20Masterstudiengang%20Fachdidaktik%20Schulsprache%20Deutsch%E2%80%A6.md) | Reglement über den Joint Degree Masterstudiengang Fachdidaktik Schulsprache Deutsch an der Pädagogischen Hochschule Zürich und an der Universität Züric |  | 2012-08-01 | 2025-06-01 |
 | [414.422.3](414.422.3%20Reglement%20zum%20Joint%20Degree%20Masterstudiengang%20Fachdidaktik%20Mathematik%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Reglement zum Joint Degree Masterstudiengang Fachdidaktik Mathematik an der Pädagogischen Hochschule Zürich und am Departement Geistes-, Sozial- und Staatswissenschaften an der Eidgenössischen Technischen Hochschule Zürich |  | 2017-03-01 | 2024-09-01 |
