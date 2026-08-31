@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [164.100](164.100%20Lohngesetz%20%28LG%29.md) | Lohngesetz | LG | 2005-01-01 | 2025-02-13 ([BS RS-BS40-0000000868](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1743/pdf_file)) |
+| [164.100](164.100%20Lohngesetz%20%28LG%29.md) | Lohngesetz | LG | 2005-01-01 | 2026-09-01 ([BS RS-BS10-0000000132](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1969/pdf_file)) |
 | [164.150](164.150%20Verordnung%20%C3%BCber%20die%20Einreihung%20von%20Stellen%20sowie%20die%20Einstufung%E2%80%A6%20%28Einreihungsverordnung%2C%20EVO%29.md) | Verordnung über die Einreihung von Stellen sowie die Einstufung von Mitarbeitenden des Kantons Basel-Stadt | Einreihungsverordnung, EVO | 2001-01-01 | 2025-01-01 ([BS RS-BS45-0000000949](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1627/pdf_file)) |
 | [164.160](164.160%20Verordnung%20%C3%BCber%20die%20Beschleunigung%20und%20die%20Verz%C3%B6gerung%20des%20Stufenaufstiegs%20gem%C3%A4ss%20%C2%A7%2010%E2%80%A6.md) | Verordnung über die Beschleunigung und die Verzögerung des Stufenaufstiegs gemäss § 10 des Lohngesetzes |  | 2000-11-19 | 2009-09-20 |
 | [164.170](164.170%20Verordnung%20betreffend%20ad%20personam-Einreihung%20und%20ad%20personam-Einstufung%20%28ad%20personam-Verordnung%29.md) | Verordnung betreffend ad personam-Einreihung und ad personam-Einstufung | ad personam-Verordnung | 2001-12-23 | 2009-09-20 |
