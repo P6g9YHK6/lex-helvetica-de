@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [222.100](222.100%20Exmissionsverordnung%20%28ExmV%29.md) | Exmissionsverordnung | ExmV | 2019-01-01 | 2020-11-01 ([BE 20-088](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3685/pdf_file)) |
+| [222.100](222.100%20Exmissionsverordnung%20%28ExmV%29.md) | Exmissionsverordnung | ExmV | 2019-01-01 | 2026-09-01 ([BE 26-047](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5083/pdf_file)) |
