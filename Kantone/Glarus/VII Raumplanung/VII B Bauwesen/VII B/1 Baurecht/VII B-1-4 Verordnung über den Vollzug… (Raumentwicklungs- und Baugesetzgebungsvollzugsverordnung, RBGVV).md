@@ -4,7 +4,7 @@ nr: "VII B/1/4"
 title: "Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung"
 short: "Raumentwicklungs- und Baugesetzgebungsvollzugsverordnung, RBGVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.4"
-version_date: "2018-07-01"
+version_date: "2026-09-01"
 type: "Verordnung"
 adopted: "2011-06-07"
 in_force_since: "1989-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Raumentwicklungs- und Baugesetzgebungsvollzugsverordnung, RBGVV)
 
-Vom 07.06.2011 (Stand 01.07.2018)
+Vom 07.06.2011 (Stand 01.09.2026)
 
 Der Regierungsrat,
 
@@ -43,9 +43,9 @@ verordnet:
 
 <sup>1</sup> Zuständig für die Zustimmung bei Bauvorhaben ausserhalb Bauzonen gemäss den Artikeln 62 und 67 Absatz 2 RBG ist das Departement.
 
-### Art. 4 Waldabstand und Gewässerabstand <a id="art-4"></a>
+### Art. 4 Waldabstand, Gewässerabstand und Gewässerraum <a id="art-4"></a>
 
-<sup>1</sup> Zuständig für die Genehmigung von Baulinien betreffend besonderer Wald- und Gewässerabstände gemäss den Artikeln 53 Absatz 2 und 54 Absatz 3 RBG und für die Zustimmung für Ausnahmen zum Waldabstand gemäss Artikel 60 Absatz 3 RBG sowie für die Zustimmung für Bauten und Anlagen im Gewässerraum nach Artikel 54 Absatz 3 RBG ist das Departement.
+<sup>1</sup> Zuständig für die Genehmigung von Baulinien betreffend besonderer Wald- und Gewässerabstände gemäss den Artikeln 53 Absatz 2 und 54 Absatz 3 RBG und für die Zustimmung für Ausnahmen gemäss Artikel 60 Absatz 3 RBG vom Waldabstand (Art. 53 RBG) und vom Gewässerabstand (Art. 54 Abs. 2 RBG) sowie für die Zustimmung für Bauten und Anlagen im Gewässerraum ist das Departement.
 
 ## 2. Baugesuchsunterlagen
 
@@ -81,9 +81,17 @@ verordnet:
 
 <sup>1</sup> Für Bauten und Anlagen ausserhalb der Bauzonen ist der Nachweis zu erbringen, dass am gewählten Standort keine Naturgefahren zu erwarten sind oder dass solche durch geeignete bauliche Massnahmen abgewendet werden können.
 
-### Art. 9 Anzahl und Form der Unterlagen <a id="art-9"></a>
+### Art. 8a Elektronische Einreichung der Baugesuche <a id="art-8a"></a>
 
-<sup>1</sup> Alle Unterlagen sind grundsätzlich dreifach einzureichen, wobei je ein Exemplar der Unterlagen mit dem Entscheid über die Baubewilligung dem Bauherrn zurückgegeben wird.
+<sup>1</sup> Baugesuche sind mit sämtlichen Unterlagen und dem Unterschriftenblatt elektronisch über die Zustellplattform einzureichen.
+
+<sup>2</sup> Das Unterschriftenblatt ist vom Bauherrn entweder handschriftlich oder mittels qualifizierter elektronischer Signatur zu unterzeichnen. Ein handschriftlich unterzeichnetes Unterschriftenblatt kann eingescannt und über die Zustellplattform hochgeladen oder der zuständigen kommunalen Baubewilligungsbehörde in Papierform eingereicht werden.
+
+<sup>3</sup> Bei elektronischer Einreichung des Baugesuchs wird der Entscheid elektronisch über die Zustellplattform zugestellt.
+
+### Art. 9 Physische Einreichung der Baugesuche <a id="art-9"></a>
+
+<sup>1</sup> Alternativ kann ein Baugesuch in dreifacher Papierform eingereicht werden, wobei je ein Exemplar der Unterlagen mit dem Entscheid über die Baubewilligung dem Bauherrn zurückgegeben wird.
 
 <sup>2</sup> Die Einforderung von mehr als drei Exemplaren der Unterlagen aufgrund spezieller Vorschriften oder von Vorschriften der Gemeinden bleibt vorbehalten.
 
