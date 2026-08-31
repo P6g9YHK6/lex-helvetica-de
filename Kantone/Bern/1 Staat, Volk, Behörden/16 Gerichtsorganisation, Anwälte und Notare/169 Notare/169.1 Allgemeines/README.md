@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [169.11](169.11%20Notariatsgesetz%20%28NG%29.md) | Notariatsgesetz | NG | 2006-07-01 | 2021-06-01 ([BE 21-038](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3873/pdf_file)) |
+| [169.11](169.11%20Notariatsgesetz%20%28NG%29.md) | Notariatsgesetz | NG | 2006-07-01 | 2026-09-01 ([BE 26-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5081/pdf_file)) |
 | [169.112](169.112%20Notariatsverordnung%20%28NV%29.md) | Notariatsverordnung | NV | 2006-07-01 | 2025-02-01 ([BE 25-002](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4713/pdf_file)) |

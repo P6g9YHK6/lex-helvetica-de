@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [721.0](721.0%20Baugesetz.md) | Baugesetz | BauG | 2006-07-01 | 2023-04-01 ([BE 23-015](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4353/pdf_file)) |
+| [721.0](721.0%20Baugesetz.md) | Baugesetz | BauG | 2006-07-01 | 2026-09-01 ([BE 26-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5081/pdf_file)) |
 | [721.1](721.1%20Bauverordnung.md) | Bauverordnung | BauV | 2006-01-01 | 2024-05-01 ([BE 24-016](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4597/pdf_file)) |
 | [721.2](721.2%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28IVHB%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe und Messweisen (IVHB) |  | 2008-03-12 | 2015-05-01 ([BE 17-021](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3009/pdf_file)) |
 | [721.3](721.3%20Verordnung%20%C3%BCber%20die%20Begriffe%20und%20Messweisen%20im%20Bauwesen%20%28BMBV%29.md) | Verordnung über die Begriffe und Messweisen im Bauwesen | BMBV | 2011-08-01 | 2024-01-01 ([BE 23-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4419/pdf_file)) |
