@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [817.11](817.11%20Spitalgesetz%20%28SpiG%29.md) | Spitalgesetz | SpiG | 1974-07-01 | 2024-07-01 ([SO GS 2024, 13](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1593/pdf_file)) |
+| [817.11](817.11%20Spitalgesetz%20%28SpiG%29.md) | Spitalgesetz | SpiG | 1974-07-01 | 2026-09-01 ([SO GS 2026, 16](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1713/pdf_file)) |
 | [817.116](817.116%20Verordnung%20%C3%BCber%20die%20Spitalliste%20%28SpiVO%29.md) | Verordnung über die Spitalliste | SpiVO | 2012-01-01 | 2026-04-01 ([SO GS 2026, 1](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1694/pdf_file)) |
