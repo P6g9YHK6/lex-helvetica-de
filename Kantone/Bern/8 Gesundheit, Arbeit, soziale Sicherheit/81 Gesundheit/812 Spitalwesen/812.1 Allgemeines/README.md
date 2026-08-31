@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [812.11](812.11%20Spitalversorgungsgesetz%20%28SpVG%29.md) | Spitalversorgungsgesetz | SpVG | 2007-01-01 | 2023-01-01 ([BE 22-072](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4235/pdf_file)) |
+| [812.11](812.11%20Spitalversorgungsgesetz%20%28SpVG%29.md) | Spitalversorgungsgesetz | SpVG | 2007-01-01 | 2026-09-01 ([BE 26-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5081/pdf_file)) |
 | [812.112](812.112%20Spitalversorgungsverordnung%20%28SpVV%29.md) | Spitalversorgungsverordnung | SpVV | 2006-01-01 | 2025-07-01 ([BE 24-060](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4693/pdf_file)) |
 | [812.113](812.113%20Direktionsverordnung%20%C3%BCber%20die%20Spitalversorgung%20%28SpVDV%29.md) | Direktionsverordnung über die Spitalversorgung | SpVDV | 2022-01-01 | 2026-01-01 ([BE 25-117](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4983/pdf_file)) |
 | [812.12](812.12%20Grossratsbeschluss%20betreffend%20den%20Beitritt%E2%80%A6%20%28Weiterbildungsfinanzierungsvereinbarung%2C%20WFV%29.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen | Weiterbildungsfinanzierungsvereinbarung, WFV | 2018-04-01 | 2018-04-01 ([BE 18-019](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3153/pdf_file)) |
