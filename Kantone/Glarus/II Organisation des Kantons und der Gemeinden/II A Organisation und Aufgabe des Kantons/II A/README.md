@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [II A/3](3%20Regierungsrat/) | Regierungsrat | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="3%20Regierungsrat/II%20A-3-2%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%E2%80%A6%20%28Regierungs-%20und%20Verwaltungsorganisationsgesetz%3B%20RVOG%29.md">II A/3/2</a> Gesetz über die Organisation des Regierungsrates und der Verwaltung<br>📄 <a href="3%20Regierungsrat/II%20A-3-3%20Verordnung%20%C3%BCber%20die%20Organisation%E2%80%A6%20%28Regierungs-%20und%20Verwaltungsorganisationsverordnung%3B%20RVOV%29.md">II A/3/3</a> Verordnung über die Organisation des Regierungsrates und der Verwaltung</details> |
 | [II A/5](5%20Kommissionen/) | Kommissionen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="5%20Kommissionen/II%20A-5-1%20Gesetz%20%C3%BCber%20die%20kantonale%20Schatzungskommission.md">II A/5/1</a> Gesetz über die kantonale Schatzungskommission</details> |
 | [II A/6](6%20Angestellte%20des%20Kantons/) | Angestellte des Kantons | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="6%20Angestellte%20des%20Kantons/II%20A-6-1%20Gesetz%20%C3%BCber%20das%20Personalwesen%20%28Personalgesetz%2C%20PG%29.md">II A/6/1</a> Gesetz über das Personalwesen<br>📄 <a href="6%20Angestellte%20des%20Kantons/II%20A-6-2%20Personalverordnung%20%28PV%29.md">II A/6/2</a> Personalverordnung</details> |
+| [II A/8](8%20Staatskanzlei/) | Staatskanzlei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="8%20Staatskanzlei/II%20A-8-1%20Reglement%20%C3%BCber%20die%20Nutzung%20des%20Rathausplatzes%20%28Rathausplatzreglement%2C%20RPR%29.md">II A/8/1</a> Reglement über die Nutzung des Rathausplatzes</details> |
