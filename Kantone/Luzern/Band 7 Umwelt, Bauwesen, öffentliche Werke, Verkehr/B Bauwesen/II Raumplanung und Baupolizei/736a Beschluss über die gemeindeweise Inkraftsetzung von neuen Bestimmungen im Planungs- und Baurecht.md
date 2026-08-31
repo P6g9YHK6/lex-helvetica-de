@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2026-08-17"
+version_date: "2026-09-01"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 17.08.2026)
+vom 04.07.2017 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -85,6 +85,7 @@ beschliesst:
 | Eschenbach | 9. Juni 2024 | 2. September 2025 |
 | Zell | 22. August 2024 | 23. September 2025 |
 | Entlebuch | 24. November 2024 | 17. August 2026 |
+| Gisikon | 18. November 2025 | 1. September 2026 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
