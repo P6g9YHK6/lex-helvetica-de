@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [II A](II%20A%20Organisation%20und%20Aufgabe%20des%20Kantons/) | Organisation und Aufgabe des Kantons | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20A%20Organisation%20und%20Aufgabe%20des%20Kantons/II%20A/">II A</a>  (6)</details> |
+| [II A](II%20A%20Organisation%20und%20Aufgabe%20des%20Kantons/) | Organisation und Aufgabe des Kantons | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20A%20Organisation%20und%20Aufgabe%20des%20Kantons/II%20A/">II A</a>  (7)</details> |
 | [II B](II%20B%20Interkantonale%20Zusammenarbeit/) | Interkantonale Zusammenarbeit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20B%20Interkantonale%20Zusammenarbeit/II%20B-1-1%20Beschluss%20%C3%BCber%20den%20Beitritt%20zur%20Rahmenvereinbarung%20f%C3%BCr%20die%20interkantonale%20Zusammenarbeit%E2%80%A6.md">II B/1/1</a> Beschluss über den Beitritt zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich<br>📄 <a href="II%20B%20Interkantonale%20Zusammenarbeit/II%20B-1-2%20Rahmenvereinbarung%20f%C3%BCr%20die%20interkantonale%20Zusammenarbeit%20mit%20Lastenausgleich%20%28Rahmenvereinbarung%20IRV%29.md">II B/1/2</a> Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich</details> |
 | [II C](II%20C%20Besoldungen%2C%20Entsch%C3%A4digungen%20und%20Teuerungszulagen/) | Besoldungen, Entschädigungen und Teuerungszulagen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20C%20Besoldungen%2C%20Entsch%C3%A4digungen%20und%20Teuerungszulagen/II%20C/">II C</a>  (2)</details> |
 | [II D](II%20D%20Beh%C3%B6rden-%2C%20Personal-%20und%20Pfarrerversicherung/) | Behörden-, Personal- und Pfarrerversicherung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20D%20Beh%C3%B6rden-%2C%20Personal-%20und%20Pfarrerversicherung/II%20D/">II D</a>  (4)</details> |
