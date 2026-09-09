@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [701.1](701.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung%20%28kRPG%29.md) | Ausführungsgesetz zum Bundesgesetz über die Raumplanung | kRPG | 1999-06-01 | 2026-01-01 ([VS RO/AGS 2025-118](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2936/pdf_file)) |
+| [701.1](701.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung%20%28kRPG%29.md) | Ausführungsgesetz zum Bundesgesetz über die Raumplanung | kRPG | 1999-06-01 | 2026-09-10 ([VS RO/AGS 2026-116](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/3224/pdf_file)) |
 | [701.102](701.102%20Beschluss%20%C3%BCber%20die%20Genehmigung%20des%20kantonalen%20Raumentwicklungskonzepts.md) | Beschluss über die Genehmigung des kantonalen Raumentwicklungskonzepts |  | 1992-10-02 | 2015-01-01 |
 | [701.105](701.105%20Reglement%20betreffend%20die%20F%C3%B6rderungsmassnahmen%20und%20die%20Ausgleichsregelung%20in%20Sachen%20Raumplanung.md) | Reglement betreffend die Förderungsmassnahmen und die Ausgleichsregelung in Sachen Raumplanung |  | 2019-04-19 | 2019-04-19 ([VS 2019-036](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/610/pdf_file)) |
 | [701.2](701.2%20Gesetz%20%C3%BCber%20die%20Landumlegung%20und%20die%20Grenzregulierung.md) | Gesetz über die Landumlegung und die Grenzregulierung |  | 1991-06-19 | 2007-07-01 |
