@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [BeE 730.150](BeE%20730.150%20Verzeichnis%20der%20Bebauungspl%C3%A4ne%20der%20Gemeinde%20Bettingen.md) | Verzeichnis der Bebauungspläne der Gemeinde Bettingen |  | 2010-01-15 | 2022-09-05 |
 | [BeE 730.500](BeE%20730.500%20Reglement%20betreffend%20die%20Verwendung%20des%20Ertrages%20aus%20Mehrwertabgaben%20%28Fondsreglement%20Mehrwertabgabe%29.md) | Reglement betreffend die Verwendung des Ertrages aus Mehrwertabgaben | Fondsreglement Mehrwertabgabe | 2006-04-25 | 2023-05-01 ([BS RS-BS60-0000000033](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1430/pdf_file)) |
 | [BeE 731.150](BeE%20731.150%20Verzeichnis%20der%20Bebauungspl%C3%A4ne%20der%20Gemeinde%20Bettingen.md) | Verzeichnis der Bebauungspläne der Gemeinde Bettingen |  | 2022-09-05 | 2026-09-21 |
 | [BeE 731.150.188](BeE%20731.150.188%20Bebauungsplan%20188%20-%20Bettingen%20Bebauungsplan%20Dorf%20%28Gebiet%2C%20BP%20188%29.md) | Bebauungsplan 188: Bettingen Bebauungsplan Dorf (Gebiet) | BP 188 | 2010-01-15 | 2010-01-15 |
