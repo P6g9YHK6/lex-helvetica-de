@@ -1,21 +1,19 @@
 ---
 canton: "LU"
 nr: "855"
-title: "Ruhetags- und Ladenschlussgesetz"
+title: "Gesetz über die Ruhetage und die Öffnungs- und Schliessungszeiten der Verkaufsgeschäfte"
 short: "RLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/855"
-version_date: "2020-05-01"
+version_date: "2026-09-27"
 type: "Gesetz"
 adopted: "1987-11-23"
 in_force_since: "2005-04-01"
 source_format: "lexwork"
 ---
 
-# Ruhetags- und Ladenschlussgesetz
+# Gesetz über die Ruhetage und die Öffnungs- und Schliessungszeiten der Verkaufsgeschäfte
 
-(RLG)
-
-vom 23.11.1987 (Stand 01.05.2020)
+vom 23.11.1987 (Stand 27.09.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -29,7 +27,7 @@ beschliesst:
 
 ### § 1 Gegenstand und Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Das Gesetz regelt die Ruhetage und die Ladenschlusszeiten.
+<sup>1</sup> Das Gesetz regelt die Ruhetage sowie die Öffnungs- und Schliessungszeiten der Verkaufsgeschäfte.
 
 <sup>2</sup> Es findet keine Anwendung auf
 
@@ -47,7 +45,15 @@ beschliesst:
 - m. Märkte, Messen und Kirchweihfeste,
 - n. Kunstgalerien mit oder ohne Verkaufstätigkeit, Versteigerungen ausgenommen.
 
-<sup>3</sup> Für Tankstellen angegliederte Verkaufsgeschäfte mit einer ordentlichen Verkaufsfläche von höchstens 100 m² kommen die §§ 5 Unterabsatz c, 14 und 15 Absatz 1 nicht zur Anwendung. Diese Geschäfte sind jeden Tag spätestens um 22 Uhr zu schliessen.
+<sup>3</sup> Für folgende Verkaufsgeschäfte kommen die Bestimmungen zu den Öffnungs- und Schliessungszeiten in den §§ 5 Absatz 1c, 14 und 15 Absatz 1 nicht zur Anwendung:
+
+- a. Tankstellen unmittelbar angegliederte Verkaufsgeschäfte mit einer ordentlichen Verkaufsfläche von höchstens 100 m², sofern
+  - 1. die Verkaufsgeschäfte über ein Sortiment verfügen, das vorwiegend dem täglichen Bedarf dient,
+  - 2. die Tank- oder Ladesäulen von der Allgemeinheit genutzt werden können und
+  - 3. das Bezahlen der Tank- und Ladevorgänge ohne Registrierung möglich ist.
+- b. Verkaufsgeschäfte ohne Verkaufspersonal (Selbstbedienungsgeschäfte) mit einer ordentlichen Verkaufsfläche von höchstens 30 m².
+
+<sup>3<sup>bis</sup></sup> Eine Ladestation gilt als Tankstelle, wenn sie über mindestens vier Ladepunkte mit einer Leistung von je mindestens 150 Kilowatt (kW) sowie eine gesamte gleichzeitige Ladeleistung von mindestens 300 kW verfügt und die Voraussetzungen nach Absatz 3a Ziffern 2 und 3 erfüllt.
 
 <sup>4</sup> Im Zweifelsfall entscheidet die Luzerner Polizei[^art_1-1], ob eine Verkaufsstelle unter dieses Gesetz fällt oder nicht.
 
@@ -166,11 +172,11 @@ beschliesst:
 
 [^art_13-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 13 und 19 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
 
-## 4 Schliessungszeiten der Verkaufsgeschäfte an Werktagen
+## 4 Öffnungs- und Schliessungszeiten der Verkaufsgeschäfte an Werktagen
 
-### § 14 Allgemeine Schliessungszeiten <a id="art-14"></a>
+### § 14 Allgemeine Öffnungs- und Schliessungszeiten <a id="art-14"></a>
 
-<sup>1</sup> Am Abend sind die Verkaufsgeschäfte spätestens zu schliessen:
+<sup>1</sup> Verkaufsgeschäfte dürfen frühestens um 6 Uhr öffnen und sind spätestens zu schliessen:
 
 - a. von Montag bis Freitag um 19 Uhr,
 - b. am Samstag um 17 Uhr,
@@ -197,8 +203,8 @@ beschliesst:
 - a. den Vorschriften der §§ 5 und 10 über die Gewährleistung der Ruhe an öffentlichen Ruhetagen und hohen Feiertagen zuwiderhandelt,
 - b. den Vorschriften der §§ 6 Absatz 1f und g sowie 11 über die Durchführung von Schiessveranstaltungen zuwiderhandelt,
 - c . …
-- d. ohne Ausnahmebewilligung nach den §§ 8, 9 und 13 seinen Betrieb offenhält oder eine dort angeführte Tätigkeit ausführt,
-- e. die allgemeinen Schliessungszeiten der Verkaufsgeschäfte von § 14 nicht befolgt.
+- d. ohne Ausnahmebewilligung nach den §§ 8, 9 und 13 seinen oder ihren Betrieb offenhält oder eine dort angeführte Tätigkeit ausführt,
+- e. die allgemeinen Öffnungs- und Schliessungszeiten der Verkaufsgeschäfte von § 14 nicht befolgt.
 
 ### § 18 Strafbarkeit von Organen und Gesellschaftern <a id="art-18"></a>
 
@@ -263,3 +269,14 @@ K 1987 1863 | K 1987 2077 | G 1988 93
 | 27.01.2020 | 01.05.2020 | § 14 Abs. 1, b. | geändert | G 2020-027 |
 | 27.01.2020 | 01.05.2020 | § 14 Abs. 1, c. | geändert | G 2020-027 |
 | 27.01.2020 | 01.05.2020 | § 15 Abs. 1 | geändert | G 2020-027 |
+| 26.01.2026 | 27.09.2026 | Erlasstitel | geändert | 2026-060 |
+| 26.01.2026 | 27.09.2026 | § 1 Abs. 1 | geändert | 2026-060 |
+| 26.01.2026 | 27.09.2026 | § 1 Abs. 3 | geändert | 2026-060 |
+| 26.01.2026 | 27.09.2026 | § 1 Abs. 3, a. | eingefügt | 2026-060 |
+| 26.01.2026 | 27.09.2026 | § 1 Abs. 3, b. | eingefügt | 2026-060 |
+| 26.01.2026 | 27.09.2026 | § 1 Abs. 3<sup>bis</sup> | eingefügt | 2026-060 |
+| 26.01.2026 | 27.09.2026 | Titel 4 | geändert | 2026-060 |
+| 26.01.2026 | 27.09.2026 | § 14 | Titel geändert | 2026-060 |
+| 26.01.2026 | 27.09.2026 | § 14 Abs. 1 | geändert | 2026-060 |
+| 26.01.2026 | 27.09.2026 | § 17 Abs. 1, d. | geändert | 2026-060 |
+| 26.01.2026 | 27.09.2026 | § 17 Abs. 1, e. | geändert | 2026-060 |
