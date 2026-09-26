@@ -4,7 +4,7 @@ nr: "980"
 title: "Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 short: "Gastgewerbegesetz, GaG"
 link: "https://srl.lu.ch/app/de/texts_of_law/980"
-version_date: "2026-01-01"
+version_date: "2026-09-27"
 type: "Gesetz"
 adopted: "1997-09-15"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gastgewerbegesetz, GaG)
 
-vom 15.09.1997 (Stand 01.01.2026)
+vom 15.09.1997 (Stand 27.09.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -208,7 +208,7 @@ beschliesst:
 
 <sup>2</sup> An Jugendliche unter 18 Jahren sind die Abgabe und der Ausschank von gebrannten Wassern oder verdünnten alkoholhaltigen Getränken auf der Basis von gebrannten Wassern verboten.
 
-<sup>3</sup> Die zuständige Behörde kann Testkäufe vornehmen oder vornehmen lassen. Sie arbeitet dazu mit Fachstellen des Jugendschutzes zusammen. Die Kosten trägt der Kanton.
+<sup>3</sup> …
 
 <sup>4</sup> Jugendlichen unter 18 Jahren ist der Zutritt zu Tanzdarbietungsbetrieben mit Stripteasevorführungen zu verweigern.
 
@@ -267,7 +267,7 @@ beschliesst:
 
 <sup>2</sup> Gastgewerbliche Betriebe, die von einem Verkaufsgeschäft oder einem ähnlichen Betrieb räumlich nicht getrennt sind, sind gleichzeitig mit dem Ladengeschäft zu schliessen.
 
-<sup>3</sup> Am Karfreitag, am Ostersonntag, am Pfingstsonntag, am Eidgenössischen Bettag, an Weihnachten sowie am Aschermittwoch werden keine Verlängerungen für öffentlich zugängliche Anlässe erteilt.
+<sup>3</sup> …
 
 <sup>4</sup> Die Schliessungszeit ist bis 5.00 Uhr aufgeschoben
 
@@ -423,3 +423,5 @@ K 1997 2527 | G 1997 401
 | 21.06.2010 | 01.09.2010 | § 22 | aufgehoben | G 2010 205 |
 | 21.06.2010 | 01.09.2010 | § 32 Abs. 1, a. | geändert | G 2010 205 |
 | 20.10.2025 | 01.01.2026 | § 20 Abs. 3 | eingefügt | G 2026-003 |
+| 26.01.2026 | 27.09.2026 | § 17 Abs. 3 | aufgehoben | 2026-060 |
+| 26.01.2026 | 27.09.2026 | § 25 Abs. 3 | aufgehoben | 2026-060 |
