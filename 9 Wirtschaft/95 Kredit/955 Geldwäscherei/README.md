@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [955.022](955.022%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Sorgfaltspflichten%E2%80%A6%20%28Geldw%C3%A4schereiverordnung%20EJPD%2C%20GwV-EJPD%29.md) | Verordnung des EJPD vom 7. November 2018 über die Sorgfaltspflichten der Veranstalterinnen von Grossspielen zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung (Geldwäschereiverordnung EJPD, GwV-EJPD) | GwV-EJPD | 2019-01-01 | 2023-01-01 ([AS 2022 707](https://fedlex.data.admin.ch/eli/oc/2022/707)) |
 | [955.023](955.023%20Verordnung%20des%20BAZG%20%C3%BCber%20die%20Bek%C3%A4mpfung%20von%20Geldw%C3%A4scherei%E2%80%A6%20%28Geldw%C3%A4schereiverordnung-BAZG%2C%20GwV-BAZG%29.md) | Verordnung des BAZG vom 11. Oktober 2022 über die Bekämpfung von Geldwäscherei und Terrorismusfinanzierung im Bankedelmetallhandel (Geldwäschereiverordnung-BAZG, GwV-BAZG) | GwV-BAZG | 2023-01-01 | 2023-01-01 ([AS 2022 597](https://fedlex.data.admin.ch/eli/oc/2022/597)) |
 | [955.033.0](955.033.0%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Finanzmarktaufsicht%E2%80%A6%20%28Geldw%C3%A4schereiverordnung-FINMA%2C%20GwV-FINMA%29.md) | Verordnung vom 3. Juni 2015 der Eidgenössischen Finanzmarktaufsicht über die Bekämpfung von Geldwäscherei und Terrorismusfinanzierung im Finanzsektor (Geldwäschereiverordnung-FINMA, GwV-FINMA) | GwV-FINMA | 2016-01-01 | 2023-01-01 ([AS 2022 703](https://fedlex.data.admin.ch/eli/oc/2022/703)) |
+| [955.034.1](955.034.1%20Verordnung%20des%20fedpol%20%C3%BCber%20den%20Datenstandard%20f%C3%BCr%20das%20Informationssystem%20der%20Meldestelle%E2%80%A6%20%28VDIGw%29.md) | Verordnung des fedpol vom 1. Juli 2026 über den Datenstandard für das Informationssystem der Meldestelle für Geldwäscherei (VDIGw) | VDIGw | 2026-10-01 | 2026-10-01 ([AS 2026 440](https://fedlex.data.admin.ch/eli/oc/2026/440)) |
 | [955.23](955.23%20Verordnung%20%C3%BCber%20die%20Meldestelle%20f%C3%BCr%20Geldw%C3%A4scherei%20%28MGwV%29.md) | Verordnung vom 25. August 2004 über die Meldestelle für Geldwäscherei (MGwV) | MGwV | 2004-10-01 | 2026-10-01 ([AS 2026 364](https://fedlex.data.admin.ch/eli/oc/2026/364)) |
 | [955.3](955.3%20Bundesgesetz%20%C3%BCber%20die%20Transparenz%20juristischer%20Personen%20und%20die%20Identifikation%E2%80%A6%20%28TJPG%29.md) | Bundesgesetz vom 26. September 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPG) | TJPG | 2026-10-01 | 2026-10-01 ([AS 2026 322](https://fedlex.data.admin.ch/eli/oc/2026/322)) |
 | [955.31](955.31%20Verordnung%20%C3%BCber%20die%20Transparenz%20juristischer%20Personen%20und%20die%20Identifikation%20der%20wirtschaftlich%E2%80%A6%20%28TJPV%29.md) | Verordnung vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPV) | TJPV | 2026-10-01 | 2026-10-01 ([AS 2026 364](https://fedlex.data.admin.ch/eli/oc/2026/364)) |
