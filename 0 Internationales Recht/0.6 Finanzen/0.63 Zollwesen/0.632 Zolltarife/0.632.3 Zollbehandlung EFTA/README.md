@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
+![Erlasse: 66](https://img.shields.io/badge/Erlasse-66-A3261F)
 
 ## Erlasse
 
@@ -44,6 +44,7 @@
 | [0.632.314.491.1](0.632.314.491.1%20Landwirtschaftsabkommen%20mit%20Israel%20%282018%29.md) | Landwirtschaftsabkommen vom 22. November 2018 zwischen der Schweiz und Israel |  | 2021-08-01 | 2021-08-01 ([AS 2021 434](https://fedlex.data.admin.ch/eli/oc/2021/434)) |
 | [0.632.314.671](0.632.314.671%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20dem%20Haschemitischen%20K%C3%B6nigreich%20Jordanien%E2%80%A6%20%282001%29.md) | Freihandelsabkommen vom 21. Juni 2001 zwischen den EFTA-Staaten und dem Haschemitischen Königreich Jordanien (mit Verständigungsprotokoll, Prot. und Anhängen) |  | 2002-09-01 | 2026-02-01 ([AS 2025 849](https://fedlex.data.admin.ch/eli/oc/2025/849)) |
 | [0.632.314.671.1](0.632.314.671.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20dem%20Haschemitischen%20K%C3%B6nigreich%20Jordanien%E2%80%A6%20%282001%29.md) | Vereinbarung vom 21. Juni 2001 in Form eines Briefwechsels zwischen der Schweizerischen Eidgenossenschaft und dem Haschemitischen Königreich Jordanien über den Handel mit Agrarprodukten (mit Anhängen) |  | 2002-09-01 | 2026-02-01 ([AS 2026 2](https://fedlex.data.admin.ch/eli/oc/2026/2)) |
+| [0.632.314.751](0.632.314.751%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20Republik%20Kosovo%20%282025%29.md) | Freihandelsabkommen vom 22. Januar 2025 zwischen den EFTA-Staaten und der Republik Kosovo |  | 2026-10-01 | 2026-10-01 ([AS 2026 414](https://fedlex.data.admin.ch/eli/oc/2026/414)) |
 | [0.632.314.891](0.632.314.891%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20Republik%20Libanon%20%282004%29.md) | Freihandelsabkommen vom 24. Juni 2004 zwischen den EFTA-Staaten und der Republik Libanon (mit Anhängen und Prot.) |  | 2007-01-01 | 2013-05-01 ([AS 2007 1193](https://fedlex.data.admin.ch/eli/oc/2007/198)) |
 | [0.632.314.891.1](0.632.314.891.1%20Landwirtschaftsabkommen%20mit%20Libanon%20%282004%29.md) | Landwirtschaftsabkommen vom 24. Juni 2004 zwischen der Schweiz und Libanon (mit Anhängen) |  | 2007-01-01 | 2007-01-01 ([AS 2007 1193](https://fedlex.data.admin.ch/eli/oc/2007/198)) |
 | [0.632.315.14](0.632.315.14%20Protokoll%20%C3%BCber%20die%20Anwendung%20des%20%C3%9Cbereinkommens%20zur%20Errichtung%20der%20Europ%C3%A4ischen%E2%80%A6%20%281960%29.md) | Protokoll vom 4. Januar 1960 über die Anwendung des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation auf das Fürstentum Liechtenstein |  | 1960-05-03 | 1960-05-03 ([AS 1960 634](https://fedlex.data.admin.ch/eli/oc/1960/634_678_665)) |
