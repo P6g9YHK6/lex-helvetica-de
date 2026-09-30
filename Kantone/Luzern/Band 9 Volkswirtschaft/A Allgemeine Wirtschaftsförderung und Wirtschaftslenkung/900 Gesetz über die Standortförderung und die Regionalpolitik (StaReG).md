@@ -4,16 +4,18 @@ nr: "900"
 title: "Gesetz über die Standortförderung und die Regionalpolitik"
 short: "StaReG"
 link: "https://srl.lu.ch/app/de/texts_of_law/900"
-version_date: "2010-01-01"
+version_date: "2026-10-01"
 type: "Gesetz"
 adopted: "2001-11-19"
 in_force_since: "2004-04-01"
 source_format: "lexwork"
 ---
 
-# Gesetz über die Wirtschaftsförderung und die Regionalpolitik
+# Gesetz über die Standortförderung und die Regionalpolitik
 
-vom 19.11.2001 (Stand 01.01.2010)
+(StaReG)
+
+vom 19.11.2001 (Stand 01.10.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -27,11 +29,11 @@ beschliesst:
 
 ### § 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Dieses Gesetz bezweckt die Förderung der Luzerner Wirtschaft. Es soll insbesondere deren Leistungs- und Wettbewerbsfähigkeit erhalten und entwickeln helfen sowie eine auf die regionalen Stärken ausgerichtete, nachhaltige Wirtschaftsentwicklung fördern.
+<sup>1</sup> Dieses Gesetz bezweckt die Stärkung des Kantons Luzern als Unternehmensstandort und die Förderung der Luzerner Wirtschaft. Es soll insbesondere deren Leistungs- und Wettbewerbsfähigkeit erhalten und entwickeln helfen sowie eine auf die regionalen Stärken ausgerichtete, nachhaltige Wirtschaftsentwicklung fördern.
 
-### § 2 Verbesserung der Rahmenbedingungen <a id="art-2"></a>
+### § 2 Grundsätze <a id="art-2"></a>
 
-<sup>1</sup> Der Kanton sorgt in allen Bereichen seiner Zuständigkeit, namentlich in der Aus- und Weiterbildung, bei den Abgaben, beim öffentlichen und beim privaten Verkehr und in der Raumplanung, für Rahmenbedingungen, welche der Wirtschaft und ihrer Wettbewerbsfähigkeit förderlich sind.
+<sup>1</sup> Der Kanton sorgt im Rahmen seiner Zuständigkeit bei den relevanten Standortfaktoren, namentlich in den Bereichen Innovation, Arbeitskräftepotenzial, Erreichbarkeit, Kostenumfeld, Struktur und Lebensqualität, für Rahmenbedingungen, die der Wirtschaft und ihrer Wettbewerbsfähigkeit förderlich sind.
 
 <sup>2</sup> Der Kanton trifft Massnahmen zur Entlastung der kleinen und mittleren Unternehmen (KMU) von administrativem Aufwand.
 
@@ -41,17 +43,27 @@ beschliesst:
 
 <sup>5</sup> Der Kanton setzt sich für die Anerkennung und Einhaltung der Gesamtarbeitsverträge ein.
 
+### § 2a Fokusprogramm Standortförderung <a id="art-2a"></a>
+
+<sup>1</sup> Das Fokusprogramm Standortförderung enthält Massnahmen der Standort- und Wirtschaftsförderung, die der Verbesserung der Rahmenbedingungen und der nachhaltigen Entwicklung des Wirtschaftsstandortes dienen und in der Programmperiode geplant, ausgeführt oder fortgesetzt werden sollen. Insbesondere sollen mit dem Luzerner Innovationsbeitrag Beiträge an Unternehmen zur Förderung von Forschung, Entwicklung und Innovation geleistet werden.
+
+<sup>2</sup> Das Fokusprogramm enthält einen Kurzbeschrieb der Massnahmen sowie deren mutmassliche Kosten.
+
+<sup>3</sup> Das Fokusprogramm ist unter Anhörung der Dachverbände der Wirtschaft und der Gewerkschaften sowie der Gemeinden und der regionalen Entwicklungsträger (RET) durch den Regierungsrat zu erlassen und mindestens alle vier Jahre zu überarbeiten.
+
+<sup>4</sup> Erfordert es die in der Regel mehrjährige Programmumsetzung, werden im Voranschlag des Aufgabenbereichs Wirtschaft eingestellte, nicht beanspruchte kantonale Mittel der Leistungsgruppe Fokusprogramm Standortförderung auf das nächste Jahr übertragen. Die Übertragung ist auf die Dauer der Programmperiode gemäss Absatz 3 beschränkt. Eine Übertragung ist höchstens im Umfang des nicht ausgeschöpften Voranschlagskredites des Aufgabenbereichs möglich.
+
 ### § 3 Subsidiarität <a id="art-3"></a>
 
 <sup>1</sup> Massnahmen der kantonalen Wirtschaftsförderung werden nur ergriffen, wenn die Leistungen Privater nicht ausreichen und andere Förderungs- und Finanzierungsmöglichkeiten ausgeschöpft sind.
 
 ### § 4 Bedingungen und Auflagen <a id="art-4"></a>
 
-<sup>1</sup> Auf Leistungen nach diesem Gesetz besteht kein Rechtsanspruch.
+<sup>1</sup> Auf Leistungen nach diesem Gesetz besteht kein Rechtsanspruch. Ausnahme bilden die einzelbetrieblichen Förderbeiträge gemäss § 16a.
 
 <sup>2</sup> Staatsbeiträge setzen ein begründetes Gesuch voraus.
 
-<sup>3</sup> Die Leistungen des Kantons können im Einzelfall an besondere Bedingungen und Auflagen geknüpft werden. Die Bestimmungen des Staatsbeitragsgesetzes vom 17. September 1996[^art_4-1] bleiben vorbehalten.
+<sup>3</sup> Die Leistungen des Kantons können im Einzelfall an besondere Bedingungen und Auflagen geknüpft werden, ausgenommen bei einzelbetrieblichen Förderbeiträgen gemäss § 16a. Die Bestimmungen des Staatsbeitragsgesetzes vom 17. September 1996[^art_4-1] bleiben vorbehalten, soweit sie nicht diesem Gesetz widersprechen.
 
 [^art_4-1]: SRL Nr. [601](https://srl.lu.ch/data/601/de)
 
@@ -92,9 +104,13 @@ beschliesst:
 - a. zur Auslösung und Ergänzung von Leistungen des Bundes im Bereich der Wirtschaftsförderung und der Regionalpolitik,
 - b. an Organisationen der Wirtschaftsförderung,
 - c. an wichtige Projekte von Regionen oder von Teilregionen,
-- d. zur Unterstützung von überbetrieblichen Massnahmen, die zur Stärkung der Innovationskraft beitragen,
+- d. zur Unterstützung von überbetrieblichen Massnahmen, die zur Verbesserung der Rahmenbedingungen beitragen,
+- d<sup>bis</sup>. zur einzelbetrieblichen Förderung von Forschung, Entwicklung und Innovation,
 - e. zur Unterstützung von Gründungszentren, Technoparks und Institutionen mit ähnlicher Zielsetzung,
-- f. zur Standortwerbung und zur Ansiedlungsförderung.
+- f. zur Standortwerbung und zur Ansiedlungsförderung,
+- g. an die Gemeinden zur Vergünstigung der Erschliessung von Grundstücken für Gewerbe-, Industrie- und Dienstleistungszwecke.
+
+<sup>1<sup>bis</sup></sup> Der Regierungsrat regelt die Einzelheiten zur Leistung von Beiträgen an die Gemeinden für Grundstückserschliessungen.
 
 <sup>2</sup> Überträgt der Kanton Aufgaben der Wirtschaftsförderung an Institutionen, Organisationen und Private, können diesen Abgeltungen gewährt werden.
 
@@ -140,6 +156,85 @@ beschliesst:
 <sup>1</sup> Die zuständige Dienststelle trifft geeignete Massnahmen zur Überwachung der Realisierung der geförderten Initiativen, Programme, Projekte und Infrastrukturvorhaben.
 
 ### § 16 … <a id="art-16"></a>
+
+## 3a Beiträge zur Förderung von Forschung, Entwicklung und Innovation
+
+### § 16a Förderbeiträge <a id="art-16a"></a>
+
+<sup>1</sup> Im kantonalen Handelsregister eingetragenen Unternehmen mit tatsächlicher wirtschaftlicher Präsenz im Kanton Luzern, die ihr nachhaltiges Wirtschaften und eine verlässliche Buchführung nachweisen können, werden im Rahmen der verfügbaren Mittel Förderbeiträge für Tätigkeiten und Massnahmen im Bereich Forschung, Entwicklung und Innovation gewährt.
+
+<sup>2</sup> Im Voranschlag eingestellte, nicht beanspruchte Mittel für Förderbeiträge werden auf das nächste Jahr übertragen. Eine Übertragung ist höchstens im Umfang des nicht ausgeschöpften Voranschlagskredites des Aufgabenbereichs möglich.
+
+<sup>3</sup> Der Regierungsrat bestimmt in der Verordnung die förderberechtigten Tätigkeiten und Massnahmen. Dabei berücksichtigt er die kantonale Wirtschaftsstruktur sowie die nationale und internationale Wettbewerbssituation und deren Entwicklung.
+
+### § 16b Bemessung der Beiträge <a id="art-16b"></a>
+
+<sup>1</sup> Die Förderbeiträge bemessen sich nach den von den Unternehmen in einem Geschäftsjahr für förderberechtigte Tätigkeiten und Massnahmen erbrachten Aufwendungen und betragen höchstens 50 Prozent dieser Aufwendungen.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten der Bemessungsgrundlagen und die anwendbaren Beitragssätze in der Verordnung.
+
+<sup>3</sup> Von den Förderbeiträgen werden folgende Leistungen in Abzug gebracht:
+
+- a. steuerliche Innovationsförderungen nach den §§ 72b und 72f des Steuergesetzes vom 22. November 1999[^art_16b-1] im Umfang der beim Unternehmen eingetretenen Steuerersparnis,
+- b. Finanzhilfen jeglicher Art, die für die massgeblichen Tätigkeiten und Massnahmen bereits anderweitig zugesprochen wurden.
+
+<sup>4</sup> Übersteigen die beantragten Förderbeiträge in der Summe die zur Verfügung stehenden Mittel, so werden die jeweiligen Förderbeiträge anteilig gekürzt.
+
+[^art_16b-1]: SRL Nr. [620](https://srl.lu.ch/data/620/de)
+
+### § 16c Verfahren <a id="art-16c"></a>
+
+<sup>1</sup> Gesuche für Förderbeiträge sind durch die Unternehmen pro Geschäftsjahr an die zuständige Behörde nach deren Vorgaben einzureichen.
+
+<sup>2</sup> Mit der Gesuchstellung ermächtigt das Unternehmen die zuständige Behörde und von dieser zugezogene Dritte, alle Informationen und Daten, die zur Prüfung des Gesuchs notwendig sind, beim jeweiligen öffentlichen Organ und Dritten ungeachtet von Berufs-, Amts- und Steuergeheimnissen und vertraglichen Geheimhaltungspflichten einzuholen.
+
+<sup>3</sup> Im Übrigen richten sich die Mitwirkungs- und Auskunftspflichten der gesuchstellenden Unternehmen nach § 10 Staatsbeitragsgesetz[^art_16c-1].
+
+<sup>4</sup> Die zuständige Behörde entscheidet im Rahmen der verfügbaren Mittel über die Gewährung von Förderbeiträgen.
+
+<sup>5</sup> Die Entscheide können elektronisch über eine entsprechende Plattform eröffnet werden.
+
+[^art_16c-1]: SRL Nr. [601](https://srl.lu.ch/data/601/de)
+
+### § 16d Form <a id="art-16d"></a>
+
+<sup>1</sup> Förderbeiträge werden wie folgt gewährt:
+
+- a. als direkte Auszahlung an das gesuchstellende Unternehmen,
+- b. als erstattungsfähige Steuergutschrift für im Kanton Luzern geschuldete Steuern, oder
+- c. sofern durch übergeordnete Regelwerke nicht als steuermindernd qualifiziert, als nicht erstattungsfähige Steuergutschrift für im Kanton Luzern geschuldete Steuern.
+
+<sup>2</sup> Bei Steuergutschriften erstattet der Kanton den anderen Gemeinwesen die daraus entstehenden Steuerertragsausfälle.
+
+<sup>3</sup> Gewährte Förderbeiträge werden ausschliesslich an das gesuchstellende Unternehmen geleistet und können nicht an andere Unternehmen übertragen werden.
+
+<sup>4</sup> Bestehen bei Unternehmen ausstehende Zahlungen gegenüber Behörden oder befindet es sich in einem Konkurs- oder Liquidationsverfahren gemäss dem Bundesgesetz über Schuldbetreibung und Konkurs[^art_16d-1] kann die Auszahlung der Förderbeiträge verweigert werden.
+
+[^art_16d-1]: SR [281.1](https://db.clex.ch/link/Bund/281.1/de)
+
+### § 16e Widerruf und Rückerstattung <a id="art-16e"></a>
+
+<sup>1</sup> Der Widerruf und die Rückerstattung von Förderbeiträgen richten sich nach § 27 des Staatsbeitragsgesetzes[^art_16e-1].
+
+[^art_16e-1]: SRL Nr. [601](https://srl.lu.ch/data/601/de)
+
+### § 16f Rechtsmittel <a id="art-16f"></a>
+
+<sup>1</sup> Gegen Entscheide über Förderbeiträge kann innert 30 Tagen Einsprache im Sinne des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_16f-1] und gegen Einspracheentscheide Verwaltungsgerichtsbeschwerde erhoben werden.
+
+[^art_16f-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
+
+### § 16g Strafbestimmung <a id="art-16g"></a>
+
+<sup>1</sup> Die Strafandrohung richtet sich nach § 36 des Staatsbeitragsgesetzes[^art_16g-1], wobei auch Fahrlässigkeit strafbar ist.
+
+[^art_16g-1]: SRL Nr. [601](https://srl.lu.ch/data/601/de)
+
+### § 16h Berichterstattung <a id="art-16h"></a>
+
+<sup>1</sup> Der Regierungsrat erstattet jährlich im Jahresbericht gemäss § 18 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^art_16h-1] unter Wahrung des Geschäfts-, Amts- und Steuergeheimnisses summarisch Bericht über die ausgerichteten Förderbeiträge sowie über die Anzahl der eingegangenen, bewilligten sowie abgelehnten Gesuche.
+
+[^art_16h-1]: SRL Nr. [600](https://srl.lu.ch/data/600/de)
 
 ## 4 Schlussbestimmungen
 
