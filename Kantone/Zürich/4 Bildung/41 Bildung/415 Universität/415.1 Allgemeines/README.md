@@ -12,7 +12,7 @@
 | [415.111](415.111%20Universit%C3%A4tsordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28UniO%29.md) | Universitätsordnung der Universität Zürich | UniO | 2006-01-01 | 2025-01-01 |
 | [415.111.1](415.111.1%20Organisationsreglement%20des%20Universit%C3%A4tsrats.md) | Organisationsreglement des Universitätsrats |  | 1998-10-19 | 1998-10-19 |
 | [415.111.2](415.111.2%20Reglement%20f%C3%BCr%20die%20Wahl%20der%20Delegierten%20der%20St%C3%A4nde%20in%20die%20Organe%20und%20weitere%20Gremien%E2%80%A6%20%28Wahlreglement%29.md) | Reglement für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich | Wahlreglement | 2020-04-01 | 2022-01-01 |
-| [415.111.3](415.111.3%20Organisationsreglement%20der%20Erweiterten%20Universit%C3%A4tsleitung%20%28OrgR%20EUL%29.md) | Organisationsreglement der Erweiterten Universitätsleitung | OrgR EUL | 2022-08-01 | 2024-08-01 |
+| [415.111.3](415.111.3%20Organisationsreglement%20der%20Erweiterten%20Universit%C3%A4tsleitung%20%28OrgR%20EUL%29.md) | Organisationsreglement der Erweiterten Universitätsleitung | OrgR EUL | 2022-08-01 | 2026-10-01 |
 | [415.111.4](415.111.4%20Organisationsreglement%20des%20Senats%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28OrgR%20Senat%29.md) | Organisationsreglement des Senats der Universität Zürich | OrgR Senat | 2024-04-01 | 2024-04-01 |
 | [415.111.411](415.111.411%20Allgemeine%20Hausordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Allgemeine Hausordnung der Universität Zürich |  | 2010-04-01 | 2017-12-01 |
 | [415.111.42](415.111.42%20Verordnung%20%C3%BCber%20die%20Parkanlage%20der%20Universit%C3%A4t%20Z%C3%BCrich-Irchel.md) | Verordnung über die Parkanlage der Universität Zürich-Irchel |  | 1988-01-01 | 1988-01-01 |
