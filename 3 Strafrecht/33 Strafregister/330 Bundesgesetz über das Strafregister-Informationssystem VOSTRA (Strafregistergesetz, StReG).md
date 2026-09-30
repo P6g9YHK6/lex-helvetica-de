@@ -3,8 +3,8 @@ sr: "330"
 title: "Bundesgesetz vom 17. Juni 2016 über das Strafregister-Informationssystem VOSTRA (Strafregistergesetz, StReG)"
 short: "StReG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/600/20250615/de"
-version_date: "2025-06-15"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/600/20261001/de"
+version_date: "2026-10-01"
 type: "Bundesgesetz"
 adopted: "2016-06-17"
 in_force_since: "2023-01-23"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Strafregistergesetz, StReG)
 
-vom 17. Juni 2016 (Stand am 15. Juni 2025)
+vom 17. Juni 2016 (Stand am 1. Oktober 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -712,6 +712,7 @@ Folgende angeschlossene Behörden können durch ein Abrufverfahren in alle im Be
 | - c. die Behörden nach Art. 9 NDG, die mit dem NDB zusammenarbeiten:[^art_46-15] |  | für das frühzeitige Erkennen und Verhindern von Bedrohungen der inneren und äusseren Sicherheit nach Art. 6 Abs. 1 NDG, insbesondere für:[^art_46-16] <br> - – die Erhärtung oder Entkräftung eines Anfangsverdachts in Bezug auf mögliche Gefährdungen <br> - – die Verhinderung von Parallelermittlungen <br> - – die Glaubwürdigkeitsprüfung bei Befragungen <br> - – die Überprüfung des Leumunds von Informantinnen und Informanten; |
 | - d. die kantonalen Polizeistellen: |  | 1\. für die Erkennung oder Verhütung von Straftaten, insbesondere für: <br> - – die Erhärtung oder Entkräftung eines Anfangsverdachts in Bezug auf mögliche Gefährdungen <br> - – die Verhinderung von Parallelermittlungen <br> - – die Glaubwürdigkeitsprüfung bei Befragungen <br> - – die Überprüfung des Leumunds von Informantinnen und Informanten, <br> - – den Schutz verdeckter Ermittlerinnen und Ermittler oder verdeckter Fahnderinnen und Fahnder mittels Überprüfung des Gefahrenumfeldes, <br> 2\. für die Interpretation von Daten aus Polizeidatenbanken, <br> 3.[^art_46-17] für die Abklärung des Sicherheitsrisikos im Rahmen der Zuverlässigkeitsüberprüfungen nach Artikel 108*b* des Luftfahrtgesetzes vom 21. Dezember 1948[^art_46-18]; |
 | - e.[^art_46-19] die Fachstellen für Personensicherheitsprüfungen nach Artikel 31 Absatz 2 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^art_46-20] (ISG):[^art_46-21]: |  | - 1. für die Beurteilung des Risikos im Rahmen von Personensicherheitsprüfungen nach dem ISG, <br> - 2. für Beurteilungen des Gefährdungs-und Missbrauchspotenzials nach dem Militärgesetz vom 3. Februar 1995[^art_46-22], <br> - 3. für weitere Beurteilungen des Risikos im Rahmen der in der Spezialgesetzgebung vorgesehenen Prüfungen; |
+|  |  |  |
 | - f. das Staatssekretariat <br> <br>   für Migration: |  | 1\. für die Durchführung von Einbürgerungsverfahren auf Stufe Bund einschliesslich der Nichtigerklärung von Einbürgerungen, <br> 2\. für Entscheide gemäss AIG, die anhand von Strafdaten getroffen werden müssen, <br> 3\. für Entscheide nach dem Asylgesetz vom 26. Juni 1998[^art_46-23] (AsylG), die anhand von Strafdaten getroffen werden müssen, <br> 4.[^art_46-24] für die Prüfung von ETIAS-Reisegenehmigungen; |
 | - g. die für die Einbürgerung auf Stufe Kanton zuständigen kantonalen Behörden: |  | für die Durchführung von Einbürgerungsverfahren auf Stufe Kanton einschliesslich der Nichtigerklärung von Einbürgerungen; |
 | - h. die kantonalen Migrationsbehörden (Fremdenpolizei): |  | für Entscheide gemäss AIG, die anhand von Strafdaten getroffen werden müssen; |
@@ -721,7 +722,13 @@ Folgende angeschlossene Behörden können durch ein Abrufverfahren in alle im Be
 | - l. die für den Vollzug des Bundesgesetzes vom 27. September 2013[^art_46-27] über die im Ausland erbrachten privaten Sicherheitsdienstleistungen (BPS) zuständige Bundesbehörde: |  | für die Überprüfung von Personen, die für ein Sicherheitsunternehmen nach Art. 2 BPS verantwortlich sind oder die private Sicherheitsdienstleistungen im Ausland erbringen; |
 | - m. das Bundesamt für Statistik: |  | für die Bearbeitung der Daten nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^art_46-28] (BStatG), insbesondere für: <br> - – die Ergänzung der fehlenden Daten zur Person <br> - – die Qualitätssicherung bei Mehrfachlieferungen von Urteilen; |
 | - n. die für die Meldungen zur Löschung von DNA-Profilen und weiteren erkennungsdienstlichen Daten zuständigen zentralen Stellen der Kantone: |  | für die Abklärung der Voraussetzungen für die Löschung von Profilen nach den Art. 16–19 des DNA-Profil-Gesetzes vom 20. Juni 2003 sowie von erkennungsdienstlichen Daten nach Art. 354 StGB; |
-| - o. die Vollzugsstelle für den Zivildienst[^art_46-29]: |  | 1\. für den Ausschluss aus dem Zivildienst oder von der Zivildienstleistung nach dem Zivildienstgesetz vom 6. Oktober 1995[^art_46-30] (ZDG), <br> 2\. für die Prüfung des Leumundes für bestimmte Einsätze nach dem ZDG. |
+| - o. die Vollzugsstelle für den Zivildienst[^art_46-29]: |  | 1\. für den Ausschluss aus dem Zivildienst oder von der Zivildienstleistung nach dem Zivildienstgesetz vom 6. Oktober 1995[^art_46-30] (ZDG), <br> 2\. für die Prüfung des Leumundes für bestimmte Einsätze nach dem ZDG; |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+| - p.[^art_46-31] die dem Eidgenössischen Finanzdepartement angegliederte Kontrollstelle gemäss Artikel 39 Absatz 1 des Bundesgesetzes vom 26. September 2025[^art_46-32] über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPG): |  | für die Erkennung von Meldepflichtverletzungen und die Durchführung von Kontrollverfahren nach Artikel 36 Absatz 1 Buchstabe c TJPG. |
 
 [^art_46-1]: [SR **360**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6300)
 [^art_46-2]: [SR **955.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11599)
@@ -753,6 +760,8 @@ Folgende angeschlossene Behörden können durch ein Abrufverfahren in alle im Be
 [^art_46-28]: [SR **431.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6946)
 [^art_46-29]: Seit 1. Jan. 2019: Bundesamt für Zivildienst.
 [^art_46-30]: [SR **824.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9978)
+[^art_46-31]: Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
+[^art_46-32]: [SR **955.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40441)
 
 #### Art. 47 Online abfragende Behörden mit Zugang zum Behördenauszug 3 <a id="art-47"></a>
 
@@ -823,7 +832,7 @@ Folgende nicht angeschlossene Behörden können auf schriftliches Gesuch hin in 
 | - c. die für die Bewilligung und Aufsicht im Bereich der Pflegekinderaufsicht nach Art. 316 Abs. 2 ZGB zuständigen kantonalen Behörden: |  | für die Leumundsprüfung von Einrichtungen und Betreuungspersonen, die einer Bewilligungspflicht und einer Beaufsichtigung nach Bundesrecht oder kantonalem Recht unterstehen; |
 | - d. die kantonalen Adoptionsbehörden nach Art. 316 Abs. 1<sup>bis</sup> ZGB: |  | für die Prüfung der Adoptionseignung künftiger Adoptiveltern; |
 | - e. die Zentralstelle Internationale Adoptionen des Bundesamtes für Justiz: |  | für die Erhebung und den Austausch von Informationen über künftige Adoptiveltern im Rahmen von internationalen Adoptionsverfahren; |
-| - f.[^art_51-2] ... |  |  |
+| - f.[^art_51-2] … |  |  |
 | - g. die Zivilgerichte: |  | für die Beweiserhebung, insbesondere bei der Anordnung und Aufhebung von Kindesschutzmassnahmen; |
 | - h. das Bundesamt für Sport: |  | für die Leumundsprüfung im Hinblick auf die Erteilung, Sistierung oder den Entzug einer Anerkennung als «Jugend und Sport»-Kader nach Art. 10 des Sportförderungsgesetzes vom 17. Juni 2011[^art_51-3]; |
 | - i. die für die Begnadigung zuständigen Behörden des Bundes und der Kantone: |  | für die Durchführung von Begnadigungsverfahren; |
