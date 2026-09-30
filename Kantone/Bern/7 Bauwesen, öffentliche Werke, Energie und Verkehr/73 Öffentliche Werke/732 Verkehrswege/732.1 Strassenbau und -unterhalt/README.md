@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [732.11](732.11%20Strassengesetz%20%28SG%29.md) | Strassengesetz | SG | 2005-08-01 | 2024-02-01 ([BE 24-001](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4567/pdf_file)) |
-| [732.111.1](732.111.1%20Strassenverordnung%20%28SV%29.md) | Strassenverordnung | SV | 2009-01-01 | 2026-01-01 ([BE 25-077](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4867/pdf_file)) |
+| [732.111.1](732.111.1%20Strassenverordnung%20%28SV%29.md) | Strassenverordnung | SV | 2009-01-01 | 2026-10-01 ([BE 26-049](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5085/pdf_file)) |
 | [732.123.44](732.123.44%20Dekret%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Grundeigent%C3%BCmer%E2%80%A6%20%28Grundeigent%C3%BCmerbeitragsdekret-GBD%29.md) | Dekret über die Beiträge der Grundeigentümer an Erschliessungsanlagen und an weitere öffentliche Werke und Massnahmen | Grundeigentümerbeitragsdekret / GBD | 1992-12-15 | 2017-04-01 ([BE 17-009](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2985/pdf_file)) |
