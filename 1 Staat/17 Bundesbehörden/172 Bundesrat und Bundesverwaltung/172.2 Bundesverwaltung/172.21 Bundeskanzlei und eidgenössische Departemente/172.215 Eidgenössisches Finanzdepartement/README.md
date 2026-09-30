@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.215.1](172.215.1%20Organisationsverordnung%20f%C3%BCr%20das%20Eidgen%C3%B6ssische%20Finanzdepartement%20%28OV-EFD%29.md) | Organisationsverordnung vom 17. Februar 2010 für das Eidgenössische Finanzdepartement (OV-EFD) | OV-EFD | 2010-03-01 | 2025-05-01 ([AS 2025 235](https://fedlex.data.admin.ch/eli/oc/2025/235)) |
+| [172.215.1](172.215.1%20Organisationsverordnung%20f%C3%BCr%20das%20Eidgen%C3%B6ssische%20Finanzdepartement%20%28OV-EFD%29.md) | Organisationsverordnung vom 17. Februar 2010 für das Eidgenössische Finanzdepartement (OV-EFD) | OV-EFD | 2010-03-01 | 2026-10-01 ([AS 2026 364](https://fedlex.data.admin.ch/eli/oc/2026/364)) |
