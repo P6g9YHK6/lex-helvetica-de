@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [215.1](215.1%20Mittelschulgesetz%20%28MSG%29.md) | Mittelschulgesetz | MSG | 2004-08-01 | 2024-09-01 ([SG 2024-025](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2365/pdf_file)) |
+| [215.1](215.1%20Mittelschulgesetz%20%28MSG%29.md) | Mittelschulgesetz | MSG | 2004-08-01 | 2026-10-01 ([SG 2026-036](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2528/pdf_file)) |
 | [215.11](215.11%20Mittelschulverordnung%20%28MSV%29.md) | Mittelschulverordnung | MSV | 2000-08-01 | 2026-08-01 ([SG 2026-027](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2522/pdf_file)) |
 | [215.110](215.110%20Aufnahmereglement%20der%20Mittelschule.md) | Aufnahmereglement der Mittelschule |  | 2011-08-01 | 2026-08-01 ([SG 2026-024](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2521/pdf_file)) |
 | [215.111](215.111%20Aufnahmereglement%20des%20Untergymnasiums.md) | Aufnahmereglement des Untergymnasiums |  | 1998-10-01 | 2019-08-01 ([SG 2019-078](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1903/pdf_file)) |
