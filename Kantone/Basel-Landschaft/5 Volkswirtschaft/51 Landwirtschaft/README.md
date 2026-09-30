@@ -18,4 +18,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [513.11](513.11%20Verordnung%20%C3%BCber%20die%20landwirtschaftliche%20Pacht.md) | Verordnung über die landwirtschaftliche Pacht |  | 1998-07-01 | 1998-07-01 |
-| [514.11](514.11%20Verordnung%20%C3%BCber%20die%20Investitionshilfen%20in%20der%20Landwirtschaft.md) | Verordnung über die Investitionshilfen in der Landwirtschaft |  | 2006-01-01 | 2025-02-01 ([BL 2025.007](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1183/pdf_file)) |
+| [514.11](514.11%20Verordnung%20%C3%BCber%20die%20Investitionshilfen%20in%20der%20Landwirtschaft.md) | Verordnung über die Investitionshilfen in der Landwirtschaft |  | 2006-01-01 | 2026-10-01 ([BL 2026.053](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1312/pdf_file)) |
