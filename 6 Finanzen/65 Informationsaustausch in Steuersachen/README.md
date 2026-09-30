@@ -15,5 +15,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [651.1](651.1%20Bundesgesetz%20%C3%BCber%20die%20internationale%20Amtshilfe%20in%20Steuersachen%20%28Steueramtshilfegesetz%2C%20StAhiG%29.md) | Bundesgesetz vom 28. September 2012 über die internationale Amtshilfe in Steuersachen (Steueramtshilfegesetz, StAhiG) | StAhiG | 2013-02-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [651.1](651.1%20Bundesgesetz%20%C3%BCber%20die%20internationale%20Amtshilfe%20in%20Steuersachen%20%28Steueramtshilfegesetz%2C%20StAhiG%29.md) | Bundesgesetz vom 28. September 2012 über die internationale Amtshilfe in Steuersachen (Steueramtshilfegesetz, StAhiG) | StAhiG | 2013-02-01 | 2026-10-01 ([AS 2026 323](https://fedlex.data.admin.ch/eli/oc/2026/323)) |
 | [651.11](651.11%20Verordnung%20%C3%BCber%20die%20internationale%20Amtshilfe%20in%20Steuersachen%20%28Steueramtshilfeverordnung%2C%20StAhiV%29.md) | Verordnung vom 23. November 2016 über die internationale Amtshilfe in Steuersachen (Steueramtshilfeverordnung, StAhiV) | StAhiV | 2017-01-01 | 2017-01-01 ([AS 2016 4877](https://fedlex.data.admin.ch/eli/oc/2016/785)) |
