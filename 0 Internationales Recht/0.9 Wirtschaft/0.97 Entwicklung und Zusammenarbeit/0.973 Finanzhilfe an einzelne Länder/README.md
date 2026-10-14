@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 67](https://img.shields.io/badge/Erlasse-67-A3261F)
+![Erlasse: 68](https://img.shields.io/badge/Erlasse-68-A3261F)
 
 ## Erlasse
 
@@ -75,3 +75,4 @@
 | [0.973.276.323](0.973.276.323%20Abkommen%20mit%20der%20T%C3%BCrkischen%20Republik%20%C3%BCber%20die%20Gew%C3%A4hrung%20eines%20Kredites%20von%207%20Millionen%E2%80%A6%20%281965%29.md) | Abkommen vom 3. Dezember 1965 zwischen der Schweizerischen Eidgenossenschaft und der Türkischen Republik über die Gewährung eines Kredites von 7 Millionen Schweizerfranken an die Türkei |  | 1966-01-29 | 1966-01-29 ([AS 1966 405](https://fedlex.data.admin.ch/eli/oc/1966/405_421_421)) |
 | [0.973.276.338](0.973.276.338%20Abkommen%20mit%20der%20T%C3%BCrkischen%20Republik%20%C3%BCber%20einen%20Wirtschaftshilfekredit%20von%2035%20Millionen%20Franken%E2%80%A6%20%281980%29.md) | Abkommen vom 17. Oktober 1980 zwischen der Schweizerischen Eidgenossenschaft und der Türkischen Republik über einen Wirtschaftshilfekredit von 35 Millionen Franken an die Türkei |  | 1981-09-23 | 1981-09-23 ([AS 1981 1597](https://fedlex.data.admin.ch/eli/oc/1981/1597_1597_1597)) |
 | [0.973.276.338.1](0.973.276.338.1%20Briefwechsel%20betreffend%20das%20Abkommen%20mit%20der%20T%C3%BCrkischen%20Republik%20%C3%BCber%20einen%E2%80%A6%20%281982%29.md) | Briefwechsel vom 10. Mai/28. Juni 1982 betreffend das Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Türkischen Republik über einen Wirtschaftshilfekredit von 35 Millionen Franken an die Türkei |  | 1982-06-28 | 1982-06-28 ([AS 1982 1296](https://fedlex.data.admin.ch/eli/oc/1982/1296_1296_1296)) |
+| [0.973.276.71](0.973.276.71%20Abkommen%20mit%20dem%20Ministerkabinett%20der%20Ukraine%20%C3%BCber%20die%20Zusammenarbeit%20im%20Wiederaufbauprozess%E2%80%A6%20%282025%29.md) | Abkommen vom 10. Juli 2025 zwischen dem Schweizerischen Bundesrat und dem Ministerkabinett der Ukraine über die Zusammenarbeit im Wiederaufbauprozess der Ukraine |  | 2026-10-15 | 2026-10-15 ([AS 2026 579](https://fedlex.data.admin.ch/eli/oc/2026/579)) |
