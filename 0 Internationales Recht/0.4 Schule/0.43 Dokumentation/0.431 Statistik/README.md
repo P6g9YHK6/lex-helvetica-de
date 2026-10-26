@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.431.026.81](0.431.026.81%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Statistik%20%282004%29.md) | Abkommen vom 26. Oktober 2004 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik (mit Anhängen und Schlussakte) |  | 2007-01-01 | 2019-12-02 ([AS 2006 5931](https://fedlex.data.admin.ch/eli/oc/2006/865)) |
+| [0.431.026.81](0.431.026.81%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Statistik%20%282004%29.md) | Abkommen vom 26. Oktober 2004 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik (mit Anhängen und Schlussakte) |  | 2007-01-01 | 2026-10-27 ([AS 2026 769](https://fedlex.data.admin.ch/eli/oc/2026/769)) |
