@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [559.4](559.4%20Vereinbarung%20zwischen%20dem%20Bund%20und%20den%20Kantonen%20%C3%BCber%20die%20Harmonisierung%20und%20die%20gemeinsame%E2%80%A6%20%28VPTI%29.md) | Vereinbarung zwischen dem Bund und den Kantonen über die Harmonisierung und die gemeinsame Bereitstellung der Polizeitechnik und -informatik in der Schweiz | VPTI | 2021-01-01 | 2021-01-01 ([FR 2020_081](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6091/pdf_file)) |
 | [559.5](559.5%20%C3%9Cbereinkunft%20betreffend%20die%20Polizeitransporte.md) | Übereinkunft betreffend die Polizeitransporte |  | 1910-01-01 | 1910-01-01 |
 | [559.6](559.6%20Konkordat%20%C3%BCber%20die%20Sicherheitsunternehmen%20%28KSU%29.md) | Konkordat über die Sicherheitsunternehmen | KSU | 1999-01-01 | 2025-01-04 ([FR 2024_075](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10751/pdf_file)) |
+| [559.60](559.60%20Ausf%C3%BChrungserlasse%20zum%20Konkordat%20%C3%BCber%20die%20Sicherheitsunternehmen%20%28KSU%29.md) | Ausführungserlasse zum Konkordat über die Sicherheitsunternehmen (KSU) |  | 2026-10-29 | 2026-10-29 |
 | [559.61](559.61%20Ausf%C3%BChrungsbeschluss%20zum%20Konkordat%20%C3%BCber%20die%20Sicherheitsunternehmen.md) | Ausführungsbeschluss zum Konkordat über die Sicherheitsunternehmen |  | 1999-01-01 | 2022-02-01 ([FR 2022_030](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7317/pdf_file)) |
 | [559.7](559.7%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Freiburg%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Gesetz über den Beitritt des Kantons Freiburg zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2014-04-01 ([FR 2013_130](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3879/pdf_file)) |
 | [559.71](559.71%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2014-04-01 ([FR 2013_130](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3879/pdf_file)) |
