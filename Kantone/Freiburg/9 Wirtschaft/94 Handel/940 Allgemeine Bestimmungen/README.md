@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [940.3](940.3%20Verwaltungsvereinbarung%20%C3%BCber%20reglementierte%20gewerbliche%20T%C3%A4tigkeiten%20%28Espace%20Mittelland%29.md) | Verwaltungsvereinbarung über reglementierte gewerbliche Tätigkeiten (Espace Mittelland) |  | 1999-07-01 | 1999-07-01 ([FR BL/AGS 1999 f 88 / d 90](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9931/pdf_file)) |
 | [940.72](940.72%20Beschluss%20betreffend%20die%20Kollekten.md) | Beschluss betreffend die Kollekten |  | 1946-09-20 | 2022-02-01 ([FR 2022_046](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7479/pdf_file)) |
 | [940.8](940.8%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md) | Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse | IVTH | 2003-02-04 | 2003-02-04 ([FR BL/AGS 1999 f 478 / d 489](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10007/pdf_file)) |
+| [940.80](940.80%20Ausf%C3%BChrungserlasse%20zur%20Interkantonalen%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md) | Ausführungserlasse zur Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH) |  | 2026-10-29 | 2026-10-29 |
