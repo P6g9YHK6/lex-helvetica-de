@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -30,3 +30,4 @@
 | [152.061](152.061%20Verordnung%20%C3%BCber%20den%20Repr%C3%A4sentationskredit%20des%20Regierungsrates.md) | Verordnung über den Repräsentationskredit des Regierungsrates |  | 1998-01-01 | 2021-01-01 ([BE 20-133](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3777/pdf_file)) |
 | [152.072](152.072%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Gleichstellung%20von%20Frau%20und%20Mann%20%28EG%20GlG%29.md) | Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann | EG GlG | 2005-07-01 | 2013-06-01 |
 | [152.09](152.09%20Gesetz%20%C3%BCber%20die%20Informations-%20und%20Cybersicherheit%20%28ICSG%29.md) | Gesetz über die Informations- und Cybersicherheit | ICSG | 2026-11-01 | 2026-11-01 ([BE 26-050](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5091/pdf_file)) |
+| [152.091](152.091%20Verordnung%20%C3%BCber%20die%20Informations-%20und%20Datensicherheit%20%28IDSV%29.md) | Verordnung über die Informations- und Datensicherheit | IDSV | 2026-11-01 | 2026-11-01 ([BE 26-051](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5093/pdf_file)) |
