@@ -4,7 +4,7 @@ nr: "700"
 title: "Planungs- und Baugesetz"
 short: "PBG"
 link: "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/700"
-version_date: "2024-06-01"
+version_date: "2026-11-01"
 type: "Gesetz"
 adopted: "2011-12-21"
 in_force_since: "2002-04-01"
@@ -17,7 +17,7 @@ PBG
 
 (PBG)
 
-vom 21.12.2011 (Stand 01.06.2024)
+vom 21.12.2011 (Stand 01.11.2026)
 
 ## 1. Teil: Allgemeine Bestimmungen
 
@@ -201,19 +201,72 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 <sup>3</sup> Baubewilligungen innerhalb strategischer Arbeitszonen bedürfen der Zustimmung des Kantons. Die Zustimmung wird erteilt, sofern das zu beurteilende Bauvorhaben dem Zonenzweck und den Vorgaben des kantonalen Richtplans entspricht.
 
-###### § 22 Kantonale Nutzungszonen <a id="art-22"></a>
+###### 2.2.2.1.3. Kantonale Nutzungszonen
 
-<sup>1</sup> Kantonale Nutzungszonen sind Bauzonen und können ausgeschieden werden, sofern sie im kantonalen Richtplan festgesetzt und vorgemerkt sind.
+###### § 22 Voraussetzung, Inhalt, Wirkung <a id="art-22"></a>
 
-<sup>2</sup> Die kantonalen Nutzungszonen legen Zweck, Lage, Grösse, Erschliessung und wo nötig die Grenz- und Gebäudeabstände sowie die Gestaltung der Gebäude und Anlagen fest.
+<sup>1</sup> Kantonale Nutzungszonen sind je nach ihrem Zweck Zonen des Bau- oder des Nichtbaugebiets und können ausgeschieden werden, sofern sie im kantonalen Richtplan festgesetzt sind.
 
-<sup>3</sup> Die Behörden der betroffenen Gemeinden sind vor der Planauflage anzuhören.
+<sup>2</sup> Sie enthalten alle notwendigen Festlegungen, insbesondere:
 
-<sup>4</sup> Die Gemeinden sorgen für die öffentliche Auflage der Nutzungspläne. Über Einsprachen entscheidet das Departement. Im Übrigen gilt § 30 sinngemäss.
+- 1. Zweck
+- 2. Lage
+- 3. Grösse
+- 4. Nutzung
+- 5. Etappierung
+- 6. Erschliessung
+- 7. Grenz- und Gebäudeabstände
+- 8. Gestaltung der Gebäude und Anlagen
+- 9. Überbauungs- und Nutzungsfristen
+- 10. Vorgaben für Gewässerkorrektionen
+- 11. technische und funktionale Anforderungen
+- 12. Folgegestaltung bei Abbau- oder Deponievorhaben
+
+<sup>3–4</sup> …
 
 <sup>5</sup> Für die Dauer der Rechtskraft der kantonalen Nutzungszonen sind die kommunalen Planungserlasse im betreffenden Gebiet aufgehoben.
 
 <sup>6</sup> Wer zur zonengemässen Nutzung des Gebietes berechtigt ist, kann vom Departement ermächtigt werden, die notwendigen Erschliessungsanlagen auf eigene Kosten zu erstellen und an die übergeordneten Anlagen anzuschliessen.
+
+###### § 22a Landumlegung, Erwerb von Rechten <a id="art-22a"></a>
+
+<sup>1</sup> Die für die Umsetzung einer kantonalen Nutzungszone benötigten Rechte können freihändig, im Landumlegungsverfahren oder nötigenfalls durch Enteignung erworben werden.
+
+<sup>2</sup> Sofern zweckmässig und erforderlich, führt das Departement auf Anordnung des Regierungsrats ein Landumlegungsverfahren durch. Dieses richtet sich sinngemäss nach § 51 ff. Ein vorgängiger Einleitungsbeschluss ist nicht erforderlich.
+
+###### § 22b Zustimmungserfordernis <a id="art-22b"></a>
+
+<sup>1</sup> Die Vorschriften einer kantonalen Nutzungszone können vorsehen, dass Baubewilligungen der Zustimmung des Kantons bedürfen.
+
+<sup>2</sup> Die Zustimmung wird erteilt, sofern das zu beurteilende Bauvorhaben dem Zonenzweck und den Vorgaben der kantonalen Nutzungszone entspricht.
+
+###### § 22c Fristen <a id="art-22c"></a>
+
+<sup>1</sup> Die Vorschriften einer kantonalen Nutzungszone können angemessene Fristen vorsehen, namentlich für die Überbauung oder die Nutzung.
+
+<sup>2</sup> Verstreicht die Frist ungenutzt, können die für die Umsetzung erforderlichen Rechte freihändig oder nötigenfalls durch Enteignung erworben werden.
+
+<sup>3</sup> Die erworbenen Rechte stellt der Kanton zu marktorientierten, mindestens aber zu kostendeckenden Preisen für die Umsetzung von zonenkonformen Vorhaben zur Verfügung.
+
+###### § 22d Gewässerkorrektionen <a id="art-22d"></a>
+
+<sup>1</sup> Die Vorschriften einer kantonalen Nutzungszone können vorsehen, dass der Kanton anstelle der Gemeinde Gewässerkorrektionen durchführt.
+
+<sup>2</sup> Die Kostentragung richtet sich nach § 24 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren (WBSNG)[^art_22d-1].
+
+[^art_22d-1]: RB [721.1](https://www.rechtsbuch.tg.ch/data/721.1/de)
+
+###### § 22e Besondere Verfahrensbestimmungen <a id="art-22e"></a>
+
+<sup>1</sup> Die betroffenen Gemeindebehörden sind vor der Planauflage anzuhören.
+
+<sup>2</sup> Die Gemeinden legen die Nutzungspläne auf Anordnung des Departements öffentlich auf. Die Publikation gemäss § 30 erfolgt durch das Departement.
+
+<sup>3</sup> Über Einsprachen entscheidet das Departement.
+
+###### § 22f Kostenverlegung <a id="art-22f"></a>
+
+<sup>1</sup> Das Departement kann die Grundeigentümer je nach ihrer Interessenlage und ihrem Flächenanteil verpflichten, angemessene Beiträge an die Planungskosten und die Kosten für die Kompensation von Fruchtfolgeflächen zu leisten oder diese zu übernehmen.
 
 ##### 2.2.2.2. Sondernutzungspläne
 
@@ -230,7 +283,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 - 3. die Reihenfolge der Verwirklichung von Bauten und Anlagen
 - 4. die Bauweise
 - 5. Standort, Art und Grösse von Gemeinschaftsanlagen
-- 6. Grünflächen, Bepflanzungen, Ruheplätze, Spielplätze, Freizeitflächen, Parkfelder sowie Garagen
+- 6. Grünflächen, Bepflanzungen, Ruheplätze, Spielplätze, Freizeitflächen und Parkfelder, jeweils unter Berücksichtigung der Biodiversität, sowie Garagen
 - 7. technische und funktionelle Anforderungen, insbesondere die energietechnischen Standards von Bauten und Anlagen wie Minergie oder Minergie-P
 - 8. Massnahmen zum Schutz von Kultur- oder Naturobjekten
 - 9. bauliche und gestalterische Massnahmen zur Bekämpfung von Emissionen oder Immissionen
@@ -321,9 +374,9 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 #### § 32 Planungszone <a id="art-32"></a>
 
-<sup>1</sup> Zur Sicherstellung planerischer Massnahmen oder der Erschliessung kann die Gemeindebehörde für eine Dauer bis zu zwei Jahren Planungszonen festlegen.
+<sup>1</sup> Zur Sicherstellung planerischer Massnahmen oder der Erschliessung kann die zuständige Behörde für eine Dauer von bis zu fünf Jahren Planungszonen festlegen.
 
-<sup>2</sup> Diese Frist kann aus triftigen Gründen um höchstens zwei Jahre verlängert werden.
+<sup>2</sup> Diese Frist kann aus triftigen Gründen um höchstens vier Jahre bis zu einer Gesamtdauer von höchstens sieben Jahren verlängert werden.
 
 <sup>3</sup> Sind bei Ablauf der Fristen die Planung betreffende Rechtsmittel hängig, verlängert sich die Geltungsdauer der Planungszone bis zur rechtskräftigen Erledigung.
 
@@ -856,6 +909,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 - 5. Verteilkabinen mit einer Höhe von maximal 1.50 m und einer Breite von maximal 2.00 m
 - 6. Farbanstriche ausserhalb von Ortsbild-, Dorf- und Kernzonen sowie von nicht unter Schutz gestellten Objekten
 - 7. Anlagen zur Gewinnung von Solarenergie bis zu einer Fläche von 35 m², ausgenommen an Kultur- und Naturdenkmälern gemäss Art. 18a des Bundesgesetzes über die Raumplanung (RPG)[^art_99-1]
+- 7a. nicht öffentlich zugängliche Ladestationen für Elektrofahrzeuge an bestehenden Fahrzeugabstellplätzen
 - 8. Aussenantennen für den Empfang
 - 9. unbeleuchtete Eigenreklameanlagen mit einer Fläche bis zu 1.00 m²
 - 10. geringfügige Änderungen an Fassaden und im Innern bestehender Gebäude
@@ -896,23 +950,15 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 <sup>4</sup> Im Einspracheverfahren können den Einsprechern bei querulatorischen oder trölerischen Einsprachen amtliche Kosten auferlegt werden.
 
-##### § 104 Privatrechtliche Einsprachen gegen übermässige Einwirkungen <a id="art-104"></a>
+##### § 104 … <a id="art-104"></a>
 
-<sup>1</sup> Privatrechtliche Einsprachen gegen die Erstellung von Bauten und Anlagen sind, soweit der Tatbestand einer übermässigen Einwirkung auf fremdes Eigentum gemäss Art. 684 ZGB streitig ist, im öffentlich-rechtlichen Verfahren zu entscheiden.
+##### § 105 Privatrechtliche Einsprachen <a id="art-105"></a>
 
-<sup>2</sup> Die zuständige Behörde beurteilt Einsprachen nach Abs. 1 gleichzeitig mit dem Entscheid über die Baubewilligung.
+<sup>1</sup> Will ein Einsprecher an seiner Einsprache festhalten, soweit sie privatrechtlicher Natur ist, hat er innert 30 Tagen auf Unterlassung des Bauvorhabens zu klagen. Die Frist beginnt mit Zustellung des Entscheids, durch den das Bauvorhaben erstinstanzlich bewilligt wird.
 
-<sup>3</sup> Im Rekurs- und Beschwerdeverfahren sind neue Rechtsbegehren, Behauptungen und Beweisanträge zulässig, soweit sie den Tatbestand einer übermässigen Einwirkung betreffen. Auf Begehren einer Partei hat das Verwaltungsgericht eine mündliche Verhandlung durchzuführen.
+<sup>2</sup> Die für das Zivilverfahren zuständige Behörde informiert die Gemeindebehörde umgehend über den Eingang einer Klage.
 
-<sup>4</sup> Gegen die Entscheide des Verwaltungsgerichts über die Anwendung von Art. 684 ZGB sind die gleichen Rechtsmittel an das Bundesgericht zulässig, wie sie gegen kantonal letztinstanzliche Entscheidungen in anderen Zivilstreitigkeiten gegeben sind.
-
-##### § 105 Andere privatrechtliche Einsprachen <a id="art-105"></a>
-
-<sup>1</sup> Will ein Einsprecher an seiner Einsprache festhalten, soweit sie privatrechtlicher Natur ist und nicht den Tatbestand der übermässigen Einwirkung im Sinne von Art. 684 ZGB betrifft, hat er innert 30 Tagen auf Unterlassung des Bauvorhabens zu klagen. Die Frist beginnt mit Zustellung des Entscheides, durch den das Bauvorhaben erstinstanzlich bewilligt wird.
-
-<sup>2</sup> Der Baustreit ist beim Friedensrichteramt am Ort der gelegenen Sache anhängig zu machen. Das Amt orientiert die Gemeindebehörde umgehend über den Eingang der Klage.
-
-<sup>3</sup> Die Gemeindebehörde hat die Einsprecher auf die Vorschriften von Abs. 1 und Abs. 2 schriftlich hinzuweisen.
+<sup>3</sup> Die Gemeindebehörde hat die Einsprecher auf die Vorschriften von Abs. 1 schriftlich hinzuweisen.
 
 #### 6.4.2. Baubewilligung
 
@@ -924,9 +970,21 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ##### § 107 Vereinfachtes Verfahren <a id="art-107"></a>
 
-<sup>1</sup> Die Gemeindebehörde kann Abbrüche, geringfügige Bauvorhaben oder Projektänderungen, die keine öffentlichen oder nachbarlichen Interessen berühren, ohne Auflage, Veröffentlichung oder Visierung bewilligen.
+<sup>1</sup> Abbrüche, geringfügige Bauvorhaben oder Projektänderungen, die keine wesentlichen öffentlichen oder nachbarlichen Interessen berühren, kann die Gemeindebehörde ohne Auflage, Veröffentlichung oder Visierung bewilligen.
 
 <sup>2</sup> Die Bewilligung ist auch den Anstössern zu eröffnen, sofern von ihnen noch keine schriftliche Zustimmung vorliegt.
+
+##### § 107a Meldeverfahren <a id="art-107a"></a>
+
+<sup>1</sup> Geringfügige Bauvorhaben, die keine wesentlichen öffentlichen oder nachbarlichen Interessen berühren, können dem Meldeverfahren unterstellt werden.
+
+<sup>2</sup> Meldepflichtige Bauten und Anlagen sind unter Beilage der für die Beurteilung erforderlichen Unterlagen spätestens 30 Tage vor Baubeginn bei der zuständigen Behörde einzureichen.
+
+<sup>3</sup> Das Projekt darf ausgeführt werden, wenn die zuständige Behörde nicht innert 30 Tagen nach Eingang der Meldung schriftlich mitteilt, dass ein Bewilligungsverfahren durchgeführt werden muss oder für die Realisierung weitere Bewilligungen oder Zustimmungen erforderlich sind.
+
+<sup>4</sup> Bedarf die Realisierung des Projekts der Bewilligung oder Zustimmung weiterer Behörden, richtet sich das Verfahren sinngemäss nach § 112.
+
+<sup>5</sup> Der Regierungsrat bestimmt die der Meldepflicht unterliegenden Bauten und Anlagen, die Behörde, an welche die Meldung zu richten ist, sowie die mit der Meldung einzureichenden Unterlagen.
 
 ##### § 108 Vorentscheid <a id="art-108"></a>
 
@@ -946,7 +1004,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ##### § 110 Beginn, Fortsetzung <a id="art-110"></a>
 
-<sup>1</sup> Das Bauvorhaben darf erst mit rechtskräftiger Baubewilligung und nach Erledigung der privatrechtlichen Einsprachen begonnen und nur nach Genehmigung der meldepflichtigen Bauvorgänge durch die Gemeindebehörde fortgesetzt werden. Es ist ohne erhebliche Verzögerung zu Ende zu führen.
+<sup>1</sup> Das Bauvorhaben darf erst mit rechtskräftiger Baubewilligung und nach rechtskräftiger Erledigung der privatrechtlichen Einsprachen gemäss § 105 Abs. 1 begonnen und nur nach Genehmigung der meldepflichtigen Bauvorgänge durch die Gemeindebehörde fortgesetzt werden. Es ist ohne erhebliche Verzögerung zu Ende zu führen.
 
 <sup>2</sup> Die Gemeindebehörde kann nach Ablauf der Einsprachefrist in Abwägung der beteiligten Interessen einen vorzeitigen Baubeginn bewilligen, sofern dadurch die Entscheidungsfreiheit in Einsprache- und Rechtsmittelverfahren nicht beeinträchtigt wird. Ein Rekurs gegen die Bewilligung des vorzeitigen Baubeginns hat keine aufschiebende Wirkung. Vorbehalten bleibt die Wiedererteilung durch die Rekursinstanz.
 
@@ -958,7 +1016,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ### 7.1. Verfahrensbestimmungen
 
-#### § 112 Koordination <a id="art-112"></a>
+#### § 112 Koordination zwischen Baubewilligung und weiteren Bewilligungen oder behördlichen Zustimmungen <a id="art-112"></a>
 
 <sup>1</sup> Bedarf die Realisierung einer Baute oder einer Anlage neben der Baubewilligung weiterer Bewilligungen oder der Zustimmung kantonaler oder kommunaler Behörden, sind die Verfahren zur inhaltlichen und zeitlichen Abstimmung der Entscheide zu koordinieren. Der Regierungsrat erlässt die Verfahrensvorschriften.
 
@@ -968,9 +1026,21 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 <sup>4</sup> Sind Entscheide von Departementen mit der Baubewilligung zu koordinieren, ist gegen sämtliche koordinierten Entscheide nur Beschwerde an das Verwaltungsgericht zulässig.
 
+#### § 112a Koordination zwischen Nutzungsplänen und Baubewilligung <a id="art-112a"></a>
+
+<sup>1</sup> Bedarf die Realisierung einer Baute oder einer Anlage neben der Baubewilligung auch der Änderung der Nutzungsplanung, können die Verfahren zeitlich koordiniert werden.
+
+<sup>2</sup> Die neuen und abgeänderten Nutzungspläne sowie das Baugesuch sind gemeinsam öffentlich aufzulegen.
+
+<sup>3</sup> Die Gemeindebehörde entscheidet gleichzeitig über die Einsprachen gegen die Nutzungsplanung und über die Einsprachen gegen das Baugesuch. Die Baubewilligung erfolgt unter dem Vorbehalt der Inkraftsetzung der Nutzungsplanung.
+
+<sup>4</sup> Unterliegt der Erlass der Nutzungsplanung der Gemeindeabstimmung, richten sich Zuständigkeit und Verfahren für die Anfechtung der Baubewilligung nach dem Rechtsmittel, das gegen die Gemeindeabstimmung zulässig ist.
+
 #### § 113 Parteistellung von Gemeinwesen <a id="art-113"></a>
 
 <sup>1</sup> Ist eine Gemeinde in einem umstrittenen Bewilligungsverfahren Partei und wäre für die Bewilligung ihre Behörde zuständig, tritt das Departement an deren Stelle. Die Gebühren des Departements richten sich in diesen Fällen nach der Gebührenordnung der betroffenen Gemeinde.
+
+<sup>1<sup>bis</sup></sup> In den Fällen von § 112a entscheidet das Departement gleichzeitig über das Bauvorhaben und über das Gesuch um Genehmigung der Nutzungsplanung. Die Baubewilligung erfolgt unter dem Vorbehalt der Inkraftsetzung der Nutzungsplanung.
 
 <sup>2</sup> Ist der Staat oder eine seiner unselbständigen öffentlichen Anstalten in einem Bewilligungsverfahren Partei, wird der Rekurs durch das Verwaltungsgericht entschieden.
 
