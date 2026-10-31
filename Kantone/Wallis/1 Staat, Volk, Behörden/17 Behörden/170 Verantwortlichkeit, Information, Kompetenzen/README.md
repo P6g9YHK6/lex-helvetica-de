@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [170.204](170.204%20Beschluss%20%C3%BCber%20die%20Festlegung%20der%20Entsch%C3%A4digungen%20f%C3%BCr%20die%20Mitglieder%20der%20kantonalen%20Datenschutz%E2%80%A6.md) | Beschluss über die Festlegung der Entschädigungen für die Mitglieder der kantonalen Datenschutz- und Öffentlichkeitskommission |  | 2024-01-01 | 2024-01-01 ([VS RO/AGS 2023-122](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2272/pdf_file)) |
 | [170.206](170.206%20Reglement%20der%20kantonalen%20Datenschutz-%20und%20%C3%96ffentlichkeitskommission%20%28RKDS%C3%96K%29.md) | Reglement der kantonalen Datenschutz- und Öffentlichkeitskommission | RKDSÖK | 2024-10-01 | 2024-10-01 ([VS RO/AGS 2024-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2528/pdf_file)) |
 | [170.21](170.21%20Gesetz%20%C3%BCber%20die%20Video%C3%BCberwachung%20an%20%C3%B6ffentlichen%20Orten%20%28VidG%29.md) | Gesetz über die Videoüberwachung an öffentlichen Orten | VidG | 2026-11-01 | 2026-11-01 ([VS RO/AGS 2026-119](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/3230/pdf_file)) |
+| [170.210](170.210%20Verordnung%20%C3%BCber%20die%20Video%C3%BCberwachung%20an%20%C3%B6ffentlichen%20Orten%20%28VidV%29.md) | Verordnung über die Videoüberwachung an öffentlichen Orten | VidV | 2026-11-01 | 2026-11-01 ([VS RO/AGS 2026-121](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/3234/pdf_file)) |
 | [170.3](170.3%20Gesetz%20%C3%BCber%20die%20Beteiligung%20des%20Staates%20an%20juristischen%20Personen%20und%20anderen%20Einrichtungen%20%28GBetSt%29.md) | Gesetz über die Beteiligung des Staates an juristischen Personen und anderen Einrichtungen | GBetSt | 2012-01-01 | 2025-01-01 ([VS RO/AGS 2024-114](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2574/pdf_file)) |
 | [170.30](170.30%20Reglement%20%C3%BCber%20die%20Beteiligung%20des%20Staates%20an%20juristischen%20Personen%20und%20anderen%20Einrichtungen%20%28RBetSt%29.md) | Reglement über die Beteiligung des Staates an juristischen Personen und anderen Einrichtungen | RBetSt | 2012-01-01 | 2021-05-01 ([VS 2021-056](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1158/pdf_file)) |
 | [170.5](170.5%20Reglement%20%C3%BCber%20das%20Amtsblatt%20%28RAbl%29.md) | Reglement über das Amtsblatt | RAbl | 2000-01-01 | 2023-03-01 ([VS RO/AGS 2022-081](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1899/pdf_file)) |
