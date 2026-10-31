@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [152.031.2](152.031.2%20Gesetz%20%C3%BCber%20die%20Aktiengesellschaft%20Bedag%20Informatik%20%28Bedag-Gesetz%2C%20BIG%29.md) | Gesetz über die Aktiengesellschaft Bedag Informatik | Bedag-Gesetz, BIG | 2003-01-01 | 2023-01-01 ([BE 22-086](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4271/pdf_file)) |
 | [152.04](152.04%20Kantonales%20Datenschutzgesetz%20%28KDSG%29.md) | Kantonales Datenschutzgesetz | KDSG | 2003-01-01 | 2026-09-01 ([BE 26-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5081/pdf_file)) |
 | [152.040.1](152.040.1%20Kantonale%20Datenschutzverordnung%20%28KDSV%29.md) | Kantonale Datenschutzverordnung | KDSV | 2009-01-01 | 2026-09-01 ([BE 26-047](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5083/pdf_file)) |
-| [152.040.2](152.040.2%20Direktionsverordnung%20%C3%BCber%20Informationssicherheit%20und%20Datenschutz%20%28ISDS%20DV%29.md) | Direktionsverordnung über Informationssicherheit und Datenschutz | ISDS DV | 2011-04-01 | 2011-04-01 |
 | [152.041.1](152.041.1%20Verordnung%20%C3%BCber%20die%20Bekanntgabe%20von%20Personaldaten%20%28Personaldatenbekanntgabeverordnung%2C%20PDBV%29.md) | Verordnung über die Bekanntgabe von Personaldaten | Personaldatenbekanntgabeverordnung, PDBV | 2006-02-01 | 2026-09-01 ([BE 26-047](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5083/pdf_file)) |
 | [152.05](152.05%20Gesetz%20%C3%BCber%20die%20zentralen%20Personendatensammlungen%20%28Personendatensammlungsgesetz%2C%20PDSG%29.md) | Gesetz über die zentralen Personendatensammlungen | Personendatensammlungsgesetz, PDSG | 2007-07-01 | 2026-09-01 ([BE 26-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5081/pdf_file)) |
 | [152.051](152.051%20Verordnung%20%C3%BCber%20die%20Gemeinderegistersysteme-Plattform%20%28GERES%20V%29.md) | Verordnung über die Gemeinderegistersysteme-Plattform | GERES V | 2008-06-01 | 2026-09-01 ([BE 26-047](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5083/pdf_file)) |
