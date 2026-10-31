@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII C/21/2"
 title: "Verordnung über die Gebühren des kantonalen Arbeitsinspektorats"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-C.21.2"
-version_date: "2014-09-01"
+version_date: "2026-11-01"
 type: "Verordnung"
 adopted: "2003-04-01"
 in_force_since: "2003-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Gebühren des kantonalen Arbeitsinspektorats
 
-Vom 01.04.2003 (Stand 01.09.2014)
+Vom 01.04.2003 (Stand 01.11.2026)
 
 Der Regierungsrat,
 
@@ -27,19 +27,29 @@ verordnet:
 <sup>1</sup> Das Arbeitsinspektorat erhebt die Gebühren für den Erlass von Verfügungen, die gestützt auf folgende Gesetze ergehen:
 
 - a. Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel;
-  - 1. Plangenehmigung (Art. 7) · 100.– bis 3000.–
-  - 2. Betriebsbewilligung (Art. 7) · 100.– bis 2000.–
+  - 1. Plangenehmigung (Art. 7) · 150.– bis 5000.–
+  - 2. Betriebsbewilligung (Art. 7) · 150.– bis 3000.–
   - 3. Nachtarbeitsbewilligung (Art. 17) · 100.– bis 500.–
   - 4. Sonntagsarbeitsbewilligung (Art. 19) · 100.– bis 500.–
   - 5. Bewilligung für Schichtarbeit (Art. 24) · 100.– bis 500.–
   - 6. Bewilligung für Beschäftigung Jugendlicher (Art. 30) · 100.–
 - b. Bundesgesetz vom 20. März 1981 über die Unfallversicherung;
-  - 1. Planbegutachtung (Art. 82; Art. 6 Arbeitsgesetz) · 100.– bis 500.–
-  - 2. Verfügungen betreffend Arbeitssicherheit und Einstellung von Arbeiten (Art. 86) · 200.– bis 300.–
+  - 1. Planbegutachtung (Art. 82; Art. 6 Arbeitsgesetz) · 100.– bis 1000.–
+  - 2. Verfügungen betreffend Arbeitssicherheit und Einstellung von Arbeiten (Art. 86) · 500.– bis 1000.–
 - c. …
 - d. Gesetz vom 6. Mai 1979 über die nicht eidgenössisch konzessionierten Transportanlagen[^art_1-1]
 
-<sup>2</sup> Die Gebühren nach Absatz 1 Buchstabe d. richten sich nach dem Interkantonalen Konkordat für Seilbahnen und Skilifte (IKSS).
+<sup>2</sup> Die Gebühren nach Absatz 1 Buchstabe d richten sich nach dem Interkantonalen Konkordat für Seilbahnen und Skilifte (IKSS). Der zusätzlich zu erhebende Verwaltungszuschlag richtet sich folgendermassen nach der Anlagenkategorie:
+
+| Anlagenkategorie | Verwaltungszuschlag | Inspektionsintervall |
+|---|---|---|
+| 0 | 5 % | 4 Jahre |
+| 1 | 5 % | 4 Jahre |
+| 2 | 20 % | 2 Jahre |
+| 3 | 20 % | 2 Jahre |
+| 4 | 20 % | 2 Jahre |
+| 5 | 30 % | 1 Jahr |
+| 6 | 30 % | 1 Jahr |
 
 [^art_1-1]: GS [VII D/3/1](https://gesetze.gl.ch/data/VII-D.3.1/de)
 
@@ -48,7 +58,7 @@ verordnet:
 <sup>1</sup> Für Plangenehmigungen und Betriebsbewilligung dürfen die Gebühren ausnahmsweise wie folgt angepasst werden:
 
 - a. bei Bauvorhaben mit ausserordentlich hohem Arbeitsaufwand Erhöhung um maximal 50 Prozent;
-- b. bei Bauvorhaben mit geringem Arbeitsaufwand Reduktion um maximal 50 Prozent bis zur Mindestgebühr von 100 Franken.
+- b. …
 
 ## Art. 3 <a id="art-3"></a>
 
@@ -84,3 +94,16 @@ SBE VIII/7 392
 | 22.04.2014 | 01.09.2014 | Art. 2 Abs. 1, b. | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 1, a., 1. | geändert | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 1, a., 2. | geändert | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 1, b., 1. | geändert | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 1, b., 2. | geändert | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2 | geändert | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2, Tabelle, "0" | eingefügt | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2, Tabelle, "1" | eingefügt | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2, Tabelle, "2" | eingefügt | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2, Tabelle, "3" | eingefügt | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2, Tabelle, "4" | eingefügt | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2, Tabelle, "5" | eingefügt | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2, Tabelle, "6" | eingefügt | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 2 Abs. 1, b. | aufgehoben | SBE 2026 47 |
