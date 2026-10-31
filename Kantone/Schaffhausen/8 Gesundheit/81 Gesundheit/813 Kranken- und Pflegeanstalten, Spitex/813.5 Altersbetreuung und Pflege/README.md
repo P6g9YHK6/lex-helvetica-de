@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [813.500](813.500%20Altersbetreuungs-%20und%20Pflegegesetz%20%28AbPG%29.md) | Altersbetreuungs- und Pflegegesetz | AbPG | 2006-01-01 | 2013-01-01 |
+| [813.500](813.500%20Altersbetreuungs-%20und%20Pflegegesetz%20%28AbPG%29.md) | Altersbetreuungs- und Pflegegesetz | AbPG | 2006-01-01 | 2026-11-01 |
 | [813.501](813.501%20Verordnung%20zum%20Altersbetreuungs-%20und%20Pflegegesetz%20%28AbPV%29.md) | Verordnung zum Altersbetreuungs- und Pflegegesetz | AbPV | 2000-04-01 | 2026-01-01 ([SH 2025-35](https://rechtsbuch.sh.ch/api/de/change_documents/file_dictionaries/60/pdf_file)) |
