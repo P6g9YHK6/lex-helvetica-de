@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [128.41](128.41%20Verordnung%20%C3%BCber%20das%20Betriebssicherheitsverfahren%20%28VBSV%29.md) | Verordnung vom 8. November 2023 über das Betriebssicherheitsverfahren (VBSV) | VBSV | 2024-01-01 | 2024-01-01 ([AS 2023 737](https://fedlex.data.admin.ch/eli/oc/2023/737)) |
 | [128.51](128.51%20Verordnung%20%C3%BCber%20die%20Cybersicherheit%20%28Cybersicherheitsverordnung%2C%20CSV%29.md) | Verordnung vom 7. März 2025 über die Cybersicherheit (Cybersicherheitsverordnung, CSV) | CSV | 2025-04-01 | 2025-04-01 ([AS 2025 169](https://fedlex.data.admin.ch/eli/oc/2025/169)) |
 | [129](129%20Bundesgesetz%20%C3%BCber%20die%20Bearbeitung%20von%20Flugpassagierdaten%20zur%20Bek%C3%A4mpfung%E2%80%A6%20%28Flugpassagierdatengesetz%2C%20FPG%29.md) | Bundesgesetz vom 21. März 2025 über die Bearbeitung von Flugpassagierdaten zur Bekämpfung von terroristischen und anderen schweren Straftaten (Flugpassagierdatengesetz, FPG) | FPG | 2026-01-01 | 2026-11-01 ([AS 2025 739](https://fedlex.data.admin.ch/eli/oc/2025/739)) |
+| [129.1](129.1%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20von%20Flugpassagierdaten%E2%80%A6%20%28Flugpassagierdatenverordnung%2C%20VFPG%29.md) | Verordnung vom 18. September 2026 über die Bearbeitung von Flugpassagierdaten zur Bekämpfung von terroristischen und anderen schweren Straftaten (Flugpassagierdatenverordnung, VFPG) | VFPG | 2026-11-01 | 2026-11-01 ([AS 2026 511](https://fedlex.data.admin.ch/eli/oc/2026/511)) |
