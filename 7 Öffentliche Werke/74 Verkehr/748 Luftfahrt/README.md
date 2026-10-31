@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [748.0](748.0%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtgesetz%2C%20LFG%29.md) | Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG) | LFG | 1950-06-15 | 2026-01-01 ([AS 2020 1493](https://fedlex.data.admin.ch/eli/oc/2020/295)) |
+| [748.0](748.0%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtgesetz%2C%20LFG%29.md) | Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG) | LFG | 1950-06-15 | 2026-11-01 ([AS 2025 739](https://fedlex.data.admin.ch/eli/oc/2025/739)) |
 | [748.01](748.01%20Verordnung%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtverordnung%2C%20LFV%29.md) | Verordnung vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV) | LFV | 1974-01-01 | 2023-01-01 ([AS 2022 622](https://fedlex.data.admin.ch/eli/oc/2022/622)) |
 | [748.02](748.02%20Verordnung%20%C3%BCber%20die%20Milit%C3%A4rluftfahrt%20%28Milit%C3%A4rluftfahrtverordnung%2C%20MLFV%29.md) | Verordnung vom 22. September 2023 über die Militärluftfahrt (Militärluftfahrtverordnung, MLFV) | MLFV | 2023-11-01 | 2025-01-01 ([AS 2024 511](https://fedlex.data.admin.ch/eli/oc/2024/511)) |
 | [748.03](748.03%20Verordnung%20%C3%BCber%20die%20Finanzhilfen%20f%C3%BCr%20Ausbildungen%20im%20Bereich%20der%20Luftfahrt%20%28VFAL%29.md) | Verordnung vom 31. Oktober 2018 über die Finanzhilfen für Ausbildungen im Bereich der Luftfahrt (VFAL) | VFAL | 2019-01-01 | 2019-01-01 ([AS 2018 4057](https://fedlex.data.admin.ch/eli/oc/2018/656)) |
