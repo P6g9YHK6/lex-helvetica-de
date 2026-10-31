@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI C/4/7"
 title: "Verordnung über die Gebühren der Arbeitsmarktbehörde"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.4.7"
-version_date: "2015-07-01"
+version_date: "2026-11-01"
 type: "Verordnung"
 adopted: "2011-10-18"
 in_force_since: "2003-04-01"
@@ -12,15 +12,16 @@ source_format: "lexwork"
 
 # Verordnung über die Gebühren der Arbeitsmarktbehörde
 
-Vom 18.10.2011 (Stand 01.07.2015)
+Vom 18.10.2011 (Stand 01.11.2026)
 
 der Regierungsrat,
 
-gestützt auf Artikel 9 der eidgenössischen Gebührenverordnung (GebV-AuG) und Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^preamble-1],
+gestützt auf Artikel 9 der eidgenössischen Gebührenverordnung (GebV-AIG)[^preamble-1] und Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^preamble-2],
 
 verordnet:
 
-[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
+[^preamble-1]: SR 142.209
+[^preamble-2]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
 
 ## Art. 1 Gegenstand und Geltungsbereich <a id="art-1"></a>
 
@@ -28,12 +29,18 @@ verordnet:
 
 ## Art. 1a Gebühren <a id="art-1a"></a>
 
-<sup>1</sup>
+<sup>1</sup> Die Gebühren betragen:
 
-- a. Erstmaliger arbeitsmarktlicher Vorentscheid gemäss Artikel 40 Absatz 2 des eidgenössischen Ausländergesetzes (AuG) in Verbindung mit Artikel 83 Absatz 1 der eidgenössischen Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE): · Fr. 95.–
-- b. Arbeitsmarktlicher Vorentscheid zur Bewilligungsverlängerung oder -erneuerung, insbesondere gemäss Artikel 19, 19a, 20, 20a und 53 in Verbindung mit Artikel 83 Absatz 2 VZAE: · Fr. 95.–
-- c. Arbeitsmarktlicher Vorentscheid zur Verlängerung einer Bewilligung um sechs Monate gemäss Artikel 52 VZAE (Asylsuchende mit Bewilligung N) in Verbindung mit Artikel 83 Absatz 2 VZAE: · Fr. 50.–
-- d. Verfügung einer administrativen Sanktion gemäss Artikel 122 Absätze 1 und 2 AuG: · Fr. 95.–
+- a. für den arbeitsmarktlichen Vorentscheid für Drittstaatsangehörige mit Stellenantritt bei einem Schweizer Arbeitgeber gemäss Artikel 40 Absatz 2 des eidgenössischen Ausländer- und Integrationsgesetzes (AIG)[^art_1a-1] in Verbindung mit Artikel 19, 20 und Artikel 83 Absatz 1 Buchstabe a der eidgenössischen Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)[^art_1a-2]: · 300 Fr.
+- b. für den arbeitsmarktlichen Vorentscheid für grenzüberschreitende Dienstleistungserbringer mit Sitz in der EU/EFTA von mehr als 90 Tagen pro Jahr gemäss Artikel 40 Absatz 2 des eidgenössischen Ausländer- und Integrationsgesetzes (AIG) in Verbindung mit Artikel 19a, 20a und Artikel 83 Absatz 1 Buchstabe b der eidgenössischen Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE): · 210 Fr.
+- c. für den arbeitsmarktlichen Vorentscheid zur Erteilung einer Arbeitsbewilligung gemäss Artikel 52 VZAE (Asylsuchende mit Bewilligung N) in Verbindung mit Artikel 83 Absatz 2 VZAE sowie Artikel 14–17 der kantonalen Asyl- und Flüchtlingsverordnung (AFV)[^art_1a-3]: · 100 Fr.
+- d. für die Verfügung einer administrativen Sanktion gemäss Artikel 122 Absätze 1 und 2 AIG: · 200 Fr.
+
+<sup>2</sup> Für ausserordentliche oder besonders aufwändige Abklärungen kann ein Zuschlag von bis zu 50 Prozent der jeweiligen Gebühr erhoben werden.
+
+[^art_1a-1]: SR [142.20](https://db.clex.ch/link/Bund/142.20/de)
+[^art_1a-2]: SR [142.201](https://db.clex.ch/link/Bund/142.201/de)
+[^art_1a-3]: GS [VIII E/21/4](https://gesetze.gl.ch/data/VIII-E.21.4/de)
 
 ## Art. 2–3 … <a id="art-2"></a> <a id="art-3"></a>
 
@@ -97,3 +104,10 @@ SBE XII/3 188
 | 02.07.2015 | 01.07.2015 | Art. 8 Abs. 1 | geändert | SBE 2015 30 |
 | 02.07.2015 | 01.07.2015 | Art. 9 | Sachüberschrift geänd. | SBE 2015 30 |
 | 02.07.2015 | 01.07.2015 | Art. 10 | eingefügt | SBE 2015 30 |
+| 29.09.2026 | 01.11.2026 | Ingress | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1 | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1, a. | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1, b. | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1, c. | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1, d. | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 2 | eingefügt | SBE 2026 48 |
