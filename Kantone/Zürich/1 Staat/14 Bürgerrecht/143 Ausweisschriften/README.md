@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [143.2](143.2%20Kantonale%20Ausweisverordnung%20%28KAwV%29.md) | Kantonale Ausweisverordnung | KAwV | 2003-01-01 | 2012-03-01 |
+| [143.2](143.2%20Kantonale%20Ausweisverordnung%20%28KAwV%29.md) | Kantonale Ausweisverordnung | KAwV | 2003-01-01 | 2026-11-01 |
