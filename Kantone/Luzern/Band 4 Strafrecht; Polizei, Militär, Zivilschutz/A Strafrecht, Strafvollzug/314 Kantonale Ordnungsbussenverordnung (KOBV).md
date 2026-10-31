@@ -4,7 +4,7 @@ nr: "314"
 title: "Kantonale Ordnungsbussenverordnung"
 short: "KOBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/314"
-version_date: "2025-04-01"
+version_date: "2026-11-01"
 type: "Verordnung"
 adopted: "2019-11-26"
 in_force_since: "2004-05-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KOBV)
 
-vom 26.11.2019 (Stand 01.04.2025)
+vom 26.11.2019 (Stand 01.11.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -84,13 +84,13 @@ beschliesst:
 
 | Ziffer | Übertretung | Busse in Fr. |
 |---|---|---|
-| 10a | Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen oder Sammelstellen: einzelne Kleinabfälle (wie Dosen, Flaschen, Verpackungen, Zigarettenstummel, Kaugummi, Essensreste) | 40 |
-| 10b | Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen oder Sammelstellen: Hundekot, Inhalt eines Aschenbechers | 80 |
-| 10c | Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen oder Sammelstellen: Kleinabfälle unter einer Menge von 5 Litern | 80 |
-| 10d | Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen oder Sammelstellen: Abfälle ab 5 Liter | 100 |
-| 10e | Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen oder Sammelstellen: Abfälle ab 17 Liter | 150 |
-| 10f | Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen oder Sammelstellen: Abfälle ab 35 Liter | 220 |
-| 10g | Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen oder Sammelstellen: Abfälle ab 60 bis 110 Liter | 300 |
+| 10a | … | … |
+| 10b | … | … |
+| 10c | … | … |
+| 10d | … | … |
+| 10e | … | … |
+| 10f | … | … |
+| 10g | … | … |
 | 11 | Verrichten der Notdurft innerhalb von bewohntem Gebiet | 80 |
 | 12a | Betteln in aufdringlicher, einschüchternder oder aggressiver Art und Weise | 100 |
 | 12b | Betteln von Haus zu Haus | 100 |
@@ -149,11 +149,13 @@ beschliesst:
 
 | Ziffer | Übertretung | Busse in Fr. |
 |---|---|---|
-| 50 | Missachtung des Verbotes des Mitführens oder Laufenlassens von Hunden in Friedhöfen, Badeanstalten, Spitalanlagen, auf Kinderspielplätzen, Pausenplätzen von Schulhausanlagen und Spiel- und Sportfeldern (§ 2 Absatz 1 Verordnung über das Halten von Hunden vom 10. Dezember 1973[^a5_1-1]) | 100 |
-| 51a | Missachtung des Leinenzwangs in öffentlich zugänglichen Lokalen, wie namentlich in Wirtschaften und Verkaufsläden, in Parkanlagen, in öffentlichen Verkehrsmitteln und auf verkehrsreichen Strassen (§ 3 Absatz 1 Verordnung über das Halten von Hunden) | 100 |
-| 51b | Missachtung des Leinenzwangs in Naturschutzgebieten (§ 3 Absatz 1 Verordnung über das Halten von Hunden) | 150 |
+| 50 | Missachtung des Verbotes des Mitführens oder Laufenlassens von Hunden in Friedhöfen, Badeanstalten, Spitalanlagen, auf Kinderspielplätzen, Pausenplätzen von Schulhausanlagen und Spiel- und Sportfeldern (§ 2 Absatz 1 Verordnung über das Halten von Hunden [HuV] vom 10. Dezember 1973[^a5_1-1]) | 100 |
+| 51a | Missachtung des Leinenzwangs in öffentlich zugänglichen Lokalen, wie namentlich in Wirtschaften und Verkaufsläden, in Parkanlagen, in öffentlichen Verkehrsmitteln und auf verkehrsreichen Strassen (§ 3 Absatz 1 HuV) | 100 |
+| 51b | Missachtung des Leinenzwangs in Naturschutzgebieten (§ 3 Absatz 1 HuV) | 150 |
+| 51c | Verunreinigung von Strassen, Gehwegen, Trottoirs, Parkanlagen, fremden Gärten oder landwirtschaftlichen Kulturen durch Zurücklassen von Hundekot ausserhalb von Abfallanlagen oder Sammelstellen (§ 8 Absatz 1 Übertretungsstrafgesetz vom 14. September 1976[^a5_1-2] und § 1 Absatz 1b HuV) | 80 |
 
 [^a5_1-1]: SRL Nr. [849](https://srl.lu.ch/data/849/de)
+[^a5_1-2]: SRL Nr. [300](https://srl.lu.ch/data/300/de)
 
 G 2019-061
 
@@ -173,3 +175,14 @@ G 2019-061
 | 11.03.2025 | 01.04.2025 | § A1-1 Abs. 1, Tabelle, "12b" | eingefügt | G 2025-026 |
 | 11.03.2025 | 01.04.2025 | § A1-1 Abs. 1, Tabelle, "12c" | eingefügt | G 2025-026 |
 | 11.03.2025 | 01.04.2025 | § A1-1 Abs. 1, Tabelle, "12d" | eingefügt | G 2025-026 |
+| 13.10.2026 | 01.11.2026 | § A1-1 Abs. 1, Tabelle, "10a" | aufgehoben | 2026-063 |
+| 13.10.2026 | 01.11.2026 | § A1-1 Abs. 1, Tabelle, "10b" | aufgehoben | 2026-063 |
+| 13.10.2026 | 01.11.2026 | § A1-1 Abs. 1, Tabelle, "10c" | aufgehoben | 2026-063 |
+| 13.10.2026 | 01.11.2026 | § A1-1 Abs. 1, Tabelle, "10d" | aufgehoben | 2026-063 |
+| 13.10.2026 | 01.11.2026 | § A1-1 Abs. 1, Tabelle, "10e" | aufgehoben | 2026-063 |
+| 13.10.2026 | 01.11.2026 | § A1-1 Abs. 1, Tabelle, "10f" | aufgehoben | 2026-063 |
+| 13.10.2026 | 01.11.2026 | § A1-1 Abs. 1, Tabelle, "10g" | aufgehoben | 2026-063 |
+| 13.10.2026 | 01.11.2026 | § A5-1 Abs. 1, Tabelle, "50" / "Übertretung" | geändert | 2026-063 |
+| 13.10.2026 | 01.11.2026 | § A5-1 Abs. 1, Tabelle, "51a" / "Übertretung" | geändert | 2026-063 |
+| 13.10.2026 | 01.11.2026 | § A5-1 Abs. 1, Tabelle, "51b" / "Übertretung" | geändert | 2026-063 |
+| 13.10.2026 | 01.11.2026 | § A5-1 Abs. 1, Tabelle, "51c" | eingefügt | 2026-063 |
