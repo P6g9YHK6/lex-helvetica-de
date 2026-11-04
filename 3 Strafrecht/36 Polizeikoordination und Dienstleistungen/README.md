@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [361.3](361.3%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20biometrischer%20erkennungsdienstlicher%20Daten.md) | Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten |  | 2014-09-01 | 2026-06-12 ([AS 2026 269](https://fedlex.data.admin.ch/eli/oc/2026/269)) |
 | [361.4](361.4%20Verordnung%20%C3%BCber%20den%20Nationalen%20Polizeiindex%20%28Polizeiindex-Verordnung%29.md) | Verordnung vom 15. Oktober 2008 über den Nationalen Polizeiindex (Polizeiindex-Verordnung) |  | 2008-12-05 | 2026-11-01 ([AS 2026 517](https://fedlex.data.admin.ch/eli/oc/2026/517)) |
 | [361.5](361.5%20Verordnung%20%C3%BCber%20die%20Interoperabilit%C3%A4t%20zwischen%20den%20Schengen-Dublin-Informationssystemen%20%28IOSDV%29.md) | Verordnung vom 6. Mai 2026 über die Interoperabilität zwischen den Schengen/Dublin-Informationssystemen (IOSDV) | IOSDV | 2026-06-12 | 2026-10-01 ([AS 2026 474](https://fedlex.data.admin.ch/eli/oc/2026/474)) |
+| [361.6](361.6%20Verordnung%20%C3%BCber%20das%20Gesch%C3%A4fts-%20und%20Aktenverwaltungssystem%20von%20fedpol%20%28GuAV%29.md) | Verordnung vom 18. September 2026 über das Geschäfts- und Aktenverwaltungssystem von fedpol (GuAV) | GuAV | 2026-11-05 | 2026-11-05 ([AS 2026 505](https://fedlex.data.admin.ch/eli/oc/2026/505)) |
 | [362](362%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20und%20die%20Umsetzung%20der%20bilateralen%20Abkommen%20mit%20der%20EU%E2%80%A6.md) | Bundesbeschluss vom 17. Dezember 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin |  | 2008-03-01 | 2022-09-01 ([AS 2022 462](https://fedlex.data.admin.ch/eli/oc/2022/462)) |
 | [362.0](362.0%20Verordnung%20%C3%BCber%20den%20nationalen%20Teil%20des%20Schengener%20Informationssystems%20%28N-SIS%29%E2%80%A6%20%28N-SIS-Verordnung%29.md) | Verordnung vom 8. März 2013 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung) |  | 2013-04-09 | 2026-11-01 ([AS 2026 519](https://fedlex.data.admin.ch/eli/oc/2026/519)) |
 | [362.1](362.1%20Vereinbarung%20zwischen%20Bund%20und%20Kantonen%20betreffend%20Umsetzung%2C%20Anwendung%20und%20Entwicklung%E2%80%A6.md) | Vereinbarung vom 20. März 2009 zwischen Bund und Kantonen betreffend Umsetzung, Anwendung und Entwicklung des Schengen/Dublin-Besitzstands |  | 2009-04-01 | 2009-04-01 ([AS 2009 1139](https://fedlex.data.admin.ch/eli/oc/2009/185)) |
