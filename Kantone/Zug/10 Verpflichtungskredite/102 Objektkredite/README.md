@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Erlasse
 
@@ -48,3 +48,4 @@
 | [1021.038](1021.038%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%20J%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS J, Lorze–Steinhauserstrasse, Gemeinden Baar/Zug» |  | 2026-04-03 | 2026-04-03 ([ZG 2026/015](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3248/pdf_file)) |
 | [1021.039](1021.039%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Planung%20eines%20Provisoriums%20und%20eines%20Parkhauses%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Planung eines Provisoriums und eines Parkhauses für die Zuger Polizei sowie für den Ersatz eines Salzlagers auf dem Areal Hinterberg, Steinhausen |  | 2026-05-08 | 2026-05-08 ([ZG 2026/020](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3252/pdf_file)) |
 | [1021.040](1021.040%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20den%20Bau%20und%20den%20Landerwerb%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für den Bau und den Landerwerb für das Projekt «Reussdammsanierung, Reusshalde–Sinserbrücke, Gemeinde Hünenberg» |  | 2026-07-10 | 2026-07-10 ([ZG 2026/029](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3265/pdf_file)) |
+| [1021.041](1021.041%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%20P%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS P, Hinterburgmühle–Edlibach, Gemeinden Neuheim/Menzingen» |  | 2026-11-06 | 2026-11-06 ([ZG 2026/051](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3290/pdf_file)) |
