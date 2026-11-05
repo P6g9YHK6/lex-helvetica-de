@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -34,3 +34,4 @@
 | [614.13](614.13%20Kantonsratsbeschluss%20betreffend%20Baurechtsvertrag%20f%C3%BCr%20das%20Grundst%C3%BCck%20Nr.%201412%2C%20Artherstrasse%2C%20Zug.md) | Kantonsratsbeschluss betreffend Baurechtsvertrag für das Grundstück Nr. 1412, Artherstrasse, Zug |  | 2022-12-03 | 2022-12-03 ([ZG 2022/056](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2961/pdf_file)) |
 | [614.14](614.14%20Kantonsratsbeschluss%20betreffend%20Beitrag%20des%20Kantons%20Zug%20zur%20Unterst%C3%BCtzung%E2%80%A6%20%28KRB%20Blockchain%20Zug%29.md) | Kantonsratsbeschluss betreffend Beitrag des Kantons Zug zur Unterstützung des Aufbaus der «Blockchain Zug – Joint Research Initiative» | KRB Blockchain Zug | 2024-05-10 | 2024-05-10 ([ZG 2024/032](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3098/pdf_file)) |
 | [614.15](614.15%20Kantonsratsbeschluss%20betreffend%20Finanzierung%20einer%20langfristigen%20Forschungszusammenarbeit%E2%80%A6%20%28KRB%20ETH-NTC%29.md) | Kantonsratsbeschluss betreffend Finanzierung einer langfristigen Forschungszusammenarbeit in den Bereichen Cybersicherheit und künstliche Intelligenz (KI) zwischen der Eidgenössischen Technischen Hochschule (ETH) Zürich und dem Nationalen Testinstitut für Cybersicherheit (NTC) in Zug | KRB ETH-NTC | 2026-11-06 | 2026-11-06 ([ZG 2026/053](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3289/pdf_file)) |
+| [614.16](614.16%20Kantonsratsbeschluss%20betreffend%E2%80%A6%20%28KRB%20Kompetenzzentrum%20und%20strategische%20Partnerschaft%20Cybersicherheit%29.md) | Kantonsratsbeschluss betreffend Finanzierung der Konzeption, der Umsetzung und des Betriebs eines kantonalen Kompetenzzentrums für Cybersicherheit (KKC) sowie einer strategischen Partnerschaft mit der Eidgenössischen Technischen Hochschule (ETH) Zürich und der Hochschule Luzern (HSLU) im Bereich Cybersicherheit | KRB Kompetenzzentrum und strategische Partnerschaft Cybersicherheit | 2026-11-06 | 2026-11-06 ([ZG 2026/054](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3291/pdf_file)) |
