@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 125](https://img.shields.io/badge/Erlasse-125-A3261F)
+![Erlasse: 126](https://img.shields.io/badge/Erlasse-126-A3261F)
 
 ## Erlasse
 
@@ -123,6 +123,7 @@
 | [731.150.244](731.150.244%20Bebauungsplan%20244%20-%20Basel%20Areal%20Tennisclub%20Old%20Boys%2C%20Sch%C3%BCtzenmatte%20West%20%28BP%20244%29.md) | Bebauungsplan 244: Basel Areal Tennisclub Old Boys, Schützenmatte West | BP 244 | 2025-02-06 | 2025-02-06 ([BS RS-BS40-0000000857](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1741/pdf_file)) |
 | [731.150.245](731.150.245%20Bebauungsplan%20245%20-%20Basel%20Grenzacherstrasse-Solitude-Park-Solitude-Promenade%20%28Roche%20S%C3%BCdareal%2C%20BP%20245%29.md) | Bebauungsplan 245: Basel Grenzacherstrasse / Solitude-Park / Solitude-Promenade (Roche Südareal) | BP 245 | 2025-12-11 | 2025-12-11 ([BS RS-BS10-0000000116](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1869/pdf_file)) |
 | [731.150.246](731.150.246%20Bebauungsplan%20246%20-%20Basel%20Areal%20Aeschenplatz%206%20%28BP%20246%29.md) | Bebauungsplan 246: Basel Areal Aeschenplatz 6 | BP 246 | 2026-07-02 | 2026-07-02 ([BS RS-BS40-0000001046](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1961/pdf_file)) |
+| [731.150.247](731.150.247%20Bebauungsplan%20247%20-%20Basel%20Areal%20Dreispitz%E2%80%A6%20%28BP%20247%29.md) | Bebauungsplan 247: Basel Areal Dreispitz Nord / Münchensteinerstrasse / Dornacherstrasse / Reinacherstrasse | BP 247 | 2026-11-12 | 2026-11-12 ([BS RS-BS10-0000000139](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1994/pdf_file)) |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
 | [731.150.207.2A](731.150.207.2A%20Bebauungsplan%20207.2A%20-%20Stadtrandentwicklung%20Am%E2%80%A6%20%28Gebiet%20M%C3%BCnchensteinerstrasse%2C%20Walkeweg%2C%20BP%20207.2A%29.md) | Bebauungsplan 207.2A: Stadtrandentwicklung Am Walkeweg (Gebiet Münchensteinerstrasse, Walkeweg) | BP 207.2A | 2020-08-20 | 2020-08-20 ([BS RS-BS40-0000000197](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/914/pdf_file)) |
