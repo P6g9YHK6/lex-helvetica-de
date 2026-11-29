@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -15,3 +15,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [531.211.11](531.211.11%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Proteintr%C3%A4gern.md) | Verordnung des WBF vom 28. September 2026 über die Pflichtlagerfreigabe von Proteinträgern |  | 2026-10-15 | 2026-10-15 ([AS 2026 499](https://fedlex.data.admin.ch/eli/oc/2026/499)) |
+| [531.211.35](531.211.35%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Flugpetrol.md) | Verordnung des WBF vom 16. November 2026 über die Pflichtlagerfreigabe von Flugpetrol |  | 2026-11-30 | 2026-11-30 ([AS 2026 657](https://fedlex.data.admin.ch/eli/oc/2026/657)) |
