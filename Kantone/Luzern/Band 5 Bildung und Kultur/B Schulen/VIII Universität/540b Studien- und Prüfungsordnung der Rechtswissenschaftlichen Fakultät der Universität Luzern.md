@@ -3,7 +3,7 @@ canton: "LU"
 nr: "540b"
 title: "Studien- und Prüfungsordnung der Rechtswissenschaftlichen Fakultät der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/540b"
-version_date: "2024-08-01"
+version_date: "2026-12-01"
 type: "Anderes"
 adopted: "2016-09-28"
 in_force_since: "2006-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Studien- und Prüfungsordnung der Rechtswissenschaftlichen Fakultät der Universität Luzern
 
-vom 28.09.2016 (Stand 01.08.2024)
+vom 28.09.2016 (Stand 01.12.2026)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -134,7 +134,7 @@ beschliesst:
 - c. keine Note unter 3,5 erzielt und
 - d. die ERJA mit «passed» abschliesst.
 
-<sup>2</sup> Bei Nichtbestehen kann jede ungenügende Leistungskontrolle einmal wiederholt werden. Ist das Assessment bestanden, kann die ungenügende Prüfung nicht mehr wiederholt werden.
+<sup>2</sup> Jede ungenügende Leistungskontrolle kann einmal wiederholt werden. Ist das Assessment bestanden, kann die ungenügende Leistungskontrolle nicht mehr wiederholt werden.
 
 <sup>3</sup> Solange das Assessment nicht bestanden ist, dürfen keine Prüfungen des Aufbaustudiums und des Masterstudiums absolviert werden; ausgenommen ist die Prüfung in den Grundlagen des Rechts.
 
@@ -170,7 +170,7 @@ beschliesst:
 - b. nicht mehr als zwei ungenügende Noten erzielt, von denen höchstens eine auf eine Prüfung nach den Modulen gemäss § 12 Absatz 2a-d fällt, und
 - c. die mit «passed/failed» bewerteten Module mit «passed» abschliesst.
 
-<sup>2</sup> Bei Nichtbestehen kann jede ungenügende Leistungskontrolle einmal wiederholt werden. Die nicht bestandene schriftliche Falllösung kann mehrmals im selben oder in einem anderen Modul (Privatrecht, Öffentliches Recht, Strafrecht) wiederholt werden. Ist das Bachelorstudium bestanden, können ungenügende Leistungskontrollen nicht mehr wiederholt werden.
+<sup>2</sup> Jede ungenügende Leistungskontrolle kann einmal wiederholt werden. Die nicht bestandene schriftliche Falllösung kann mehrmals im selben oder in einem anderen Modul (Privatrecht, Öffentliches Recht, Strafrecht) wiederholt werden. Ist das Bachelorstudium bestanden, können ungenügende Leistungskontrollen nicht mehr wiederholt werden.
 
 <sup>3</sup> Wer das Bachelorstudium endgültig nicht besteht, erhält auf Wunsch eine Bestätigung über die bestandenen Leistungskontrollen.
 
@@ -274,7 +274,7 @@ beschliesst:
 - c. einen genügenden Notendurchschnitt (§ 50) erreicht und
 - d. nicht mehr als zwei ungenügende Noten erzielt.
 
-<sup>2</sup> Bei Nichtbestehen können die Masterarbeit und die schriftliche Falllösung sowie jede ungenügende Leistungskontrolle in einem Wahlfach je einmal wiederholt werden. Eine ungenügende Note in einem Wahlfach kann nicht durch eine Note in einem anderen Wahlfach ersetzt werden. Ist der Master bestanden, können ungenügende Leistungskontrollen nicht mehr wiederholt werden.
+<sup>2</sup> Jede ungenügende Leistungskontrolle in einem Wahlfach sowie die Masterarbeit und die schriftliche Falllösung können je einmal wiederholt werden. Eine ungenügende Note in einem Wahlfach kann nicht durch eine Note in einem anderen Wahlfach ersetzt werden. Ist das Masterstudium bestanden, können ungenügende Leistungskontrollen nicht mehr wiederholt werden.
 
 <sup>3</sup> Muss die Masterarbeit wiederholt werden, ist die zweite Masterarbeit zu einem anderen Thema zu verfassen. Wird die zweite Masterarbeit wiederum als ungenügend bewertet, erfolgt eine Zweitbegutachtung durch ein Mitglied der Fakultätsversammlung mit unbefristeter Professur.
 
@@ -528,6 +528,8 @@ beschliesst:
 #### § 55 <a id="art-55"></a>
 
 <sup>1</sup> Zur Vermeidung von Härtefällen kann die Dekanin oder der Dekan auf schriftliches Gesuch hin ausnahmsweise von einzelnen Bestimmungen dieser Ordnung abweichen.
+
+<sup>1<sup>bis</sup></sup> Das Gesuch ist innert 30 Tagen nach Eintreten des Härtefalls schriftlich einzureichen. Nach Ablauf dieser Frist kann auf das Gesuch nicht mehr eingetreten werden, es sei denn, die gesuchstellende Person weist nach, dass sie die Frist ohne ihr Verschulden nicht einhalten konnte.
 
 <sup>2</sup> Das definitive Nichtbestehen des Studiums stellt als solches keinen Härtefall dar.
 
