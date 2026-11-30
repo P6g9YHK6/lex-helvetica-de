@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [415.116](415.116%20Reglement%20zum%20Schutz%20vor%20sexueller%20Bel%C3%A4stigung%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement zum Schutz vor sexueller Belästigung an der Universität Zürich |  | 2007-05-01 | 2007-05-01 |
 | [415.117](415.117%20Immobilienverordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28ImV%20UZH%29.md) | Immobilienverordnung der Universität Zürich | ImV UZH | 2019-01-01 | 2019-01-01 |
 | [415.117.1](415.117.1%20Reglement%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20im%20Immobilienwesen%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement über die Zuständigkeiten im Immobilienwesen der Universität Zürich |  | 2019-01-01 | 2021-03-01 |
+| [415.118](415.118%20Reglement%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%C3%BCber%20das%20F%C3%BChren%20akademischer%20Titel.md) | Reglement der Universität Zürich über das Führen akademischer Titel |  | 2026-12-01 | 2026-12-01 |
 | [415.121](415.121%20Reglement%20%C3%BCber%20die%20Beurteilung%20von%20Lehrveranstaltungen%20durch%20die%20Studierenden%20an%20der%20Universit%C3%A4t%E2%80%A6.md) | Reglement über die Beurteilung von Lehrveranstaltungen durch die Studierenden an der Universität Zürich |  | 2009-09-14 | 2014-02-01 |
 | [415.16](415.16%20Verordnung%20%C3%BCber%20die%20Forschung%20und%20Lehre%20der%20Universit%C3%A4t%20im%20Gesundheitsbereich%20%28V%C3%BCFL%29.md) | Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich | VüFL | 2004-01-01 | 2023-01-01 |
 | [415.17](415.17%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20von%20universit%C3%A4ren%E2%80%A6%20%28Beitritt%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung, IUV) (Beitritt) | Interkantonale Universitätsvereinbarung, IUV | 1998-04-01 | 2022-01-01 |
