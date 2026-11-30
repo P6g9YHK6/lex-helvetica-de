@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [710.112](710.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Energieverwendung%20im%20Geb%C3%A4udebereich.md) | Ausführungsbestimmungen über die Energieverwendung im Gebäudebereich |  | 2011-06-01 | 2020-07-01 ([OW OGS 2020, 006 - ABl 2020, 414](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4307/pdf_file)) |
 | [710.113](710.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Solaranlagen%20%28AB%20Solar%29.md) | Ausführungsbestimmungen über die Solaranlagen | AB Solar | 2016-04-01 | 2024-07-01 ([OW OGS 2024, 010 - ABl 2024, 893](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4513/pdf_file)) |
 | [710.114](710.114%20Ausf%C3%BChrungsbestimmungen%20zur%20Sicherstellung%20und%20Steigerung%20der%20Baulandverf%C3%BCgbarkeit.md) | Ausführungsbestimmungen zur Sicherstellung und Steigerung der Baulandverfügbarkeit |  | 2020-07-01 | 2020-07-01 ([OW OGS 2020, 018 - ABl 2020, 760](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4319/pdf_file)) |
+| [710.117](710.117%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Mehrwertabgabe%20und%20die%20Abbruchpr%C3%A4mie.md) | Ausführungsbestimmungen über die Mehrwertabgabe und die Abbruchprämie |  | 2026-12-01 | 2026-12-01 ([OW 2026, 027](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4611/pdf_file)) |
 | [710.221](710.221%20Regierungsratsbeschluss%20%C3%BCber%20eine%20Planungszone%20zur%20Sicherung%20der%20Gew%C3%A4sserr%C3%A4ume.md) | Regierungsratsbeschluss über eine Planungszone zur Sicherung der Gewässerräume |  | 2005-09-20 | 2025-09-02 ([OW OGS 2025, 014a - ABl 2025, 1162](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4566/pdf_file)) |
 | [710.3](710.3%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2012-06-29 | 2012-06-29 ([OW OGS 2012, 046 - ABl 2012, 1181](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1267/pdf_file)) |
 | [710.41](710.41%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20kantonalen%20Richtplanung.md) | Kantonsratsbeschluss über die Genehmigung der kantonalen Richtplanung |  | 2001-01-16 | 2020-06-24 ([OW OGS 2022, 018 - ABl 2022, 976](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4441/pdf_file)) |
