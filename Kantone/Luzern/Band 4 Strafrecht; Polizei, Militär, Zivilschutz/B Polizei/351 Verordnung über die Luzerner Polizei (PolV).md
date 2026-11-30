@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2026-07-01"
+version_date: "2026-12-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.07.2026)
+vom 06.04.2004 (Stand 01.12.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -218,7 +218,7 @@ beschliesst:
 
 <sup>1</sup> Das Kantonsgebiet wird in Bezug auf die Sicherheitspolizei in folgende Polizeiregionen und Postenkreise aufgeteilt:
 
-- a. Polizeiregion Stadt Luzern
+- a. Polizeiregion Stadt Luzern (inklusive Ortsteile Littau und Reussbühl)
 - b. Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
   - 1. …
   - 2. Ebikon: Ebikon, Adligenswil, Buchrain, Dierikon, Gisikon, Meggen, Meierskappel, Root, Udligenswil
@@ -226,9 +226,9 @@ beschliesst:
   - 4. …
   - 5. Weggis: Weggis, Greppen, Vitznau
 - c. Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden und Gemeindeteilen:
-  - 1. Reussbühl: Ortsteil Littau von Luzern
-  - 2. Emmenbrücke: Emmen
-  - 3. Rothenburg: Rothenburg
+  - 1. …
+  - 2. Emmenbrücke: Emmen und Rothenburg
+  - 3. …
 - d. Polizeiregion Kriens-Horw mit folgenden Postenkreisen und zugeteilten Gemeinden:
   - 1. Horw: Horw
   - 2. Kriens: Kriens
