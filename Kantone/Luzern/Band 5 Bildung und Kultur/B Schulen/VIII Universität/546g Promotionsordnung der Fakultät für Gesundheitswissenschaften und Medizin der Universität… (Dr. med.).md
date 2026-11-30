@@ -3,7 +3,7 @@ canton: "LU"
 nr: "546g"
 title: "Promotionsordnung der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat in Humanmedizin (Dr. med.)"
 link: "https://srl.lu.ch/app/de/texts_of_law/546g"
-version_date: "2024-08-01"
+version_date: "2026-12-01"
 type: "Anderes"
 adopted: "2021-12-17"
 in_force_since: "2022-02-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Promotionsordnung der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat in Humanmedizin (Dr. med.)
 
-vom 17.12.2021 (Stand 01.08.2024)
+vom 17.12.2021 (Stand 01.12.2026)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -62,7 +62,7 @@ beschliesst:
 
 <sup>2</sup> Sie beschliesst im Rahmen dieser Ordnung mit den Stimmen ihrer promovierten Mitglieder.
 
-<sup>3</sup> Sie kann Aufgaben im Rahmen dieser Ordnung an die Kommission Medizinische Wissenschaften delegieren.
+<sup>3</sup> Sie kann Aufgaben im Rahmen dieser Ordnung an den Studien- und Prüfungsausschuss (StuPA) delegieren.
 
 ### § 6 Betreuerinnen und Betreuer <a id="art-6"></a>
 
@@ -78,7 +78,7 @@ beschliesst:
 
 <sup>1</sup> Die Betreuerin oder der Betreuer erstellt das Erstgutachten.
 
-<sup>2</sup> Spätestens bei Anmeldung zum Promotionsverfahren bestimmt die Kommission Medizinische Wissenschaften mindestens eine Zweitgutachterin oder einen Zweitgutachter.
+<sup>2</sup> Spätestens bei Anmeldung zum Promotionsverfahren bestimmt die zuständige Prodekanin oder der zuständige Prodekan mindestens eine Zweitgutachterin oder einen Zweitgutachter.
 
 <sup>3</sup> Mit der Zweitbegutachtung können auch promotionsberechtigte Mitglieder eines anderen Departements, einer anderen Fakultät oder Universität beauftragt werden.
 
@@ -88,11 +88,11 @@ beschliesst:
 
 <sup>1</sup> Die Dissertation ist eine eigenständige Forschungsarbeit, die wissenschaftlichen Ansprüchen genügt und den Stand der wissenschaftlichen Erkenntnisse weiterführt. Sie soll den Nachweis vertiefter Fachkenntnisse, der Beherrschung wissenschaftlicher Arbeitsweise der oder des Promovierenden erbringen sowie in ihren Ergebnissen einen eigenständigen Forschungsbeitrag leisten.
 
-<sup>2</sup> Die Dissertation besteht aus einer bereits publizierten oder zur Publikation angenommenen wissenschaftlichen Arbeit, die während des Doktorats erstellt wurde. In Ausnahmefällen kann die Dissertation in geteilter Koautorinnen- oder Koautorenschaft verfasst worden sein.
+<sup>2</sup> Die Dissertation besteht aus einer bereits publizierten oder zur Publikation angenommenen wissenschaftlichen Arbeit, die während des Doktorats in Erstautorschaft erstellt wurde. In begründeten Ausnahmefällen kann auch eine Publikation mit geteilter Erst- oder geteilter Letztautorschaft anerkannt werden.
 
 <sup>3</sup> Eine Arbeit, die von der Autorin oder dem Autor bereits an einer anderen Fakultät oder Universität für die Erlangung eines akademischen Grades verwendet worden ist, kann nicht als Dissertation eingereicht werden.
 
-<sup>4</sup> Die Dissertation ist in englischer Sprache abzufassen. Die Kommission Medizinische Wissenschaften kann im Einvernehmen mit der Betreuerin oder dem Betreuer der Dissertation die Abfassung in einer anderen Sprache gestatten.
+<sup>4</sup> Die Dissertation ist in englischer Sprache abzufassen. Der StuPA kann im Einvernehmen mit der Betreuerin oder dem Betreuer der Dissertation die Abfassung in einer anderen Sprache gestatten.
 
 <sup>5</sup> Die Dissertation kann frühestens zwei Semester nach Studienabschluss eingereicht werden.
 
@@ -104,7 +104,7 @@ beschliesst:
 
 <sup>2</sup> Die dem Antrag beizufügenden Unterlagen sind in einer Wegleitung geregelt.
 
-<sup>3</sup> Nach Genehmigung der Eröffnung des Promotionsverfahrens durch die Fakultätsversammlung beauftragt die Kommission Medizinische Wissenschaften die Gutachterinnen und Gutachter mit der Erstellung des Gutachtens.
+<sup>3</sup> Nach Genehmigung der Eröffnung des Promotionsverfahrens durch die Fakultätsversammlung beauftragt die zuständige Prodekanin oder der zuständige Prodekan die Gutachterinnen und Gutachter mit der Erstellung des Gutachtens.
 
 <sup>4</sup> Der Antrag auf Eröffnung des Promotionsverfahrens kann zurückgezogen werden, solange keine Gutachten vorliegen.
 
@@ -114,11 +114,11 @@ beschliesst:
 
 <sup>2</sup> Die Dissertation ist angenommen, wenn alle Gutachterinnen und Gutachter die Dissertation mindestens mit der Note 4 bewerten.
 
-<sup>3</sup> Wird die Dissertation von einer Gutachterin oder einem Gutachter als ungenügend benotet, kann die Kommission Medizinische Wissenschaften ein weiteres Gutachten anfordern, um letztendlich über die Annahme oder die Ablehnung der Dissertation zu entscheiden.
+<sup>3</sup> Wird die Dissertation von einer Gutachterin oder einem Gutachter als ungenügend benotet, kann der StuPA ein weiteres Gutachten anfordern, um letztendlich über die Annahme oder die Ablehnung der Dissertation zu entscheiden.
 
 <sup>4</sup> Liegen alle Gutachten vor, so werden sie zusammen mit der Dissertation für die Dauer von drei Wochen bei der Fakultät zur Einsichtnahme für die promovierten Mitglieder der Fakultät aufgelegt. Bis drei Tage nach Ablauf der Auflagefrist können diese zusätzliche schriftliche Stellungnahmen zur Dissertation und zu den vorgelegten Gutachten einreichen.
 
-<sup>5</sup> Bei Vorliegen weiterer Gutachten gemäss Absatz 3 bzw. Stellungnahmen nach Absatz 4 entscheidet die Kommission Medizinische Wissenschaften über Annahme und Benotung der Dissertation.
+<sup>5</sup> Bei Vorliegen weiterer Gutachten gemäss Absatz 3 bzw. Stellungnahmen nach Absatz 4 entscheidet der StuPA über Annahme und Benotung der Dissertation.
 
 <sup>6</sup> Eine in der Gesamtbeurteilung als ungenügend beurteilte Dissertation kann innert einer von der Fakultätsversammlung festgelegten Frist überarbeitet und erneut eingereicht werden. Wird die überarbeitete Fassung erneut als ungenügend bewertet, ist die Arbeit endgültig abgelehnt.
 
@@ -139,7 +139,7 @@ beschliesst:
 
 ### § 12 Protokolle <a id="art-12"></a>
 
-<sup>1</sup> Über alle das Promotionsverfahren betreffenden Beschlüsse der Fakultätsversammlung und der Kommission Medizinische Wissenschaften ist ein Protokoll anzufertigen.
+<sup>1</sup> Über alle das Promotionsverfahren betreffenden Beschlüsse der Fakultätsversammlung ist ein Protokoll anzufertigen.
 
 <sup>2</sup> Promovierende haben das Recht, in die eigenen Prüfungsakten Einsicht zu nehmen.
 
@@ -157,13 +157,13 @@ beschliesst:
 
 <sup>2</sup> Für die Publikation stellt die Universität Luzern zusammen mit der Zentral- und Hochschulbibliothek Luzern eine Publikationsplattform zur Verfügung.
 
-<sup>3</sup> Auf begründeten Antrag kann die Dekanin oder der Dekan die Publikationsfrist der Dissertation einmal um ein Jahr verlängern. Ist die Dissertation drei Jahre nach Promotionsbeschluss noch nicht publiziert, gilt die Promotion als erfolglos beendet, und die vorläufige Bescheinigung für das Bestehen des Promotionsverfahrens ist der Fakultät zurückzugeben.
+<sup>3</sup> Auf begründeten Antrag kann die Dekanin oder der Dekan die Publikationsfrist der Dissertation einmal um ein Jahr verlängern. Ist die Dissertation drei Jahre nach Promotionsbeschluss noch nicht publiziert, gilt die Promotion als erfolglos beendet.
 
 ### § 15 Abschluss der Promotion <a id="art-15"></a>
 
 <sup>1</sup> Nach Bestätigung der Ablieferung der Dissertation durch die Zentral- und Hochschulbibliothek Luzern erfolgt die Promotion zur Doktorin oder zum Doktor der Humanmedizin.
 
-<sup>2</sup> Über die Promotion erteilt die Fakultät eine mit der Unterschrift der Dekanin oder des Dekans und der Prodekanin oder des Prodekans Medizin versehene Urkunde.
+<sup>2</sup> Über die Promotion erteilt die Fakultät eine mit der Unterschrift der Dekanin oder des Dekans und der zuständigen Prodekanin oder des zuständigen Prodekans versehene Urkunde.
 
 ## 5 Schlussbestimmungen
 
