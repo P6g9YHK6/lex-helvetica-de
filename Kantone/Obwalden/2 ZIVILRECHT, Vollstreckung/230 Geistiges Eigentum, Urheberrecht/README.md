@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [230.511](230.511%20Ausf%C3%BChrungsbestimmungen%20zur%20eidgen%C3%B6ssischen%20Wappenschutzgesetzgebung.md) | Ausführungsbestimmungen zur eidgenössischen Wappenschutzgesetzgebung |  | 2020-03-01 | 2020-03-01 ([OW OGS 2020, 002 - ABl 2020, 182](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4303/pdf_file)) |
+| [230.511](230.511%20Ausf%C3%BChrungsbestimmungen%20zur%20eidgen%C3%B6ssischen%20Wappenschutzgesetzgebung.md) | Ausführungsbestimmungen zur eidgenössischen Wappenschutzgesetzgebung |  | 2020-03-01 | 2026-12-01 ([OW 2026, 029](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4613/pdf_file)) |
