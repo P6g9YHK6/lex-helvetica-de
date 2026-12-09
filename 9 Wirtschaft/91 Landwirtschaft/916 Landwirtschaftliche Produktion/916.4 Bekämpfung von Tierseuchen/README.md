@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [916.443.111](916.443.111%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%E2%80%A6%20%28EDAV-EU-EDI%29.md) | Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU-EDI) | EDAV-EU-EDI | 2016-01-01 | 2026-11-15 ([AS 2026 587](https://fedlex.data.admin.ch/eli/oc/2026/587)) |
 | [916.443.112](916.443.112%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20im%20Zusammenhang%20mit%20der%20Dermatitis%20nodularis%20%28Lumpy%20Skin%E2%80%A6.md) | Verordnung des BLV vom 17. Juli 2025 über Massnahmen im Zusammenhang mit der Dermatitis nodularis (Lumpy Skin Disease)​ |  | 2025-07-18 | 2026-12-01 ([AS 2026 116](https://fedlex.data.admin.ch/eli/oc/2026/116)) |
 | [916.443.116](916.443.116%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Avi%C3%A4ren%20Influenza%20%282024%29.md) | Verordnung des BLV vom 13. Dezember 2024 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza |  | 2024-12-14 | - |
-| [916.443.116](916.443.116%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Avi%C3%A4ren%20Influenza.md) | Verordnung des BLV vom 6. November 2025 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza |  | 2025-11-06 | 2026-02-11 ([AS 2026 63](https://fedlex.data.admin.ch/eli/oc/2026/63)) |
+| [916.443.116](916.443.116%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Avi%C3%A4ren%20Influenza%20%282025%29.md) | Verordnung des BLV vom 6. November 2025 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza |  | 2025-11-06 | - |
+| [916.443.116](916.443.116%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Avi%C3%A4ren%20Influenza.md) | Verordnung des BLV über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza |  | 2026-12-10 | 2026-12-10 ([AS 2026 732](https://fedlex.data.admin.ch/eli/oc/2026/732)) |
 | [916.443.14](916.443.14%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Heimtieren%20%28EDAV-Ht%29.md) | Verordnung vom 28. November 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren (EDAV-Ht) | EDAV-Ht | 2014-12-29 | 2026-11-15 ([AS 2026 588](https://fedlex.data.admin.ch/eli/oc/2026/588)) |
 | [916.472](916.472%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Lebensmittelsicherheit%E2%80%A6%20%28Geb%C3%BChrenverordnung%20BLV%29.md) | Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV) |  | 1986-01-01 | 2025-12-01 ([AS 2025 551](https://fedlex.data.admin.ch/eli/oc/2025/551)) |
