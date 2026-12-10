@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [821.41.11](821.41.11%20Beschluss%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%20Krankheiten%20und%20weitere%20gesundheitspolizeiliche%E2%80%A6.md) | Beschluss über die Bekämpfung übertragbarer Krankheiten und weitere gesundheitspolizeiliche Massnahmen |  | 2001-01-01 | 2014-05-01 ([FR 2014_038](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3965/pdf_file)) |
+| [821.41.11](821.41.11%20Beschluss%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%20Krankheiten%20und%20weitere%20gesundheitspolizeiliche%E2%80%A6.md) | Beschluss über die Bekämpfung übertragbarer Krankheiten und weitere gesundheitspolizeiliche Massnahmen |  | 2001-01-01 | 2026-12-11 ([FR 2026_105](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/12201/pdf_file)) |
 | [821.41.12](821.41.12%20Beschluss%20%C3%BCber%20den%20Zusammenschluss%20des%20Labors%20des%20freiburgischen%20spital%20und%20des%20kantonalen%20Instituts%E2%80%A6.md) | Beschluss über den Zusammenschluss des Labors des freiburgischen spital und des kantonalen Instituts für Hygiene und Mikrobiologie |  | 1996-01-01 | 2015-01-01 ([FR 2014_080](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4051/pdf_file)) |
