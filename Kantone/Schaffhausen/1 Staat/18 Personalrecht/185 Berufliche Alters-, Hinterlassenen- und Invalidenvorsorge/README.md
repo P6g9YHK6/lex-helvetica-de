@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [185.100](185.100%20Pensionskassengesetz.md) | Pensionskassengesetz |  | 2013-11-01 | 2016-07-01 |
+| [185.100](185.100%20Pensionskassengesetz.md) | Pensionskassengesetz |  | 2013-11-01 | 2027-01-01 |
