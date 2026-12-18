@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Erlasse
 
@@ -22,7 +22,8 @@
 | [172.220.111.343.2](172.220.111.343.2%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Bewertung%20der%20besonderen%20Funktionen%E2%80%A6%20%28Funktionenbewertungsverordnung%20EDI%29.md) | Verordnung des EDI vom 28. März 2002 über die Bewertung der besonderen Funktionen im EDI (Funktionenbewertungsverordnung EDI) |  | 2002-04-01 | 2003-07-01 ([AS 2003 2128](https://fedlex.data.admin.ch/eli/oc/2003/312)) |
 | [172.220.111.343.3](172.220.111.343.3%20Verordnung%20des%20EDA%20zur%20Bundespersonalverordnung%20%28VBPV-EDA%29.md) | Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) | VBPV-EDA | 2002-10-01 | 2027-01-01 ([AS 2026 593](https://fedlex.data.admin.ch/eli/oc/2026/593)) |
 | [172.220.111.35](172.220.111.35%20Verordnung%20%C3%BCber%20die%20Pensionierung%20von%20Angeh%C3%B6rigen%20der%20besonderen%20Personalkategorien%20%28VPABP%29.md) | Verordnung vom 20. Februar 2013 über die Pensionierung von Angehörigen der besonderen Personalkategorien (VPABP) | VPABP | 2013-04-01 | 2027-01-01 ([AS 2026 309](https://fedlex.data.admin.ch/eli/oc/2026/309)) |
-| [172.220.111.4](172.220.111.4%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20des%20Bundespersonals%20%28BPDV%29.md) | Verordnung vom 22. November 2017 über den Schutz von Personendaten des Bundespersonals (BPDV) | BPDV | 2018-01-01 | 2025-02-01 ([AS 2025 6](https://fedlex.data.admin.ch/eli/oc/2025/6)) |
+| [172.220.111.4](172.220.111.4%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20des%20Bundespersonals%20%28BPDV%29%20%282017%29.md) | Verordnung vom 22. November 2017 über den Schutz von Personendaten des Bundespersonals (BPDV) | BPDV | 2018-01-01 | - |
+| [172.220.111.4](172.220.111.4%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20des%20Bundespersonals%20%28BPDV%29.md) | Verordnung vom 11. November 2026 über den Schutz von Personendaten des Bundespersonals (BPDV) | BPDV | 2027-01-01 | 2027-01-01 ([AS 2026 677](https://fedlex.data.admin.ch/eli/oc/2026/677)) |
 | [172.220.111.42](172.220.111.42%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20im%20Intranet%20und%20im%20Extranet%E2%80%A6%20%28Web-EDA-Verordnung%29.md) | Verordnung vom 5. November 2014 über die Bearbeitung von Personendaten im Intranet und im Extranet des EDA (Web-EDA-Verordnung) |  | 2014-12-01 | 2024-01-01 ([AS 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
 | [172.220.111.9](172.220.111.9%20Verordnung%20%C3%BCber%20das%20Personal%20f%C3%BCr%20die%20Friedensf%C3%B6rderung%2C%20die%20St%C3%A4rkung%20der%20Menschenrechte%E2%80%A6%20%28PVFMH%29.md) | Verordnung vom 2. Dezember 2005 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH) | PVFMH | 2006-01-01 | 2026-01-01 ([AS 2025 569](https://fedlex.data.admin.ch/eli/oc/2025/569)) |
 | [172.220.111.91](172.220.111.91%20Verordnung%20des%20VBS%20%C3%BCber%20das%20Personal%20f%C3%BCr%20die%20Friedensf%C3%B6rderung%2C%20die%20St%C3%A4rkung%E2%80%A6%20%28PVFMH-VBS%29.md) | Verordnung des VBS vom 30. November 2017 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH-VBS) | PVFMH-VBS | 2018-01-01 | 2023-01-01 ([AS 2022 795](https://fedlex.data.admin.ch/eli/oc/2022/795)) |
