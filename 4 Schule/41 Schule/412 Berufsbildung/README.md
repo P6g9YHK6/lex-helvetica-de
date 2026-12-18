@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 232](https://img.shields.io/badge/Erlasse-232-A3261F)
+![Erlasse: 233](https://img.shields.io/badge/Erlasse-233-A3261F)
 
 ## Erlasse
 
@@ -131,7 +131,8 @@
 | [412.101.221.36](412.101.221.36%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Drogistin-Drogist%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 20. September 2010 über die berufliche Grundbildung Drogistin/Drogist mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.37](412.101.221.37%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Maurerin%20EBA-Maurer%20EBA.md) | Verordnung des SBFI vom 5. Juni 2024 über die berufliche Grundbildung Maurerin EBA / Maurer EBA |  | 2025-01-01 | 2026-01-16 ([AS 2026 17](https://fedlex.data.admin.ch/eli/oc/2026/17)) |
 | [412.101.221.38](412.101.221.38%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Ofenbauerin%20EFZ-Ofenbauer%20EFZ.md) | Verordnung des SBFI vom 7. August 2023 über die berufliche Grundbildung Ofenbauerin EFZ / Ofenbauer EFZ |  | 2024-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
-| [412.101.221.39](412.101.221.39%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 28. September 2010 über die berufliche Grundbildung Plattenlegerpraktikerin/Plattenlegerpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2011-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.221.39](412.101.221.39%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Plattenlegerpraktikerin%E2%80%A6.md) | Verordnung des SBFI vom 4. Juni 2026 über die berufliche Grundbildung Plattenlegerpraktikerin EBA / Plattenlegerpraktiker EBA |  | 2027-01-01 | 2027-01-01 ([AS 2026 317](https://fedlex.data.admin.ch/eli/oc/2026/317)) |
+| [412.101.221.39](412.101.221.39%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EBA%29%20%282010%29.md) | Verordnung des SBFI vom 28. September 2010 über die berufliche Grundbildung Plattenlegerpraktikerin/Plattenlegerpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2011-01-01 | - |
 | [412.101.221.40](412.101.221.40%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20ICT-Fachfrau%20EFZ-ICT-Fachmann%20EFZ.md) | Verordnung des SBFI vom 3. Juli 2025 über die berufliche Grundbildung ICT-Fachfrau EFZ / ICT-Fachmann EFZ |  | 2026-01-01 | 2026-01-01 ([AS 2025 469](https://fedlex.data.admin.ch/eli/oc/2025/469)) |
 | [412.101.221.41](412.101.221.41%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Praktikerin%20Reinigungstechnik%20EBA-Praktiker%E2%80%A6.md) | Verordnung des SBFI vom 3. November 2023 über die berufliche Grundbildung Praktikerin Reinigungstechnik EBA / Praktiker Reinigungstechnik EBA |  | 2024-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.42](412.101.221.42%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau%20Reinigungstechnik%20EFZ-Fachmann%E2%80%A6.md) | Verordnung des SBFI vom 3. November 2023 über die berufliche Grundbildung Fachfrau Reinigungstechnik EFZ / Fachmann Reinigungstechnik EFZ |  | 2024-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
