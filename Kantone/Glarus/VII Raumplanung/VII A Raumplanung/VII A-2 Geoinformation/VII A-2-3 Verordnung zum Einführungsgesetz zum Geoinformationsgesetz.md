@@ -4,7 +4,7 @@ nr: "VII A/2/3"
 title: "Verordnung zum Einführungsgesetz zum Geoinformationsgesetz"
 short: "Kantonale Geoinformationsverordnung, kGeoIV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.2.3"
-version_date: "2025-04-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2012-08-21"
 in_force_since: "2012-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Geoinformationsverordnung, kGeoIV)
 
-Vom 21.08.2012 (Stand 01.04.2025)
+Vom 21.08.2012 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -329,11 +329,13 @@ beschliesst:
 
 ### Art. 35 Datenbezug <a id="art-35"></a>
 
-<sup>1</sup> Der Datenbezug erfolgt mittels Download über den Raumdatenpool. Im Bedarfsfall kann er direkt bei der Fachstelle Geoinformation oder bei den kommunalen Fachstellen erfolgen.
+<sup>1</sup> Der Datenbezug erfolgt mittels Download über den Raumdatenpool und weitere Plattformen. Im Bedarfsfall kann er direkt bei der Fachstelle Geoinformation oder bei den kommunalen Fachstellen erfolgen.
 
 <sup>2</sup> Im Bedarfsfall können Daten der amtlichen Vermessung bei der Nachführungsstelle amtliche Vermessung (Nachführungsgeometer) bezogen werden.
 
-<sup>3</sup> Der Bezug von beglaubigten Auszügen der amtlichen Vermessung richtet sich nach der Verordnung über die amtliche Vermessung.
+<sup>3</sup> Der Bezug von beglaubigten Auszügen der amtlichen Vermessung richtet sich nach der Verordnung über die amtliche Vermessung[^art_35-1].
+
+[^art_35-1]: GS [VII A/2/5](https://gesetze.gl.ch/data/VII-A.2.5/de)
 
 ## 12. Datenaustausch unter Behörden
 
@@ -425,7 +427,7 @@ SBE XII/5
 
 ## Anhänge
 
-- [Anhang 1: Geobasisdaten des Bundesrechts in Zuständigkeit des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/541)
-- [Anhang 2: Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/542)
-- [Anhang 3: Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden](https://gesetze.gl.ch/api/annex_document_dictionaries/543)
-- [Anhang 4: Massgebende Entscheide für den Eintrag im ÖREB-Kataster](https://gesetze.gl.ch/api/annex_document_dictionaries/544)
+- [Anhang 1: Geobasisdaten des Bundesrechts in Zuständigkeit des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/581)
+- [Anhang 2: Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/582)
+- [Anhang 3: Geobasisdaten und andere Geodaten in Zuständigkeit der Gemeinden](https://gesetze.gl.ch/api/annex_document_dictionaries/583)
+- [Anhang 4: Massgebende Entscheide für den Eintrag im ÖREB-Kataster](https://gesetze.gl.ch/api/annex_document_dictionaries/584)
