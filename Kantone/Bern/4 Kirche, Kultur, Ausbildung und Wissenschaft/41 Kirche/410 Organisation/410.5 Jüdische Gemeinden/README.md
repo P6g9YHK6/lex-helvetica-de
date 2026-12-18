@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [410.51](410.51%20Gesetz%20%C3%BCber%20die%20j%C3%BCdischen%20Gemeinden.md) | Gesetz über die jüdischen Gemeinden |  | 1997-09-01 | 2026-09-01 ([BE 26-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5081/pdf_file)) |
+| [410.51](410.51%20Gesetz%20%C3%BCber%20die%20j%C3%BCdischen%20Gemeinden.md) | Gesetz über die jüdischen Gemeinden |  | 1997-09-01 | 2027-01-01 ([BE 26-061](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5107/pdf_file)) |
