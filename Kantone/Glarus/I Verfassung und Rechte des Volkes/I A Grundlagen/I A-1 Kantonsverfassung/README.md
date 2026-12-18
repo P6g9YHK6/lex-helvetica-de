@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [I A/1/1](I%20A-1-1%20Verfassung%20des%20Kantons%20Glarus%20%28Kantonsverfassung%2C%20KV%29.md) | Verfassung des Kantons Glarus | Kantonsverfassung, KV | 2003-07-01 | 2026-01-01 ([GL SBE 2025 29](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/674/pdf_file)) |
+| [I A/1/1](I%20A-1-1%20Verfassung%20des%20Kantons%20Glarus%20%28Kantonsverfassung%2C%20KV%29.md) | Verfassung des Kantons Glarus | Kantonsverfassung, KV | 2003-07-01 | 2027-01-01 ([GL SBE 2026 54](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/755/pdf_file)) |
