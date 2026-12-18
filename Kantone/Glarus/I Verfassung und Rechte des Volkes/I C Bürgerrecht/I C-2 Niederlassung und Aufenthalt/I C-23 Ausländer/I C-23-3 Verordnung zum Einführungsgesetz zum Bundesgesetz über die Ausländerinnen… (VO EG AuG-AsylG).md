@@ -4,7 +4,7 @@ nr: "I C/23/3"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 short: "VO EG AuG/AsylG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-C.23.3"
-version_date: "2019-03-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2008-07-03"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VO EG AuG/AsylG)
 
-Vom 03.07.2008 (Stand 01.03.2019)
+Vom 03.07.2008 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -85,7 +85,7 @@ verordnet:
 
 <sup>2</sup> Vorbehalten bleiben die abweichenden Bestimmungen des Bundesrechts zugunsten von ausländischen Personen, die sich auf das Freizügigkeitsabkommen[^art_6-1] oder das EFTA-Übereinkommen[^art_6-2] stützen können, sowie die Gruppengebühren (Art. 8 Abs. 9 eidg. Gebührenverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer).
 
-<sup>3</sup> Im Zusammenhang mit der Ausstellung und der Herstellung von Ausländerausweisen sind für die Ausstellung, für den Ersatz und für alle übrigen Änderungen bei einem biometrischen Ausländerausweis zusätzlich 22 Franken, bei einem nicht-biometrischen zusätzlich 10 Franken zu bezahlen, welche in die Staatskasse fallen. Für die Abnahme und die Erfassung der biometrischen Daten ist dem Kanton eine Gebühr von 20 Franken zu bezahlen.
+<sup>3</sup> Im Zusammenhang mit der Ausstellung und der Herstellung von Ausländerausweisen sind für die Ausstellung, für den Ersatz und für alle übrigen Änderungen bei einem biometrischen Ausländerausweis zusätzlich 22 Franken, bei einem nicht-biometrischen zusätzlich 10 Franken zu bezahlen, welche dem Kanton zufallen. Für die Abnahme und die Erfassung der biometrischen Daten ist dem Kanton eine Gebühr von 20 Franken zu bezahlen.
 
 <sup>4</sup> Auslagen (insbesondere Porti, Telefonkosten, Abklärungen durch Dritte) werden gesondert berechnet.
 

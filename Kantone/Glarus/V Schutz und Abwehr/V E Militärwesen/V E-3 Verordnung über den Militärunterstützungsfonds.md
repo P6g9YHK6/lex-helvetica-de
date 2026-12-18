@@ -3,7 +3,7 @@ canton: "GL"
 nr: "V E/3"
 title: "Verordnung über den Militärunterstützungsfonds"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-E.3"
-version_date: "2014-09-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "1994-02-15"
 in_force_since: "1994-02-15"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Militärunterstützungsfonds
 
-Vom 15.02.1994 (Stand 01.09.2014)
+Vom 15.02.1994 (Stand 01.01.2027)
 
 (Erlassen vom Regierungsrat am 15. Februar 1994)
 
@@ -38,7 +38,7 @@ Vom 15.02.1994 (Stand 01.09.2014)
 
 <sup>1</sup> Das Departement verfügt über die Verwendung der Fondsmittel. Das Kapital darf nur mit Zustimmung des Regierungsrates angegriffen werden.
 
-<sup>2</sup> Die Verwaltung obliegt der Staatskasse.
+<sup>2</sup> Die Verwaltung obliegt der Abteilung Finanzen.
 
 ## Art. 5 Gesuche <a id="art-5"></a>
 

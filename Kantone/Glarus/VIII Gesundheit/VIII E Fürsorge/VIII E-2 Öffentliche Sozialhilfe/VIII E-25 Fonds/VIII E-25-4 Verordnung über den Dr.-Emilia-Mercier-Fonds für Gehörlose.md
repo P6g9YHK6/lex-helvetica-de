@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII E/25/4"
 title: "Verordnung über den Dr.-Emilia-Mercier-Fonds für Gehörlose"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.25.4"
-version_date: "2014-09-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "1991-11-05"
 in_force_since: "1991-11-05"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Dr.-Emilia-Mercier-Fonds für Gehörlose
 
-Vom 05.11.1991 (Stand 01.09.2014)
+Vom 05.11.1991 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -40,7 +40,7 @@ verordnet:
 
 <sup>1</sup> Das Departement verfügt über die Verwendung der Fondsmittel.
 
-<sup>2</sup> Die Verwaltung obliegt der Staatskasse.
+<sup>2</sup> Die Verwaltung obliegt der Abteilung Finanzen.
 
 ## Art. 5 … <a id="art-5"></a>
 

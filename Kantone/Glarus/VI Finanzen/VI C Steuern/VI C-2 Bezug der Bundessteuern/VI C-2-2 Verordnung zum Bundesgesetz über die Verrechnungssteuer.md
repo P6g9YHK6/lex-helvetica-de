@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI C/2/2"
 title: "Verordnung zum Bundesgesetz über die Verrechnungssteuer"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.2.2"
-version_date: "2015-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2000-11-21"
 in_force_since: "2001-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Bundesgesetz über die Verrechnungssteuer
 
-Vom 21.11.2000 (Stand 01.01.2015)
+Vom 21.11.2000 (Stand 01.01.2027)
 
 Der Regierungsrat
 
@@ -126,7 +126,7 @@ verordnet:
 
 ### Art. 14 <a id="art-14"></a>
 
-<sup>1</sup> Die Abteilung Verrechnungssteuer erstellt in Verbindung mit der Staatskasse die Abrechnung im Sinne von Artikel 57 Absatz 1 VStG zu Handen der Eidgenössischen Steuerverwaltung.
+<sup>1</sup> Die Abteilung Verrechnungssteuer erstellt die Abrechnung im Sinne von Artikel 57 Absatz 1 VStG zu Handen der Eidgenössischen Steuerverwaltung.
 
 ## 8. Widerhandlungen
 
