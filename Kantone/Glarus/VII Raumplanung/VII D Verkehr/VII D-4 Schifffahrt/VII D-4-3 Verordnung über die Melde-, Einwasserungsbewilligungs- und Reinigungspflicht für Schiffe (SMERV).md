@@ -4,7 +4,7 @@ nr: "VII D/4/3"
 title: "Verordnung über die Melde-, Einwasserungsbewilligungs- und Reinigungspflicht für Schiffe"
 short: "SMERV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.4.3"
-version_date: "2025-05-01"
+version_date: "2027-06-01"
 type: "Verordnung"
 adopted: "2025-04-29"
 in_force_since: "2025-05-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (SMERV)
 
-Vom 29.04.2025 (Stand 01.05.2025)
+Vom 29.04.2025 (Stand 01.06.2027)
 
 Der Regierungsrat,
 
@@ -118,9 +118,9 @@ erlässt:
 
 ## 3. Schluss-, Straf- und Übergangsbestimmungen
 
-### Art. 10 Abteilung Umweltschutz und Energie <a id="art-10"></a>
+### Art. 10 Abteilung Umweltschutz <a id="art-10"></a>
 
-<sup>1</sup> Die Abteilung Umweltschutz und Energie ist zuständig für:
+<sup>1</sup> Die Abteilung Umweltschutz ist zuständig für:
 
 - a. die Entgegennahme der Meldungen gemäss Artikel 3;
 - b. die Erteilung von Einwasserungsbewilligungen gemäss Artikel 4;
@@ -134,7 +134,7 @@ erlässt:
 - a. ein elektronisches Verzeichnis über die Meldungen und Einwasserungsbewilligungen;
 - b. ein öffentlich zugängliches elektronisches Verzeichnis der zugelassenen Reinigungsstellen.
 
-<sup>3</sup> Die Abteilung Umweltschutz und Energie kann zur Kontrolle der Reinigungsstellen gemäss Artikel 8 Dritte beiziehen.
+<sup>3</sup> Die Abteilung Umweltschutz kann zur Kontrolle der Reinigungsstellen gemäss Artikel 8 Dritte beiziehen.
 
 ### Art. 11 Kontrollstellen <a id="art-11"></a>
 
@@ -142,7 +142,7 @@ erlässt:
 
 - a. die Kantonspolizei;
 - b. die Seepolizei;
-- c. die Abteilung Umweltschutz und Energie;
+- c. die Abteilung Umweltschutz;
 - d. die mit der Aufsicht über die Fischerei betrauten Personen;
 - e. die betreuten Einwasserungsstellen.
 
