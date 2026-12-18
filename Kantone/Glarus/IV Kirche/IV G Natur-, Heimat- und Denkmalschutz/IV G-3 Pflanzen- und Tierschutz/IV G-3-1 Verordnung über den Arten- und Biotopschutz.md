@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV G/3/1"
 title: "Verordnung über den Arten- und Biotopschutz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.3.1"
-version_date: "2006-05-07"
+version_date: "2027-06-01"
 type: "Verordnung"
 adopted: "1997-04-28"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Arten- und Biotopschutz
 
-Vom 28.04.1997 (Stand 07.05.2006)
+Vom 28.04.1997 (Stand 01.06.2027)
 
 Der Regierungsrat,
 
@@ -134,7 +134,7 @@ verordnet:
 
 ## Art. 7 Erhaltung der Biotope <a id="art-7"></a>
 
-<sup>1</sup> Alle Massnahmen, die den Lebensraum geschützter Tiere und Pflanzen beeinträchtigen, bedürfen einer Bewilligung der Abteilung Umweltschutz und Energie (Abteilung). Als solche Biotope gelten insbesondere Tümpel, Sumpfgebiete, Teiche, Hecken und Feldgehölze.
+<sup>1</sup> Alle Massnahmen, die den Lebensraum geschützter Tiere und Pflanzen beeinträchtigen, bedürfen einer Bewilligung der Abteilung Wald und Natur (Abteilung). Als solche Biotope gelten insbesondere Tümpel, Sumpfgebiete, Teiche, Hecken und Feldgehölze.
 
 ## Art. 8 Ufervegetation <a id="art-8"></a>
 
