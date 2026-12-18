@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.783.51](0.783.51%20Satzung%20des%20Weltpostvereins%20%281964%29.md) | Satzung des Weltpostvereins vom 10. Juli 1964 |  | 1966-01-01 | 2024-07-16 ([AS 2024 364](https://fedlex.data.admin.ch/eli/oc/2024/364)) |
+| [0.783.51](0.783.51%20Satzung%20des%20Weltpostvereins%20%281964%29.md) | Satzung des Weltpostvereins vom 10. Juli 1964 |  | 1966-01-01 | 2027-01-01 ([AS 2026 335](https://fedlex.data.admin.ch/eli/oc/2026/335)) |
 | [0.783.511](0.783.511%20Allgemeine%20Verfahrensordnung%20des%20Weltpostvereins%20%282012%29.md) | Allgemeine Verfahrensordnung vom 11. Oktober 2012 des Weltpostvereins |  | 2014-01-01 | 2027-01-01 ([AS 2026 211](https://fedlex.data.admin.ch/eli/oc/2026/211)) |
 | [0.783.52](0.783.52%20Weltpostvertrag%20%282021%29.md) | Weltpostvertrag vom 26. August 2021 |  | 2022-10-07 | 2027-01-01 ([AS 2026 219](https://fedlex.data.admin.ch/eli/oc/2026/219)) |
 | [0.783.523](0.783.523%20Postzahlungsdienste-%C3%9Cbereinkommen%20%282021%29.md) | Postzahlungsdienste-Übereinkommen vom 26. August 2021 |  | 2022-10-07 | 2024-04-29 ([AS 2024 301](https://fedlex.data.admin.ch/eli/oc/2024/301)) |
