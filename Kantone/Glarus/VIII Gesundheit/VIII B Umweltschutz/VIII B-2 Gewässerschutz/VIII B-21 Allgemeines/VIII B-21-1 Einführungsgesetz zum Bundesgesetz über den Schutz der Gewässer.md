@@ -4,7 +4,7 @@ nr: "VIII B/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Einführungsgesetz zum Gewässerschutzgesetz, EG GSchG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.21.1"
-version_date: "2018-07-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-05-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Einführungsgesetz zum Gewässerschutzgesetz, EG GSchG)
 
-Vom 07.05.1995 (Stand 01.07.2018)
+Vom 07.05.1995 (Stand 01.01.2027)
 
 Die Landsgemeinde,
 
@@ -237,14 +237,18 @@ beschliesst:
 
 <sup>2</sup> Er wird mit einer Entnahme aus den Steuerreserven von 4 Millionen Franken dotiert.
 
-<sup>3</sup> Der Landrat dotiert den Fonds jährlich mit einem Beitrag.
+<sup>3</sup> Der Fonds wird jährlich dotiert mit:
+
+- a. den Abgaben der Betreiber von Bauten und Anlagen gemäss Artikel 21a des Kantonalen Fischereigesetzes[^art_18b-2]; und
+- b. einem vom Landrat festgelegten Beitrag.
 
 <sup>4</sup> Sämtliche in diesem Zusammenhang stehenden Einnahmen und Ausgaben werden über die Erfolgsrechnung abgewickelt. Der Gewässerrenaturierungsfonds gleicht den Nettoaufwand aus.
 
-<sup>5</sup> Das Kapital des Fonds wird gemäss den Vorgaben der Verordnung zum Finanzhaushaltgesetz[^art_18b-2] verzinst.
+<sup>5</sup> Das Kapital des Fonds wird gemäss den Vorgaben der Verordnung zum Finanzhaushaltgesetz[^art_18b-3] verzinst.
 
 [^art_18b-1]: GS [VI A/1](https://gesetze.gl.ch/data/VI-A.1/de)
-[^art_18b-2]: GS [VI A/1/2/1](https://gesetze.gl.ch/data/VI-A.1.2.1/de)
+[^art_18b-2]: GS [VI E/31/1](https://gesetze.gl.ch/data/VI-E.31.1/de)
+[^art_18b-3]: GS [VI A/1/2/1](https://gesetze.gl.ch/data/VI-A.1.2.1/de)
 
 ### Art. 18c Fondsverwaltung <a id="art-18c"></a>
 
