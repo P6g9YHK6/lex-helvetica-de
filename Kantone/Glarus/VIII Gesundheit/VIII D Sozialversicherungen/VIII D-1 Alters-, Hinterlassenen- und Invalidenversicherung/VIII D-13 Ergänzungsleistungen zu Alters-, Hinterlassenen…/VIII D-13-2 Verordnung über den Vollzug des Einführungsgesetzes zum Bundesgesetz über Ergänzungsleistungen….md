@@ -4,7 +4,7 @@ nr: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 short: "Kantonale Ergänzungsleistungsverordnung, KELV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.2"
-version_date: "2027-01-01"
+version_date: "2027-07-01"
 type: "Verordnung"
 adopted: "2007-11-27"
 in_force_since: "1990-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Ergänzungsleistungsverordnung, KELV)
 
-Vom 27.11.2007 (Stand 01.01.2027)
+Vom 27.11.2007 (Stand 01.07.2027)
 
 Der Regierungsrat,
 
@@ -145,18 +145,15 @@ verordnet:
 <sup>1</sup> Kosten für Hilfe zu Hause, die infolge Alter, Invalidität, Unfall oder Krankheit notwendig ist, werden subsidiär und in der Höhe des für den Anspruchsberechtigten verbleibenden Selbstbehalts vergütet:
 
 - a. nach Massgabe von Artikel 31 der Pflege- und Betreuungsverordnung (PBV)[^art_13-1], sofern es sich um Pflegeleistungen handelt;
-- b. nach Massgabe von Artikel 32 PBV, sofern es sich um Betreuungs- und hauswirtschaftliche Leistungen handelt, welche von Leistungserbringern mit einer Leistungsvereinbarung mit dem Kanton erbracht werden und 15 Stunden pro Woche nicht übersteigen.
+- b. nach Massgabe von Artikel 32 PBV, sofern es sich um Betreuungs- und hauswirtschaftliche Leistungen handelt, welche von Leistungserbringenden mit einer Leistungsvereinbarung mit dem Kanton erbracht werden und 15 Stunden pro Woche nicht übersteigen;
+- c. nach Massgabe von Artikel 27 Absatz 2 Selbstbestimmungs- und Teilhabeverordnung (SeTeV)[^art_13-2] für Leistungen, welche von anerkannten institutionellen Leistungserbringenden erbracht werden und die bewilligten Stunden gemäss Artikel 20 Absatz 1 SeTeV nicht übersteigen.
 
-<sup>1a</sup> Ein Anspruch auf eine Hilflosenentschädigung leichten, mittleren oder schweren Grades wird wie folgt angerechnet:
-
-- a. bis zur monatlichen Höhe der ausgerichteten Hilflosenentschädigung; und
-- b. monatlich nach Erbringungsdatum.
-
-<sup>2–5</sup> …
+<sup>1a–5</sup> …
 
 <sup>6</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht diesen Ansprüchen vor.
 
 [^art_13-1]: GS [VIII A/1/6](https://gesetze.gl.ch/data/VIII-A.1.6/de)
+[^art_13-2]: GS [VIII E/21/12](https://gesetze.gl.ch/data/VIII-E.21.12/de)
 
 #### Art. 14 … <a id="art-14"></a>
 
