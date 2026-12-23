@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [170.211](170.211%20Verordnung%20%C3%BCber%20die%20Regionalkonferenzen%20%28RKV%29.md) | Verordnung über die Regionalkonferenzen | RKV | 2008-01-01 | 2026-01-01 ([BE 25-077](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4867/pdf_file)) |
+| [170.211](170.211%20Verordnung%20%C3%BCber%20die%20Regionalkonferenzen%20%28RKV%29.md) | Verordnung über die Regionalkonferenzen | RKV | 2008-01-01 | 2027-01-01 ([BE 26-066](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5117/pdf_file)) |
 | [170.212](170.212%20Verordnung%20%C3%BCber%20das%20Gesch%C3%A4ftsreglement%20f%C3%BCr%20die%20Regionalkonferenzen%20%28RKGV%29.md) | Verordnung über das Geschäftsreglement für die Regionalkonferenzen | RKGV | 2008-01-01 | 2023-03-01 ([BE 23-006](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4343/pdf_file)) |
