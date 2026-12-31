@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [812.61](812.61%20L%C3%A4rmschutz-Verordnung%20des%20Kantons%20Solothurn%20%28LSV-SO%29.md) | Lärmschutz-Verordnung des Kantons Solothurn | LSV-SO | 1997-01-01 | 2002-09-01 ([SO GS 97, 185](https://bgs.so.ch/api/de/change_documents/file_dictionaries/48/pdf_file)) |
+| [812.61](812.61%20L%C3%A4rmschutz-Verordnung%20des%20Kantons%20Solothurn%20%28LSV-SO%29.md) | Lärmschutz-Verordnung des Kantons Solothurn | LSV-SO | 1997-01-01 | 2027-01-01 ([SO GS 2026, 35](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1725/pdf_file)) |
