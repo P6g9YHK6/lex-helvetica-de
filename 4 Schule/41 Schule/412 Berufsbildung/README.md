@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 240](https://img.shields.io/badge/Erlasse-240-A3261F)
+![Erlasse: 241](https://img.shields.io/badge/Erlasse-241-A3261F)
 
 ## Erlasse
 
@@ -140,7 +140,8 @@
 | [412.101.221.40](412.101.221.40%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20ICT-Fachfrau%20EFZ-ICT-Fachmann%20EFZ.md) | Verordnung des SBFI vom 3. Juli 2025 über die berufliche Grundbildung ICT-Fachfrau EFZ / ICT-Fachmann EFZ |  | 2026-01-01 | 2026-01-01 ([AS 2025 469](https://fedlex.data.admin.ch/eli/oc/2025/469)) |
 | [412.101.221.41](412.101.221.41%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Praktikerin%20Reinigungstechnik%20EBA-Praktiker%E2%80%A6.md) | Verordnung des SBFI vom 3. November 2023 über die berufliche Grundbildung Praktikerin Reinigungstechnik EBA / Praktiker Reinigungstechnik EBA |  | 2024-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.42](412.101.221.42%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau%20Reinigungstechnik%20EFZ-Fachmann%E2%80%A6.md) | Verordnung des SBFI vom 3. November 2023 über die berufliche Grundbildung Fachfrau Reinigungstechnik EFZ / Fachmann Reinigungstechnik EFZ |  | 2024-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
-| [412.101.221.43](412.101.221.43%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Plattenlegerin-Plattenleger%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 28. September 2010 über die berufliche Grundbildung Plattenlegerin/Plattenleger mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.221.43](412.101.221.43%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Plattenlegerin%20EFZ-Plattenleger%20EFZ.md) | Verordnung des SBFI vom 4. Juni 2026 über die berufliche Grundbildung Plattenlegerin EFZ / Plattenleger EFZ |  | 2027-01-01 | 2027-01-01 ([AS 2026 316](https://fedlex.data.admin.ch/eli/oc/2026/316)) |
+| [412.101.221.43](412.101.221.43%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Plattenlegerin-Plattenleger%E2%80%A6%20%28EFZ%29%20%282010%29.md) | Verordnung des SBFI vom 28. September 2010 über die berufliche Grundbildung Plattenlegerin/Plattenleger mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | - |
 | [412.101.221.44](412.101.221.44%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 1. Oktober 2010 über die berufliche Grundbildung Orthopädieschuhmacherin/Orthopädieschuhmacher mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.45](412.101.221.45%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Schuhmacherin-Schuhmacher%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 1. Oktober 2010 über die berufliche Grundbildung Schuhmacherin/Schuhmacher mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.47](412.101.221.47%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 27. Oktober 2010 über die berufliche Grundbildung Bäckerin-Konditorin-Confiseurin/Bäcker-Konditor-Confiseur mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
