@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV E/5"
 title: "Verordnung über den Marty’schen Stipendienfonds"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-E.5"
-version_date: "2014-09-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "1991-11-05"
 in_force_since: "1992-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Marty’schen Stipendienfonds
 
-Vom 05.11.1991 (Stand 01.09.2014)
+Vom 05.11.1991 (Stand 01.01.2027)
 
 (Erlassen vom Regierungsrat am 5. November 1991)
 
@@ -48,7 +48,7 @@ Vom 05.11.1991 (Stand 01.09.2014)
 
 <sup>1</sup> Das Departement verfügt über den Fonds. Seine Entscheide sind endgültig.
 
-<sup>2</sup> Die Verwaltung obliegt der Staatskasse.
+<sup>2</sup> Die Verwaltung obliegt der Abteilung Finanzen.
 
 ## Art. 7 Veröffentlichung <a id="art-7"></a>
 
