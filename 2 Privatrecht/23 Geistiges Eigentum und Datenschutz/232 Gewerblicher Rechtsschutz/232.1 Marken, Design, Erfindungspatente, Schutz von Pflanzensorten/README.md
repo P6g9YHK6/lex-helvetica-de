@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -18,7 +18,8 @@
 | [232.12](232.12%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20von%20Design%20%28Designgesetz%2C%20DesG%29.md) | Bundesgesetz vom 5. Oktober 2001 über den Schutz von Design (Designgesetz, DesG) | DesG | 2002-07-01 | 2025-07-01 ([AS 2025 313](https://fedlex.data.admin.ch/eli/oc/2025/313)) |
 | [232.121](232.121%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Design%20%28Designverordnung%2C%20DesV%29.md) | Verordnung vom 8. März 2002 über den Schutz von Design (Designverordnung, DesV) | DesV | 2002-07-01 | 2027-01-01 ([AS 2026 290](https://fedlex.data.admin.ch/eli/oc/2026/290)) |
 | [232.14](232.14%20Bundesgesetz%20%C3%BCber%20die%20Patente%20und%20erg%C3%A4nzenden%20Schutzzertifikate%20%28Patentgesetz%2C%20PatG%29.md) | Bundesgesetz über die Patente und ergänzenden Schutzzertifikate (Patentgesetz, PatG) | PatG | 1956-01-01 | 2027-01-01 ([AS 2026 232](https://fedlex.data.admin.ch/eli/oc/2026/232)) |
-| [232.141](232.141%20Verordnung%20%C3%BCber%20die%20Erfindungspatente%20%28Patentverordnung%2C%20PatV%29.md) | Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) | PatV | 1978-01-01 | 2025-07-01 ([AS 2025 376](https://fedlex.data.admin.ch/eli/oc/2025/376)) |
+| [232.141](232.141%20Verordnung%20%C3%BCber%20die%20Erfindungspatente%20%28Patentverordnung%2C%20PatV%29%20%281977%29.md) | Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) | PatV | 1978-01-01 | - |
+| [232.141](232.141%20Verordnung%20%C3%BCber%20die%20Patente%20und%20erg%C3%A4nzenden%20Schutzzertifikate%20%28Patentverordnung%2C%20PatV%29.md) | Verordnung vom 20. Mai 2026 über die Patente und ergänzenden Schutzzertifikate (Patentverordnung, PatV) | PatV | 2027-01-01 | 2027-01-01 ([AS 2026 291](https://fedlex.data.admin.ch/eli/oc/2026/291)) |
 | [232.148](232.148%20Verordnung%20des%20IGE%20%C3%BCber%20Geb%C3%BChren%20%28GebV-IGE%29.md) | Verordnung des IGE vom 14. Juni 2016 über Gebühren (GebV-IGE) | GebV-IGE | 2017-01-01 | 2025-07-01 ([AS 2025 377](https://fedlex.data.admin.ch/eli/oc/2025/377)) |
 | [232.149.336](232.149.336%20Bundesratsbeschluss%20%C3%BCber%20die%20Anwendung%20von%20Artikel%2018%20des%20Bundesgesetzes%20%C3%BCber%20Erfindungspatente%E2%80%A6.md) | Bundesratsbeschluss vom 28. Januar 1908 über die Anwendung von Artikel 18 des Bundesgesetzes über Erfindungspatente (Gegenrecht mit den Vereinigten Staaten von Amerika betreffend Löschung von Patenten) |  | 1908-02-17 | 1908-02-17 ([AS 24 35](https://fedlex.data.admin.ch/eli/oc/24/35_33_33)) |
 | [232.16](232.16%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20von%20Pflanzenz%C3%BCchtungen%20%28Sortenschutzgesetz%29.md) | Bundesgesetz vom 20. März 1975 über den Schutz von Pflanzenzüchtungen (Sortenschutzgesetz) |  | 1977-06-01 | 2011-01-01 ([AS 2010 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)) |
