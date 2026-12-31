@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2026-12-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.12.2026)
+vom 06.04.2004 (Stand 01.01.2027)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 4<sup>sexies</sup> Absatz 3, 4<sup>septies</sup> Absatz 4, 4<sup>octies</sup> Absatz 3, 4<sup>novies</sup> Absatz 3, 13b Absatz 5, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^preamble-1], auf § 81 des Personalgesetzes vom 26. Juni 2001[^preamble-2] und auf Artikel 7 des Polizeikonkordats Zentralschweiz vom 6. November 2009[^preamble-3],
+gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 4<sup>sexies</sup> Absatz 3, 4<sup>septies</sup> Absatz 4, 4<sup>octies</sup> Absatz 3, 4<sup>novies</sup> Absatz 3, 13b Absatz 5, 24, 27 Absatz 2, 29 Absatz 1, 30 Absatz 2 und 31a Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^preamble-1], auf § 81 des Personalgesetzes vom 26. Juni 2001[^preamble-2] und auf Artikel 7 des Polizeikonkordats Zentralschweiz vom 6. November 2009[^preamble-3],
 
 auf Antrag des Justiz- und Sicherheitsdepartementes,
 
@@ -46,7 +46,8 @@ beschliesst:
 <sup>2</sup> Die Luzerner Polizei ist zuständig für
 
 - a. Massnahmen nach dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom 21. März 1997[^art_2-1]; insbesondere beantragt sie beim zuständigen Bundesamt Ausreisebeschränkungen und Massnahmen zur Verhinderung terroristischer Aktivitäten gemäss den Artikeln 23k–23q BWIS; für den Antrag auf Massnahmen gemäss den Artikeln 23k–23q BWIS spricht sie sich gegebenenfalls mit dem Amt für Migration und der Staatsanwaltschaft ab; für die elektronischen Überwachungen nach Artikel 23q BWIS kann sie mit der gemäss § 1 der Verordnung über den Vollzug zivilgerichtlicher Anordnungen der elektronischen Überwachung zum Schutz vor Gewalt, Drohungen oder Nachstellungen vom 23. November 2021[^art_2-2] zuständigen Dienststelle oder mit der von dieser beauftragten privaten Einrichtung und mit anderen Kantonen Leistungsvereinbarungen abschliessen oder im Einzelfall zusammenarbeiten,
-- b. Bewilligungen nach Artikel 3a Absatz 1 und Massnahmen nach den Artikeln 3a Absätze 2–4, 3b und 4–9 sowie Meldungen nach Artikel 13 Absatz 3 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007/2. Februar 2012[^art_2-3].
+- b. Bewilligungen nach § 31a Absatz 1 des Gesetzes über die Luzerner Polizei sowie Artikel 3a Absatz 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007/2. Februar 2012[^art_2-3]. Dabei beurteilt die Luzerner Polizei das Risiko eines Spiels insbesondere nach bestehenden Rivalitäten zwischen den Fangruppen und den Erfahrungen aus früheren Spielbegegnungen. Der Bewilligungsnehmer oder die Bewilligungsnehmerin hat bei der Risikobeurteilung mitzuwirken,
+- c. Auflagen und Massnahmen nach § 31b des Gesetzes über die Luzerner Polizei und den Artikeln 3a Absätze 2–4, 3b und 4–9 sowie Meldungen nach Artikel 13 Absatz 3 des Konkordats gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007/2. Februar 2012.
 
 <sup>3</sup> Die in Anwendung des BWIS und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_2-4] angefochten werden. Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS, im Konkordat oder im Gesetz über die Luzerner Polizei.
 
@@ -224,7 +225,7 @@ beschliesst:
   - 2. Ebikon: Ebikon, Adligenswil, Buchrain, Dierikon, Gisikon, Meggen, Meierskappel, Root, Udligenswil
   - 3. …
   - 4. …
-  - 5. Weggis: Weggis, Greppen, Vitznau
+  - 5. Weggis: Weggis, Vitznau
 - c. Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden und Gemeindeteilen:
   - 1. …
   - 2. Emmenbrücke: Emmen und Rothenburg
@@ -432,6 +433,10 @@ G 2004 293
 | 18.11.2025 | 01.01.2026 | § 11 Abs. 2 | geändert | G 2025-084 |
 | 26.05.2026 | 01.07.2026 | § 9 Abs. 1, b., 2. | geändert | 2026-031 |
 | 26.05.2026 | 01.07.2026 | § 9 Abs. 1, b., 3. | aufgehoben | 2026-031 |
+| 27.10.2026 | 01.01.2027 | § 9 Abs. 1, b., 5. | geändert | 2026-071 |
+| 17.11.2026 | 01.01.2027 | Ingress | geändert | 2026-078 |
+| 17.11.2026 | 01.01.2027 | § 2 Abs. 2, b. | geändert | 2026-078 |
+| 17.11.2026 | 01.01.2027 | § 2 Abs. 2, c. | eingefügt | 2026-078 |
 | 27.11.2026 | 01.12.2026 | § 9 Abs. 1, a. | geändert | 2026-083 |
 | 27.11.2026 | 01.12.2026 | § 9 Abs. 1, c., 1. | aufgehoben | 2026-083 |
 | 27.11.2026 | 01.12.2026 | § 9 Abs. 1, c., 2. | geändert | 2026-083 |
