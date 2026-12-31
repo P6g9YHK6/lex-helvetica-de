@@ -4,7 +4,7 @@ nr: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 short: "Kantonale Ergänzungsleistungsverordnung, KELV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.2"
-version_date: "2026-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2007-11-27"
 in_force_since: "1990-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Ergänzungsleistungsverordnung, KELV)
 
-Vom 27.11.2007 (Stand 01.01.2026)
+Vom 27.11.2007 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -199,7 +199,7 @@ verordnet:
 
 <sup>2</sup> Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen medizinischen Behandlungsort. Vergütet werden die Kosten, die den Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die versicherte Person wegen ihrer Behinderung auf die Benützung eines anderen Transportmittels angewiesen (Rotkreuz-Fahrdienst, Rollstuhltaxi), so werden diese Kosten vergütet.
 
-<sup>3</sup> Erfolgen die Transporte aus medizinischen Gründen mit Privatfahrzeugen, werden die ausgewiesenen Kosten mit 65 Rappen pro Kilometer vergütet. Die gefahrenen Kilometer sind aufzulisten und die Behandlungstermine von den entsprechenden Stellen bestätigen zu lassen.
+<sup>3</sup> Erfolgen die Transporte aus medizinischen Gründen mit Privatfahrzeugen, werden die ausgewiesenen Kosten mit 70 Rappen pro Kilometer vergütet. Die gefahrenen Kilometer sind aufzulisten und die Behandlungstermine von den entsprechenden Stellen bestätigen zu lassen.
 
 <sup>4</sup> Tagesstrukturen nach Artikel 16 sind den medizinischen Behandlungsorten im Sinne von Absatz 2 gleichgestellt.
 
@@ -288,26 +288,21 @@ verordnet:
 
 <sup>1a</sup> Die maximalen täglichen EL-Beiträge sind[^art_a1_1_stationäre_unterbringung_in_alt-1]:
 
-| EL-Maxima in Franken | APGS | APG | Salem | APGN |
+| EL-Maxima in Franken | GLSC | cug | Salem | APGN |
 |---|---|---|---|---|
-| Pension | 135.00 | 144.52 | 139.00 | 141.00 |
-| Pension Pflegeabteilung Schwanden | 153.00 |  |  |  |
-| Pension Wohngruppe Schwanden / Demenz | 163.00 |  |  |  |
-| Pension Salem Hospiz |  |  | 157.85 |  |
-| Betreuung | 40.05 | 36.40 | 40.55 | 37.50 |
-| Betreuung Salem Hospiz |  |  | 64.80 |  |
+| Pension | 152.44 | 144.28 | 141.00 | 141.00 |
+| Pension Pflegeabteilung Schwanden | 163.00 |  |  |  |
+| Pension Wohngruppe Schwanden / Demenz | 173.00 |  |  |  |
+| Pension Letz Demenz |  |  |  | 148.50 |
+| Betreuung | 41.76 | 35.19 | 41.83 | 40.50 |
 | Pflege |  |  |  |  |
-| Pflegestufe 1 | 3.96 | 4.33 | 3.18 | 3.67 |
-| Pflegestufe 2 | 20.16 | 21.25 | 17.92 | 19.32 |
+| Pflegestufe 1 | 4.52 | 3.51 | 3.12 | 4.23 |
+| Pflegestufe 2 | 21.82 | 18.88 | 17.75 | 20.97 |
 | ab Pflegestufe 3 | 23.00 | 23.00 | 23.00 | 23.00 |
 
-<sup>2</sup> Dabei gilt:
+<sup>2</sup> …
 
-- 1. Bei der Berechnung der EL werden grundsätzlich diejenigen plausibilisierten Pensionstaxen übernommen, die im jeweiligen Heim im Jahr 2005 Gültigkeit hatten, jedoch höchstens bis zum Maximalbetrag. Spätere Taxerhöhungen bis zum Maximalbeitrag sind nur massgebend, soweit sie vom Departement als begründet erachtet wurden.
-- 2. Die Beiträge für die Pension und die Betreuungs- und N-KLV werden anhand des Landesindexes der Konsumentenpreise indexiert (100 Punkte, Basis Dezember 2010). Eine Anpassung erfolgt bei einer Veränderung um mehr als fünf Punkte des Standes per Ende Oktober jeweils auf den 1. Januar des Folgejahres.
-- 3. Beiträge an die berechtigten Pflegekosten werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG).
-
-[^art_a1_1_stationäre_unterbringung_in_alt-1]: Es werden folgende Abkürzungen verwendet: Für die Alters- und Pflegeheime Glarus Süd: APGS, für die Alters- und Pflegeheime Glarus: APG und für die Alters- und Pflegeheime Glarus Nord: APGN.
+[^art_a1_1_stationäre_unterbringung_in_alt-1]: Es werden folgende Abkürzungen verwendet: Für Glarus Süd Care: GLSC, für cura unita glarus: cug und für die Alters- und Pflegeheime Glarus Nord: APGN.
 
 ### Art. A1-1a …
 
@@ -337,7 +332,7 @@ verordnet:
 
 - a. Pflegeleistungen · 15.35 Franken
 - b. hauswirtschaftliche Leistungen · 43.19 Franken
-- c. Betreuungsleistungen · 55.14 Franken
+- c. Betreuungsleistungen · 59.71 Franken
 
 ## A2.
 
@@ -523,24 +518,50 @@ SBE X/6 414
 | 07.01.2025 | 01.02.2025 | Art. A1-1 Abs. 1a | eingefügt | SBE 2025 1 |
 | 07.01.2025 | 01.02.2025 | Art. A1-1a | aufgehoben | SBE 2025 1 |
 | 07.01.2025 | 01.02.2025 | Art. A1-3 | eingefügt | SBE 2025 1 |
-| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension" / "APGS" | geändert | SBE 2025 44 |
-| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension" / "APG" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension" / "GLSC" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension" / "cug" | geändert | SBE 2025 44 |
 | 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension" / "Salem" | geändert | SBE 2025 44 |
 | 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension" / "APGN" | geändert | SBE 2025 44 |
-| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension Pflegeabteilung Schwanden" / "APGS" | geändert | SBE 2025 44 |
-| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension Wohngruppe Schwanden / Demenz" / "APGS" | geändert | SBE 2025 44 |
-| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "APGS" | geändert | SBE 2025 44 |
-| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "APG" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension Pflegeabteilung Schwanden" / "GLSC" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pension Wohngruppe Schwanden / Demenz" / "GLSC" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "GLSC" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "cug" | geändert | SBE 2025 44 |
 | 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "Salem" | geändert | SBE 2025 44 |
 | 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "APGN" | geändert | SBE 2025 44 |
-| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "APGS" | geändert | SBE 2025 44 |
-| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "APG" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "GLSC" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "cug" | geändert | SBE 2025 44 |
 | 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "Salem" | geändert | SBE 2025 44 |
 | 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "APGN" | geändert | SBE 2025 44 |
-| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "APGS" | geändert | SBE 2025 44 |
-| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "APG" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "GLSC" | geändert | SBE 2025 44 |
+| 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "cug" | geändert | SBE 2025 44 |
 | 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "Salem" | geändert | SBE 2025 44 |
 | 11.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "APGN" | geändert | SBE 2025 44 |
 | 11.11.2025 | 01.01.2026 | Art. A1-3 Abs. 1, b. | geändert | SBE 2025 44 |
 | 11.11.2025 | 01.01.2026 | Art. A1-3 Abs. 1, c. | geändert | SBE 2025 44 |
 | 09.12.2025 | 01.01.2026 | Art. 14a | eingefügt | SBE 2025 48 |
+| 10.11.2026 | 01.01.2027 | Art. 17 Abs. 3 | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pension" / "GLSC" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "GLSC" | umbenannt | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pension" / "cug" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "cug" | umbenannt | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pension" / "Salem" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pension Pflegeabteilung Schwanden" / "GLSC" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pension Wohngruppe Schwanden / Demenz" / "GLSC" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pension Salem Hospiz" | aufgehoben | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pension Letz Demenz" | eingefügt | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "GLSC" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "cug" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "Salem" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung" / "APGN" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Betreuung Salem Hospiz" | aufgehoben | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "GLSC" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "cug" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "Salem" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 1" / "APGN" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "GLSC" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "cug" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "Salem" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 1a, Tabelle, "Pflegestufe 2" / "APGN" | geändert | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-1 Abs. 2 | aufgehoben | SBE 2026 53 |
+| 10.11.2026 | 01.01.2027 | Art. A1-3 Abs. 1, c. | geändert | SBE 2026 53 |
