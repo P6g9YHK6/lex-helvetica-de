@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2026-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.01.2026)
+vom 06.05.2003 (Stand 01.01.2027)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -154,7 +154,7 @@ beschliesst:
 - f. Herausgabe der amtlichen Publikationen,
 - g. Organisation der offiziellen Anlässe des Regierungsrates und des Kantonsrates (Protokolldienst),
 - h. Rechtskraftbescheinigungen,
-- i. zentrale Dienste (Postdienst, Telefonzentrale).
+- i. Telefonzentrale der kantonalen Verwaltung.
 
 [^art_7-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 
