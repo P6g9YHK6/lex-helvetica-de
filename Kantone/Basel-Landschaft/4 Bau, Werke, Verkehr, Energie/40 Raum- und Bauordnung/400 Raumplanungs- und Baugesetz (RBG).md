@@ -4,7 +4,7 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2024-01-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.01.2024)
+Vom 08.01.1998 (Stand 01.01.2027)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -173,7 +173,11 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Der Regierungsrat sorgt für die Ausarbeitung der kantonalen Nutzungspläne.
 
-<sup>2</sup> Die kantonalen Nutzungspläne sind von der Bau- und Umweltschutzdirektion zu erlassen. Diejenigen, die sich nicht auf den kantonalen Richtplan oder einen kantonalen Spezialrichtplan stützen, sind vom Landrat zu genehmigen; ausgenommen von der Genehmigung durch den Landrat sind die Baulinien entlang der Leitungen von regionaler Bedeutung, der Gewässer und der kantonalen Schutzzonen sowie die Ausscheidung des Gewässerraums.
+<sup>2</sup> Die Bau- und Umweltschutzdirektion erlässt die kantonalen Nutzungspläne.
+
+<sup>2<sup>bis</sup></sup> Der Landrat genehmigt kantonale Nutzungspläne, die sich nicht auf den kantonalen Richtplan oder einen kantonalen Spezialrichtplan stützen.
+
+<sup>2<sup>ter</sup></sup> Ausgenommen von der Genehmigung durch den Landrat sind die Baulinien entlang der Leitungen von regionaler Bedeutung, der Gewässer und der kantonalen Schutzzonen, die Ausscheidung des Gewässerraums sowie Stand- und Durchgangsplätze für Fahrende.
 
 <sup>3</sup> Die kantonalen Nutzungspläne sind nach dem Beschluss während 30 Tagen in den betreffenden Gemeinden öffentlich aufzulegen. Die Auflage ist im Amtsblatt und auf andere geeignete Weise bekannt zu machen. Auswärts wohnende Grundeigentümerinnen und Grundeigentümer sind mit eingeschriebenem Brief auf die Auflage hinzuweisen.
 
@@ -1735,8 +1739,8 @@ Fundstelle: GS 33.0289
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19558)
-- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/19559)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/29201)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/29202)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1876,3 +1880,6 @@ Fundstelle: GS 33.0289
 | 30.03.2023 | 01.09.2023 | § 53 Abs. 6 | geändert | GS 2023.057 |
 | 30.03.2023 | 01.09.2023 | § 139b | eingefügt | GS 2023.057 |
 | 30.03.2023 | 01.09.2023 | Anhang 1 | Inhalt geändert | GS 2023.057 |
+| 24.09.2026 | 01.01.2027 | § 13 Abs. 2 | geändert | 2026.080 |
+| 24.09.2026 | 01.01.2027 | § 13 Abs. 2<sup>bis</sup> | eingefügt | 2026.080 |
+| 24.09.2026 | 01.01.2027 | § 13 Abs. 2<sup>ter</sup> | eingefügt | 2026.080 |
