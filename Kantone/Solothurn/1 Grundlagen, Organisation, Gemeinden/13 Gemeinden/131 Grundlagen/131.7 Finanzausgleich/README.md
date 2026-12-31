@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [131.732](131.732%20Steuerungsgr%C3%B6ssen%20im%20Finanz-%20und%20Lastenausgleich%20der%20Einwohnergemeinden%20f%C3%BCr%20das%20Jahr%202026.md) | Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2026 |  | 2016-01-01 | 2026-01-01 ([SO GS 2025, 39](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1677/pdf_file)) |
 | [131.74](131.74%20Gesetz%20%C3%BCber%20den%20Finanzausgleich%20der%20Kirchgemeinden%20%28FIAG%20KG%29.md) | Gesetz über den Finanzausgleich der Kirchgemeinden | FIAG KG | 2020-01-01 | 2020-01-01 ([SO GS 2019, 4](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1266/pdf_file)) |
 | [131.741](131.741%20Verordnung%20%C3%BCber%20den%20Finanzausgleich%20der%20Kirchgemeinden%20%28FIAV%20KG%29.md) | Verordnung über den Finanzausgleich der Kirchgemeinden | FIAV KG | 2020-01-01 | 2020-01-01 ([SO GS 2019, 39](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1293/pdf_file)) |
+| [131.743](131.743%20J%C3%A4hrlicher%20Betrag%20f%C3%BCr%20den%20Finanzausgleich%20der%20Kirchgemeinden.md) | Jährlicher Betrag für den Finanzausgleich der Kirchgemeinden |  | 2027-01-01 | 2027-01-01 ([SO GS 2026, 25](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1716/pdf_file)) |
