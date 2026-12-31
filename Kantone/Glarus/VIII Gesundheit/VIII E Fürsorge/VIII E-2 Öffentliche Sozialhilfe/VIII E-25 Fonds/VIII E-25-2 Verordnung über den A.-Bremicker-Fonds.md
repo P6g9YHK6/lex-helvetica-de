@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII E/25/2"
 title: "Verordnung über den A.-Bremicker-Fonds"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.25.2"
-version_date: "2017-10-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "1991-11-05"
 in_force_since: "1991-11-05"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den A.-Bremicker-Fonds
 
-Vom 05.11.1991 (Stand 01.10.2017)
+Vom 05.11.1991 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -40,7 +40,7 @@ verordnet:
 
 <sup>1</sup> Das Departement verfügt über die Verwendung der Fondsmittel.
 
-<sup>2</sup> Die Verwaltung obliegt der Staatskasse.
+<sup>2</sup> Die Verwaltung obliegt der Abteilung Finanzen.
 
 ## Art. 5 Inkrafttreten <a id="art-5"></a>
 
@@ -59,3 +59,4 @@ SBE V/2 83
 | 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
 | 29.08.2017 | 01.10.2017 | Art. 2 Abs. 1 | geändert | SBE 2017 20 |
+| 01.12.2026 | 01.01.2027 | Art. 4 Abs. 2 | geändert | SBE 2026 64 |
