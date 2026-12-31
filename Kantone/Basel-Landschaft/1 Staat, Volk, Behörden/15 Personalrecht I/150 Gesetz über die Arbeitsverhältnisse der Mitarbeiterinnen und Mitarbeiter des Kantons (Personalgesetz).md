@@ -4,7 +4,7 @@ nr: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 short: "Personalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/150"
-version_date: "2024-08-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "1997-09-25"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz)
 
-Vom 25.09.1997 (Stand 01.08.2024)
+Vom 25.09.1997 (Stand 01.01.2027)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -615,7 +615,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Disziplinarbehörden sind:
 
-- a. der Landrat gegenüber den Präsidentinnen und Präsidenten sowie Richterinnen und Richtern des Kantonsgerichts, den Mitgliedern der Fachkommission Aufsicht Staatsanwaltschaft und Jugendanwaltschaft, den Vorsteherinnen bzw. Vorstehern der Besonderen Behörden sowie den Leitenden Staatsanwältinnen und Staatsanwälten;
+- a. der Landrat gegenüber den Präsidentinnen und Präsidenten sowie Richterinnen und Richtern des Kantonsgerichts, den Mitgliedern der Fachkommission Aufsicht über die Staatsanwaltschaft, den Vorsteherinnen bzw. Vorstehern der Besonderen Behörden, den Leitenden Staatsanwältinnen und den Leitenden Staatsanwälten sowie der Leitenden Jugendanwältin bzw. dem Leitenden Jugendanwalt;
 - b. die Geschäftsleitung des Kantonsgerichts gegenüber den Präsidentinnen und Präsidenten, Richterinnen und Richtern der erstinstanzlichen Gerichte und den Friedensrichterinnen und Friedensrichtern;
 - c. der Regierungsrat gegenüber den Notarinnen und Notaren der Gemeinden sowie gegenüber allen anderen nicht in den Bst. a–c genannten Inhaberinnen und Inhabern von Nebenämtern des Kantons.
 
@@ -790,7 +790,7 @@ Fundstelle: GS 32.1008
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19486)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/29126)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -881,3 +881,4 @@ Fundstelle: GS 32.1008
 | 26.01.2023 | 01.01.2024 | § 28 Abs. 3 | eingefügt | GS 2023.088 |
 | 26.01.2023 | 01.01.2024 | § 28 Abs. 4 | eingefügt | GS 2023.088 |
 | 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
+| 10.09.2026 | 01.01.2027 | § 60 Abs. 1, Bst. a. | geändert | 2026.062 |
