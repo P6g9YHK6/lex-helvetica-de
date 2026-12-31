@@ -4,7 +4,7 @@ nr: "I C/12/4"
 title: "Verordnung zum Kantonalen Bürgerrechtsgesetz"
 short: "Kantonale Bürgerrechtsverordnung, KBüV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-C.12.4"
-version_date: "2018-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2017-11-28"
 in_force_since: "2018-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Bürgerrechtsverordnung, KBüV)
 
-Vom 28.11.2017 (Stand 01.01.2018)
+Vom 28.11.2017 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -98,7 +98,7 @@ erlässt:
 
 ### Art. 8 Gesuchsunterlagen <a id="art-8"></a>
 
-<sup>1</sup> Die sich um Einbürgerung bewerbende Person hat das ausgefüllte sowie unterzeichnete Gesuch des Bundes um Erteilung der Einbürgerungsbewilligung des Bundes, das zugleich auch als Gesuch um Aufnahme in das Kantons- und Gemeindebürgerrecht gilt, in zweifacher Ausführung der zuständigen Stelle der Gemeinde abzugeben.
+<sup>1</sup> Die sich um Einbürgerung bewerbende Person hat das ausgefüllte Gesuch des Bundes um Erteilung der Einbürgerungsbewilligung des Bundes, das zugleich auch als Gesuch um Aufnahme in das Kantons- und Gemeindebürgerrecht gilt, bei der zuständigen Stelle der Gemeinde einzureichen. Die Einreichung erfolgt elektronisch über die dafür vorgesehene Zustellplattform oder in physischer Form.
 
 <sup>2</sup> Die sich um Einbürgerung bewerbende Person hat namentlich folgende Unterlagen zu beschaffen und dem Gesuch beizulegen:
 
