@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [221.302.32](221.302.32%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Revisionsaufsichtsbeh%C3%B6rde%E2%80%A6%20%28Datenverordnung%20RAB%2C%20DV-RAB%29.md) | Verordnung der Eidgenössischen Revisionsaufsichtsbehörde vom 14. November 2008 über den elektronischen Zugriff auf die nicht öffentlich zugänglichen Daten (Datenverordnung RAB, DV-RAB) | DV-RAB | 2009-01-01 | 2023-11-01 ([AS 2023 568](https://fedlex.data.admin.ch/eli/oc/2023/568)) |
 | [221.302.33](221.302.33%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Revisionsaufsichtsbeh%C3%B6rde%E2%80%A6%20%28Aufsichtsverordnung%20RAB%2C%20ASV-RAB%29.md) | Verordnung der Eidgenössischen Revisionsaufsichtsbehörde vom 17. März 2008 über die Beaufsichtigung von Revisionsunternehmen (Aufsichtsverordnung RAB, ASV-RAB) | ASV-RAB | 2008-04-01 | 2025-12-15 ([AS 2025 752](https://fedlex.data.admin.ch/eli/oc/2025/752)) |
 | [221.302.34](221.302.34%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Revisionsaufsichtsbeh%C3%B6rde%E2%80%A6%20%28Bekanntmachungsverordnung%20RAB%2C%20BekV-RAB%29.md) | Verordnung vom 23. August 2017 der Eidgenössischen Revisionsaufsichtsbehörde über die Bekanntmachung der fehlenden staatlichen Beaufsichtigung von Revisionsunternehmen ausländischer Anleihensemittenten (Bekanntmachungsverordnung RAB, BekV-RAB) | BekV-RAB | 2017-10-01 | 2017-10-01 ([AS 2017 4867](https://fedlex.data.admin.ch/eli/oc/2017/529)) |
+| [221.302.4](221.302.4%20Finanzierungsreglement%20zur%20beruflichen%20Vorsorge%20der%20Eidgen%C3%B6ssischen%E2%80%A6%20%28FinR%20BV-RAB%29.md) | Finanzierungsreglement vom 1. Juni 2026 zur beruflichen Vorsorge der Eidgenössischen Revisionsaufsichtsbehörde (FinR BV-RAB) | FinR BV-RAB | 2027-01-01 | 2027-01-01 ([AS 2026 729](https://fedlex.data.admin.ch/eli/oc/2026/729)) |
