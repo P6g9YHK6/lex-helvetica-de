@@ -3,7 +3,7 @@ canton: "LU"
 nr: "950"
 title: "Verordnung zum Bundesgesetz über das Messwesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/950"
-version_date: "2026-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2001-12-11"
 in_force_since: "2004-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Bundesgesetz über das Messwesen
 
-vom 11.12.2001 (Stand 01.01.2026)
+vom 11.12.2001 (Stand 01.01.2027)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -154,7 +154,7 @@ beschliesst:
 
 ### § A1-2 Eichkreis LU+2
 
-<sup>1</sup> Gemeinden Adligenswil, Aesch, Ballwil, Beromünster, Buchrain, Büron, Dierikon, Ebikon, Ermensee, Eschenbach, Geuensee, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Inwil, Knutwil, Luzern (ohne Ortsteil Littau), Meggen, Meierskappel, Rain, Rickenbach, Römerswil, Root, Rothenburg, Schlierbach, Schongau, Triengen, Udligenswil, Vitznau und Weggis
+<sup>1</sup> Gemeinden Adligenswil, Aesch, Ballwil, Beromünster, Buchrain, Büron, Dierikon, Ebikon, Ermensee, Eschenbach, Geuensee, Gisikon, Hitzkirch, Hochdorf, Hohenrain, Inwil, Knutwil, Luzern (ohne Ortsteil Littau), Meggen, Meierskappel, Rain, Rickenbach, Römerswil, Root, Rothenburg, Schlierbach, Schongau, Triengen, Udligenswil, Vitznau und Weggis
 
 <sup>2</sup> Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im ganzen Kanton
 
@@ -242,3 +242,4 @@ G 2001 481
 | 26.11.2024 | 01.01.2025 | § A1-3 Abs. 1 | geändert | G 2024-088 |
 | 07.01.2025 | 01.01.2025 | § A1-2 Abs. 1 | geändert | G 2025-002 |
 | 18.11.2025 | 01.01.2026 | § 2 Abs. 1 | geändert | G 2025-084 |
+| 27.10.2026 | 01.01.2027 | § A1-2 Abs. 1 | geändert | 2026-071 |
