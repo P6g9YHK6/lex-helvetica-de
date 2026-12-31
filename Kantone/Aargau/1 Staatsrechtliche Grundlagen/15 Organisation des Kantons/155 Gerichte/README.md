@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,5 @@
 | [155.615](155.615%20Reglement%20der%20Justizleitung%20%C3%BCber%20das%20Zentrale%20Rechnungswesen%20und%20Controlling.md) | Reglement der Justizleitung über das Zentrale Rechnungswesen und Controlling |  | 2014-05-01 | 2020-05-01 |
 | [155.616](155.616%20Reglement%20der%20Justizleitung%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%E2%80%A6%20%28Informationsreglement%29.md) | Reglement der Justizleitung über die Information der Öffentlichkeit und die Publikation von Entscheiden | Informationsreglement | 2016-07-01 | 2022-03-01 |
 | [155.617](155.617%20Reglement%20der%20Justizleitung%20%C3%BCber%20Akteneinsicht%20und%20Archivierung.md) | Reglement der Justizleitung über Akteneinsicht und Archivierung |  | 2017-07-01 | 2023-01-01 ([AG 2022/18-23](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1678/pdf_file)) |
+| [155.618](155.618%20Reglement%20der%20Justizleitung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfung%20%28PSP%29.md) | Reglement der Justizleitung über die Personensicherheitsprüfung (PSP) |  | 2027-01-01 | 2027-01-01 ([AG 2026/08-12](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1980/pdf_file)) |
 | [155.900](155.900%20Gesch%C3%A4ftsordnung%20des%20Justizgerichts%20des%20Kantons%20Aargau.md) | Geschäftsordnung des Justizgerichts des Kantons Aargau |  | 2013-11-01 | 2013-11-01 ([AG 2013/7-18](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/546/pdf_file)) |
