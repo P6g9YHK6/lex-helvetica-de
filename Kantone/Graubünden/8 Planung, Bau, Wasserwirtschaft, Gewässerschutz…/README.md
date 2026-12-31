@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
+![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [83](83%20Geb%C3%A4ude-%20und%20Elementarschadenversicherung/) | Gebäude- und Elementarschadenversicherung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Geb%C3%A4ude-%20und%20Elementarschadenversicherung/830%20Geb%C3%A4udeversicherung/">830</a> Gebäudeversicherung (2)<br>📂 <a href="83%20Geb%C3%A4ude-%20und%20Elementarschadenversicherung/835%20Nicht%20versicherbare%20Elementarsch%C3%A4den/">835</a> Nicht versicherbare Elementarschäden (2)</details> |
 | [84](84%20Brandschutz/) | Brandschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="84%20Brandschutz/840.100%20Gesetz%20%C3%BCber%20den%20vorbeugenden%20Brandschutz%20und%20die%20Feuerwehr%20im%20Kanton%20Graub%C3%BCnden%20%28Brandschutzgesetz%29.md">840.100</a> Gesetz über den vorbeugenden Brandschutz und die Feuerwehr im Kanton Graubünden<br>📄 <a href="84%20Brandschutz/840.110%20Verordnung%20zum%20Brandschutzgesetz.md">840.110</a> Verordnung zum Brandschutzgesetz</details> |
 | [85](85%20Amtliche%20Immobilienbewertungen/) | Amtliche Immobilienbewertungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="85%20Amtliche%20Immobilienbewertungen/850.100%20Gesetz%20%C3%BCber%20die%20amtlichen%20Immobilienbewertungen%20%28IBG%29.md">850.100</a> Gesetz über die amtlichen Immobilienbewertungen<br>📄 <a href="85%20Amtliche%20Immobilienbewertungen/850.110%20Verordnung%20%C3%BCber%20die%20amtlichen%20Immobilienbewertungen%20%28VAIB%29.md">850.110</a> Verordnung über die amtlichen Immobilienbewertungen</details> |
-| [87](87%20Verkehrswesen/) | Verkehrswesen | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="87%20Verkehrswesen/870%20Strassenverkehr/">870</a> Strassenverkehr (5)<br>📂 <a href="87%20Verkehrswesen/872%20%C3%96ffentlicher%20Verkehr/">872</a> Öffentlicher Verkehr (2)<br>📂 <a href="87%20Verkehrswesen/873%20Bahnen/">873</a> Bahnen (4)<br>📂 <a href="87%20Verkehrswesen/875%20Luftfahrt/">875</a> Luftfahrt (1)<br>📂 <a href="87%20Verkehrswesen/877%20Schiffahrt/">877</a> Schiffahrt (3)</details> |
+| [87](87%20Verkehrswesen/) | Verkehrswesen | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="87%20Verkehrswesen/870%20Strassenverkehr/">870</a> Strassenverkehr (4)<br>📂 <a href="87%20Verkehrswesen/872%20%C3%96ffentlicher%20Verkehr/">872</a> Öffentlicher Verkehr (2)<br>📂 <a href="87%20Verkehrswesen/873%20Bahnen/">873</a> Bahnen (4)<br>📂 <a href="87%20Verkehrswesen/875%20Luftfahrt/">875</a> Luftfahrt (1)<br>📂 <a href="87%20Verkehrswesen/877%20Schiffahrt/">877</a> Schiffahrt (3)</details> |
