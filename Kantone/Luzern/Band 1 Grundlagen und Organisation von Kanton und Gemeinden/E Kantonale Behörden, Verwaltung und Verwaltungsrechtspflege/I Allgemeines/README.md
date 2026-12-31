@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [26a](26a%20Informatikverordnung.md) | Informatikverordnung |  | 2008-08-01 | 2021-09-01 ([LU 2021-055](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2580/pdf_file)) |
 | [26b](26b%20Verordnung%20%C3%BCber%20die%20Informatiksicherheit%20und%20%C3%BCber%20die%20Nutzung%E2%80%A6%20%28Informatiksicherheitsverordnung%29.md) | Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln | Informatiksicherheitsverordnung | 2010-03-01 | 2025-01-01 ([LU 2024-030](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2848/pdf_file)) |
 | [26d](26d%20Verordnung%20%C3%BCber%20den%20Testbetrieb%20eines%20elektronischen%20Identit%C3%A4tsverwaltungssystems%E2%80%A6%20%28E-ID-Verordnung%29.md) | Verordnung über den Testbetrieb eines elektronischen Identitätsverwaltungssystems und eines Service-Portals | E-ID-Verordnung | 2024-04-01 | 2024-04-01 ([LU 2024-003](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2817/pdf_file)) |
+| [26e](26e%20Gesetz%20%C3%BCber%20E-Government%20%28EGovG%29.md) | Gesetz über E-Government | EGovG | 2027-01-01 | 2027-01-01 |
 | [26f](26f%20Verordnung%20zum%20Gesetz%20%C3%BCber%20E-Government%20%28EGovV%29.md) | Verordnung zum Gesetz über E-Government | EGovV | 2027-01-01 | 2027-01-01 ([LU 2026-086](https://srl.lu.ch/api/de/change_documents/file_dictionaries/3170/pdf_file)) |
 | [28a](28a%20Statistikgesetz.md) | Statistikgesetz |  | 2006-07-01 | 2021-09-01 ([LU 2021-054](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2579/pdf_file)) |
 | [28b](28b%20Statistikverordnung.md) | Statistikverordnung |  | 2008-01-01 | 2019-01-01 ([LU 2018-098](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2333/pdf_file)) |
