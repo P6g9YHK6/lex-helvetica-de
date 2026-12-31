@@ -4,7 +4,7 @@ nr: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 short: "Gesundheitsgesetz, GesG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.1.1"
-version_date: "2023-01-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1997-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gesundheitsgesetz, GesG)
 
-Vom 06.05.2007 (Stand 01.01.2023)
+Vom 06.05.2007 (Stand 01.01.2027)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -150,7 +150,22 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 ### Art. 14 Lebensmittel und Chemikalien <a id="art-14"></a>
 
-<sup>1</sup> Der Regierungsrat regelt den Vollzug des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände und des Bundesgesetzes über den Schutz vor gefährlichen Stoffen und Zubereitungen. Er kann Vereinbarungen mit anderen Kantonen über den gemeinsamen Vollzug oder dessen Übertragung auf ausserkantonale Organe abschliessen.
+<sup>1</sup> Der Regierungsrat regelt den Vollzug des Lebensmittelgesetzes[^art_14-1] und des Chemikaliengesetzes[^art_14-2]. Er kann Vereinbarungen mit anderen Kantonen über den gemeinsamen Vollzug oder dessen Übertragung auf ausserkantonale Organe abschliessen.
+
+[^art_14-1]: SR 817.0
+[^art_14-2]: SR 813.1
+
+### Art. 14a Nichtionisierende Strahlung und Schall <a id="art-14a"></a>
+
+<sup>1</sup> Der Regierungsrat regelt den Vollzug des Bundesgesetzes über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall[^art_14a-1]. Er kann Vereinbarungen mit anderen Kantonen über den gemeinsamen Vollzug oder dessen Übertragung auf ausserkantonale Organe abschliessen.
+
+[^art_14a-1]: SR 814.71
+
+### Art. 14b Tabakprodukte <a id="art-14b"></a>
+
+<sup>1</sup> Der Regierungsrat regelt den Vollzug des Tabakproduktegesetzes[^art_14b-1]. Er kann Vereinbarungen mit anderen Kantonen über den gemeinsamen Vollzug oder dessen Übertragung auf ausserkantonale Organe abschliessen.
+
+[^art_14b-1]: SR 818.32
 
 ### Art. 15 Badewasser <a id="art-15"></a>
 
@@ -168,7 +183,7 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 <sup>1</sup> Der Kanton gewährleistet den Betrieb eines Spitals mit Standort im Kanton Glarus (Kantonsspital).
 
-<sup>2</sup> Das Kantonsspital gewährleistet die Grundversorgung und den Betrieb einer Notfallstation im Kanton. Zur Grundversorgung zählen ärztliche Behandlungen, welche von den Einwohnern des Kantons in bedeutendem Umfang benötigt werden und die einer Spitalinfrastruktur bedürfen.
+<sup>2</sup> Das Kantonsspital gewährleistet die Grundversorgung und den Betrieb einer Notfallstation im Kanton. Zur Grundversorgung zählen akutsomatische Behandlungen, welche von den Einwohnern des Kantons in bedeutendem Umfang benötigt werden und die einer Spitalinfrastruktur bedürfen.
 
 <sup>3</sup> Der Landrat regelt, welche Leistungen zur Grundversorgung gehören.
 
@@ -422,7 +437,7 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 <sup>2</sup> Das Dossier kann elektronisch geführt werden, wenn Gewähr für die Einhaltung des Datenschutzes besteht und jede Änderung sowie ihr Urheber identifizierbar bleibt.
 
-<sup>3</sup> Die Dossiers sind so lange aufzubewahren, als es die Interessen der betroffenen Person und ihrer Angehörigen erfordern, mindestens aber zehn Jahre.
+<sup>3</sup> Die Dossiers sind so lange aufzubewahren, als es die Interessen der betroffenen Person und ihrer Angehörigen erfordern, mindestens aber 20 Jahre.
 
 <sup>4</sup> Wer seine Tätigkeit vorübergehend oder endgültig einstellt, teilt dies den Patienten auf geeignete Weise mit. Auf Verlangen werden ihnen die Dossiers ausgehändigt oder an eine von ihnen bezeichnete Person mit einer Berufsausübungsbewilligung weitergeleitet.
 
@@ -733,6 +748,10 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 <sup>2</sup> Die übrigen Erlasse betreffend das Gesundheitswesen gelten bis zu ihrer formellen Aufhebung oder ihrer Anpassung weiter, soweit sie mit diesem Gesetz nicht in Widerspruch stehen.
 
+### Art. 64a Übergangsbestimmung zur Änderung vom 3. Mai 2026 <a id="art-64a"></a>
+
+<sup>1</sup> Für Patientendokumentationen bei denen die zehnjährige Aufbewahrungsfrist zum Zeitpunkt der Inkraftsetzung der Änderung von Artikel 32 Absatz 3 noch nicht abgelaufen ist, gilt die Mindestaufbewahrungsfrist von 20 Jahren.
+
 ### Art. 65 Inkrafttreten <a id="art-65"></a>
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. Er kann es gestaffelt in Kraft setzen.
@@ -930,3 +949,9 @@ SBE X/4 212
 | 05.09.2021 | 01.01.2023 | Art. 40 Abs. 1, b. | eingefügt | SBE 2022 53 |
 | 05.09.2021 | 01.01.2023 | Art. 40 Abs. 1, c. | eingefügt | SBE 2022 53 |
 | 05.09.2021 | 01.01.2023 | Art. 61 Abs. 2 | geändert | SBE 2022 53 |
+| 03.05.2026 | 01.01.2027 | Art. 14 Abs. 1 | geändert | SBE 2026 45 |
+| 03.05.2026 | 01.01.2027 | Art. 14a | eingefügt | SBE 2026 45 |
+| 03.05.2026 | 01.01.2027 | Art. 14b | eingefügt | SBE 2026 45 |
+| 03.05.2026 | 01.01.2027 | Art. 16 Abs. 2 | geändert | SBE 2026 45 |
+| 03.05.2026 | 01.01.2027 | Art. 32 Abs. 3 | geändert | SBE 2026 45 |
+| 03.05.2026 | 01.01.2027 | Art. 64a | eingefügt | SBE 2026 45 |
