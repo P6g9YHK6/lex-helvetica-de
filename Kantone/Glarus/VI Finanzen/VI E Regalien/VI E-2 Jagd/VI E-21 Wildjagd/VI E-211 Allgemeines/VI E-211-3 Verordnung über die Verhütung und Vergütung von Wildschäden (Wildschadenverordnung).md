@@ -4,7 +4,7 @@ nr: "VI E/211/3"
 title: "Verordnung über die Verhütung und Vergütung von Wildschäden"
 short: "Wildschadenverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.211.3"
-version_date: "2023-01-01"
+version_date: "2027-01-01"
 type: "Dekret"
 adopted: "1992-12-09"
 in_force_since: "2006-05-07"
@@ -15,15 +15,17 @@ source_format: "lexwork"
 
 (Wildschadenverordnung)
 
-Vom 09.12.1992 (Stand 01.01.2023)
+Vom 09.12.1992 (Stand 01.01.2027)
 
 Der Landrat,
 
-gestützt auf die Artikel 12 und 13 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz wild lebender Säugetiere und Vögel, die Artikel 9 und 10 der Verordnung des Bundes vom 29. Februar 1988 über die Jagd und den Schutz wild lebender Säugetiere und Vögel, die Artikel 3, 4, 4a und 4b des Gesetzes vom 6. Mai 1979 über die Jagd und den Schutz wild lebender Säugetiere und Vögel (kantonales Jagdgesetz)[^preamble-1],
+gestützt auf Artikel 12 und 13 des Jagdgesetzes des Bundes (JSG)[^preamble-1], Artikel 9 und 10 der Jagdverordnung des Bundes (JSV)[^preamble-2] sowie Artikel 3–4b des Kantonalen Jagdgesetzes[^preamble-3],
 
-verordnet:
+erlässt:
 
-[^preamble-1]: GS [VI E/211/1](https://gesetze.gl.ch/data/VI-E.211.1/de)
+[^preamble-1]: SR 922.0
+[^preamble-2]: SR 922.01
+[^preamble-3]: GS [VI E/211/1](https://gesetze.gl.ch/data/VI-E.211.1/de)
 
 ## 1. Wildschadenverhütung
 
@@ -81,15 +83,17 @@ verordnet:
 
 ## 2. Wildschadenvergütung
 
-### Art. 8 Vergütung von Wildschäden an die Landwirtschaft <a id="art-8"></a>
+### 2.1. Vergütung von durch jagdbare Arten verursachten Schäden
+
+#### Art. 8 Vergütung von Wildschäden an die Landwirtschaft <a id="art-8"></a>
 
 <sup>1</sup> Die durch jagdbares Wild und Steinwild verursachten Schäden an landwirtschaftlichen Kulturen und Nutztieren werden vom Kanton angemessen vergütet.
 
-<sup>2</sup> Die Schadenvergütungen werden aus den Mitteln des Wildschadenfonds geleistet.
+<sup>2</sup> …
 
 <sup>3</sup> Ausgenommen sind Schäden durch Tiere, gegen welche nach Artikel 4 dieser Verordnung, Artikel 12 des Bundesgesetzes und Artikel 9 Absatz 1 der eidgenössischen Verordnung Selbsthilfemassnahmen ergriffen werden dürfen.
 
-<sup>4</sup> Der Kanton vergütet den durch die geschützten Wildarten Luchs, Bär, Wolf, Biber, Otter und Adler verursachten Schaden, soweit er vom Bund nicht übernommen wird.
+<sup>4</sup> …
 
 <sup>5</sup> Kein Anspruch auf eine Schadenvergütung besteht für Heu- und Viehalpen.
 
@@ -104,7 +108,7 @@ verordnet:
 - e. der Geschädigte den Schaden mitverschuldet hat;
 - f. das betroffene Grundstück nach der Schadenmeldung, aber vor der Schadenschätzung bereits durch Vieh oder anders genutzt wurde.
 
-### Art. 9 Schätzung der Schäden in landwirtschaftlichen Kulturen; Entscheid über die Vergütung <a id="art-9"></a>
+#### Art. 9 Schätzung der Schäden in landwirtschaftlichen Kulturen; Entscheid über die Vergütung <a id="art-9"></a>
 
 <sup>1</sup> Die Schadenschätzung erfolgt bei landwirtschaftlichen Kulturen durch einen vom zuständigen Departement bestimmten Sachverständigen und den Wildhüter des betreffenden Gebietes.
 
@@ -116,11 +120,11 @@ verordnet:
 
 <sup>5</sup> Allfällige Ertragsausfälle werden nach der Wegleitung für die Schätzung von Kulturschäden des Schweizerischen Bauernsekretariates entschädigt. Der Ausfall kann auch in Form von Realersatz abgegolten werden.
 
-### Art. 10 Vergütung von Wildschäden im Wald <a id="art-10"></a>
+#### Art. 10 Vergütung von Wildschäden im Wald <a id="art-10"></a>
 
 <sup>1</sup> Durch jagdbares Wild und Steinwild verursachte Schäden am Wald werden vom Kanton angemessen vergütet.
 
-<sup>2</sup> Die Schadenvergütungen werden aus den Mitteln des Wildschadenfonds geleistet.
+<sup>2</sup> …
 
 <sup>3</sup> Der Anspruch auf Schadenvergütung entfällt, wenn:
 
@@ -134,7 +138,7 @@ verordnet:
 - b. die Jungwaldflächen nicht mit standortgemässen und einheimischen Baumarten bestockt sind;
 - c. die Pflanzungen nicht nach pflanzensoziologischen Erkenntnissen angelegt sind.
 
-### Art. 11 Schätzung der Schäden im Wald; Entscheid über die Vergütung <a id="art-11"></a>
+#### Art. 11 Schätzung der Schäden im Wald; Entscheid über die Vergütung <a id="art-11"></a>
 
 <sup>1</sup> Die Schadenschätzung erfolgt im Wald durch die zuständigen Forstorgane und den Wildhüter des betreffenden Gebietes.
 
@@ -143,6 +147,70 @@ verordnet:
 <sup>3</sup> Die Schätzer haben innerhalb eines Jahres, während der Vegetationsperiode, die Ursache des Schadens festzustellen, den Wildschaden gemäss den Richtlinien der zuständigen kantonalen Forstbehörde in seinem Umfang abzuschätzen und über die Vergütung zu entscheiden.
 
 <sup>4</sup> Die Schadenerfassung erfolgt objektweise bezogen auf eine lokalisierbare Jungwuchs- oder Pflanzfläche oder einen eindeutig abgrenzbaren Bestand.
+
+#### Art. 11a Finanzierung der Entschädigungen <a id="art-11a"></a>
+
+<sup>1</sup> Die Schadenvergütungen für die Wildschäden an die Landwirtschaft und für die Wildschäden im Wald werden aus den Mitteln des Wildschadenfonds geleistet.
+
+<sup>2</sup> Der jährlich in den Wildschadenfonds einzulegende Beitrag aus den Einnahmen, die der Kanton aus dem Wildabschuss erzielt, beträgt 10 Prozent.
+
+### 2.2. Vergütung von durch geschützte Arten verursachten Schäden
+
+#### Art. 11b Vergütung von Schäden an die Landwirtschaft <a id="art-11b"></a>
+
+<sup>1</sup> Der Kanton vergütet den nachweislich durch geschützte Wildarten gemäss Artikel 10 JSV verursachten Schaden im Rahmen der Bundesgesetzgebung, soweit er vom Bund nicht übernommen wird.
+
+<sup>2</sup> Der Kanton entrichtet unabhängig von Absatz 1 für Schäden an Nutztieren eine angemessene Entschädigung, wenn:
+
+- a. die Tiere aus in Übereinstimmung mit Artikel 10b JSV fachgerecht geschützten Herden stammen; und
+- b. der Schaden mit überwiegender Wahrscheinlichkeit auf die Präsenz eines Grossraubtieres im Zeitpunkt des Schadenseintritts zurückzuführen ist.
+
+<sup>3</sup> Der Anspruch auf Schadenvergütung entfällt oder wird herabgesetzt, wenn:
+
+- a. der Geschädigte den Schaden mitverschuldet hat;
+- b. der Geschädigte die zumutbaren Abwehrmassnahmen nicht getroffen hat;
+- c. der Geschädigte die zumutbaren Massnahmen zur frühzeitigen Schadenfeststellung nicht ergriffen hat;
+- d. der Schaden nicht rechtzeitig nach dessen Feststellung gemeldet wurde (Art. 12);
+- e. die Schadenmeldung offensichtlich oder verdeckt falsche oder irreführende Angaben enthält.
+
+<sup>4</sup> Für während der Sömmerung (Juni–September) eingetretene Schäden an Schafen und Ziegen gilt in den Fällen von Absatz 2 eine Bagatellschadengrenze, bei deren Nichterreichen keine Entschädigung ausgerichtet wird. Die Bagatellschadengrenze entspricht der durchschnittlichen Sterblichkeit der Tiere während der Sömmerungsperiode (in Prozent) und beträgt:
+
+- a. für Schafe: · 3 Prozent;
+- b. für Ziegen: · 1.5 Prozent.
+
+#### Art. 11c Nutztierentschädigungskommission <a id="art-11c"></a>
+
+<sup>1</sup> Zur Beurteilung der Entschädigungsvoraussetzungen von Artikel 11b Absatz 2 wählt der Regierungsrat eine Kommission (Nutztierentschädigungskommission).
+
+<sup>2</sup> Die Nutztierentschädigungskommission besteht aus fünf Mitgliedern:
+
+- a. dem Leiter der Abteilung Landwirtschaft, der von Amtes wegen den Vorsitz innehat;
+- b. einem Vertreter des Herdenschutzes aus der Abteilung Landwirtschaft;
+- c. einem Vertreter des kantonstierärztlichen Dienstes;
+- d. zwei Vertretern der kantonalen Jagdbehörde.
+
+<sup>3</sup> Die Abteilung Landwirtschaft:
+
+- a. führt das Sekretariat;
+- b. bereitet die Geschäfte der Nutztierentschädigungskommission vor;
+- c. vollzieht die Beschlüsse der Nutztierentschädigungskommission.
+
+<sup>4</sup> Entscheide der Nutztierentschädigungskommission sind vom Vorsitzenden und vom Sekretariat der Kommission gemeinsam zu unterzeichnen.
+
+#### Art. 11d Schadenschätzung und Entschädigungshöhe <a id="art-11d"></a>
+
+<sup>1</sup> Die Schadenschätzung erfolgt durch die kantonale Jagdbehörde:
+
+- a. bei Schafen und Ziegen: · auf Basis der Einschätztabellen des jeweiligen nationalen Zuchtverbandes;
+- b. bei den übrigen Nutztieren: · im Einzelfall, nötigenfalls unter Beizug Sachverständiger.
+
+<sup>2</sup> In den Fällen von Artikel 11b Absatz 2 beträgt die Entschädigungshöhe 80 Prozent.
+
+#### Art. 11e Vergütung von Schäden im Wald und an Bauten und Anlagen <a id="art-11e"></a>
+
+<sup>1</sup> Es werden keine Schäden im Wald durch geschützte Arten nach Artikel 10 JSV entschädigt.
+
+<sup>2</sup> Schäden an Bauten und Anlagen durch Biber werden im Rahmen der Bundesgesetzgebung entschädigt.
 
 ## 3. Gemeinsame Bestimmungen
 
@@ -175,6 +243,8 @@ verordnet:
 ### Art. 18 Rechtsschutz <a id="art-18"></a>
 
 <sup>1</sup> Der Rechtsschutz gegen Verfügungen und Schätzungsentscheide gestützt auf diese Verordnung richtet sich nach Artikel 10a des kantonalen Jagdgesetzes.
+
+<sup>2</sup> Die Entscheide der Nutztierentschädigungskommission unterliegen der Beschwerde an das Departement Volkswirtschaft und Inneres und anschliessend der Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht.
 
 ### Art. 19 Aufhebung und Änderung bisherigen Rechts <a id="art-19"></a>
 
@@ -211,3 +281,15 @@ SBE V/4 222
 | 15.02.2006 | 07.05.2006 | Art. 18 | totalrevidiert | SBE IX/6 301 |
 | 24.11.2010 | 01.01.2011 | Art. 2 Abs. 2 | geändert | SBE XI/7 491 |
 | 31.08.2022 | 01.01.2023 | Art. 2 Abs. 5 | geändert | SBE 2022 39 |
+| 18.02.2026 | 01.01.2027 | Ingress | geändert | SBE 2026 44 |
+| 18.02.2026 | 01.01.2027 | Titel 2.1. | eingefügt | SBE 2026 44 |
+| 18.02.2026 | 01.01.2027 | Art. 8 Abs. 2 | aufgehoben | SBE 2026 44 |
+| 18.02.2026 | 01.01.2027 | Art. 8 Abs. 4 | aufgehoben | SBE 2026 44 |
+| 18.02.2026 | 01.01.2027 | Art. 10 Abs. 2 | aufgehoben | SBE 2026 44 |
+| 18.02.2026 | 01.01.2027 | Art. 11a | eingefügt | SBE 2026 44 |
+| 18.02.2026 | 01.01.2027 | Titel 2.2. | eingefügt | SBE 2026 44 |
+| 18.02.2026 | 01.01.2027 | Art. 11b | eingefügt | SBE 2026 44 |
+| 18.02.2026 | 01.01.2027 | Art. 11c | eingefügt | SBE 2026 44 |
+| 18.02.2026 | 01.01.2027 | Art. 11d | eingefügt | SBE 2026 44 |
+| 18.02.2026 | 01.01.2027 | Art. 11e | eingefügt | SBE 2026 44 |
+| 18.02.2026 | 01.01.2027 | Art. 18 Abs. 2 | eingefügt | SBE 2026 44 |
