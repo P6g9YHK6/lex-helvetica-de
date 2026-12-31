@@ -4,7 +4,7 @@ nr: "II A/2/3"
 title: "Landratsverordnung"
 short: "LRV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.2.3"
-version_date: "2026-07-01"
+version_date: "2027-01-01"
 type: "Dekret"
 adopted: "1994-04-13"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (LRV)
 
-Vom 13.04.1994 (Stand 01.07.2026)
+Vom 13.04.1994 (Stand 01.01.2027)
 
 Der Landrat des Kantons Glarus,
 
@@ -1347,11 +1347,7 @@ beschliesst:
 
 ## 10. Schlussbestimmungen
 
-### Art. 138 Notrecht <a id="art-138"></a>
-
-<sup>1</sup> Bei Versorgungsstörungen oder schweren Mangellagen im Sinne des Bundesgesetzes über die wirtschaftliche Landesversorgung, bei Katastrophen oder kriegerischen Ereignissen ist der Landrat, soweit und solange es die Zwecke des Notrechtsgesetzes[^art_138-1] erfordern, an die Vorschriften der Artikel 7 (Fristen), 8 (Ort und Termine), 10 Absatz 2 (Traktandenliste), 11 Absatz 1 (Beschlussfähigkeit), 13 Absatz 1 (Öffentlichkeit), 105 (zweite Lesung), 116 Absatz 3 und 119 Absatz 1 Buchstabe f (Mindestzahl bei Wahlen) nicht gebunden.
-
-[^art_138-1]: GS [V H/2](https://gesetze.gl.ch/data/V-H.2/de)
+### Art. 138 … <a id="art-138"></a>
 
 ### Art. 138a Übergangsbestimmung zur Änderung vom 22. November 2023 <a id="art-138a"></a>
 
