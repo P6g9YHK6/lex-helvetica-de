@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -26,3 +26,4 @@
 | [172.019](172.019%20Bundesgesetz%20%C3%BCber%20den%20Einsatz%20elektronischer%20Mittel%20zur%20Erf%C3%BCllung%20von%20Beh%C3%B6rdenaufgaben%20%28EMBAG%29.md) | Bundesgesetz vom 17. März 2023 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben (EMBAG) | EMBAG | 2024-01-01 | 2027-01-01 ([AS 2026 393](https://fedlex.data.admin.ch/eli/oc/2026/393)) |
 | [172.019.1](172.019.1%20Verordnung%20%C3%BCber%20die%20digitalen%20Dienste%20und%20die%20digitale%E2%80%A6%20%28Digitalisierungsverordnung%2C%20DigiV%29.md) | Verordnung vom 2. April 2025 über die digitalen Dienste und die digitale Transformation in der Bundesverwaltung (Digitalisierungsverordnung, DigiV) | DigiV | 2025-05-01 | 2026-02-01 ([AS 2025 869](https://fedlex.data.admin.ch/eli/oc/2025/869)) |
 | [172.019.2](172.019.2%20Vereinbarung%20zwischen%20den%20Kantonen%20und%20dem%20Bund%20%C3%BCber%20die%20Harmonisierung%20der%20Informatik%E2%80%A6%20%28VHIS%29.md) | Vereinbarung vom 13. Dezember 2024 zwischen den Kantonen und dem Bund über die Harmonisierung der Informatik in der Strafjustiz (VHIS) | VHIS | 2025-07-01 | 2025-07-01 ([AS 2025 511](https://fedlex.data.admin.ch/eli/oc/2025/511)) |
+| [172.019.4](172.019.4%20Verordnung%20des%20WBF%20%C3%BCber%20den%20Pilotversuch%20zur%20Erweiterung%20der%20Plattform%20f%C3%BCr%20den%20Datenaustausch%E2%80%A6.md) | Verordnung des WBF vom 24. November 2026 über den Pilotversuch zur Erweiterung der Plattform für den Datenaustausch in der Land- und Ernährungswirtschaft |  | 2027-01-01 | 2027-01-01 ([AS 2026 733](https://fedlex.data.admin.ch/eli/oc/2026/733)) |
