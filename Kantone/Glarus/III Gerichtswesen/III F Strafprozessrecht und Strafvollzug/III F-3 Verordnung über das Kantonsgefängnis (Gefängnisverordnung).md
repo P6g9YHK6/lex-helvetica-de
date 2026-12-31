@@ -4,7 +4,7 @@ nr: "III F/3"
 title: "Verordnung über das Kantonsgefängnis vom 14. Mai 1996"
 short: "Gefängnisverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.3"
-version_date: "2023-03-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "1996-05-14"
 in_force_since: "1997-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gefängnisverordnung)
 
-Vom 14.05.1996 (Stand 01.03.2023)
+Vom 14.05.1996 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -177,7 +177,7 @@ verordnet:
 
 #### Art. 17a Gefängnishaushalt <a id="art-17a"></a>
 
-<sup>1</sup> Die Gefangenenbetreuer führen die monatliche Insassenrechnung und rechnen mit der Staatskasse ab, namentlich auch bezüglich des Kostgeldes und des Arbeitsentgelts.
+<sup>1</sup> Die Gefangenenbetreuer führen die monatliche Insassenrechnung, namentlich auch bezüglich des Kostgeldes und des Arbeitsentgelts, und rechnen mit der für das kantonale Rechnungswesen zuständigen Stelle ab.
 
 <sup>2</sup> Das Departement setzt nach Massgabe des übergeordneten Rechts und unter Vorbehalt von Vorgaben des Konkordates die Kostgeldansätze fest.
 
@@ -239,7 +239,7 @@ verordnet:
 
 <sup>3</sup> Die Strafgefangenen können mit dem Einverständnis der Gefängnisleitung eigene Arbeiten verrichten, soweit es die Verhältnisse im Gefängnis zulassen.
 
-<sup>4</sup> Die Gefängnisleitung setzt das Arbeitsentgelt nach Massgabe von Artikel 12 der Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe (VSMO)[^art_26-1] und der anwendbaren Konkordatsrichtlinien fest. Die Entschädigung geht zulasten der Staatskasse.
+<sup>4</sup> Die Gefängnisleitung setzt das Arbeitsentgelt nach Massgabe von Artikel 12 der Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe (VSMO)[^art_26-1] und der anwendbaren Konkordatsrichtlinien fest. Die Entschädigung geht zulasten des Kantons.
 
 [^art_26-1]: GS [III F/7](https://gesetze.gl.ch/data/III-F.7/de)
 
@@ -608,3 +608,5 @@ SBE VI/3 256
 | 28.03.2023 | 01.03.2023 | Art. 43 Abs. 4 | geändert | SBE 2023 11 |
 | 28.03.2023 | 01.03.2023 | Art. 43 Abs. 5 | geändert | SBE 2023 11 |
 | 28.03.2023 | 01.03.2023 | Art. 44 Abs. 2 | geändert | SBE 2023 11 |
+| 01.12.2026 | 01.01.2027 | Art. 17a Abs. 1 | geändert | SBE 2026 64 |
+| 01.12.2026 | 01.01.2027 | Art. 26 Abs. 4 | geändert | SBE 2026 64 |
