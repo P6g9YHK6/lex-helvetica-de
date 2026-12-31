@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [913.1](913.1%20Verordnung%20%C3%BCber%20die%20Strukturverbesserungen%20in%20der%20Landwirtschaft%20%28Strukturverbesserungsverordnung%2C%20SVV%29.md) | Verordnung vom 2. November 2022 über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV) | SVV | 2023-01-01 | 2026-01-01 ([AS 2026 97](https://fedlex.data.admin.ch/eli/oc/2026/97)) |
+| [913.1](913.1%20Verordnung%20%C3%BCber%20die%20Strukturverbesserungen%20in%20der%20Landwirtschaft%20%28Strukturverbesserungsverordnung%2C%20SVV%29.md) | Verordnung vom 2. November 2022 über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV) | SVV | 2023-01-01 | 2027-01-01 ([AS 2026 629](https://fedlex.data.admin.ch/eli/oc/2026/629)) |
