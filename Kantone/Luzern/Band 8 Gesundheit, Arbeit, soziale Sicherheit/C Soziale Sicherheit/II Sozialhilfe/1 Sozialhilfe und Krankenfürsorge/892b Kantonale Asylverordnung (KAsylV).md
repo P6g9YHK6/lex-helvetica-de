@@ -4,7 +4,7 @@ nr: "892b"
 title: "Kantonale Asylverordnung"
 short: "KAsylV"
 link: "https://srl.lu.ch/app/de/texts_of_law/892b"
-version_date: "2026-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2015-11-24"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KAsylV)
 
-vom 24.11.2015 (Stand 01.01.2026)
+vom 24.11.2015 (Stand 01.01.2027)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -101,46 +101,46 @@ beschliesst:
 
 | Haushaltgrösse | Betrag pro Person und tatsächlichen Anwesenheitstag |
 |---|---|
-| 1 Person | Fr. 12.90 |
-| 2 Personen | Fr. 12.35 |
-| 3 Personen | Fr. 11.85 |
-| 4 Personen | Fr. 11.60 |
-| 5 Personen | Fr. 11.35 |
-| 6 Personen | Fr. 10.50 |
-| 7 Personen | Fr. 10.45 |
-| 8 Personen | Fr. 10.40 |
-| 9 Personen | Fr. 10.35 |
-| für jede weitere Person | Fr. 10.30 |
+| 1 Person | Fr. 13.15 |
+| 2 Personen | Fr. 12.55 |
+| 3 Personen | Fr. 12.05 |
+| 4 Personen | Fr. 11.80 |
+| 5 Personen | Fr. 11.55 |
+| 6 Personen | Fr. 10.70 |
+| 7 Personen | Fr. 10.65 |
+| 8 Personen | Fr. 10.60 |
+| 9 Personen | Fr. 10.55 |
+| für jede weitere Person | Fr. 10.50 |
 
 <sup>3</sup> Ansätze für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung in individuellen Unterkünften:
 
 | Haushaltgrösse | Betrag pro Person und Tag |
 |---|---|
-| 1 Person | Fr.15.25 |
-| 2 Personen | Fr. 13.60 |
-| 3 Personen | Fr. 12.60 |
-| 4 Personen | Fr. 12.00 |
-| 5 Personen | Fr. 11.65 |
-| 6 Personen | Fr. 11.35 |
-| 7 Personen | Fr. 11.10 |
-| 8 Personen | Fr. 10.95 |
-| 9 Personen | Fr. 10.80 |
-| für jede weitere Person | Fr. 10.30 |
+| 1 Person | Fr. 15.50 |
+| 2 Personen | Fr. 13.85 |
+| 3 Personen | Fr. 12.85 |
+| 4 Personen | Fr. 12.20 |
+| 5 Personen | Fr. 11.85 |
+| 6 Personen | Fr. 11.55 |
+| 7 Personen | Fr. 11.30 |
+| 8 Personen | Fr. 11.15 |
+| 9 Personen | Fr. 11.00 |
+| für jede weitere Person | Fr. 10.50 |
 
 <sup>4</sup> Ansätze für vorläufig aufgenommene Ausländerinnen und Ausländer in individuellen Unterkünften:
 
 | Haushaltsgrösse | Betrag pro Person und Tag |
 |---|---|
-| 1 Person | Fr. 23.05 |
-| 2 Personen | Fr. 18.80 |
-| 3 Personen | Fr. 16.20 |
-| 4 Personen | Fr. 14.65 |
-| 5 Personen | Fr. 13.75 |
-| 6 Personen | Fr. 12.90 |
-| 7 Personen | Fr. 12.25 |
-| 8 Personen | Fr. 11.80 |
-| 9 Personen | Fr. 11.50 |
-| für jede weitere Person | Fr. 10.30 |
+| 1 Person | Fr. 23.45 |
+| 2 Personen | Fr. 19.10 |
+| 3 Personen | Fr. 16.50 |
+| 4 Personen | Fr. 14.90 |
+| 5 Personen | Fr. 14.00 |
+| 6 Personen | Fr. 13.15 |
+| 7 Personen | Fr. 12.45 |
+| 8 Personen | Fr. 12.00 |
+| 9 Personen | Fr. 11.70 |
+| für jede weitere Person | Fr. 10.50 |
 
 ##### § 8 Wohnkosten <a id="art-8"></a>
 
@@ -605,3 +605,33 @@ G 2015 285
 | 16.12.2025 | 01.01.2026 | § 20 Abs. 1 | geändert | G 2025-104 |
 | 16.12.2025 | 01.01.2026 | § 20 Abs. 2 | aufgehoben | G 2025-104 |
 | 16.12.2025 | 01.01.2026 | § 28 Abs. 2 | aufgehoben | G 2025-104 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 4, Tabelle, "1 Person" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 4, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 4, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 4, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 4, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 4, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 4, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 4, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 4, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | 2026-084 |
+| 09.12.2026 | 01.01.2027 | § 7 Abs. 4, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | 2026-084 |
