@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2025-05-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.05.2025)
+Vom 21.03.2006 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -528,8 +528,9 @@ verordnet:
 
 - a. Departementssekretariat
   - 0.1. Beschwerdewesen
-  - 1. Abteilung Finanzverwaltung
-  - 1.1. Staatskasse
+  - 1. Abteilung Finanzen
+  - 1.1. Rechnungswesen
+  - 1.2. Planung und Controlling
 - b. Hauptabteilung Personal und Organisation
   - 0.1. Lohnwesen und Personalsysteme
   - 0.2. Anlauf- und Meldestelle (administrativ zugewiesen)
@@ -555,9 +556,11 @@ verordnet:
   - 0.7. Koordination Gesundheit (KOGE)
 - e. …
 - f. Hauptabteilung Informatik
-  - 0.1. Projekte
-  - 0.2. Infrastruktur und Betrieb
-  - 0.3. Helpdesk und Support
+  - 0.1.–0.3. …
+  - 0.4. Informations- und Cybersicherheit
+  - 1. Abteilung Projekte und Applikationen
+  - 2. Abteilung Infrastruktur
+  - 3. Abteilung Support
 
 ### Art. A2-3 Departement Bildung und Kultur
 
@@ -617,10 +620,7 @@ verordnet:
   - 1. Abteilung Hochbau
   - 1.1. Hochbauten
   - 1.2. Hauswartung
-  - 2. Abteilung Raumentwicklung und Geoinformation
-  - 2.1. Raumentwicklung
-  - 2.2. Geoinformation
-  - 2.3. Vermessung
+  - 2.–2.3. …
 - d. Hauptabteilung Umwelt, Wald und Energie
   - 1. Abteilung Umweltschutz und Energie
   - 1.1. Umweltschutz
@@ -632,6 +632,11 @@ verordnet:
   - 2.2. Naturgefahren
   - 3. Abteilung Jagd und Fischerei (Jagd- und Fischereiverwaltung)
   - 3.1. Kantonale Jägerprüfungskommission (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+- e. Hauptabteilung Raumentwicklung und Geoinformation
+  - 1. Abteilung Raumentwicklung und Geoinformation
+  - 1.1. Raumentwicklung
+  - 1.2. Geoinformation
+  - 1.3. Vermessung
 
 ### Art. A2-5 Departement Volkswirtschaft und Inneres
 
@@ -652,7 +657,7 @@ verordnet:
   - 0.3. Kantonale Zentralstelle für wirtschaftliche Landesversorgung
   - 1. Abteilung Arbeit
   - 1.1. Kantonale Amtsstelle Arbeit/Arbeitsmarkt (KAST/AM)
-  - 1.2. Arbeitslosenkasse
+  - 1.2. …
   - 1.3. Logistik arbeitsmarktliche Massnahmen (LAM)
   - 1.4. Arbeitsinspektorat
   - 2. Abteilung Arbeitsvermittlung (RAV)
@@ -661,6 +666,7 @@ verordnet:
   - 3.2. Landwirtschaftskommission
   - 3.3.–3.4. …
   - 4. Abteilung Grundbuchamt
+  - 5. Abteilung Arbeitslosenkasse
 - c. Hauptabteilung Soziales
   - 0.1. Zentrale Dienste
   - 0.2. Behindertenfragen und soziale Einrichtungen
