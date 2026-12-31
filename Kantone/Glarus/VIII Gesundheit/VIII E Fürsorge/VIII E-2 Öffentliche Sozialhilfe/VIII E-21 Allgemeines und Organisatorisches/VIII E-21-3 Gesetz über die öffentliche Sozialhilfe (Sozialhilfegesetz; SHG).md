@@ -4,7 +4,7 @@ nr: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 short: "Sozialhilfegesetz; SHG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.3"
-version_date: "2025-01-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sozialhilfegesetz; SHG)
 
-Vom 07.05.1995 (Stand 01.01.2025)
+Vom 07.05.1995 (Stand 01.01.2027)
 
 Die Landsgemeinde,
 
@@ -391,31 +391,7 @@ beschliesst:
 
 <sup>5</sup> Die Beitragszusicherungen können mit Auflagen und Bedingungen verbunden werden. Die Einzelheiten regelt eine regierungsrätliche Verordnung.
 
-#### Art. 39a Konzept zur Förderung der Eingliederung von erwachsenen Menschen mit Behinderung <a id="art-39a"></a>
-
-<sup>1</sup> Der Regierungsrat erlässt ein Konzept zur Förderung der Eingliederung von erwachsenen Menschen mit Behinderung nach Artikel 10 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen.
-
-<sup>2</sup> Dieses definiert zudem den Begriff der Invalidität und der Behinderung, legt die Grundsätze der Behindertenpolitik fest, gilt für Wohn- und Tagesstrukturen sowie die ambulanten Dienstleistungen und regelt Verfahren und Zuständigkeiten.
-
-#### Art. 39b Beiträge und Kostenbeteiligungen <a id="art-39b"></a>
-
-<sup>1</sup> Eine kantonale Betriebsbewilligung nach Artikel 44 bildet Voraussetzung der Beitragsgewährung.
-
-<sup>2</sup> Soweit nicht die erwachsenen Menschen mit Behinderung oder Dritte die Kosten tragen, beteiligt sich der Kanton im Rahmen der Vereinbarungen mit anerkannten Einrichtungen und ambulanten Dienstleistungserbringern. An den Kosten einer ausserkantonalen Unterbringung beteiligt sich der Kanton, soweit diese notwendig ist und er dem Eintritt vorgängig zustimmt.
-
-#### Art. 39c Leistungsvereinbarungen <a id="art-39c"></a>
-
-<sup>1</sup> Der Regierungsrat wird ermächtigt Leistungsvereinbarungen abzuschliessen.
-
-<sup>2</sup> Er kann die Voraussetzungen für den Abschluss solcher Verträge regeln und namentlich Vorschriften über die Rechnungslegung erlassen.
-
-#### Art. 39d Haftung <a id="art-39d"></a>
-
-<sup>1</sup> Vom Kanton mit stationärer Behindertenhilfe beauftragte Organisationen des Privatrechts haften wie das Gemeinwesen. Eine Haftung aus rechtmässigem Verhalten (Art. 7 Staatshaftungsgesetz[^art_39d-1]) bei der medizinischen Untersuchung, Behandlung und Pflege ist ausgeschlossen.
-
-<sup>2</sup> Der Regierungsrat regelt das Verfahren betreffend Haftung von beauftragten Organisationen des Privatrechts.
-
-[^art_39d-1]: GS [II F/2](https://gesetze.gl.ch/data/II-F.2/de)
+#### Art. 39a–39d … <a id="art-39a"></a> <a id="art-39b"></a> <a id="art-39c"></a> <a id="art-39d"></a>
 
 ### 4.3. Suchthilfe
 
@@ -447,7 +423,7 @@ beschliesst:
 
 ### Art. 43 Grundsatz <a id="art-43"></a>
 
-<sup>1</sup> Der Kanton ist für die Aufsicht über anerkannte Behinderteneinrichtungen, über Heime für Kinder und Jugendliche und weitere stationäre Einrichtungen für Erwachsene zuständig.
+<sup>1</sup> Der Kanton ist für die Aufsicht über Heime für Kinder und Jugendliche und weitere stationäre Einrichtungen für Erwachsene zuständig.
 
 <sup>2</sup> Die Aufsicht über Kinder- und Jugendheime richtet sich nach der eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption, der kantonalen Gesundheitsgesetzgebung und Artikel 45.
 
@@ -455,9 +431,9 @@ beschliesst:
 
 <sup>1</sup> Der Betrieb eines Heimes oder einer Einrichtung, die mehr als fünf Kinder, Jugendliche oder Erwachsene ganztägig betreut, bedarf einer Bewilligung.
 
-<sup>2</sup> Der Regierungsrat regelt das Bewilligungsverfahren.
+<sup>2</sup> …
 
-<sup>3</sup> Das Departement erteilt und entzieht Betriebsbewilligungen und übt die Aufsicht aus, sofern keine andere Stelle dafür zuständig ist.
+<sup>3</sup> Das Departement erteilt und entzieht Betriebsbewilligungen und übt die Aufsicht aus, sofern keine andere Stelle dafür zuständig ist. Die Artikel 7–9 des Selbstbestimmungs- und Teilhabeförderungsgesetzes und die Ausführungsbestimmungen gelten sinngemäss.
 
 <sup>4</sup> Die Erteilung der Bewilligung kann mit Auflagen und Weisungen verbunden werden.
 
@@ -727,3 +703,10 @@ SBE VI/1 59
 | 05.05.2024 | 01.01.2025 | Art. 42 Abs. 2 | geändert | SBE 2024 27 |
 | 05.05.2024 | 01.01.2025 | Art. 53 | aufgehoben | SBE 2024 27 |
 | 05.05.2024 | 01.01.2025 | Art. 54 Abs. 1a | eingefügt | SBE 2024 27 |
+| 04.05.2025 | 01.01.2027 | Art. 39a | aufgehoben | SBE 2026 67 |
+| 04.05.2025 | 01.01.2027 | Art. 39b | aufgehoben | SBE 2026 67 |
+| 04.05.2025 | 01.01.2027 | Art. 39c | aufgehoben | SBE 2026 67 |
+| 04.05.2025 | 01.01.2027 | Art. 39d | aufgehoben | SBE 2026 67 |
+| 04.05.2025 | 01.01.2027 | Art. 43 Abs. 1 | geändert | SBE 2026 67 |
+| 04.05.2025 | 01.01.2027 | Art. 44 Abs. 2 | aufgehoben | SBE 2026 67 |
+| 04.05.2025 | 01.01.2027 | Art. 44 Abs. 3 | geändert | SBE 2026 67 |
