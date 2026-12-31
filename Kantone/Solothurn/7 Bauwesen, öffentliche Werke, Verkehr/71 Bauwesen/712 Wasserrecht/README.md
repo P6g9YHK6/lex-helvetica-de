@@ -15,5 +15,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [712.15](712.15%20Gesetz%20%C3%BCber%20Wasser%2C%20Boden%20und%20Abfall%20%28GWBA%29.md) | Gesetz über Wasser, Boden und Abfall | GWBA | 2010-01-01 | 2018-01-01 ([SO GS 2017, 34](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1189/pdf_file)) |
+| [712.15](712.15%20Gesetz%20%C3%BCber%20Wasser%2C%20Boden%20und%20Abfall%20%28GWBA%29.md) | Gesetz über Wasser, Boden und Abfall | GWBA | 2010-01-01 | 2027-01-01 ([SO GS 2026, 35](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1725/pdf_file)) |
 | [712.16](712.16%20Verordnung%20%C3%BCber%20Wasser%2C%20Boden%20und%20Abfall%20%28VWBA%29.md) | Verordnung über Wasser, Boden und Abfall | VWBA | 2010-01-01 | 2018-11-01 ([SO GS 2018, 17](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1232/pdf_file)) |
