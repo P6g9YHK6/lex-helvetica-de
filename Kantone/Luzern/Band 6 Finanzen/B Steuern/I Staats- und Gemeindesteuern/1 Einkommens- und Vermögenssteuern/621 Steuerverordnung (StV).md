@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2026-10-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StV)
 
-vom 12.12.2000 (Stand 01.10.2026)
+vom 12.12.2000 (Stand 01.01.2027)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -172,7 +172,7 @@ beschliesst:
 
 ##### § 14b Kosten für die Drittbetreuung von Kindern <a id="art-14b"></a>
 
-<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 1000 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 10 100 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 18 200 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt.
+<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 1000 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 10 150 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 18 300 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt.
 
 ##### § 15 Geschäftsjahr <a id="art-15"></a>
 
@@ -189,6 +189,10 @@ beschliesst:
 <sup>2</sup> Als persönliche Gebrauchsgegenstände gelten die Gebrauchsgegenstände des Alltags, namentlich Kleider, Schmuck, Sportgeräte, Foto- und Filmapparate.
 
 <sup>3</sup> Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen namentlich Motorfahrzeuge, Boote, Flugzeuge, Reitpferde und wertvolle Sammlungen.
+
+##### § 16a Nicht kotierte Wertpapiere <a id="art-16a"></a>
+
+<sup>1</sup> Der für die Berechnung des Ertragswertes massgebliche Kapitalisierungszinssatz wird jährlich durch den Regierungsrat festgelegt.
 
 ##### § 17 Schuldenabzug <a id="art-17"></a>
 
@@ -614,9 +618,11 @@ G 2000 430
 | 16.09.2025 | 01.01.2026 | § 14b Abs. 1 | geändert | K 2025 2817 |
 | 18.11.2025 | 01.01.2026 | § 25 Abs. 1, b. | geändert | G 2025-084 |
 | 18.11.2025 | 01.01.2026 | § 25 Abs. 2 | geändert | G 2025-084 |
+| 15.09.2026 | 01.01.2027 | § 14b Abs. 1 | geändert | K 2026 3127 |
 | 09.12.2026 | 01.10.2026 | § 51a<sup>bis</sup> | eingefügt | 2026-087 |
 | 09.12.2026 | 01.10.2026 | § 51b Abs. 1 | geändert | 2026-087 |
 | 09.12.2026 | 01.10.2026 | § 51b Abs. 2 | geändert | 2026-087 |
 | 09.12.2026 | 01.10.2026 | § 51b Abs. 3, a. | geändert | 2026-087 |
 | 09.12.2026 | 01.10.2026 | § 51b Abs. 3, b. | geändert | 2026-087 |
 | 09.12.2026 | 01.10.2026 | § 51c Abs. 1 | geändert | 2026-087 |
+| 18.12.2026 | 01.01.2027 | § 16a | eingefügt | 2026-089 |
