@@ -3,7 +3,7 @@ canton: "LU"
 nr: "402"
 title: "Kulturförderungsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/402"
-version_date: "2023-01-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "1994-09-13"
 in_force_since: "2003-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kulturförderungsgesetz
 
-vom 13.09.1994 (Stand 01.01.2023)
+vom 13.09.1994 (Stand 01.01.2027)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton fördert das kulturelle Leben insbesondere durch
 
-- a. Beiträge an Kulturschaffende und -vermittler auf Gesuch hin,
+- a. Beiträge an Kulturschaffende und -vermittelnde auf Gesuch hin,
 - b. Werkbeiträge, die im Rahmen von Wettbewerben vergeben werden,
 - c. Auszeichnung besonderer Leistungen,
 - d. Vergabe von Aufträgen,
@@ -59,13 +59,17 @@ beschliesst:
 
 <sup>3</sup> Der Kanton bemüht sich um gute Rahmenbedingungen für das Kulturschaffen und die Kulturförderung.
 
-## § 4 Zusammenarbeit <a id="art-4"></a>
+## § 4 Organisation <a id="art-4"></a>
 
 <sup>1</sup> Zur Koordination der Kulturförderung arbeitet der Kanton mit Gemeinden, Gemeindeverbänden, andern Kantonen, dem Bund, Kirchen und Privaten zusammen.
 
 <sup>2</sup> Er regt zur Zusammenarbeit unter Kulturträgern an und fördert den Kulturkontakt und den Kulturaustausch.
 
-<sup>3</sup> Die Förderung lokal und regional bedeutender Kultur ist Sache der Gemeinden. Sie arbeiten zu diesem Zwecke zusammen.
+<sup>2<sup>bis</sup></sup> Die Förderung grosser Kulturbetriebe erfolgt durch den Zweckverband gemäss § 7a.
+
+<sup>2<sup>ter</sup></sup> Die Förderung mittelgrosser Kulturbetriebe, insbesondere durch wiederkehrende Strukturbeiträge, ist eine gemeinsame Aufgabe des Kantons und der Gemeinden.
+
+<sup>3</sup> Die Förderung lokal und regional bedeutender Kultur ist Sache der Gemeinden. Sie arbeiten zu diesem Zweck zusammen. Der Kanton entrichtet den Gemeinden Beiträge an die Förderung der regional bedeutenden Kultur.
 
 <sup>4</sup> …
 
@@ -79,9 +83,7 @@ beschliesst:
 
 <sup>2</sup> Er wählt zur fachlichen Beratung der zuständigen Behörden eine kantonale Kulturförderungskommission auf eine ordentliche Amtsdauer von vier Jahren und beruft bei Bedarf weitere Fachkommissionen und Jurys. Er kann der Kulturförderungskommission und allfälligen weiteren Fachkommissionen für besondere Bereiche oder Gegenstände seine Entscheidsbefugnis übertragen.
 
-<sup>3</sup> Das Bildungs- und Kulturdepartement[^art_6-1] vollzieht das Gesetz und die Verordnungen des Regierungsrates.
-
-[^art_6-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
+<sup>3</sup> Die vom Regierungsrat in der Verordnung bezeichnete Dienststelle ist zuständig für alle Vollzugsaufgaben, die durch Gesetz oder Verordnung nicht anderen Organen übertragen sind.
 
 ## § 7 Finanzierung <a id="art-7"></a>
 
@@ -114,6 +116,24 @@ beschliesst:
 
 [^art_7a-1]: SRL Nr. [150](https://srl.lu.ch/data/150/de)
 [^art_7a-2]: SRL Nr. [600](https://srl.lu.ch/data/600/de) (G 2010 252)
+
+## § 7b Strukturförderung mittelgrosser Kulturbetriebe <a id="art-7b"></a>
+
+<sup>1</sup> Der Kanton und die jeweilige Standortgemeinde fördern mittelgrosse Kulturbetriebe je mit wiederkehrenden Strukturbeiträgen. Sie schliessen dazu mit den geförderten Kulturbetrieben eine gemeinsame Leistungsvereinbarung ab.
+
+<sup>2</sup> Das Bildungs- und Kulturdepartement bestimmt unter aktiver Mitwirkung der jeweiligen Standortgemeinde die Kulturbetriebe, denen Strukturbeiträge ausgerichtet werden.
+
+<sup>3</sup> Der Regierungsrat legt die kantonalen Strukturbeiträge an die einzelnen Kulturbetriebe im Rahmen der verfügbaren Mittel fest. Die Gewährung erfolgt unter der Voraussetzung, dass die Standortgemeinde einen Strukturbeitrag in mindestens gleicher Höhe leistet.
+
+<sup>4</sup> Die Standortgemeinden tragen die Hälfte der dem Kanton aus dem Vollzug dieser Bestimmung anfallenden administrativen Kosten.
+
+## § 7c Förderung regional bedeutender Kultur <a id="art-7c"></a>
+
+<sup>1</sup> Die Gemeinden fördern regional bedeutende Kultur insbesondere durch die Ausrichtung von Beiträgen an Kulturschaffende und -vermittelnde auf Gesuch hin. Sie schliessen sich zu diesem Zweck zu regionalen Gemeindeverbänden zusammen.
+
+<sup>2</sup> Der Regierungsrat bestimmt einen Mindestbeitrag, den die Gemeinden pro Kopf ihrer ständigen Wohnbevölkerung an diese Gemeindeverbände zur Förderung regional bedeutender Kultur leisten.
+
+<sup>3</sup> Der Kanton leistet Beiträge an die Gemeindeverbände zur Förderung regional bedeutender Kultur gemäss § 4 Absatz 3. Der Kantonsbeitrag an die einzelnen Gemeindeverbände bemisst sich nach einem vom Regierungsrat festgelegten kantonalen Pro-Kopf-Beitrag multipliziert mit der ständigen Wohnbevölkerung der Gemeinden, die einem Gemeindeverband angeschlossen sind.
 
 ## § 8 Ausschluss eines Rechtsanspruchs <a id="art-8"></a>
 
@@ -159,3 +179,11 @@ K 1994 2591 | G 1994 405
 | 25.10.2021 | 01.01.2023 | § 9 | aufgehoben | G 2022-004 |
 | 25.10.2021 | 01.01.2023 | § 9a | eingefügt | G 2022-004 |
 | 12.09.2022 | 01.12.2022 | § 3 Abs. 2 | geändert | G 2022-066 |
+| 11.05.2026 | 01.01.2027 | § 3 Abs. 1, a. | geändert | 2026-046 |
+| 11.05.2026 | 01.01.2027 | § 4 | Titel geändert | 2026-046 |
+| 11.05.2026 | 01.01.2027 | § 4 Abs. 2<sup>bis</sup> | eingefügt | 2026-046 |
+| 11.05.2026 | 01.01.2027 | § 4 Abs. 2<sup>ter</sup> | eingefügt | 2026-046 |
+| 11.05.2026 | 01.01.2027 | § 4 Abs. 3 | geändert | 2026-046 |
+| 11.05.2026 | 01.01.2027 | § 6 Abs. 3 | geändert | 2026-046 |
+| 11.05.2026 | 01.01.2027 | § 7b | eingefügt | 2026-046 |
+| 11.05.2026 | 01.01.2027 | § 7c | eingefügt | 2026-046 |
