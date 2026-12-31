@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [172.010.21](172.010.21%20Verordnung%20%C3%BCber%20das%20Immobilienmanagement%20und%20die%20Logistik%20des%20Bundes%20%28VILB%29.md) | Verordnung vom 5. Dezember 2008 über das Immobilienmanagement und die Logistik des Bundes (VILB) | VILB | 2009-01-01 | 2026-11-01 ([AS 2026 478](https://fedlex.data.admin.ch/eli/oc/2026/478)) |
 | [172.010.31](172.010.31%20Bundesgesetz%20%C3%BCber%20Statut%20und%20Aufgaben%20des%20Eidgen%C3%B6ssischen%20Instituts%20f%C3%BCr%20Geistiges%20Eigentum%20%28IGEG%29.md) | Bundesgesetz vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum (IGEG) | IGEG | 1996-01-01 | 2027-01-01 ([AS 2026 232](https://fedlex.data.admin.ch/eli/oc/2026/232)) |
 | [172.010.311](172.010.311%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Eidgen%C3%B6ssischen%20Instituts%20f%C3%BCr%20Geistiges%20Eigentum%20%28IGE-OV%29.md) | Verordnung vom 25. Oktober 1995 über die Organisation des Eidgenössischen Instituts für Geistiges Eigentum (IGE-OV) | IGE-OV | 1996-01-01 | 2010-10-01 ([AS 2010 3867](https://fedlex.data.admin.ch/eli/oc/2010/559)) |
+| [172.010.321.1](172.010.321.1%20Verordnung%20des%20IGE%20%C3%BCber%20sein%20Personal%20%28IGE-PersV%29.md) | Verordnung des IGE vom 25. März 2026 über sein Personal (IGE-PersV) | IGE-PersV | 2027-01-01 | 2027-01-01 ([AS 2026 741](https://fedlex.data.admin.ch/eli/oc/2026/741)) |
 | [172.010.331](172.010.331%20Verordnung%20%C3%BCber%20den%20Lufttransportdienst%20des%20Bundes%20%28V-LTDB%29.md) | Verordnung vom 24. Juni 2009 über den Lufttransportdienst des Bundes (V-LTDB) | V-LTDB | 2010-01-01 | 2023-08-01 ([AS 2023 324](https://fedlex.data.admin.ch/eli/oc/2023/324)) |
 | [172.010.422](172.010.422%20Verordnung%20%C3%BCber%20den%20Nationalen%20Terrorausschuss%20%28NATA-Verordnung%29.md) | Verordnung vom 23. November 2022 über den Nationalen Terrorausschuss (NATA-Verordnung) |  | 2023-01-01 | 2023-01-01 ([AS 2022 765](https://fedlex.data.admin.ch/eli/oc/2022/765)) |
 | [172.010.441](172.010.441%20Verordnung%20%C3%BCber%20die%20elektronische%20Gesch%C3%A4ftsverwaltung%20in%20der%20Bundesverwaltung%20%28GEVER-Verordnung%29.md) | Verordnung vom 3. April 2019 über die elektronische Geschäftsverwaltung in der Bundesverwaltung (GEVER-Verordnung) |  | 2020-04-01 | 2025-05-01 ([AS 2025 235](https://fedlex.data.admin.ch/eli/oc/2025/235)) |
