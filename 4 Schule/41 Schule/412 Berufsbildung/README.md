@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 234](https://img.shields.io/badge/Erlasse-234-A3261F)
+![Erlasse: 235](https://img.shields.io/badge/Erlasse-235-A3261F)
 
 ## Erlasse
 
@@ -227,6 +227,7 @@
 | [412.101.222.41](412.101.222.41%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau%20Hotellerie-Hauswirtschaft-Fachmann%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 6. Juli 2023 über die berufliche Grundbildung Fachfrau Hotellerie-Hauswirtschaft / Fachmann Hotellerie-Hauswirtschaft mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2023-10-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.42](412.101.222.42%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Zweirad-Assistentin%20EBA-Zweirad-Assistent%20EBA.md) | Verordnung des SBFI vom 13. August 2024 über die berufliche Grundbildung Zweirad-Assistentin EBA / Zweirad-Assistent EBA |  | 2024-10-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.43](412.101.222.43%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Systemgastronomiepraktikerin%E2%80%A6.md) | Verordnung des SBFI vom 4. Oktober 2024 über die berufliche Grundbildung Systemgastronomiepraktikerin EBA / Systemgastronomiepraktiker EBA |  | 2025-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.222.44](412.101.222.44%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Glasbaupraktikerin%20EBA-Glasbaupraktiker%20EBA.md) | Verordnung des SBFI vom 20. Juni 2026 über die berufliche Grundbildung Glasbaupraktikerin EBA / Glasbaupraktiker EBA |  | 2027-01-01 | 2027-01-01 ([AS 2026 366](https://fedlex.data.admin.ch/eli/oc/2026/366)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6.md) | Verordnung des SBFI vom 9. April 2025 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2026-01-01 | 2026-01-01 ([AS 2025 263](https://fedlex.data.admin.ch/eli/oc/2025/263)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Mindestvorschriften%20f%C3%BCr%20h%C3%B6here%20Fachschulen%20%28MiVo-HF%29.md) | Verordnung des WBF vom 11. September 2017 über die Mindestvorschriften für höhere Fachschulen (MiVo-HF) | MiVo-HF | 2017-11-01 | 2026-10-01 ([AS 2026 360](https://fedlex.data.admin.ch/eli/oc/2026/360)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%2C%20BMV%29.md) | Verordnung vom 13. Juni 2025 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) | BMV | 2026-03-01 | 2026-03-01 ([AS 2025 408](https://fedlex.data.admin.ch/eli/oc/2025/408)) |
