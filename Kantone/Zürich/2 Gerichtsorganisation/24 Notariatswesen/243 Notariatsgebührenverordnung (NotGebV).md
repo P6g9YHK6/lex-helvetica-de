@@ -4,7 +4,7 @@ nr: "243"
 title: "Notariatsgebührenverordnung"
 short: "NotGebV"
 link: "https://www.lexfind.ch/fe/de/tol/23069"
-version_date: "2024-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 in_force_since: "2003-07-01"
 source_format: "pdf"
@@ -90,15 +90,15 @@ Das Notariat setzt den Verkehrswert fest, wenn die Gebühr nach diesem zu berech
 
 ## Stundenansatz
 
-### § 8. <a id="art-8"></a>
+### § 8.[^art_8-1] <a id="art-8"></a>
 
-<sup>1</sup> Berechnet sich eine Gebühr nach dem Arbeitsaufwand, beträgt der Stundenansatz Fr. 180, soweit nicht im Anhang für einzelne Amtshandlungen andere Ansätze festgelegt sind.
+<sup>1</sup> Berechnet sich eine Gebühr nach dem Arbeitsaufwand, beträgt der Stundenansatz Fr. 195, soweit nicht im Anhang für einzelne Amtshandlungen andere Ansätze festgelegt sind.
 
-<sup>2</sup> Erfolgt eine Beurkundung auf Veranlassung der Parteien ausserhalb des Amtslokals des Notariats, gilt auch die Reisezeit als Arbeitsaufwand. Der Stundenansatz beträgt Fr. 180.[^art_8-1]
+<sup>2</sup> Erfolgt eine Beurkundung auf Veranlassung der Parteien ausserhalb des Amtslokals des Notariats, gilt auch die Reisezeit als Arbeitsaufwand. Der Stundenansatz beträgt Fr. 195.
 
 <sup>3</sup> Die Finanzdirektion passt die Stundenansätze der Teuerung an, wenn sich der Landesindex der Konsumentenpreise seit der letzten Anpassung um mindestens 7% erhöht hat. Die Beträge werden auf- oder abgerundet.
 
-[^art_8-1]: Eingefügt durch B vom 27. März 2023 (OS 78, 389; ABl 2022-12-01). In Kraft seit 1. Januar 2024.
+[^art_8-1]: Fassung gemäss Vfg. der Finanzdirektion vom 28. September 2026 (OS 81, 450; ABl 2026-10-02). In Kraft seit 1. Januar 2027.
 
 ## Beurkundungen ausserhalb der Öffnungszeiten
 
@@ -249,7 +249,7 @@ Enthält ein zu beurkundendes Rechtsgeschäft weitere damit im Zusammenhang steh
 | 1.1.2 Eigentumsänderungen an Strassen |  |  |
 | 1.1.2.1 Unentgeltliche Abtretung von Flurwegen und Privatstrassen pro Grundstück | 50 | 2.2.3.1 |
 | 1.1.2.2 Abtretung an öffentliches Strassengebiet pro Abtretungsobjekt | 50 | 2.2.3.2 |
-| 1.1.3<sup>11</sup> Steuerbefreite Eigentumsänderung bei Vermögensübertragungen und Sacheinlagen pro Stunde | 120 | 2.2.9 |
+| 1.1.3<sup>16</sup> Steuerbefreite Eigentumsänderung bei Vermögensübertragungen und Sacheinlagen pro Stunde | 130 | 2.2.9 |
 
 Ansatz/Fr.
 
@@ -425,11 +425,11 @@ wenn sie rechtskräftig wird die Hälfte der für den Vollzug der Anmeldung vorg
 
 | 3 | Inventare, Erbschaftsverwaltung, Erbenvertretung, Mitwirkung bei Teilung oder Losbildung, amtliche Liquidation und ähnliche Verrichtungen im Auftrag von Behörden |
 |---|---|
-| 3.1 | Allgemeine Tätigkeiten für Inventur, Erhebungen über Aktiven und Passiven, Besprechungen, Aktensichten, Zusammenstellung und Reinschrift des Inventars, Veröffentlichungen, Protokollführung, Zuschriften, Auslieferung des Vermögens usw. – ohne Verwaltungs- und Verwertungstätigkeit nach Zeitaufwand: –  Inventaraufnahme von Fahrhabe vor Ort |
-| pro Stunde | 80 |
+| 3.1<sup>16</sup> | Allgemeine Tätigkeiten für Inventur, Erhebungen über Aktiven und Passiven, Besprechungen, Aktensichten, Zusammenstellung und Reinschrift des Inventars, Veröffentlichungen, Protokollführung, Zuschriften, Auslieferung des Vermögens usw. – ohne Verwaltungs- und Verwertungstätigkeit nach Zeitaufwand: –  Inventaraufnahme von Fahrhabe vor Ort |
+| pro Stunde | 86 |
 | –  übrige Tätigkeiten in Inventaren und |  |
-| Erbschaftsverwaltungen pro Stunde | 120 |
-| –  in den übrigen Geschäften gemäss Ziff. 3 pro Stunde | 180 |
+| Erbschaftsverwaltungen pro Stunde | 130 |
+| –  in den übrigen Geschäften gemäss Ziff. 3 pro Stunde | 195 |
 
 ### 3.2 Verwahrung und Verwaltung von Vermögen (ausgenommen Grundstücke)
 
@@ -443,15 +443,30 @@ vom Inventarwert aller Aktiven, pro angefangenen oder ganzen Monat
 
 ### 3.3 Verwaltung eines Grundstücks
 
-| 3.3.1 | durch das Amt allein –  vom erzielten oder erzielbaren Miet- oder Pachtzins –  bei Beträgen über Fr. 200 000 pro Jahr und Gebäude auf das Jahr gerechnet mindestens –  bei nicht vermietbaren Objekten pro Stunde | 5% 3–5% 10 000 180 |
-|---|---|---|
-| 3.3.2 | unter Mitwirkung von Dritten –  vom erzielten oder erzielbaren Miet- oder Pachtzins –  bei Beträgen über Fr. 200 000 pro Jahr und Gebäude auf das Jahr gerechnet mindestens | 1% 0,5–1% 2000 |
+3.3.1<sup>16</sup> durch das Amt allein –  vom erzielten oder erzielbaren Miet-
+
+| oder Pachtzins | 5% |
+|---|---|
+| –  bei Beträgen über Fr. 200 000 pro Jahr und Gebäude auf das Jahr gerechnet mindestens | 3–5% 10 000 |
+| –  bei nicht vermietbaren Objekten pro Stunde | 195 |
+| 3.3.2 unter Mitwirkung von Dritten –  vom erzielten oder erzielbaren Miet- oder Pachtzins –  bei Beträgen über Fr. 200 000 pro Jahr und Gebäude auf das Jahr gerechnet mindestens | 1% 0,5–1% 2000 |
 
 ### 3.4<sup>12</sup> Verwertungen
 
-|  | von den Bruttoerlösen –  der Grundstücke –  der Fahrhabe mindestens –  der Wertschriften –  der Guthaben und sonstigen Ansprüche pro Inventarposition mindestens Erfordert die Verwertung, gemessen am Erlös, erhebliche Umtriebe, wird die Hälfte des Zeitaufwands zusätzlich verrechnet. | 1‰ 1% 50 1‰ 0,5% 20 |
-|---|---|---|
-| 3.5 | Besondere Entschädigung in Fällen, die durch die Ziff. 3.1–3.4 nicht erfassbar sind Festsetzung durch das Notariat pro Fall bis Soll die Gebühr höher angesetzt werden, setzt sie die auftraggebende Behörde auf Antrag des Notariates fest. | 2000 |
+von den Bruttoerlösen
+
+| –  der Grundstücke | 1‰ |
+|---|---|
+| –  der Fahrhabe mindestens | 1% 50 |
+| –  der Wertschriften | 1‰ |
+| –  der Guthaben und sonstigen Ansprüche pro Inventarposition mindestens | 0,5% 20 |
+| Erfordert die Verwertung, gemessen am Erlös, erhebliche Umtriebe, wird die Hälfte des Zeitaufwands zusätzlich verrechnet. |  |
+
+### 3.5 Besondere Entschädigung in Fällen, die durch die Ziff. 3.1–3.4 nicht erfassbar sind
+
+Festsetzung durch das Notariat pro Fall bis 2000
+
+Soll die Gebühr höher angesetzt werden, setzt sie die auftraggebende Behörde auf Antrag des Notariates fest.
 
 ### 4 Öffentliche Beurkundungen ausserhalb des Sachenrechts und andere notarielle Verrichtungen
 
@@ -468,7 +483,7 @@ vom Inventarwert aller Aktiven, pro angefangenen oder ganzen Monat
 |---|---|---|
 | 4.2.2 | Inventar mit Urkunde über die Vermögenswerte der Ehegatten bzw. der eingetragenen Partnerinnen oder Partner | 150–1000 |
 
-4.2.3<sup>11</sup> Vorsorgeauftrag (Beratung, Errichtung, Widerruf) pro Stunde 180
+4.2.3<sup>16</sup> Vorsorgeauftrag (Beratung, Errichtung, Widerruf) pro Stunde 195
 
 #### 4.3 Erbrecht
 
@@ -542,19 +557,19 @@ die nicht unter § 3 fallen
 |---|---|
 | –  für weitere Ausfertigungen pro ganze oder angefangene Seite | 2 |
 
-### 6 Schriftliche Auskunft
+### 6<sup>16</sup> Schriftliche Auskunft
 
-die nicht unter § 3 fällt pro Stunde 180
+die nicht unter § 3 fällt pro Stunde 195
 
-### 7<sup>12</sup> Mündliche Auskunft
+### 7<sup>16</sup> Mündliche Auskunft
 
-die nicht unter § 3 fällt und für die nicht eine Gebühr nach Ziff. 4.3.1 (Testamentsentwurf) oder Ziff. 4.2.3 (Vorsorgeauftrag) erhoben wird, samt den dafür nötigen Nachschlagungen die erste halbe Stunde ist unentgeltlich für jede weitere Stunde 90
+die nicht unter § 3 fällt und für die nicht eine Gebühr nach Ziff. 4.3.1 (Testamentsentwurf) oder Ziff. 4.2.3 (Vorsorgeauftrag) erhoben wird, samt den dafür nötigen Nachschlagungen die erste halbe Stunde ist unentgeltlich für jede weitere Stunde 97
 
-### 8 Urkundsausfertigungen und -kopien
+### 8<sup>16</sup> Urkundsausfertigungen und -kopien
 
 die nicht unter § 3 fallen,
 
-| pro ganze oder angefangene Seite zusätzlich für die Nachforschungen, soweit sie mehr als eine halbe Stunde erfordern für jede weitere Stunde | 2 90 |
+| pro ganze oder angefangene Seite zusätzlich für die Nachforschungen, soweit sie mehr als eine halbe Stunde erfordern für jede weitere Stunde | 2 97 |
 |---|---|
 
 ### 9 Fotokopien
@@ -577,9 +592,9 @@ die Hälfte der für den Abschluss oder Vollzug des Geschäftes geschuldeten Geb
 
 pro abgerufenes Grundstück die Gebühr nach der Weisung der Finanzdirektion
 
-### 14 Weitere Dienstleistungen auf Verlangen der Kundin oder des Kunden
+### 14<sup>16</sup> Weitere Dienstleistungen auf Verlangen der Kundin oder des Kunden
 
-Werden im Zusammenhang mit Verrichtungen auf Verlangen einer Kundin oder eines Kunden weitere Dienstleistungen erbracht, wird der Zeitaufwand in Rechnung gestellt. Die erste halbe Stunde ist unentgeltlich für jede weitere Stunde 180
+Werden im Zusammenhang mit Verrichtungen auf Verlangen einer Kundin oder eines Kunden weitere Dienstleistungen erbracht, wird der Zeitaufwand in Rechnung gestellt. Die erste halbe Stunde ist unentgeltlich für jede weitere Stunde 195
 
 <sup>7</sup> SR 210.
 

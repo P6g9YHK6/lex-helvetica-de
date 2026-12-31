@@ -4,7 +4,7 @@ nr: "242"
 title: "Notariatsgesetz"
 short: "NotG"
 link: "https://www.lexfind.ch/fe/de/tol/22438"
-version_date: "2017-01-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 in_force_since: "1999-07-01"
 source_format: "pdf"
@@ -150,49 +150,25 @@ Der Notar wird von den Stimmberechtigten des Notariatskreises aus den Bewerbern 
 
 [^art_12-1]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 
-#### Beamte und Angestellte mit erweiterten Befugnissen
+#### Angestellte mit erweiterten Befugnissen
 
-#### a. Im Beurkundungswesen
+##### § 13.[^art_13-1] <a id="art-13"></a>
 
-##### § 13. Das Obergericht kann Angestellte[^art_13-1] ermächtigen <a id="art-13"></a>
+<sup>1</sup> Das Obergericht kann Angestellten in allen Aufgabenbereichen des Notariats erweiterte Befugnisse erteilen.
 
-a. zur Aufnahme von Wechselprotesten;
+<sup>2</sup> Die Erteilung setzt eine ausreichende Ausbildung und Erfahrung voraus. Sie kann vom Besuch von Fachkursen und vom Bestehen von Fachprüfungen abhängig gemacht werden.
 
-b. zur Beurkundung von Rechtsgeschäften über dingliche und vormerkbare Rechte an Grundstücken;
+<sup>3</sup> Im Rahmen der erteilten Befugnisse sind die Angestellten ermächtigt, die einem Notar obliegenden Amtshandlungen vorzunehmen. Ihre Verfügungen sind solchen des Notars gleichgestellt.
 
-c. zu Beglaubigungen.
+[^art_13-1]: Fassung gemäss G vom 15. Juni 2026 (OS 81, 441; ABl 2024-11-15). In Kraft seit 1. Januar 2027.
 
-[^art_13-1]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+##### §§ 14–16.[^art_14-1] <a id="art-14"></a> <a id="art-15"></a> <a id="art-16"></a>
 
-#### b. Im Grundbuchwesen
+[^art_14-1]: Aufgehoben durch G vom 15. Juni 2026 (OS 81, 441; ABl 2024-11-15). In Kraft seit 1. Januar 2027.
 
-##### § 14. <a id="art-14"></a>
+#### Lehrlinge
 
-<sup>1</sup> Das Obergericht kann Angestellte[^art_14-1] zur Anlegung und Führung des Grundbuchs sowie der kantonalen übergangsrechtlichen Grundbucheinrichtungen und des Verzeichnisses über die Korporationsteilrechte ermächtigen.
-
-<sup>2</sup> Die Abweisung von Grundbuchanmeldungen und die Unterzeichnung von Schuldbriefen sind den Notaren und den Notar-Stellvertretern vorbehalten.
-
-[^art_14-1]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-
-#### c. Im Konkurswesen
-
-##### § 15. <a id="art-15"></a>
-
-<sup>1</sup> Das Obergericht kann Angestellte[^art_15-1] ermächtigen, Konkursinventare aufzunehmen und Zwangsversteigerungen durchzuführen.
-
-<sup>2</sup> Die Zwangsversteigerung von Grundstücken bleibt den Notaren und Notar-Stellvertretern vorbehalten.
-
-[^art_15-1]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-
-#### d. Anforderungen
-
-##### § 16. <a id="art-16"></a>
-
-Die Erteilung erweiterter Befugnisse setzt ausreichende Ausbildung und Erfahrung voraus. Sie kann vom erfolgreichen Besuch von Fachkursen oder vom Bestehen einer Fachprüfung abhängig gemacht werden.
-
-##### Lehrlinge
-
-###### § 17. <a id="art-17"></a>
+##### § 17. <a id="art-17"></a>
 
 Die Notariate bilden Lehrlinge zu kaufmännischen Angestellten mit entsprechender Fachausbildung aus.
 
@@ -355,6 +331,8 @@ Die Notariatsverwaltung obliegt dem Obergericht.
 
 ### Aufsicht
 
+### a. Bezirksgericht
+
 #### § 33.[^art_33-1] <a id="art-33"></a>
 
 <sup>1</sup> Untere Aufsichtsbehörde ist das Bezirksgericht. Vorbehalten bleibt § 139 GOG[^art_33-2].
@@ -410,15 +388,13 @@ Die Notariatsverwaltung obliegt dem Obergericht.
 
 Das Obergericht regelt durch Verordnung:
 
-a. die Ausbildung und Wahlfähigkeit der Notare gemäss §§ 6–9 dieses Gesetzes;
-
-b. die Voraussetzungen der Erteilung der erweiterten Befugnisse an Angestellte[^art_37-1] sowie die Durchführung der Fachprüfung;
+a. die Ausbildung und Wahlfähigkeit der Notare gemäss §§ 6–9 dieses Gesetzes; b.[^art_37-1] die Voraussetzungen der Erteilung erweiterter Befugnisse an Angestellte, den Umfang dieser Befugnisse und die Durchführung der erforderlichen Fachprüfungen;
 
 c. die Amtsführung der Notariate;
 
 d. die Notariatsverwaltung.
 
-[^art_37-1]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^art_37-1]: Fassung gemäss G vom 15. Juni 2026 (OS 81, 441; ABl 2024-11-15). In Kraft seit 1. Januar 2027.
 
 ### Aufhebung bisherigen Rechts
 
@@ -455,5 +431,11 @@ c. das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vo
 <sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^art_40-1].
 
 [^art_40-1]: In Kraft seit 1. Januar 1989 (OS 50, 530).
+
+## Übergangsbestimmung zur Änderung vom 15. Juni 2026
+
+(OS 81, 441)
+
+Nach bisherigem Recht erteilte erweiterte Befugnisse bleiben bestehen.
 
 <sup>6</sup> LS 312.

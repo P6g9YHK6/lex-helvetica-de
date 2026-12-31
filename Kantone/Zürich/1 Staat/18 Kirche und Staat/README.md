@@ -17,5 +17,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [180.1](180.1%20Kirchengesetz%20%28KiG%29.md) | Kirchengesetz | KiG | 2008-01-01 | 2021-01-01 |
+| [180.1](180.1%20Kirchengesetz%20%28KiG%29.md) | Kirchengesetz | KiG | 2008-01-01 | 2027-01-01 |
 | [180.11](180.11%20Verordnung%20zum%20Kirchengesetz%20und%20zum%20Gesetz%20%C3%BCber%20die%20anerkannten%20j%C3%BCdischen%20Gemeinden.md) | Verordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden |  | 2010-01-01 | 2012-07-01 |

@@ -4,17 +4,18 @@ nr: "682"
 title: "Gebührenordnung für die Verwaltungsbehörden"
 short: "GebO"
 link: "https://www.lexfind.ch/fe/de/tol/22006"
-version_date: "2018-01-01"
+version_date: "2027-01-01"
 type: "Anderes"
 in_force_since: "2001-09-01"
 source_format: "pdf"
 ---
 
-# Gebührenordnung für die Verwaltungsbehörden
+# Gebührenordnung für die Verwaltungsbehörden (GebO)[^preamble-1]
 
-(vom 30. Juni 1966)[^preamble-1]
+(vom 30. Juni 1966)[^preamble-2]
 
-[^preamble-1]: OS 42, 266 und GS IV, 494. Vom Regierungsrat erlassen.
+[^preamble-1]: Fassung gemäss RRB vom 26. Juni 2024 (OS 79, 374; ABl 2024-07-12). In Kraft seit 1. Januar 2027 (OS 80, 207).
+[^preamble-2]: OS 42, 266 und GS IV, 494. Vom Regierungsrat erlassen.
 
 ## § 1. <a id="art-1"></a>
 
@@ -78,20 +79,20 @@ Für Beschlüsse oder Verfügungen, mit denen eine Sache ohne materiellen Entsch
 
 <sup>1</sup> An Schreibgebühren werden verrechnet:[^art_7-1] Fr.
 
-a. Für die 1. Ausfertigung je Seite Format A4 15
+a. Für die 1. Ausfertigung in Papierform oder elektronisch je Seite Format A4 15
 
-für höchstens bis zur Hälfte beschriebene Seiten (ohne Unterschriftenteil und Kostenaufstellung) 5 – 10
+für höchstens bis zur Hälfte beschriebene Seiten (ohne Unterschriftenteil und Kostenaufstellung) 5–10
 
 für engbeschriebene oder gedruckte Seiten erhöht sich die Gebühr um 50%;
 
-b. Für die 2.–10. Ausfertigung je Seite
+b. Für die 2.–10. Ausfertigung in Papierform je Seite
 
 | kopiert gedruckt | 3 7 |
 |---|---|
-| c. Für jede weitere Ausfertigung je Seite |  |
+| c. Für jede weitere Ausfertigung in Papierform je Seite |  |
 | kopiert | 1.50 |
 | gedruckt | 3 |
-| d. Für Vorladungen und Zahlungsaufforderungen | 7 |
+| d. Für Vorladungen und Zahlungsaufforderungen in Papierform | 7 |
 | e. Für Fotokopien je nach Auflage | –.50 – 2 |
 | f. | Für Plankopien und dergleichen die Selbstkosten. |
 
@@ -103,7 +104,7 @@ b. Für die 2.–10. Ausfertigung je Seite
 
 <sup>5</sup> Muss die Zustellung gebührenpflichtiger Beschlüsse oder Verfügungen wegen Erfolglosigkeit oder Unmöglichkeit der Postzustellung durch einen Beamten oder Angestellten des Staates vorgenommen werden, so kann für die Zustellung neben den Kosten der erfolglosen Postzustellung der zehnfache Betrag der für die Sendung in Betracht fallenden Portotaxe erhoben werden.[^art_7-3]
 
-[^art_7-1]: Fassung gemäss RRB vom 16. September 1992 (OS 52, 232).
+[^art_7-1]: Fassung gemäss RRB vom 26. Juni 2024 (OS 79, 374; ABl 2024-07-12). In Kraft seit 1. Januar 2027 (OS 80, 207).
 [^art_7-2]: Ursprünglich Absatz 2.
 [^art_7-3]: Ursprünglich Absatz 3.
 
@@ -152,3 +153,5 @@ Entscheide von Verwaltungsbehörden im Interesse einzelner Behördemitglieder od
 <sup>1</sup> Diese Verordnung tritt am 1. Oktober 1966 in Kraft.
 
 <sup>2</sup> Auf den gleichen Zeitpunkt werden die Gebührenordnung für Verwaltungsbehörden vom 11. Dezember 1922 und die Gebührenordnung für Verfügungen aufgrund des eidgenössischen Fabrikgesetzes vom 29. Januar 1948 aufgehoben.
+
+<sup>7</sup> Fassung gemäss RRB vom 16. September 1992 (OS 52, 232).
