@@ -1,0 +1,11 @@
+# 📂 GR 426: Höhere Berufsbildung
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [426.000](426.000%20Gesetz%20%C3%BCber%20die%20H%C3%B6here%20Berufsbildung%20%28GHB%29.md) | Gesetz über die Höhere Berufsbildung | GHB | 2027-01-01 | 2027-01-01 ([GR 2026-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37730/pdf_file)) |
