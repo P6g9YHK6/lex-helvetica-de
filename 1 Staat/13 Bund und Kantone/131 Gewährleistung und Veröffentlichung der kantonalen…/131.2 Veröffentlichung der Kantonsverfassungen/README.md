@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [131.222.2](131.222.2%20Verfassung%20des%20Kantons%20Basel-Landschaft.md) | Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984 |  | 1987-01-01 | 2023-11-20 |
 | [131.223](131.223%20Verfassung%20des%20Kantons%20Schaffhausen.md) | Verfassung des Kantons Schaffhausen, vom 17. Juni 2002 |  | 2003-01-01 | 2024-11-24 |
 | [131.224.1](131.224.1%20Verfassung%20des%20Kantons%20Appenzell%20A.%20Rh.md) | Verfassung des Kantons Appenzell A. Rh., vom 30. April 1995 |  | 1996-05-01 | 2023-11-26 |
+| [131.224.1](131.224.1%20Verfassung%20des%20Kantons%20Appenzell%20Ausserrhoden%20%28Kantonsverfassung%2C%20KV%29%20%282025%29.md) | Verfassung des Kantons Appenzell Ausserrhoden (Kantonsverfassung, KV), vom 30. November 2025 | KV | 2027-01-01 | 2027-01-01 ([fga/2026/1445](https://fedlex.data.admin.ch/eli/fga/2026/1445)) |
 | [131.224.2](131.224.2%20Verfassung%20f%C3%BCr%20den%20Eidgen%C3%B6ssischen%20Stand%20Appenzell%20I.%20Rh.md) | Verfassung für den Eidgenössischen Stand Appenzell I. Rh., vom 24. November 1872 |  | 1873-04-27 | 2023-09-20 |
 | [131.225](131.225%20Verfassung%20des%20Kantons%20St.%20Gallen.md) | Verfassung des Kantons St. Gallen, vom 10. Juni 2001 |  | 2003-01-01 | 2010-06-08 |
 | [131.226](131.226%20Verfassung%20des%20Kantons%20Graub%C3%BCnden.md) | Verfassung des Kantons Graubünden, vom 14. September 2003 |  | 2004-01-01 | 2023-09-20 |
