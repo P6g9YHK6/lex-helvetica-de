@@ -4,7 +4,7 @@ nr: "II A/6/2"
 title: "Personalverordnung"
 short: "PV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.2"
-version_date: "2026-07-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2017-07-06"
 in_force_since: "2007-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PV)
 
-Vom 06.07.2017 (Stand 01.07.2026)
+Vom 06.07.2017 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -1339,10 +1339,14 @@ erlässt:
 
 <sup>1a</sup> An Wochenenden und Feiertagen erhöhen sich die Tagespauschalen gemäss Absatz 1 um 10 Franken pro Tag.
 
+<sup>1b</sup> Für die Angestellten der Staatsanwaltschaft gelten Artikel 3 Absatz 3 und Artikel 3a der Verordnung über die Vergütung von Inkonvenienzen bei der Kantonspolizei[^art_a1_2_inkonvenienzen-1] sinngemäss.
+
 <sup>2</sup> Lohnzuschläge gemäss Artikel 88:
 
 - a. angeordnete Abend- und Nachtarbeit (zwischen 20 und 6 Uhr): 8.50 Fr./Stunde;
 - b. angeordnete Arbeit an Samstagen, Sonn- und Feiertagen: 8.50 Fr./Stunde.
+
+[^art_a1_2_inkonvenienzen-1]: GS [V A/11/4](https://gesetze.gl.ch/data/V-A.11.4/de)
 
 ## A2. Anhang: Personelle Ereignisse mit dienstlichem Charakter
 
@@ -1485,3 +1489,4 @@ SBE 2017 12
 | 02.07.2026 | 01.07.2026 | Art. A1-2 Abs. 2, b. | geändert | SBE 2026 30 |
 | 02.07.2026 | 01.07.2026 | Art. A2-1 Abs. 1, a. | geändert | SBE 2026 30 |
 | 02.07.2026 | 01.07.2026 | Art. A2-1 Abs. 1, f. | geändert | SBE 2026 30 |
+| 22.12.2026 | 01.01.2027 | Art. A1-2 Abs. 1b | eingefügt | SBE 2026 72 |
