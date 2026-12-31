@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Erlasse
 
@@ -34,7 +34,8 @@
 | [172.220.113.42](172.220.113.42%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20des%20Personals%20im%20ETH-Bereich%E2%80%A6.md) | Verordnung des ETH-Rates vom 8. Dezember 2022 über den Schutz von Personendaten des Personals im ETH-Bereich (Personendatenschutzverordnung ETH-Bereich, PDV-ETH) | PDV-ETH | 2023-09-01 | 2023-09-01 ([AS 2023 124](https://fedlex.data.admin.ch/eli/oc/2023/124)) |
 | [172.220.113.43](172.220.113.43%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20den%20Ersatz%20von%20Auslagen%20im%20ETH-Bereich.md) | Verordnung des ETH-Rates vom 11. April 2002 über den Ersatz von Auslagen im ETH-Bereich |  | 2002-05-01 | 2010-01-01 ([AS 2010 3623](https://fedlex.data.admin.ch/eli/oc/2010/526)) |
 | [172.220.114](172.220.114%20Personalverordnung%20des%20Bundesgerichts%20%28PVBger%29.md) | Personalverordnung des Bundesgerichts vom 27. August 2001 (PVBger) | PVBger | 2002-01-01 | 2027-01-01 ([AS 2026 698](https://fedlex.data.admin.ch/eli/oc/2026/698)) |
-| [172.220.115](172.220.115%20Reglement%20der%20Kassenkommission%20PUBLICA%20f%C3%BCr%20das%20Personal%20der%20Pensionskasse%E2%80%A6%20%28PUBLICA-Personalreglement%29.md) | Reglement der Kassenkommission PUBLICA vom 6. November 2009 für das Personal der Pensionskasse des Bundes PUBLICA (PUBLICA-Personalreglement) |  | 2010-01-01 | 2016-10-01 ([AS 2016 3173](https://fedlex.data.admin.ch/eli/oc/2016/533)) |
+| [172.220.115](172.220.115%20Reglement%20der%20Kassenkommission%20PUBLICA%20f%C3%BCr%20das%20Personal%20der%20Pensionskasse%E2%80%A6%20%28PUBLICA-Personalreglement%29%20%282009%29.md) | Reglement der Kassenkommission PUBLICA vom 6. November 2009 für das Personal der Pensionskasse des Bundes PUBLICA (PUBLICA-Personalreglement) |  | 2010-01-01 | - |
+| [172.220.115](172.220.115%20Reglement%20der%20Kassenkommission%20f%C3%BCr%20das%20Personal%20der%20Pensionskasse%E2%80%A6%20%28Publica-Personalreglement%29.md) | Reglement der Kassenkommission vom 1. September 2026 für das Personal der Pensionskasse des Bundes (Publica) (Publica-Personalreglement) |  | 2027-01-01 | 2027-01-01 ([AS 2026 739](https://fedlex.data.admin.ch/eli/oc/2026/739)) |
 | [172.220.116](172.220.116%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20Post%E2%80%A6.md) | Verordnung vom 21. November 2001 über die Inkraftsetzung des Bundespersonalgesetzes für die Post und über die Weitergeltung von Bundesrecht (Inkraftsetzungsverordnung BPG für die Post) |  | 2002-01-01 | 2002-01-01 ([AS 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
 | [172.220.117](172.220.117%20Verordnung%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20des%20Personals%20des%20Bundesstrafgerichts%E2%80%A6%20%28PVGer%29.md) | Verordnung vom 26. September 2003 über die Arbeitsverhältnisse des Personals des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts (PVGer) | PVGer | 2003-11-01 | 2027-01-01 ([AS 2026 690](https://fedlex.data.admin.ch/eli/oc/2026/690)) |
 | [172.220.12](172.220.12%20Verordnung%20%C3%BCber%20die%20Entl%C3%B6hnung%20und%20weitere%20Vertragsbedingungen%20der%20obersten%20Kader%E2%80%A6%20%28Kaderlohnverordnung%29.md) | Verordnung vom 19. Dezember 2003 über die Entlöhnung und weitere Vertragsbedingungen der obersten Kader und Leitungsorgane von Unternehmen und Anstalten des Bundes (Kaderlohnverordnung) |  | 2004-02-01 | 2027-01-01 ([AS 2026 309](https://fedlex.data.admin.ch/eli/oc/2026/309)) |
