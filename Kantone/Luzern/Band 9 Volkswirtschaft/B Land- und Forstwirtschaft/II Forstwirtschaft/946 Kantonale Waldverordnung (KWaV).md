@@ -4,7 +4,7 @@ nr: "946"
 title: "Kantonale Waldverordnung"
 short: "KWaV"
 link: "https://srl.lu.ch/app/de/texts_of_law/946"
-version_date: "2020-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "1999-08-24"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KWaV)
 
-vom 24.08.1999 (Stand 01.01.2020)
+vom 24.08.1999 (Stand 01.01.2027)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -70,6 +70,20 @@ beschliesst:
 <sup>4</sup> Ist der Rodungsentscheid in Rechtskraft erwachsen, lässt die Dienststelle Landwirtschaft und Wald[^art_2-1] auf Kosten der Gesuchstellerin oder des Gesuchstellers den Grundbuchplan nachführen und die Pflicht zur Leistung von Realersatz oder zu Massnahmen zugunsten des Natur- und Landschaftsschutzes im Grundbuch anmerken.
 
 [^art_2-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 2, 5, 6, 11, 19, 21, 23 und 24 die Bezeichnung «Kantonsforstamt» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
+
+### § 2a Statische Waldgrenzen <a id="art-2a"></a>
+
+<sup>1</sup> Der Verlauf der statischen Waldgrenzen wird bei Waldfeststellungen in Plänen in elektronischer Form geführt, die Pläne werden im Internet zur Einsicht bereitgestellt. Die Dienststelle Landwirtschaft und Wald legt die Modalitäten sowie das zu nutzende Datenmodell fest.
+
+<sup>2</sup> Die öffentliche Bekanntmachung und Auflage von statischen Waldgrenzen erfolgt sinngemäss nach § 58 Absatz 1 der Planungs- und Bauverordnung vom 7. März 1989[^art_2a-1].
+
+<sup>3</sup> Genehmigte Pläne mit statischen Waldgrenzen sind in elektronischer Form rechtsverbindlich. Wenn Differenzen zwischen den bisher in Papierform genehmigten Plänen und den Plänen in elektronischer Form festgestellt werden, ist die Dienststelle Landwirtschaft und Wald für die Bereinigung zuständig.
+
+<sup>4</sup> Die Dienststelle Landwirtschaft und Wald kann Änderungen der statischen Waldgrenze, bei denen sich der Verlauf der Waldgrenzen um höchstens 2 m verschiebt, ohne Teilrevision der Nutzungsplanung nachführen lassen.
+
+<sup>5</sup> Bei Bereinigung oder Änderung gemäss den Absätzen 3 und 4 erlässt die Dienststelle Landwirtschaft und Wald im Streitfall eine anfechtbare Verfügung.
+
+[^art_2a-1]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
 
 ### § 3 Zugänglichkeit <a id="art-3"></a>
 
@@ -406,3 +420,4 @@ K 1999 2099 | G 1999 271
 | 15.10.2019 | 01.01.2020 | § 12 Abs. 4 | aufgehoben | G 2019-044 |
 | 15.10.2019 | 01.01.2020 | § 12<sup>bis</sup> | eingefügt | G 2019-044 |
 | 15.10.2019 | 01.01.2020 | § 12<sup>ter</sup> | eingefügt | G 2019-044 |
+| 15.12.2026 | 01.01.2027 | § 2a | eingefügt | 2026-088 |
