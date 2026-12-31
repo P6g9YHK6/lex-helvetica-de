@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [817.002](817.002%20Vereinbarung%20betreffend%20das%20Interkantonale%20Labor%20%28IKLV%29.md) | Vereinbarung betreffend das Interkantonale Labor | IKLV | 2000-01-01 | 2023-01-01 |
-| [817.003](817.003%20Geb%C3%BChrentarif%20f%C3%BCr%20das%20Interkantonale%20Labor.md) | Gebührentarif für das Interkantonale Labor |  | 1997-01-01 | 2023-01-01 |
+| [817.003](817.003%20Geb%C3%BChrentarif%20f%C3%BCr%20das%20Interkantonale%20Labor.md) | Gebührentarif für das Interkantonale Labor |  | 1997-01-01 | 2027-01-01 ([SH 2026-37](https://rechtsbuch.sh.ch/api/de/change_documents/file_dictionaries/121/pdf_file)) |
 | [817.100](817.100%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde.md) | Gesetz über die Einführung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände | Einführungsgesetz zum Lebensmittelgesetz, EG LMG | 2008-05-01 | 2021-09-01 |
 | [817.101](817.101%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Lebensmittelgesetz%20%28Kantonale%20Lebensmittelverordnung%2C%20LMV%29.md) | Verordnung zum Einführungsgesetz zum Lebensmittelgesetz | Kantonale Lebensmittelverordnung, LMV | 2023-01-01 | 2023-01-01 |
 | [817.102](817.102%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Fleischkontrolle%20und%20%C3%BCber%20die%20Entsch%C3%A4digung%E2%80%A6.md) | Verordnung über die Gebühren für die Fleischkontrolle und über die Entschädigung der Fleischkontrollorgane |  | 1996-04-01 | 2023-01-01 |
