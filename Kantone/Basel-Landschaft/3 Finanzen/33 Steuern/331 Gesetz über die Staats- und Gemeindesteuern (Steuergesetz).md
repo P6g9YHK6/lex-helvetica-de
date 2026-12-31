@@ -4,7 +4,7 @@ nr: "331"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 short: "Steuergesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/331"
-version_date: "2023-01-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "1974-02-07"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Steuergesetz)
 
-Vom 07.02.1974 (Stand 01.01.2023)
+Vom 07.02.1974 (Stand 01.01.2027)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 
@@ -2465,11 +2465,24 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 [^art_208-1]: [SR 642.11](https://db.clex.ch/link/Bund/642.11/de)
 
+### § 209 XX. Anteil der Einwohnergemeinden an der Ergänzungssteuer des Bundes <a id="art-209"></a>
+
+<sup>1</sup> Die angemessene Berücksichtigung der Einwohnergemeinden am Rohertrag der Ergänzungssteuer des Bundes aufgrund der Mindestbesteuerung grosser multinationaler Unternehmensgruppen im Sinne von Art. 197 Ziff. 15 Abs. 6 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999[^art_209-1] wird gemäss den Abs. 2–4 vorgenommen.
+
+<sup>2</sup> Vom vereinnahmten Kantonsanteil am Rohertrag aus der Ergänzungssteuer des Bundes überweist der Kanton den zu berücksichtigenden Einwohnergemeinden jeweils 35 %.
+
+<sup>3</sup> Zu berücksichtigen gemäss Abs. 2 sind jene Einwohnergemeinden, sofern ihnen Geschäftseinheiten gemäss Art. 3 der eidgenössischen Verordnung vom 22. Dezember 2023 über die Mindestbesteuerung grosser Unternehmensgruppen (Mindestbesteuerungsverordnung, MindStV)[^art_209-2] steuerlich zugehörig sind und diese eine Ergänzungssteuer gemäss Abs. 1 getragen haben (Standortgemeinden).
+
+<sup>4</sup> Die Auszahlung an die zu berücksichtigenden Einwohnergemeinden erfolgt jeweils jährlich.
+
+[^art_209-1]: [SR 101](https://db.clex.ch/link/Bund/101/de)
+[^art_209-2]: [SR 642.161](https://db.clex.ch/link/Bund/642.161/de)
+
 Fundstelle: GS 25.427
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/14742)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/29114)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -3111,3 +3124,4 @@ Fundstelle: GS 25.427
 | 15.09.2022 | 01.01.2023 | § 51 Abs. 3 | aufgehoben | GS 2022.115 |
 | 15.09.2022 | 01.01.2023 | § 51 Abs. 4 | aufgehoben | GS 2022.115 |
 | 15.09.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.115 |
+| 07.05.2026 | 01.01.2027 | § 209 | eingefügt | 2026.061 |

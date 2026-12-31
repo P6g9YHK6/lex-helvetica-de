@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [331](331%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern%20%28Steuergesetz%29.md) | Gesetz über die Staats- und Gemeindesteuern | Steuergesetz | 2006-01-01 | 2023-01-01 ([BL 2022.106](https://bl.clex.ch/api/de/change_documents/file_dictionaries/969/pdf_file)) |
+| [331](331%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern%20%28Steuergesetz%29.md) | Gesetz über die Staats- und Gemeindesteuern | Steuergesetz | 2006-01-01 | 2027-01-01 ([BL 2026.061](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1320/pdf_file)) |
 | [331.1](331.1%20Dekret%20zum%20Steuergesetz.md) | Dekret zum Steuergesetz |  | 2002-04-01 | 2011-04-01 |
 | [331.11](331.11%20Verordnung%20zum%20Steuergesetz.md) | Verordnung zum Steuergesetz |  | 2006-01-01 | 2026-01-01 ([BL 2025.057](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1234/pdf_file)) |
 | [331.13](331.13%20Regierungsratsverordnung%20%C3%BCber%20das%20Verfahren%20f%C3%BCr%20die%20Katasterneusch%C3%A4tzung%201983.md) | Regierungsratsverordnung über das Verfahren für die Katasterneuschätzung 1983 |  | 1982-02-01 | 1982-02-01 |
