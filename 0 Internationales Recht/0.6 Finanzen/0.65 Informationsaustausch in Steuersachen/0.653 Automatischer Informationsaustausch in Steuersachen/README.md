@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [0.653.259.8](0.653.259.8%20Briefwechsel%20mit%20Norwegen%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26. Oktober/13. Dezember 2016 zwischen der Schweiz und Norwegen über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 5291](https://fedlex.data.admin.ch/eli/oc/2016/835)) |
 | [0.653.261.4](0.653.261.4%20Briefwechsel%20mit%20Neuseeland%20zur%20Anwendbarkeit%20des%20Amtshilfe%C3%BCbereinkommens%20auf%20fr%C3%BChere%E2%80%A6%20%282017%29.md) | Briefwechsel vom 13./15. Dezember 2017 zwischen der Schweiz und Neuseeland zur Anwendbarkeit des Amtshilfeübereinkommens auf frühere Besteuerungszeiträume |  | 2018-01-01 | 2018-01-01 ([AS 2018 255](https://fedlex.data.admin.ch/eli/oc/2018/40)) |
 | [0.653.3](0.653.3%20Multilaterale%20Vereinbarung%20der%20zust%C3%A4ndigen%20Beh%C3%B6rden%20%C3%BCber%20den%20Austausch%E2%80%A6%20%282025%29.md) | Multilaterale Vereinbarung vom 28. August 2025 der zuständigen Behörden über den Austausch von Global-Anti-Base-Erosion-Erklärungen |  | 2026-01-01 | 2026-12-15 |
+| [0.653.4](0.653.4%20Multilaterale%20Vereinbarung%20der%20zust%C3%A4ndigen%20Beh%C3%B6rden%20%C3%BCber%20den%20automatischen%20Informationsaustausch%E2%80%A6%20%282023%29.md) | Multilaterale Vereinbarung vom 8. Juni 2023 der zuständigen Behörden über den automatischen Informationsaustausch nach dem Melderahmen für Kryptowerte |  | 2027-01-01 | 2027-01-01 ([AS 2026 806](https://fedlex.data.admin.ch/eli/oc/2026/806)) |
