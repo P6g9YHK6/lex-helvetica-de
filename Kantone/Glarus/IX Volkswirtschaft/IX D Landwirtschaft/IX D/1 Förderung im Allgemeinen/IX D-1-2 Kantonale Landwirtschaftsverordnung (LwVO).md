@@ -4,7 +4,7 @@ nr: "IX D/1/2"
 title: "Kantonale Landwirtschaftsverordnung"
 short: "LwVO"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.1.2"
-version_date: "2018-07-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2014-12-16"
 in_force_since: "2000-10-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (LwVO)
 
-Vom 16.12.2014 (Stand 01.07.2018)
+Vom 16.12.2014 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 7 Absatz 2 und Artikel 13 Absatz 2 Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, über das bäuerliche Bodenrecht und über die landwirtschaftliche Pacht (EG LwG)[^preamble-1],
+gestützt auf Artikel 2a Absatz 1, Artikel 7 Absatz 2, Artikel 9a Absatz 2, Artikel 11a Absatz 2 und Artikel 13 Absatz 2 Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, über das bäuerliche Bodenrecht und über die landwirtschaftliche Pacht (EG LwG)[^preamble-1],
 
 verordnet:
 
@@ -41,6 +41,7 @@ verordnet:
 
 - a. legt die Strategie für den Vollzug der Landwirtschaftsgesetzgebung fest;
 - b. erlässt Vorschriften und trifft Massnahmen über den Pflanzenschutz.
+- c. überträgt den Beratungsauftrag des Kantons an das Landwirtschaftliche Bildungs- und Beratungszentrum Plantahof und regelt diesen über eine Leistungsvereinbarung.
 
 ### Art. 3 Departement Volkswirtschaft und Inneres <a id="art-3"></a>
 
@@ -51,7 +52,7 @@ verordnet:
 - c. erlässt Richtlinien, namentlich eine solche über die Verwendung der Marke Glarnerland im Lebensmittelbereich;
 - d. ist die beschwerdeberechtigte Aufsichtsbehörde im Sinne von Artikel 90 Buchstabe b des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB);
 - e. kann die Kontrolle für den Vollzug der Förderung der Biodiversität und der Landschaftsqualität Organisationen übertragen, die für eine sachgemässe und unabhängige Kontrolle Gewähr bieten;
-- f. regelt die landwirtschaftliche Beratung über eine Leistungsvereinbarung mit dem Landwirtschaftlichen Bildungs- und Beratungszentrum Plantahof;
+- f. beaufsichtigt die Erfüllung des Beratungsauftrags durch das Landwirtschaftliche Bildungs- und Beratungszentrum Plantahof;
 - g. …
 - h. kann für Beratungsangebote weitere Leistungsvereinbarungen mit Dritten abschliessen.
 
@@ -67,7 +68,7 @@ verordnet:
 
 <sup>2</sup> Sie sorgt für die landwirtschaftliche Beratung:
 
-- a. zur Förderung der betriebswirtschaftlichen, technischen, ökologischen und sozialen Kenntnisse und Fähigkeiten in der Landwirtschaft;
+- a. zur Förderung der betriebswirtschaftlichen, technischen, ökologischen und sozialen Kenntnisse und Fähigkeiten in der Landwirtschaft, soweit diese nicht dem Landwirtschaftlichen Bildungs- und Beratungszentrum Plantahof übertragen ist;
 - b. zur Umsetzung der agrarpolitischen Massnahmen von Bund und Kantonen.
 
 <sup>3</sup> Sie kann zur Erfüllung ihrer Aufgaben mit anderen Organisationen und kantonalen Institutionen zusammenarbeiten und unter ihrer Kontrolle auch Arbeiten anderen Organisationen übertragen oder Aufträge Dritten vergeben, sofern hierzu keine Leistungsvereinbarung notwendig ist.
@@ -162,25 +163,53 @@ verordnet:
 
 <sup>1</sup> Geltendem Recht widersprechende Alpordnungen sind bis zur nächstfolgenden Alpsaison anzupassen und genehmigen zu lassen.
 
-### Art. 20 … <a id="art-20"></a>
-
-### Art. 21 Alpviehzählung <a id="art-21"></a>
-
-<sup>1</sup> Sofern es die technischen Möglichkeiten zulassen, wird der Alpviehbestand über die Tierverkehrsdatenbank ermittelt.
-
-<sup>2</sup> Die Vollzugsbehörde kann Alpviehzählungen durchführen oder durch die Gemeinde anordnen.
-
-### Art. 22 … <a id="art-22"></a>
+### Art. 20–22 … <a id="art-20"></a>
 
 ### Art. 23 Alpauf- und Alpabfahrt <a id="art-23"></a>
 
-<sup>1</sup> Soweit in der Alpordnung nichts anderes geregelt ist, bestimmt der Alpbewirtschafter den Zeitpunkt der Alpauffahrt. Die genügende Futterversorgung der Tiere ist zu gewährleisten.
+<sup>1</sup> Soweit in der Alpordnung nichts anderes geregelt ist, bestimmt der Alpbewirtschafter den Zeitpunkt der Alpauffahrt.
 
 <sup>2</sup> …
 
 <sup>3</sup> Wird in der Alpordnung ein Alpabfahrtstermin festgelegt, hat er sich nach den durchschnittlichen Vegetationsverhältnissen mehrerer Jahre zu richten.
 
 <sup>4</sup> Bei besonders günstigen Vegetationsverhältnissen und mit Zustimmung des Alpeigentümers kann die Alpabfahrt zu einem späteren, als dem in der Alpordnung festgelegten Zeitpunkt erfolgen, spätestens jedoch am 30. September.
+
+## 4a. Verpachtung von Sömmerungsbetrieben
+
+### Art. 23a Ertragswertschätzung <a id="art-23a"></a>
+
+<sup>1</sup> Beim Abschluss eines Pachtvertrages kann von einer neuen Ertragswertschätzung abgesehen werden, wenn eine solche auf der Basis, dass Sömmerungsbetriebe als Grundstücke gelten, bereits vorliegt und die massgebenden Verhältnisse seither nicht geändert haben.
+
+<sup>2</sup> Schriftlich vereinbarte Pächterinvestitionen werden bei der Ertragswertschätzung von Sömmerungsbetrieben nicht berücksichtigt.
+
+### Art. 23b Pachtzinszuschläge <a id="art-23b"></a>
+
+<sup>1</sup> Folgende Zuschläge auf den Basispachtzins für Sömmerungsweiden sind zulässig:
+
+- a. generell fünfzehn Prozent zur Berücksichtigung der aufwändigen Infrastruktur der Alpwirtschaft; und
+- b. zusätzlich höchstens fünfzehn Prozent für Stafel, die mit Personenwagen erreichbar sind; oder
+- c. zusätzlich höchstens zehn Prozent für Stafel, die sicher mit landwirtschaftlichen Transportern erreichbar sind; oder
+- d. zusätzlich höchstens fünf Prozent für Stafel, die mit einer Materialseilbahn erschlossen sind.
+
+<sup>2</sup> Bei Pachtverträgen mit einer Fortsetzungsdauer von mindestens neun Jahren ist während der ganzen Fortsetzungsdauer die Erhöhung des gesamten Pachtzinses für Sömmerungsbetriebe um höchstens fünfzehn Prozent zulässig.
+
+<sup>3</sup> Die Zuschläge sind wie folgt differenziert festzulegen:
+
+- a. Zuschläge gemäss Absatz 1 Buchstaben b, c und d unter Berücksichtigung der effektiven Bewirtschaftungsverhältnisse; und
+- b. Zuschläge gemäss Absatz 2 unter Berücksichtigung der mittleren Aufwände für Einrichtungen und Anlagen.
+
+### Art. 23c Berücksichtigung ausserordentlicher Verhältnisse <a id="art-23c"></a>
+
+<sup>1</sup> Führt die Berechnung des Pachtzinses für einen Sömmerungsbetrieb im Sinne von Artikel 14 der Pachtzinsverordnung[^art_23c-1] zu einem unbilligen Ergebnis hinsichtlich Rentabilität des Pachtobjekts, kann der Pachtzins angemessen erhöht oder vermindert werden.
+
+[^art_23c-1]: SR 221.213.221
+
+### Art. 23d Anwendbares Recht <a id="art-23d"></a>
+
+<sup>1</sup> Artikel 9a, 9b und 11a EG LwG und Artikel 23a, 23b und 23c dieser Verordnung gelten für neue Pachtverträge für Sömmerungsbetriebe.
+
+<sup>2</sup> Bestehende Pachtverträge für Sömmerungsbetriebe, deren Pachtzinsen, eingeschlossen die Pachtzinszuschläge, nach altem Recht festgesetzt wurden, bleiben gültig und erneuern sich unverändert, soweit die Parteien diese nicht kündigen oder einvernehmlich auflösen.
 
 ## 5. Bodenrecht
 
