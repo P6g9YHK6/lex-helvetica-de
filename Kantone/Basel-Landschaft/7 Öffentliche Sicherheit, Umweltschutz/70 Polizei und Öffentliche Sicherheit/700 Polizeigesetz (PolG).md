@@ -4,7 +4,7 @@ nr: "700"
 title: "Polizeigesetz"
 short: "PolG"
 link: "https://bl.clex.ch/app/de/texts_of_law/700"
-version_date: "2022-01-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "1996-11-28"
 in_force_since: "2006-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolG)
 
-Vom 28.11.1996 (Stand 01.01.2022)
+Vom 28.11.1996 (Stand 01.01.2027)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -524,7 +524,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> Die Polizei Basel-Landschaft übermittelt die Adresse der gefährdeten sowie der weggewiesenen Person umgehend von Amts wegen:
 
-- a. inklusive Sachverhaltsinformationen an die Staatsanwaltschaft oder die Jugendanwaltschaft und
+- a. inklusive Sachverhaltsinformationen an die Staatsanwaltschaft und
 - b. an die zuständigen Beratungsstellen.
 
 <sup>2<sup>bis</sup></sup> Die Beratungsstellen informieren die Interventionsstelle gegen häusliche Gewalt.
@@ -934,7 +934,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - a. Übertretungen sowie Sachbeschädigungen an öffentlichen Einrichtungen: 30 Tage;
 - b. Verbrechen und Vergehen, ausgenommen Sachbeschädigungen an öffentlichen Einrichtungen: 365 Tage;
 - c. bei gemischter Nutzung gilt eine Aufbewahrungsfrist von 365 Tagen, jedoch findet nach 30 Tagen keine Auswertung für Delikte nach Bst. a mehr statt;
-- d. laufen polizeiliche Ermittlungen, so stehen die Fristen gemäss Bst. a–c still, bis die Staatsanwaltschaft oder die Jugendanwaltschaft über die Beschlagnahme der betreffenden Videosequenz entschieden hat.
+- d. laufen polizeiliche Ermittlungen, so stehen die Fristen gemäss Bst. a–c still, bis die Staatsanwaltschaft über die Beschlagnahme der betreffenden Videosequenz entschieden hat.
 
 ### § 45f Automatische Fahrzeugfahndung und Verkehrsüberwachung <a id="art-45f"></a>
 
@@ -1310,7 +1310,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - c. die Kontroll- und Bewilligungstätigkeit im Bereich der Kleinschifffahrt;
 - d. besondere Administrativaufwendungen wie Mahnungen, Kopien, polizeiliche Verfügungszustellung bei Nichtabholung, polizeilichen Einzug des Führerausweises oder der Kontrollschilder usw.
 
-<sup>2</sup> Die Polizei Basel-Landschaft macht eine Kostenaufstellung für Aufwendungen im Zusammenhang mit Strafverfahren und leitet sie der Staatsanwaltschaft oder der Jugendanwaltschaft weiter.
+<sup>2</sup> Die Polizei Basel-Landschaft macht eine Kostenaufstellung für Aufwendungen im Zusammenhang mit Strafverfahren und leitet sie der Staatsanwaltschaft weiter.
 
 <sup>3</sup> Nach Ablauf der Zahlungsfrist von 30 Tagen wird ein Verzugszins gemäss dem für die Staatssteuer geltenden Zinssatz erhoben.
 
@@ -1356,7 +1356,7 @@ Fundstelle: GS 32.778
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/21855)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/29131)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1728,3 +1728,6 @@ Fundstelle: GS 32.778
 | 28.01.2021 | 01.07.2021 | § 51q Abs. 2 | geändert | GS 2021.043 |
 | 28.01.2021 | 01.07.2021 | § 52b | eingefügt | GS 2021.043 |
 | 28.01.2021 | 01.07.2021 | Anhang 1 | Inhalt geändert | GS 2021.043 |
+| 10.09.2026 | 01.01.2027 | § 26b Abs. 2, Bst. a. | geändert | 2026.062 |
+| 10.09.2026 | 01.01.2027 | § 45e Abs. 3, Bst. d. | geändert | 2026.062 |
+| 10.09.2026 | 01.01.2027 | § 55b Abs. 2 | geändert | 2026.062 |

@@ -4,7 +4,7 @@ nr: "250"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 short: "EG StPO"
 link: "https://bl.clex.ch/app/de/texts_of_law/250"
-version_date: "2022-01-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "2009-03-12"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG StPO)
 
-Vom 12.03.2009 (Stand 01.01.2022)
+Vom 12.03.2009 (Stand 01.01.2027)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -39,11 +39,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ## 2 Staatsanwaltschaft
 
-### § 3 Unabhängigkeit <a id="art-3"></a>
-
-<sup>1</sup> Die Staatsanwaltschaft ist in der Rechtsanwendung unabhängig und allein Recht und Gerechtigkeit verpflichtet (Art. 4 Abs. 1 StPO[^art_3-1]).
-
-[^art_3-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
+### § 3 … <a id="art-3"></a>
 
 ### § 4 Aufsicht <a id="art-4"></a>
 
@@ -51,11 +47,11 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> Der Regierungsrat kann der Staatsanwaltschaft verbindliche Weisungen über die Wahrnehmung ihrer Aufgaben erteilen.
 
-<sup>3</sup> In ihren Entscheidungen im Einzelfall über die Eröffnung, die Durchführung und den Abschluss von Verfahren sowie für die Vertretung der Anklage vor Gericht und die Ergreifung von Rechtsmitteln untersteht die Staatsanwaltschaft keinen Weisungen.
+<sup>3</sup> In ihren Entscheidungen im Einzelfall untersteht die Staatsanwaltschaft keinen Weisungen.
 
 ### § 5 Fachkommission <a id="art-5"></a>
 
-<sup>1</sup> Der Regierungsrat übt die Aufsicht unter Beizug einer Fachkommission aus.
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über die Strafverfolgung unter Beizug einer Fachkommission aus.
 
 <sup>2</sup> Die Fachkommission besteht aus 3 Mitgliedern und 1 Aktuarin oder 1 Aktuar. Mindestens 1 Mitglied ist Präsidentin oder Präsident eines basellandschaftlichen Gerichts. Die Mitglieder müssen ausgewiesene Fachleute im Bereich Strafprozessrecht und Strafrecht sein. Die Fachkommission bestimmt das Aktuariat.
 
@@ -97,42 +93,35 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Die Staatsanwaltschaft wird von der Ersten Staatsanwältin oder vom Ersten Staatsanwalt geleitet.
 
-<sup>2</sup> Die Erste Staatsanwältin oder der Erste Staatsanwalt hat insbesondere die folgenden Aufgaben:
+<sup>2</sup> Die Erste Staatsanwältin oder der Erste Staatsanwalt hat die folgenden Aufgaben:
 
-- a. Sie oder er ist für die personelle, betriebliche und fachliche Führung der Staatsanwaltschaft und für eine koordinierte Weiterbildung der Mitarbeitenden verantwortlich.
-- b. Sie oder er vertritt die Staatsanwaltschaft nach aussen.
+- a. Sie oder er ist für die personelle und betriebliche Führung der Staatsanwaltschaft verantwortlich.
+- a<sup>bis</sup>. Sie oder er ist – mit Ausnahme des Aufgabenbereichs der Jugendanwaltschaft – für die fachliche Führung verantwortlich.
+- b. Sie oder er vertritt die Staatsanwaltschaft nach aussen; in Belangen der Jugendanwaltschaft wird diese beigezogen.
 - c. Sie oder er ist für die Qualitätssicherung verantwortlich.
-- d. Sie oder er führt in ausgewählten Fällen die Strafuntersuchung und erhebt Anklage beim Gericht.
+- d. Sie oder er führt in ausgewählten Fällen im Erwachsenenstrafrecht die Strafuntersuchung und erhebt Anklage beim Gericht.
 
-### § 8 Grundzüge der Organisation <a id="art-8"></a>
+### § 8 … <a id="art-8"></a>
 
-<sup>1</sup> Die Staatsanwaltschaft gliedert sich in Hauptabteilungen, die von Leitenden Staatsanwältinnen und Leitenden Staatsanwälten geführt werden.
-
-<sup>2</sup> Jede Hauptabteilung ist für eine oder mehrere Deliktsgruppen zuständig.
-
-<sup>3</sup> Die Leitenden Staatsanwälte und die Leitenden Staatsanwältinnen bilden zusammen mit der Ersten Staatsanwältin oder dem Ersten Staatsanwalt die Geschäftsleitung.
-
-### § 9 Geschäftsleitung der Staatsanwaltschaft <a id="art-9"></a>
-
-<sup>1</sup> Die Geschäftsleitung stellt die Information und Koordination innerhalb der Staatsanwaltschaft sicher.
-
-<sup>2</sup> Die Geschäftsleitung unterstützt den Ersten Staatsanwalt oder die Erste Staatsanwältin bei der Erfüllung seiner beziehungsweise ihrer Aufgaben.
-
-<sup>3</sup> In der Dienstordnung können der Geschäftsleitung weitere Aufgaben übertragen werden.
+### § 9 … <a id="art-9"></a>
 
 ### § 10 Zuständigkeit für Wahlen und Anstellungen <a id="art-10"></a>
 
-<sup>1</sup> Der Landrat wählt auf Vorschlag des Regierungsrats den Ersten Staatsanwalt oder die Erste Staatsanwältin sowie einzeln die Leitenden Staatsanwältinnen und die Leitenden Staatsanwälte. Der Landrat ist an die Vorschläge des Regierungsrats gebunden.
+<sup>1</sup> Der Landrat wählt auf verbindlichen Vorschlag des Regierungsrats:
 
-<sup>2</sup> Der Landrat bestimmt auf Vorschlag des Regierungsrats die Anzahl der Leitenden Staatsanwältinnen und Staatsanwälte und der weiteren ordentlichen Staatsanwältinnen und Staatsanwälte.
+- a. die Erste Staatsanwältin oder den Ersten Staatsanwalt;
+- b. einzeln die Leitenden Staatsanwältinnen und die Leitenden Staatsanwälte;
+- c. die Leitende Jugendanwältin oder den Leitenden Jugendanwalt.
 
-<sup>3</sup> Der Regierungsrat stellt die weiteren Staatsanwältinnen und Staatsanwälte an. Er kann für die Dauer der Behandlung einzelner Fälle eine ausserordentliche Staatsanwältin oder einen ausserordentlichen Staatsanwalt anstellen.
+<sup>2</sup> Der Regierungsrat stellt die weiteren Staatsanwältinnen und Staatsanwälte sowie die weiteren Jugendanwältinnen und Jugendanwälte an.
+
+<sup>3</sup> Der Regierungsrat kann für die Dauer der Behandlung einzelner Fälle ausserordentliche Staatsanwältinnen und Staatsanwälte sowie ausserordentliche Jugendanwältinnen und Jugendanwälte anstellen.
 
 <sup>4</sup> Die Staatsanwaltschaft stellt die weiteren Mitarbeitenden der Staatsanwaltschaft an.
 
 ### § 11 Voraussetzungen für Wahlen und Anstellungen <a id="art-11"></a>
 
-<sup>1</sup> Die Staatsanwältinnen und Staatsanwälte müssen über eine abgeschlossene rechtswissenschaftliche Ausbildung verfügen.
+<sup>1</sup> Staatsanwältinnen und Staatsanwälte sowie Jugendanwältinnen und Jugendanwälte müssen über eine abgeschlossene rechtswissenschaftliche Ausbildung verfügen.
 
 <sup>2</sup> In Ausnahmefällen kann bei gleichwertiger, fachbezogener Ausbildung oder bei langjähriger Tätigkeit in der Strafverfolgung vom Erfordernis der abgeschlossenen rechtswissenschaftlichen Ausbildung abgesehen werden.
 
@@ -537,8 +526,8 @@ Fundstelle: GS 37.0085
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8988)
-- [Anhang 2: Alte StPO](https://bl.clex.ch/api/annex_document_dictionaries/8989)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/29128)
+- [Anhang 2: Alte StPO](https://bl.clex.ch/api/annex_document_dictionaries/29129)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -573,3 +562,15 @@ Fundstelle: GS 37.0085
 | 06.06.2019 | 01.11.2019 | Anhang 1 | Inhalt geändert | GS 2019.055 |
 | 14.01.2021 | 01.01.2022 | § 13a | eingefügt | GS 2021.106 |
 | 14.01.2021 | 01.01.2022 | Anhang 1 | Inhalt geändert | GS 2021.106 |
+| 10.09.2026 | 01.01.2027 | § 3 | aufgehoben | 2026.062 |
+| 10.09.2026 | 01.01.2027 | § 4 Abs. 3 | geändert | 2026.062 |
+| 10.09.2026 | 01.01.2027 | § 5 Abs. 1 | geändert | 2026.062 |
+| 10.09.2026 | 01.01.2027 | § 7 Abs. 2 | geändert | 2026.062 |
+| 10.09.2026 | 01.01.2027 | § 7 Abs. 2, Bst. a. | geändert | 2026.062 |
+| 10.09.2026 | 01.01.2027 | § 7 Abs. 2, Bst. a<sup>bis</sup>. | eingefügt | 2026.062 |
+| 10.09.2026 | 01.01.2027 | § 7 Abs. 2, Bst. b. | geändert | 2026.062 |
+| 10.09.2026 | 01.01.2027 | § 7 Abs. 2, Bst. d. | geändert | 2026.062 |
+| 10.09.2026 | 01.01.2027 | § 8 | aufgehoben | 2026.062 |
+| 10.09.2026 | 01.01.2027 | § 9 | aufgehoben | 2026.062 |
+| 10.09.2026 | 01.01.2027 | § 10 | totalrevidiert | 2026.062 |
+| 10.09.2026 | 01.01.2027 | § 11 Abs. 1 | geändert | 2026.062 |
