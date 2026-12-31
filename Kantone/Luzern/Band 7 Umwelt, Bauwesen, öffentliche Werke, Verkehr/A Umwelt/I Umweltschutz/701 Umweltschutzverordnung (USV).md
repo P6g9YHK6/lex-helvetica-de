@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2025-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (USV)
 
-vom 15.12.1998 (Stand 01.01.2025)
+vom 15.12.1998 (Stand 01.01.2027)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -142,17 +142,9 @@ beschliesst:
 - c. erteilt die Zustimmung zu Umgehungsleitungen zum Schutz von Abgasreinigungsanlagen gemäss Artikel 16 LRV,
 - d. ist Meldestelle für die Verwendung oder Abgabe von Brennstoffen der Qualität B gemäss Artikel 23 und Anhang 5 LRV.
 
-#### § 15 Massnahmen bei Grossemittenten <a id="art-15"></a>
+#### § 15 … <a id="art-15"></a>
 
-<sup>1</sup> Grossemittenten nach § 14 EGUSG sind Betriebe mit Emissionen von über 5 Tonnen Stickoxiden oder flüchtigen organischen Verbindungen pro Jahr.
-
-<sup>2</sup> Bei Grossemittenten ist in der Regel mittels Sanierungskonzepten eine Reduktion des Schadstoffausstosses auf die Hälfte des LRV-konformen Zustands zu erreichen.
-
-#### § 16 Emissionsverbund <a id="art-16"></a>
-
-<sup>1</sup> Als Grundlage für die Berechnung der Emissionen eines Emissionsverbundes dient eine Emissionsbilanz, welche Emissionsmessungen und Emissionsberechnungen enthält.
-
-<sup>2</sup> Die beteiligten Betriebe reichen der Dienststelle Umwelt und Energie jährlich gemeinsam die Emissionsbilanz der im Verbund enthaltenen Anlagen ein.
+#### § 16 … <a id="art-16"></a>
 
 #### § 17 Lenkungsabgaben <a id="art-17"></a>
 
@@ -177,9 +169,11 @@ beschliesst:
 [^art_18-1]: SR [814.49](https://db.clex.ch/link/Bund/814.49/de)
 [^art_18-2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 18, 39 und 45 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 
-### § 19 Mehrjahrespläne für den Lärmschutz an Strassen <a id="art-19"></a>
+### § 19 Lärmschutz an Strassen <a id="art-19"></a>
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie erarbeitet die Mehrjahrespläne zuhanden des Regierungsrates.
+
+<sup>1<sup>bis</sup></sup> Die Dienststelle Umwelt und Energie prüft bei Kantonsstrassen den verfügten Stand der Strassenlärmsanierungen. Werden wesentliche Abweichungen oder Möglichkeiten für zusätzliche Massnahmen festgestellt, fordert sie die Dienststelle Verkehr und Infrastruktur auf, Sanierungsmassnahmen zu ergreifen. Sie nimmt zu diesem Zweck in Zusammenarbeit mit der Dienststelle eine Priorisierung der zu sanierenden Strassenabschnitte vor und berücksichtigt dabei die zur Verfügung stehenden finanziellen Mittel.
 
 <sup>2</sup> Über die Aufnahme von sanierungsbedürftigen Gemeindestrassen oder Abschnitten davon in die Mehrjahrespläne entscheidet der Regierungsrat.
 
@@ -281,54 +275,37 @@ beschliesst:
 
 <sup>4</sup> Lagerplätze für metallhaltige Abfallsperrgüter und Aufbereitungsanlagen des Altmetallhandels sind Abfallanlagen gleichgestellt.
 
-### 5.4 Sanierung von Deponien und anderen durch Abfälle belasteten Standorten
+### 5.4 Belastete Standorte
 
 #### § 29 Kataster <a id="art-29"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie führt einen Kataster über die Deponien und andere durch Abfälle belastete Standorte.
+<sup>1</sup> Die Dienststelle Umwelt und Energie führt einen Kataster über belastete Standorte.
 
-<sup>2</sup> Sie erteilt die Bewilligung für die Veräusserung oder die Teilung eines im Kataster eingetragenen Grundstücks.
+<sup>2</sup> Sie erteilt die Bewilligung für die Veräusserung oder die Teilung eines im Kataster eingetragenen Grundstücks. Sie kann im Grundbuch auf dem betroffenen Grundstück die Eintragung im Kataster anmerken lassen.
 
-#### § 30 Untersuchungen, Sanierungsbedarf <a id="art-30"></a>
+#### § 30 Untersuchung, Überwachung und Sanierung <a id="art-30"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie ordnet die Untersuchungen an und entscheidet über den Sanierungsbedarf.
+<sup>1</sup> Die Dienststelle Umwelt und Energie ordnet die Untersuchungen, Überwachungen und Sanierungen an.
 
-#### § 31 Sanierungsprojekt <a id="art-31"></a>
+#### § 31 … <a id="art-31"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie verlangt ein Sanierungsprojekt.
+#### § 31a … <a id="art-31a"></a>
 
-<sup>2</sup> Sie entscheidet über das Sanierungsprojekt und ordnet die Sanierung an.
-
-#### § 31a Sicherstellung der Kostendeckung <a id="art-31a"></a>
-
-<sup>1</sup> Die Dienststelle Umwelt und Energie kann vom Verursacher oder von der Verursacherin eine Sicherstellung für die Deckung seines oder ihres voraussichtlichen Anteils an den Kosten für Untersuchung, Überwachung und Sanierung gemäss Artikel 32d<sup>bis</sup> Absätze 1 und 2 USG verlangen.
-
-#### § 32 Beiträge an die Sanierungskosten <a id="art-32"></a>
-
-<sup>1</sup> Über die Beiträge an die Sanierungskosten entscheidet der Regierungsrat.
-
-<sup>2</sup> Das Gesuch um Kostenbeiträge ist bei der Dienststelle Umwelt und Energie einzureichen.
-
-<sup>3</sup> Der Bundesbeitrag wird vorgängig allfälliger Beitragsberechnungen abgezogen.
-
-<sup>4</sup> Die anrechenbaren Sanierungskosten werden nach Bundesrecht bestimmt.
-
-<sup>5</sup> Deponien und Standorte müssen zur Ablagerung von Siedlungsabfällen geschaffen und betrieben worden sein, damit Kantonsbeiträge gemäss § 32 Absatz 1c EGUSG geleistet werden können. Diese betragen maximal 20 Prozent der anrechenbaren Sanierungskosten.
+#### § 32 … <a id="art-32"></a>
 
 #### § 32a Ausfallkosten <a id="art-32a"></a>
 
-<sup>1</sup> Die Sonderabgabe zur Finanzierung der Ausfallkosten sowie der Kosten, welche die Gemeinden als Verursacherinnen zu tragen haben, beträgt pro abgabepflichtige Person 12 Franken. Sie wird von den Gemeinden jährlich mit der Steuerrechnung (Schlussrechnung) erhoben. Die in Rechnung gestellten Sonderabgaben werden den Gemeinden in den Steuerabrechnungen gutgeschrieben.
+<sup>1</sup> Die Dienststelle Umwelt und Energie schätzt alle zwei Jahre die Kosten für den weiteren Altlastenvollzug für vier Folgejahre und den daraus erforderlichen Finanzierungsbedarf. Sind weitere Einzahlungen des Kantons und der Gemeinden auf das Bilanzkonto Altlasten erforderlich, legt der Regierungsrat die Höhe der Einzahlungen des Kantons und pro Gemeinde fest. Die Höhe der Einzahlung einer Gemeinde bemisst sich nach Massgabe der Bevölkerungszahl pro Gemeinde per Ende des Vorjahres.
 
-<sup>2</sup> Abgabepflichtig sind die unbeschränkt steuerpflichtigen natürlichen und juristischen Personen. Als abgabepflichtige natürliche Personen gelten Personen, die eine Personalsteuer nach § 230 des Steuergesetzes (StG) vom 22. November 1999[^art_32a-1] zu entrichten haben. Bei Ehegatten und eingetragenen Partnern ist die Sonderabgabe von beiden Partnern zu entrichten. Von der Abgabepflicht ausgenommen sind:
+<sup>2</sup> …
 
-- a. quellensteuerpflichtige Personen nach den §§ 101 ff. StG,
-- b. Vereine, Stiftungen und die übrigen juristischen Personen nach § 63 Absatz 1b StG.
+<sup>3</sup> Die Dienststelle Umwelt und Energie stellt den Gemeinden jährlich ihren jeweiligen Betrag in Rechnung und schreibt die Einnahmen dem Bilanzkonto Altlasten gut.
 
-<sup>3</sup> Die Dienststelle Finanzen stellt den Gemeinden jeweils zu Beginn eines Jahres 11 Franken pro abgabepflichtige Person in ihrer Gemeinde gemäss dem von der Dienststelle Steuern gemeldeten Registerbestand per Ende des Vorjahres in Rechnung und leitet die Einnahmen auf ein dafür eingerichtetes Konto weiter, das vom Kanton treuhänderisch verwaltet wird. 1 Franken der Sonderabgabe gemäss Absatz 1 verbleibt den Gemeinden zur Deckung ihres Aufwandes für die Erhebung der Sonderabgabe und zur Deckung der Abschreibungen.
+<sup>4</sup> Die Auszahlung an die Gemeinde zur Finanzierung der Ausfallkosten sowie der Kosten, die sie als Verursacherin zu tragen hat, erfolgt im Rahmen der vorhandenen dafür reservierten Mittel gestützt auf eine Verfügung über die Kostenverteilung der zuständigen Stelle des Kantons. Sofern nicht genügend reservierte Mittel vorhanden sind, erfolgt später eine Nachzahlung des noch offenen Betrags.
 
-<sup>4</sup> Die Auszahlung an die Gemeinde zur Finanzierung der Ausfallkosten sowie der Kosten, welche sie als Verursacherin zu tragen hat, erfolgt im Rahmen der vorhandenen dafür reservierten Mittel gestützt auf einen Kostentragungsentscheid der zuständigen Stelle des Kantons. Sofern nicht genügend reservierte Mittel für die Rückerstattung an die Gemeinde vorhanden sind, erfolgt später eine Nachzahlung des noch offenen Betrags.
+<sup>5</sup> Falls einer Gemeinde für Untersuchungen, Überwachungen und Sanierungen Kosten von über 2 Millionen Franken entstehen, kann ihr die Dienststelle Umwelt und Energie auf Gesuch hin die Vorfinanzierung dieser Kosten aus den Mitteln des Bilanzkontos Altlasten gewähren.
 
-[^art_32a-1]: SRL Nr. [620](https://srl.lu.ch/data/620/de)
+<sup>6</sup> Der Regierungsrat entscheidet über die Auflösung des Bilanzkontos Altlasten. Er verteilt allfällige noch vorhandene Mittel nach der Bevölkerungszahl zurück an die Gemeinden.
 
 ## 6 Bodenschutz
 
@@ -502,7 +479,7 @@ G 1998 553
 
 ## Anhänge
 
-- [Anhang 1: Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren](https://srl.lu.ch/api/annex_document_dictionaries/4806)
+- [Anhang 1: Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren](https://srl.lu.ch/api/annex_document_dictionaries/7304)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -558,3 +535,21 @@ G 1998 553
 | 15.10.2024 | 01.01.2025 | Ingress | geändert | G 2024-062 |
 | 15.10.2024 | 01.01.2025 | Titel 4 | geändert | G 2024-062 |
 | 15.10.2024 | 01.01.2025 | § 19b | eingefügt | G 2024-062 |
+| 17.11.2026 | 01.01.2027 | § 15 | aufgehoben | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 16 | aufgehoben | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 19 | Titel geändert | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 19 Abs. 1<sup>bis</sup> | eingefügt | 2026-079 |
+| 17.11.2026 | 01.01.2027 | Titel 5.4 | geändert | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 29 Abs. 1 | geändert | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 29 Abs. 2 | geändert | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 30 | Titel geändert | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 30 Abs. 1 | geändert | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 31 | aufgehoben | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 31a | aufgehoben | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 32 | aufgehoben | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 32a Abs. 1 | geändert | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 32a Abs. 2 | aufgehoben | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 32a Abs. 3 | geändert | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 32a Abs. 4 | geändert | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 32a Abs. 5 | eingefügt | 2026-079 |
+| 17.11.2026 | 01.01.2027 | § 32a Abs. 6 | eingefügt | 2026-079 |
