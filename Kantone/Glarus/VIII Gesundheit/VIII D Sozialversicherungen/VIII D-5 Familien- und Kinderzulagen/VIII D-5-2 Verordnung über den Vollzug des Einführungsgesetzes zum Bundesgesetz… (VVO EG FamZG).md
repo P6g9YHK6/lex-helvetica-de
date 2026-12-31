@@ -4,7 +4,7 @@ nr: "VIII D/5/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Familienzulagen"
 short: "VVO EG FamZG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.5.2"
-version_date: "2017-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2008-11-11"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VVO EG FamZG)
 
-Vom 11.11.2008 (Stand 01.01.2017)
+Vom 11.11.2008 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -72,7 +72,7 @@ verordnet:
 
 ## Art. 8 Abrechnung über die Nichterwerbstätigenzulagen <a id="art-8"></a>
 
-<sup>1</sup> Die Familienausgleichskassen rechnen bis 31. Januar des nachfolgenden Jahres die Familienzulagen für Nichterwerbstätige mit der Staatskasse des Kantons Glarus ab.
+<sup>1</sup> Die Familienausgleichskassen rechnen bis 31. Januar des nachfolgenden Jahres die Familienzulagen für Nichterwerbstätige mit dem Kanton Glarus ab.
 
 ## Art. 9 Meldepflicht <a id="art-9"></a>
 
@@ -139,3 +139,4 @@ SBE XI/1 46
 | 22.04.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 12 Abs. 1 | geändert | SBE 2014 26 |
 | 22.11.2016 | 01.01.2017 | Art. 11a | eingefügt | SBE 2016 28 |
+| 01.12.2026 | 01.01.2027 | Art. 8 Abs. 1 | geändert | SBE 2026 64 |

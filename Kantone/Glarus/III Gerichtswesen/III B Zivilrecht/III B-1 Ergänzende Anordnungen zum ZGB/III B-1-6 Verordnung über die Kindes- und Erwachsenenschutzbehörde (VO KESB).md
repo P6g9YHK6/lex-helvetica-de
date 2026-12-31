@@ -4,7 +4,7 @@ nr: "III B/1/6"
 title: "Verordnung über die Kindes- und Erwachsenenschutzbehörde"
 short: "VO KESB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.6"
-version_date: "2024-09-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2012-11-20"
 in_force_since: "2013-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VO KESB)
 
-Vom 20.11.2012 (Stand 01.09.2024)
+Vom 20.11.2012 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -167,7 +167,7 @@ verordnet:
 
 <sup>3</sup> Liegt das Vermögen unter 20 000 Franken und fehlen unterstützungspflichtige Dritte, trägt der Staat diese Kosten. Dies gilt nicht bei Schlussberichten und Schlussrechnungen infolge Todes des Verbeiständeten.
 
-<sup>3a</sup> Ist lediglich illiquides Vermögen vorhanden, kann die KESB die Bevorschussung dieser Kosten durch die Staatskasse anordnen und ihre Forderung pfandrechtlich sichern.
+<sup>3a</sup> Ist lediglich illiquides Vermögen vorhanden, kann die KESB die Bevorschussung dieser Kosten durch den Kanton anordnen und ihre Forderung pfandrechtlich sichern.
 
 <sup>3b</sup> Übersteigt das liquide Vermögen 20 000 Franken oder endet die Massnahme infolge Todes, wird die bevorschusste Summe zurückgefordert. Die Forderung verjährt nach zehn Jahren seit der Rechtskraft des Entscheides.
 
@@ -334,3 +334,4 @@ SBE XII/5
 | 13.08.2024 | 01.09.2024 | Art. 14 Abs. 5 | geändert | SBE 2024 19 |
 | 13.08.2024 | 01.09.2024 | Art. 17 Abs. 2a | eingefügt | SBE 2024 19 |
 | 13.08.2024 | 01.09.2024 | Art. 21 | eingefügt | SBE 2024 19 |
+| 01.12.2026 | 01.01.2027 | Art. 14 Abs. 3a | geändert | SBE 2026 64 |

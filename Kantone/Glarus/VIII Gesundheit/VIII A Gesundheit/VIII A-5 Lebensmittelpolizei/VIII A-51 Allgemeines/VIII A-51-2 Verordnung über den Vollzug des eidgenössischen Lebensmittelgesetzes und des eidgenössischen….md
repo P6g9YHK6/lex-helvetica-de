@@ -4,7 +4,7 @@ nr: "VIII A/51/2"
 title: "Verordnung über den Vollzug des eidgenössischen Lebensmittelgesetzes und des eidgenössischen Chemikaliengesetzes"
 short: "Lebensmittel- und Chemikalienvollzugsverordnung, LCVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.51.2"
-version_date: "2018-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2017-12-19"
 in_force_since: "2018-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Lebensmittel- und Chemikalienvollzugsverordnung, LCVV)
 
-Vom 19.12.2017 (Stand 01.01.2018)
+Vom 19.12.2017 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -67,9 +67,9 @@ erlässt:
 
 <sup>2</sup> Er oder sie vollzieht das Bundesrecht im Bereich der Primärproduktion von Lebensmitteln tierischer Herkunft und der Schlachtung.
 
-### Art. 6 Amt für Lebensmittelsicherheit und Tiergesundheit Graubünden <a id="art-6"></a>
+### Art. 6 Veterinär- und Lebensmittelamt Graubünden <a id="art-6"></a>
 
-<sup>1</sup> Das Amt für Lebensmittelsicherheit und Tiergesundheit Graubünden vollzieht das Lebensmittel- und Chemikalienrecht gemäss den Vorgaben des Kantonschemikers oder der Kantonschemikerin bzw. des Kantonstierarztes oder der Kantonstierärztin.
+<sup>1</sup> Das Veterinär- und Lebensmittelamt Graubünden vollzieht das Lebensmittel- und Chemikalienrecht gemäss den Vorgaben des Kantonschemikers oder der Kantonschemikerin bzw. des Kantonstierarztes oder der Kantonstierärztin.
 
 <sup>2</sup> Es beschäftigt die notwendige Anzahl:
 
@@ -141,3 +141,5 @@ SBE 2017 35
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 19.12.2017 | 01.01.2018 | Erlass | Erstfassung | SBE 2017 35 |
+| 01.12.2026 | 01.01.2027 | Art. 6 | Sachüberschrift geänd. | SBE 2026 64 |
+| 01.12.2026 | 01.01.2027 | Art. 6 Abs. 1 | geändert | SBE 2026 64 |
