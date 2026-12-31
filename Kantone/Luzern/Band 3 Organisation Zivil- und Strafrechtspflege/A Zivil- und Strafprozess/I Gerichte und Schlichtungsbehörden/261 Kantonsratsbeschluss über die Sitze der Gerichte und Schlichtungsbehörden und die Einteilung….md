@@ -3,7 +3,7 @@ canton: "LU"
 nr: "261"
 title: "Kantonsratsbeschluss über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke"
 link: "https://srl.lu.ch/app/de/texts_of_law/261"
-version_date: "2025-01-01"
+version_date: "2027-01-01"
 type: "Anderes"
 adopted: "2010-05-10"
 in_force_since: "2011-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonsratsbeschluss über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke
 
-vom 10.05.2010 (Stand 01.01.2025)
+vom 10.05.2010 (Stand 01.01.2027)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>1</sup> Das Bezirksgericht Kriens hat seinen Sitz in Kriens.
 
-<sup>2</sup> Der Gerichtsbezirk Kriens umfasst die Gemeinden Adligenswil, Greppen, Horw, Kriens, Malters, Meggen, Meierskappel, Schwarzenberg, Udligenswil, Vitznau und Weggis.
+<sup>2</sup> Der Gerichtsbezirk Kriens umfasst die Gemeinden Adligenswil, Horw, Kriens, Malters, Meggen, Meierskappel, Schwarzenberg, Udligenswil, Vitznau und Weggis.
 
 ### § 4 Bezirksgericht Hochdorf <a id="art-4"></a>
 
