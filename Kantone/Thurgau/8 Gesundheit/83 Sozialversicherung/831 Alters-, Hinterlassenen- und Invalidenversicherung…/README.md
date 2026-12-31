@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.1](831.1%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%E2%80%A6%20%28EG%20AHVG-IVG%29.md) | Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung | EG AHVG/IVG | 2004-01-01 | 2026-05-01 |
+| [831.1](831.1%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%E2%80%A6%20%28EG%20AHVG-IVG%29.md) | Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung | EG AHVG/IVG | 2004-01-01 | 2027-01-01 |
 | [831.2](831.2%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%E2%80%A6%20%28EG%20AHVG-IVG%29.md) | Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung | EG AHVG/IVG | 2026-05-01 | 2026-05-01 |
 | [831.3](831.3%20Gesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung.md) | Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung |  | 2005-01-01 | 2008-01-01 |
 | [831.31](831.31%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen%E2%80%A6%20%28TG%20ELV%29.md) | Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung | TG ELV | 2008-01-01 | 2026-01-01 ([TG 45/2025](https://www.rechtsbuch.tg.ch/api/de/change_documents/file_dictionaries/82/pdf_file)) |
