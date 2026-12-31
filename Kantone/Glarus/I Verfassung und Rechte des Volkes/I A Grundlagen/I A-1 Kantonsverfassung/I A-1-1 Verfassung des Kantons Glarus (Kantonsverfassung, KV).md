@@ -4,7 +4,7 @@ nr: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 short: "Kantonsverfassung, KV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-A.1.1"
-version_date: "2026-01-01"
+version_date: "2027-01-01"
 type: "Verfassung"
 adopted: "1988-05-01"
 in_force_since: "2003-07-01"
@@ -13,7 +13,9 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Glarus
 
-Vom 01.05.1988 (Stand 01.01.2026)
+(Kantonsverfassung, KV)
+
+Vom 01.05.1988 (Stand 01.01.2027)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
 
@@ -506,7 +508,10 @@ Verfassung:
 
 <sup>4</sup> …
 
-<sup>5</sup> Der Kanton kann Massnahmen zur Erleichterung der Teilnahme treffen.
+<sup>5</sup> Der Kanton kann Massnahmen treffen:
+
+- a. zur Erleichterung der Teilnahme;
+- b. zur Wahrung der Sicherheit.
 
 #### Art. 64 Leitung und Eröffnung <a id="art-64"></a>
 
@@ -559,7 +564,8 @@ Verfassung:
 - b. Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck von mehr als 1 Million Franken und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck von mehr als 200 000 Franken im Jahr;
 - c. den freien Erwerb von Grundstücken als Anlage oder zur Vorsorge im Betrag von mehr als 5 Millionen Franken;
 - d. weitere durch den Landrat vorgelegte Beschlüsse;
-- e. die Festsetzung des Steuerfusses.
+- e. die Festsetzung des Steuerfusses;
+- f. die Aufrechterhaltung oder Aufhebung eines Notstandes in den vom Gesetz vorgeschriebenen Fällen.
 
 <sup>3</sup> Die Landsgemeinde kann ihre Befugnisse dem Landrat oder dem Regierungsrat übertragen, sofern die Ermächtigung auf ein bestimmtes Gebiet beschränkt und nach Zweck und Umfang näher umschrieben wird.
 
@@ -637,15 +643,17 @@ Verfassung:
 
 <sup>2</sup> Strengere gesetzliche Vorschriften bleiben vorbehalten.
 
+<sup>3</sup> Das Gesetz kann Ausnahmen für den Regierungsrat sowie für den Fall eines Notstandes vorsehen.
+
 ### Art. 80 Information der Öffentlichkeit <a id="art-80"></a>
 
 <sup>1</sup> Die Behörden informieren die Stimmberechtigten fristgerecht über Abstimmungsvorlagen, laufend über Sachgeschäfte und frühzeitig über wichtige Probleme und Vorhaben.
 
-### Art. 81 Notrecht <a id="art-81"></a>
+### Art. 81 Notstand <a id="art-81"></a>
 
-<sup>1</sup> Zum Schutz der Bevölkerung bei Versorgungsstörungen oder schweren Mangellagen, denen die Wirtschaft nicht selber begegnen kann, bei Katastrophen oder kriegerischen Ereignissen können dem Landrat und dem Regierungsrat durch Gesetz für beschränkte Zeit Befugnisse eingeräumt werden, die von den Vorschriften dieser Verfassung abweichen.
+<sup>1</sup> Zum Schutz der Bevölkerung bei Krisensituationen wie Katastrophen oder Notlagen können dem Regierungsrat durch Gesetz für beschränkte Zeit Befugnisse eingeräumt werden, die von den Vorschriften dieser Verfassung abweichen.
 
-<sup>2</sup> Sobald es die Umstände zulassen, erstattet der Regierungsrat dem Landrat und dieser der Landsgemeinde Bericht über die getroffenen Massnahmen.
+<sup>2</sup> Sobald es die Umstände zulassen, erstattet der Regierungsrat dem Landrat Bericht über die getroffenen Massnahmen.
 
 ## 5. Kantonale Behörden
 
@@ -715,8 +723,8 @@ Verfassung:
 - b. den Erlass von Verordnungen aufgrund von Ermächtigungen der Verfassung;
 - c. den Erlass von Verordnungen aufgrund von Ermächtigungen der Landsgemeinde;
 - d. den Erlass von Einführungsbestimmungen zu Bundesrecht und von Ausführungsbestimmungen zu interkantonalem Recht, soweit diese keinen Gegenstand der Gesetzgebung betreffen;
-- e. die Genehmigung oder die Kündigung interkantonaler Vereinbarungen und anderer Verträge, soweit nicht die Landsgemeinde oder der Regierungsrat zuständig ist;
-- f. eine Rechtsetzung in dringlichen Fällen anstelle der Landsgemeinde; solche Erlasse gelten bis zur nächsten ordentlichen Landsgemeinde.
+- e. die Genehmigung oder die Kündigung interkantonaler Vereinbarungen und anderer Verträge, soweit nicht die Landsgemeinde oder der Regierungsrat zuständig ist.
+- f. …
 
 #### Art. 90 Finanzbefugnisse <a id="art-90"></a>
 
@@ -738,9 +746,16 @@ Verfassung:
 - e. die Erteilung von Konzessionen, soweit das Gesetz nichts anderes vorsieht;
 - f. die Festlegung der Besoldungen und Taggelder sowie der Leistungen der Sozialversicherungen für die Behördenmitglieder und Angestellten des Kantons sowie für die Lehrpersonen des Kantons und der Gemeinden;
 - g. der Entscheid von Kompetenzstreitigkeiten zwischen dem Regierungsrat und den Gerichten;
-- h. das Recht der Begnadigung in den durch Gesetz vorgesehenen Fällen;
-- i. die Anordnung kantonaler Truppenaufgebote, wenn die öffentliche Ordnung im Kanton gestört ist oder Gefahr von aussen droht;
-- k. …
+- h. das Recht der Begnadigung in den durch Gesetz vorgesehenen Fällen.
+- i.–k. …
+
+#### Art. 91a Befugnisse in dringlichen Fällen <a id="art-91a"></a>
+
+<sup>1</sup> Der Landrat ist in dringlichen Fällen anstelle der Landsgemeinde zuständig für die Rechtsetzung sowie für Wahlen und Sachentscheide (Art. 68 und 69).
+
+<sup>2</sup> Als dringlich gilt die Umsetzung höherrangigen Rechts, sofern diese nicht innert Frist durch die ordentliche Landsgemeinde erfolgen kann.
+
+<sup>3</sup> Die nächstfolgende Landsgemeinde entscheidet über die weitere Geltung solcher Beschlüsse, wobei ihr das Recht auf Abänderungen unbenommen ist.
 
 #### Art. 92 Mitwirkung im Bund <a id="art-92"></a>
 
@@ -800,8 +815,8 @@ Verfassung:
 
 - a. den Entwurf von Erlassen und Beschlüssen zuhanden des Landrates und der Landsgemeinde und die Durchführung von Vernehmlassungen hiezu;
 - b. den Erlass von Vollzugs- und Verwaltungsverordnungen sowie von Verordnungen aufgrund von Ermächtigungen der Landsgemeinde oder des Landrates;
-- c. den Abschluss, die Änderung oder die Kündigung interkantonaler Vereinbarungen und anderer Verträge, soweit nicht der Landrat oder die Landsgemeinde zuständig ist;
-- d. Verordnungen und Verfügungen in Notlagen und andern Fällen zeitlicher Dringlichkeiten, insbesondere zur raschen Einführung von Bundesrecht; diese Erlasse sind sobald als möglich dem Landrat oder der nächsten Landsgemeinde vorzulegen.
+- c. den Abschluss, die Änderung oder die Kündigung interkantonaler Vereinbarungen und anderer Verträge, soweit nicht der Landrat oder die Landsgemeinde zuständig ist.
+- d. …
 
 ##### Art. 100 Finanzbefugnisse <a id="art-100"></a>
 
@@ -825,6 +840,12 @@ Verfassung:
 - f. zu Vorlagen der Bundesbehörden Stellung zu nehmen, soweit im Einzelfall die Kompetenz nicht dem Landrat übertragen ist;
 - g. im Namen des Kantons Beschwerden und Klagen zu erheben;
 - h. über Begnadigungsgesuche zu entscheiden, soweit nicht der Landrat zuständig ist.
+
+##### Art. 101a Befugnisse in dringlichen Fällen <a id="art-101a"></a>
+
+<sup>1</sup> Der Regierungsrat ist in dringlichen Fällen anstelle des Landrates zuständig für die Rechtsetzung sowie für Wahlen und Sachentscheide (Art. 88–92).
+
+<sup>2</sup> Diese Beschlüsse sind sobald als möglich dem Landrat vorzulegen, welcher darauf einzutreten hat. Sofern erforderlich, sind die Beschlüsse der nächstfolgenden Landsgemeinde vorzulegen. Der Landrat oder die Landsgemeinde entscheidet über deren weitere Geltung, wobei das Recht auf Abänderungen unbenommen ist.
 
 #### 5.2.2. Kantonale Verwaltung
 
@@ -1026,6 +1047,8 @@ Verfassung:
 
 <sup>1</sup> Die Stimmberechtigten üben das Stimmrecht an der Gemeindeversammlung aus; diese tritt gemäss Gesetz und Gemeindeordnung zusammen.
 
+<sup>1a</sup> Die Vorsteherschaft kann Massnahmen zur Wahrung der Sicherheit an der Gemeindeversammlung treffen.
+
 <sup>2</sup> Eine ausserordentliche Gemeindeversammlung findet statt, wenn die Vorsteherschaft oder das Gemeindeparlament es beschliesst, wenn es von der im Gesetz bezeichneten Anzahl Stimmberechtigten unter Angabe der zu behandelnden Geschäfte verlangt wird oder wenn der Regierungsrat eine solche anordnet.
 
 <sup>3</sup> Gesetz oder Gemeindeordnung können die Urnenwahl oder Urnenabstimmung vorsehen bzw. ausschliessen. Die Gemeindeversammlung kann ausnahmsweise auch in andern Fällen die Urnenwahl beschliessen.
@@ -1071,6 +1094,8 @@ Verfassung:
 - a. der Beschluss mit einer absoluten Mehrheit des Gemeindeparlaments oder Einstimmigkeit der Vorsteherschaft gefasst wurde;
 - b. der Beschluss öffentlich kundgemacht wird;
 - c. nicht die vom Gesetz bezeichnete Anzahl Stimmberechtigte innert Frist verlangt, dass der Beschluss als Antrag den Stimmberechtigten vorgelegt wird.
+
+<sup>2</sup> Ist eine Gemeindeversammlung innert nützlicher Frist nicht möglich, so kann die Vorsteherschaft eine ausserordentliche Urnenabstimmung durchführen. Die Gemeindeordnung regelt die Einzelheiten.
 
 #### Art. 133 Fakultatives Referendum <a id="art-133"></a>
 
@@ -1511,3 +1536,23 @@ SBE III/5 372
 | 04.05.2025 | 01.01.2026 | Art. 133 Abs. 2 | geändert | SBE 2025 29 |
 | 04.05.2025 | 01.01.2026 | Art. 133 Abs. 3 | aufgehoben | SBE 2025 29 |
 | 21.10.2025 | 21.10.2025 | Art. 90 Abs. 1, d. | aufgehoben | SBE 2025 37 |
+| 03.05.2026 | 01.01.2027 | Erlasstitel | geändert | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 63 Abs. 5 | geändert | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 63 Abs. 5, a. | eingefügt | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 63 Abs. 5, b. | eingefügt | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 69 Abs. 2, e. | geändert | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 69 Abs. 2, f. | eingefügt | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 79 Abs. 3 | eingefügt | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 81 | Sachüberschrift geänd. | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 81 Abs. 1 | geändert | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 81 Abs. 2 | geändert | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 89 Abs. 1, e. | geändert | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 89 Abs. 1, f. | aufgehoben | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 91 Abs. 1, h. | geändert | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 91 Abs. 1, i. | aufgehoben | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 91a | eingefügt | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 99 Abs. 1, c. | geändert | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 99 Abs. 1, d. | aufgehoben | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 101a | eingefügt | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 130 Abs. 1a | eingefügt | SBE 2026 54 |
+| 03.05.2026 | 01.01.2027 | Art. 132 Abs. 2 | eingefügt | SBE 2026 54 |
