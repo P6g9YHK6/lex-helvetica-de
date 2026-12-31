@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [950](950%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Messwesen.md) | Verordnung zum Bundesgesetz über das Messwesen |  | 2004-07-01 | 2026-01-01 ([LU 2025-084](https://srl.lu.ch/api/de/change_documents/file_dictionaries/3008/pdf_file)) |
+| [950](950%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Messwesen.md) | Verordnung zum Bundesgesetz über das Messwesen |  | 2004-07-01 | 2027-01-01 ([LU 2026-071](https://srl.lu.ch/api/de/change_documents/file_dictionaries/3151/pdf_file)) |

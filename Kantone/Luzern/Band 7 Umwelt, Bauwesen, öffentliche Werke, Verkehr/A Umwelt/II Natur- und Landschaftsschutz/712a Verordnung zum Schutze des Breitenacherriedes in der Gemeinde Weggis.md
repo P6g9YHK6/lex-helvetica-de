@@ -1,18 +1,18 @@
 ---
 canton: "LU"
 nr: "712a"
-title: "Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen"
+title: "Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Weggis"
 link: "https://srl.lu.ch/app/de/texts_of_law/712a"
-version_date: "2014-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "1974-12-16"
 in_force_since: "2004-04-01"
 source_format: "lexwork"
 ---
 
-# Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen
+# Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Weggis
 
-vom 16.12.1974 (Stand 01.01.2014)
+vom 16.12.1974 (Stand 01.01.2027)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>2</sup> Das geschützte Gebiet ist auf einem Plan 1:2000 eingezeichnet, welcher Bestandteil dieser Verordnung ist.
 
-<sup>3</sup> Der Plan liegt in der Gemeinde Greppen und in der Dienststelle Landwirtschaft und Wald[^art_2-1] zur Einsicht auf.
+<sup>3</sup> Der Plan liegt in der Gemeinde Weggis und in der Dienststelle Landwirtschaft und Wald[^art_2-1] zur Einsicht auf.
 
 [^art_2-1]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 2, 7 und 10 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
 
@@ -131,3 +131,5 @@ V XVIII 960
 | 23.03.2004 | 01.04.2004 | § 11 | geändert | G 2004 176 |
 | 12.12.2006 | 01.01.2007 | § 11 Abs. 1 | geändert | G 2006 451 |
 | 11.12.2007 | 01.01.2008 | § 2 Abs. 3 | geändert | G 2007 445 |
+| 27.10.2026 | 01.01.2027 | Erlasstitel | geändert | 2026-071 |
+| 27.10.2026 | 01.01.2027 | § 2 Abs. 3 | geändert | 2026-071 |
