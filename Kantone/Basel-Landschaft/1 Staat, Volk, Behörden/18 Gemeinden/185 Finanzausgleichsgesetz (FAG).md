@@ -4,7 +4,7 @@ nr: "185"
 title: "Finanzausgleichsgesetz"
 short: "FAG"
 link: "https://bl.clex.ch/app/de/texts_of_law/185"
-version_date: "2023-09-12"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "2009-06-25"
 in_force_since: "2003-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FAG)
 
-Vom 25.06.2009 (Stand 12.09.2023)
+Vom 25.06.2009 (Stand 01.01.2027)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -59,11 +59,13 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Der fiktive Einkommenssteuerfuss ist die Summe der Einkommenssteuererträge der Einwohnergemeinden geteilt durch die Summe ihrer auf 100 % hochgerechneten Einkommenssteuererträge.
 
-<sup>2</sup> Der fiktive Vermögenssteuerfuss sowie die fiktiven Ertrags- und Kapitalsteuersätze sind analog zum fiktiven Einkommenssteuerfuss definiert.
+<sup>2</sup> Der fiktive Vermögenssteuerfuss sowie die fiktiven Ertrags- und Kapitalsteuerfüsse sind analog zum fiktiven Einkommenssteuerfuss definiert.
 
-<sup>3</sup> Die Steuerkraft einer Einwohnergemeinde ist die Summe ihrer mit den fiktiven Steuerfüssen und -sätzen umgerechneten Steuererträge geteilt durch ihre Einwohnerzahl.
+<sup>3</sup> Die Steuerkraft einer Einwohnergemeinde ist die Summe ihrer mit den fiktiven Steuerfüssen umgerechneten Steuererträge zuzüglich des Anteils an der Ergänzungssteuer gemäss § 209 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz)[^art_4-1] geteilt durch ihre Einwohnerzahl.
 
 <sup>4</sup> …
+
+[^art_4-1]: [SGS 331](https://db.clex.ch/link/Bund/SGS%20331/de)
 
 ### § 5 Horizontaler Ausgleich <a id="art-5"></a>
 
@@ -75,15 +77,15 @@ beschliesst:[^preamble-2]
 
 ### § 6 Gebergemeinden <a id="art-6"></a>
 
-<sup>1</sup> Die Gebergemeinden leisten als Beitrag 15 % ihrer Steuerkraft (kurz: Abschöpfungssatz) multipliziert mit ihrer Einwohnerzahl. Vorbehalten bleibt Abs. 2.
+<sup>1</sup> Eine Gebergemeinde leistet als Beitrag 47 % der Differenz zwischen ihrer Steuerkraft und dem Ausgleichsniveau, multipliziert mit ihrer Einwohnerzahl. Vorbehalten bleibt Abs. 2.
 
-<sup>2</sup> Ist der Abschöpfungssatz grösser als 60 % der Differenz zwischen ihrer Steuerkraft und dem Ausgleichsniveau, leistet die Gebergemeinde als Beitrag 60 % dieser Differenz multipliziert mit ihrer Einwohnerzahl.
+<sup>2</sup> Eine Gebergemeinde leistet als Beitrag maximal 15 % ihrer Steuerkraft, multipliziert mit ihrer Einwohnerzahl.
 
 <sup>3</sup> …
 
 ### § 6a Empfängergemeinden <a id="art-6a"></a>
 
-<sup>1</sup> Die Empfängergemeinden erhalten die Differenz zwischen ihrer Steuerkraft und dem Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl.
+<sup>1</sup> Eine Empfängergemeinde erhält die Differenz zwischen ihrer Steuerkraft und dem Ausgleichsniveau, multipliziert mit ihrer Einwohnerzahl.
 
 <sup>2</sup> …
 
@@ -163,12 +165,16 @@ beschliesst:[^preamble-2]
 
 ### § 14 Gesamtbetrag, Berechnung <a id="art-14"></a>
 
-<sup>1</sup> Als Beiträge gemäss den §§ 11–13 werden insgesamt CHF 22,68 Mio. ausgeschüttet.
+<sup>1</sup> Als Beiträge gemäss den §§ 11–13 werden insgesamt CHF 25,74 Mio. ausgeschüttet.
 
 <sup>2</sup> Der Regierungsrat legt in der Verordnung für die §§ 11–13 fest:
 
-- a. die Aufteilung der CHF 22,68 Mio. auf die einzelnen Lastenabgeltungen unter Berücksichtigung der Empfehlungen der Konsultativkommission;
+- a. die Aufteilung der Beträge gemäss Abs. 1 auf die einzelnen Lastenabgeltungen unter Berücksichtigung der Empfehlungen der Konsultativkommission;
 - b. die Berechnungsgrundlagen und Berechnungsweisen der Lastenabgeltungen.
+
+### § 14a Regelmässiger Nachvollzug der Kostenentwicklung <a id="art-14a"></a>
+
+<sup>1</sup> Der Regierungsrat beschliesst jeweils nach 4 Jahren auf Empfehlung der Konsultativkommission Aufgaben- und Finanzausgleich den Nachvollzug der Kostenentwicklung bei der Lastenabgeltung.
 
 ### § 15 … <a id="art-15"></a>
 
@@ -198,16 +204,16 @@ beschliesst:[^preamble-2]
 
 ### § 15b Leistung des Kantons, Primarschule <a id="art-15b"></a>
 
-<sup>1</sup> Zur Kompensation der Aufgabenverschiebung «6. Primarschuljahr» leistet der Kanton den Einwohnergemeinden:
+<sup>1</sup> Zur Kompensation der Aufgabenverschiebung «6. Primarschuljahr» leistet der Kanton den Einwohnergemeinden jährlich CHF 39,70 Mio.
 
-- a. im Jahr 2015 CHF 14'537'500.–,
-- b. in den folgenden Jahren jährlich CHF 34'890'000.–.
+- a. …
+- b. …
 
 <sup>2</sup> Der Anteil einer Einwohnergemeinde richtet sich nach deren Anzahl Primarschülerinnen und -schüler.
 
 ### § 15c Leistungen des Kantons, Ergänzungsleistungen <a id="art-15c"></a>
 
-<sup>1</sup> Zur Kompensation der Aufgabenverschiebung «EL-AHV/EL-IV» leistet der Kanton den Einwohnergemeinden jährlich CHF 14,3 Mio.
+<sup>1</sup> Zur Kompensation der Aufgabenverschiebung «EL-AHV/EL-IV» leistet der Kanton den Einwohnergemeinden jährlich CHF 16,23 Mio.
 
 <sup>1<sup>bis</sup></sup> Zur Kompensation der EL-Entlastung des Kantons durch die kommunale Pflegefinanzierung in den Jahren 2011-2015 erstattet der Kanton den Einwohnergemeinden bis Ende des Jahres 2020 insgesamt CHF 45 Mio. An diesen Betrag wird die Zahlung von CHF 15 Mio. gemäss Beschluss des Landrats vom 28. Januar 2016 angerechnet.
 
@@ -218,6 +224,10 @@ beschliesst:[^preamble-2]
 <sup>1</sup> Zur anteilmässigen Kompensation der durch Kanton und Bund vorgeleisteten Ausfallentschädigung Kinderbetreuung Covid-19 leisten die Einwohnergemeinden dem Kanton im Jahr 2020 einmalig CHF 1'604'192.–.
 
 <sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
+
+### § 15e Regelmässiger Nachvollzug der Kostenentwicklung <a id="art-15e"></a>
+
+<sup>1</sup> Der Regierungsrat beschliesst jeweils nach 4 Jahren auf Empfehlung der Konsultativkommission Aufgaben- und Finanzausgleich den Nachvollzug der Kostenentwicklung bei den Kompensationen.
 
 ## 5 Schlussbestimmungen
 
@@ -290,7 +300,7 @@ Fundstelle: GS 36.1176
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17884)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/29124)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -378,3 +388,16 @@ Fundstelle: GS 36.1176
 | 15.09.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.115 |
 | 30.03.2023 | 12.09.2023 | § 15d | eingefügt | GS 2023.064 |
 | 30.03.2023 | 12.09.2023 | Anhang 1 | Inhalt geändert | GS 2023.064 |
+| 12.02.2026 | 01.01.2027 | § 6 Abs. 1 | geändert | 2026.059 |
+| 12.02.2026 | 01.01.2027 | § 6 Abs. 2 | geändert | 2026.059 |
+| 12.02.2026 | 01.01.2027 | § 6a Abs. 1 | geändert | 2026.059 |
+| 12.02.2026 | 01.01.2027 | § 14 Abs. 1 | geändert | 2026.059 |
+| 12.02.2026 | 01.01.2027 | § 14 Abs. 2, Bst. a. | geändert | 2026.059 |
+| 12.02.2026 | 01.01.2027 | § 14a | eingefügt | 2026.059 |
+| 12.02.2026 | 01.01.2027 | § 15b Abs. 1 | geändert | 2026.059 |
+| 12.02.2026 | 01.01.2027 | § 15b Abs. 1, Bst. a. | aufgehoben | 2026.059 |
+| 12.02.2026 | 01.01.2027 | § 15b Abs. 1, Bst. b. | aufgehoben | 2026.059 |
+| 12.02.2026 | 01.01.2027 | § 15c Abs. 1 | geändert | 2026.059 |
+| 12.02.2026 | 01.01.2027 | § 15e | eingefügt | 2026.059 |
+| 07.05.2026 | 01.01.2027 | § 4 Abs. 2 | geändert | 2026.061 |
+| 07.05.2026 | 01.01.2027 | § 4 Abs. 3 | geändert | 2026.061 |
