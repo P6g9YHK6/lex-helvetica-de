@@ -4,7 +4,7 @@ nr: "VIII A/1/5"
 title: "Pflege- und Betreuungsgesetz"
 short: "PBG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.1.5"
-version_date: "2023-01-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "2021-09-05"
 in_force_since: "2023-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PBG)
 
-Vom 05.09.2021 (Stand 01.01.2023)
+Vom 05.09.2021 (Stand 01.01.2027)
 
 Die Landsgemeinde,
 
@@ -35,9 +35,9 @@ erlässt:
 
 <sup>1</sup> Dieses Gesetz gilt für Einrichtungen, die Pflegeleistungen anbieten, wie Pflegeheime, Pflegewohnungen, Tages- und Nachtstätten oder Organisationen der Hilfe und Pflege zu Hause (Spitex).
 
-<sup>2</sup> Es gilt nicht für auf der Pflegeheimliste geführte Einrichtungen für Menschen mit Behinderungen. Auf diese finden ausschliesslich die Vorschriften des Sozialhilfegesetzes[^art_2-1] Anwendung. Der Anspruch der versicherten Person auf Vergütung von Pflichtleistungen durch die Sozialversicherer bleibt davon unberührt.
+<sup>2</sup> Es gilt nicht für auf der Pflegeheimliste geführte Einrichtungen für Menschen mit Behinderungen. Auf diese finden ausschliesslich die Vorschriften des Selbstbestimmungs- und Teilhabeförderungsgesetzes[^art_2-1] Anwendung. Der Anspruch der versicherten Person auf Vergütung von Pflichtleistungen durch die Sozialversicherer bleibt davon unberührt.
 
-[^art_2-1]: GS [VIII E/21/3](https://gesetze.gl.ch/data/VIII-E.21.3/de)
+[^art_2-1]: GS [VIII E/21/11](https://gesetze.gl.ch/data/VIII-E.21.11/de)
 
 ### Art. 3 Persönlichkeitsschutz <a id="art-3"></a>
 
@@ -317,3 +317,4 @@ SBE 2022 53
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 05.09.2021 | 01.01.2023 | Erlass | Erstfassung | SBE 2022 53 |
+| 04.05.2025 | 01.01.2027 | Art. 2 Abs. 2 | geändert | SBE 2026 67 |
