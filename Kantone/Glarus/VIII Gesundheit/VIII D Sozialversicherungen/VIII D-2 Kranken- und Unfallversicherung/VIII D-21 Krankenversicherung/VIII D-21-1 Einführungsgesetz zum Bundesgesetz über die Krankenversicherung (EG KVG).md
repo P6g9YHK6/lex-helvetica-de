@@ -4,7 +4,7 @@ nr: "VIII D/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EG KVG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.21.1"
-version_date: "2023-01-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "2015-05-03"
 in_force_since: "2003-01-01"
@@ -15,13 +15,15 @@ source_format: "lexwork"
 
 (EG KVG)
 
-Vom 03.05.2015 (Stand 01.01.2023)
+Vom 03.05.2015 (Stand 01.01.2027)
 
 ## 1. Allgemeine Bestimmungen
 
 ### Art. 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Krankenversicherung (KVG).
+<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Krankenversicherung (KVG)[^art_1-1].
+
+[^art_1-1]: SR 832.10
 
 ### Art. 2 Ergänzendes Recht <a id="art-2"></a>
 
@@ -255,9 +257,7 @@ Vom 03.05.2015 (Stand 01.01.2023)
 
 <sup>3</sup> Bei schweren oder wiederholten Verstössen gegen den Leistungsauftrag kann der Regierungsrat diesen ohne Kompensation ganz oder teilweise entziehen sowie geleistete Abgeltungen zurückfordern.
 
-### Art. 27 Referenztarif <a id="art-27"></a>
-
-<sup>1</sup> Als Referenztarif für frei gewählte stationäre Behandlungen in einem Listenspital ausserhalb der Spitalliste des Wohnsitzkantons (Art. 41 Abs. 1bis KVG) gilt der jeweils günstigste Tarif für die betreffende Behandlung in einem Listenspital auf der Spitalliste des Kantons Glarus.
+### Art. 27 … <a id="art-27"></a>
 
 ### Art. 28 Mitwirkungs- und Auskunftspflicht <a id="art-28"></a>
 
@@ -331,3 +331,5 @@ SBE 2015 35
 | 05.09.2021 | 01.01.2023 | Titel 6.3. | eingefügt | SBE 2022 53 |
 | 05.09.2021 | 01.01.2023 | Art. 24a | eingefügt | SBE 2022 53 |
 | 05.09.2021 | 01.01.2023 | Art. 25 Abs. 3 | geändert | SBE 2022 53 |
+| 03.05.2026 | 01.01.2027 | Art. 1 Abs. 1 | geändert | SBE 2026 45 |
+| 03.05.2026 | 01.01.2027 | Art. 27 | aufgehoben | SBE 2026 45 |
