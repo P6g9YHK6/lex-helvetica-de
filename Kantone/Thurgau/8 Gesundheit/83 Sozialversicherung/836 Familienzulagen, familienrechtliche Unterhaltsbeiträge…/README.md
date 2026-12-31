@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [836.1](836.1%20Familienzulagengesetz%20%28TG%20FamZG%29.md) | Familienzulagengesetz | TG FamZG | 2004-01-01 | 2027-01-01 |
 | [836.11](836.11%20Familienzulagenverordnung%20%28TG%20FamZV%29.md) | Familienzulagenverordnung | TG FamZV | 2004-01-01 | 2027-01-01 |
-| [836.21](836.21%20Familienausgleichskassenreglement.md) | Familienausgleichskassenreglement |  | 2004-06-01 | 2014-06-01 |
+| [836.21](836.21%20Familienausgleichskassenreglement.md) | Familienausgleichskassenreglement |  | 2004-06-01 | 2027-01-01 |
 | [836.3](836.3%20Vereinbarung%20zwischen%20den%20Kantonen%20St.%20Gallen%20und%20Thurgau%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St. Gallen und Thurgau über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung |  | 1964-04-01 | 1964-04-01 |
 | [836.4](836.4%20Gesetz%20%C3%BCber%20die%20Inkassohilfe%20f%C3%BCr%20familienrechtliche%20Unterhaltsbeitr%C3%A4ge%20und%20die%20Bevorschussung%E2%80%A6%20%28AliG%29.md) | Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten | AliG | 2008-01-01 | 2022-01-01 |
 | [836.41](836.41%20Alimentenhilfeverordnung%20%28AliV%29.md) | Alimentenhilfeverordnung | AliV | 2008-01-01 | 2022-01-01 |
