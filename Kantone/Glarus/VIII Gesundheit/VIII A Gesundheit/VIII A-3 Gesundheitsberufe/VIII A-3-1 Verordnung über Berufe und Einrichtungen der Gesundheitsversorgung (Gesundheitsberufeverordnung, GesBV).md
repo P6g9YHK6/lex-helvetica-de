@@ -4,7 +4,7 @@ nr: "VIII A/3/1"
 title: "Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung"
 short: "Gesundheitsberufeverordnung, GesBV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.3.1"
-version_date: "2024-10-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2008-08-12"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gesundheitsberufeverordnung, GesBV)
 
-Vom 12.08.2008 (Stand 01.10.2024)
+Vom 12.08.2008 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -253,7 +253,7 @@ erlässt:
 
 <sup>1</sup> (Es sind die Berufsbezeichnungen und die notwendigen beruflichen Qualifikationen, sodann Bestimmungen zum Tätigkeitsgebiet und besondere Berufsausübungsbestimmungen aufgeführt.)
 
-- a. Apothekerin oder Apotheker: 1. eidg. Diplom oder ein von der Medizinalberufekommission (MEBEKO) als gleichwertig anerkanntes ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel. Mit Bewilligung der Hauptabteilung sind Apothekerinnen und Apotheker, die über eine genügende fachliche Aus- und Weiterbildung verfügen, befugt, ohne ärztliche Verschreibung an gesunden Personen ab 16 Jahren Impfungen gegen Grippe, Impfungen gegen Frühsommer-Meningoenzephalitis (FSME), Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B, wenn die erste Impfung durch einen Arzt erfolgt ist, sowie Impfungen gegen Covid-19 vorzunehmen;
+- a. Apothekerin oder Apotheker: 1. eidg. Diplom oder ein von der Medizinalberufekommission (MEBEKO) als gleichwertig anerkanntes ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel. Mit Bewilligung der Hauptabteilung sind Apothekerinnen und Apotheker, die über eine genügende fachliche Aus- und Weiterbildung verfügen, befugt, an Personen ab 16 Jahren Impfungen gemäss dem nationalen Impfplan und den ergänzenden Impfempfehlungen des Bundesamtes für Gesundheit und der Eidgenössischen Kommission für Impffragen vorzunehmen;
 - b. Ärztin oder Arzt: 1. eidg. Diplom oder ein von der MEBEKO als gleichwertig anerkanntes ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel;
 - c. …
 - d. Chiropraktorin oder Chiropraktor: 1. eidg. Diplom oder ein von der MEBEKO als gleichwertig anerkanntes ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel;
@@ -426,3 +426,4 @@ SBE XI/1 9
 | 27.08.2024 | 01.10.2024 | Art. 13a Abs. 1, b. | geändert | SBE 2024 26 |
 | 27.08.2024 | 01.10.2024 | Art. 13a Abs. 1, e1. | geändert | SBE 2024 26 |
 | 27.08.2024 | 01.10.2024 | Art. 13a Abs. 1, e2. | geändert | SBE 2024 26 |
+| 15.12.2026 | 01.01.2027 | Art. A1-1 Abs. 1, a. | geändert | SBE 2026 68 |
