@@ -4,7 +4,7 @@ nr: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/866a"
-version_date: "2026-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "1995-12-12"
 in_force_since: "2002-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Prämienverbilligungsverordnung)
 
-vom 12.12.1995 (Stand 01.01.2026)
+vom 12.12.1995 (Stand 01.01.2027)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,9 +35,9 @@ beschliesst:
 
 ## 2 Anspruch auf Prämienverbilligung
 
-### § 2 Genereller Anspruch für das Jahr 2026 <a id="art-2"></a>
+### § 2 Genereller Anspruch für das Jahr 2027 <a id="art-2"></a>
 
-<sup>1</sup> Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2026, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2026 mindestens 10 Prozent. Für jeden Franken des massgebenden Einkommens steigt er um 0,00006 Prozentpunkte an.
+<sup>1</sup> Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2027, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2027 mindestens 10 Prozent. Für jeden Franken des massgebenden Einkommens steigt er um 0,00007 Prozentpunkte an.
 
 - a. …
 - b. …
@@ -46,17 +46,17 @@ beschliesst:
 
 <sup>3</sup> …
 
-### § 2a Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene für das Jahr 2026 <a id="art-2a"></a>
+### § 2a Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene für das Jahr 2027 <a id="art-2a"></a>
 
-<sup>1</sup> Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben für das Jahr 2026 Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um 80 Prozent, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2026
+<sup>1</sup> Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben für das Jahr 2027 Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um 80 Prozent, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2027
 
-- a. bei Eltern · Fr. 96 392.–
-- b. bei einem Elternteil · Fr. 77 114.–
+- a. bei Eltern · Fr. 98 867.–
+- b. bei einem Elternteil · Fr. 79 093.–
 
-<sup>2</sup> Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für das Jahr 2026 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^art_2a-1] begründet. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern oder einem unterhaltspflichtigen Elternteil wohnen, besteht der Anspruch auf eine hälftige Verbilligung der anrechenbaren Prämien für das Jahr 2026 zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2026
+<sup>2</sup> Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für das Jahr 2027 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^art_2a-1] begründet. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern oder einem unterhaltspflichtigen Elternteil wohnen, besteht der Anspruch auf eine hälftige Verbilligung der anrechenbaren Prämien für das Jahr 2027 zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2027
 
-- a. bei Eltern · Fr. 96 392.–
-- b. bei einem Elternteil · Fr. 77 114.–
+- a. bei Eltern · Fr. 98 867.–
+- b. bei einem Elternteil · Fr. 79 093.–
 
 <sup>2<sup>bis</sup></sup> …
 
@@ -76,20 +76,20 @@ beschliesst:
 
 ### § 3 Anrechenbare Prämien <a id="art-3"></a>
 
-<sup>1</sup> Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2026 gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken:
+<sup>1</sup> Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2027 gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken:
 
 - a. Prämienregion 1:
-  - 1. Erwachsene · 5628.–
-  - 2. junge Erwachsene · 4044.–
-  - 3. Kinder · 1308.–
+  - 1. Erwachsene · 5868.–
+  - 2. junge Erwachsene · 4224.–
+  - 3. Kinder · 1368.–
 - b. Prämienregion 2:
-  - 1. Erwachsene · 5304.–
-  - 2. junge Erwachsene · 3780.–
-  - 3. Kinder · 1224.–
+  - 1. Erwachsene · 5532.–
+  - 2. junge Erwachsene · 3960.–
+  - 3. Kinder · 1272.–
 - c. Prämienregion 3:
-  - 1. Erwachsene · 5100.–
-  - 2. junge Erwachsene · 3660.–
-  - 3. Kinder · 1176.–
+  - 1. Erwachsene · 5352.–
+  - 2. junge Erwachsene · 3828.–
+  - 3. Kinder · 1236.–
 
 <sup>2</sup> Für Personen, die Ergänzungsleistungen zur AHV/IV beziehen, gelten die vom Bund für die Berechnung der Ergänzungsleistungen festgelegten Durchschnittsprämien für die obligatorische Krankenpflegeversicherung.
 
@@ -117,16 +117,13 @@ beschliesst:
 
 <sup>2</sup> Die zuständige Steuerbehörde meldet dem Sozialversicherungszentrum Sachverhalte im Sinn von Absatz 1 und macht die notwendigen Berechnungen.
 
-### § 6 Bezüger von Sozialhilfe <a id="art-6"></a>
+### § 6 Bezug von Sozialhilfe <a id="art-6"></a>
 
-<sup>1</sup> Obligatorisch Versicherte haben insoweit Anspruch auf die volle Vergütung der Richtprämien nach § 3 Absatz 1 dieser Verordnung, als sie wirtschaftliche Sozialhilfe gemäss den §§ 27 Absatz 1, 28 Absatz 1, 53 Absatz 1 und 54 Absatz 1 des Sozialhilfegesetzes vom 16. März 2015[^art_6-1] beziehen.
+<sup>1</sup> …
 
-<sup>2</sup> Die zuständige Sozialbehörde meldet dem Sozialversicherungszentrum Beginn und Ende der wirtschaftlichen Sozialhilfe.
+<sup>2</sup> Die zuständige Sozialbehörde meldet dem Sozialversicherungszentrum Beginn und Ende des Bezugs der wirtschaftlichen Sozialhilfe.
 
-<sup>3</sup> Die Absätze 1 und 2 gelten nicht für unterstützungsbedürftige Asylbewerber (Art. 10a Abs. 1 der Asylverordnung 2 über Finanzierungsfragen vom 22. Mai 1991[^art_6-2]) und vorläufig aufgenommene Ausländer ohne Flüchtlingseigenschaft mit Ausländerausweis F.
-
-[^art_6-1]: SRL Nr. [892](https://srl.lu.ch/data/892/de)
-[^art_6-2]: SR [142.312](https://db.clex.ch/link/Bund/142.312/de)
+<sup>3</sup> …
 
 ### § 6a Obligatorisch Versicherte mit Familienangehörigen in EG-Staaten <a id="art-6a"></a>
 
@@ -435,3 +432,26 @@ K 1995 3554 | G 1995 502
 | 04.11.2025 | 01.01.2026 | § 3 Abs. 1, c., 1. | geändert | G 2025-087 |
 | 04.11.2025 | 01.01.2026 | § 3 Abs. 1, c., 2. | geändert | G 2025-087 |
 | 04.11.2025 | 01.01.2026 | § 3 Abs. 1, c., 3. | geändert | G 2025-087 |
+| 03.11.2026 | 01.01.2027 | § 2 | Titel geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 2 Abs. 1 | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 2a | Titel geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 2a Abs. 1 | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 2a Abs. 1, a. | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 2a Abs. 1, b. | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 2a Abs. 2 | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 2a Abs. 2, a. | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 2a Abs. 2, b. | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 3 Abs. 1 | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 3 Abs. 1, a., 1. | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 3 Abs. 1, a., 2. | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 3 Abs. 1, a., 3. | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 3 Abs. 1, b., 1. | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 3 Abs. 1, b., 2. | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 3 Abs. 1, b., 3. | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 3 Abs. 1, c., 1. | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 3 Abs. 1, c., 2. | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 3 Abs. 1, c., 3. | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 6 | Titel geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 6 Abs. 1 | aufgehoben | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 6 Abs. 2 | geändert | 2026-073 |
+| 03.11.2026 | 01.01.2027 | § 6 Abs. 3 | aufgehoben | 2026-073 |
