@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 66](https://img.shields.io/badge/Erlasse-66-A3261F)
+![Erlasse: 67](https://img.shields.io/badge/Erlasse-67-A3261F)
 
 ## Erlasse
 
@@ -68,6 +68,7 @@
 | [0.632.316.821.1](0.632.316.821.1%20Landwirtschaftsabkommen%20mit%20der%20Republik%20Serbien%20%282009%29.md) | Landwirtschaftsabkommen vom 17. Dezember 2009 zwischen der Schweizerischen Eidgenossenschaft und der Republik Serbien (mit Anhängen) |  | 2010-10-01 | 2022-01-01 ([AS 2022 25](https://fedlex.data.admin.ch/eli/oc/2022/25)) |
 | [0.632.316.891.1](0.632.316.891.1%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%E2%80%A6%20%28mit%20Verst%C3%A4ndigungsprotokoll%20und%20Anh%C3%A4ngen%29.md) | Freihandelsabkommen vom 26. Juni 2002 zwischen den EFTA-Staaten und der Republik Singapur (mit Verständigungsprotokoll und Anhängen) |  | 2003-01-01 | 2021-09-01 ([AS 2021 470](https://fedlex.data.admin.ch/eli/oc/2021/470)) |
 | [0.632.316.891.11](0.632.316.891.11%20Landwirtschaftsabkommen%20mit%20der%20Republik%20Singapur%20%282002%29.md) | Landwirtschaftsabkommen vom 26. Juni 2002 zwischen der Schweizerischen Eidgenossenschaft und der Republik Singapur (mit Anhängen) |  | 2003-01-01 | 2003-01-01 ([AS 2003 2018](https://fedlex.data.admin.ch/eli/oc/2003/307)) |
+| [0.632.317.451](0.632.317.451%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20dem%20K%C3%B6nigreich%20Thailand%20%282025%29.md) | Freihandelsabkommen vom 23. Januar 2025 zwischen den EFTA-Staaten und dem Königreich Thailand |  | 2027-01-01 | 2027-01-01 ([AS 2026 716](https://fedlex.data.admin.ch/eli/oc/2026/716)) |
 | [0.632.317.581](0.632.317.581%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20Tunesischen%20Republik%20%28mit%20Prot.%20und%20Anh%C3%A4ngen%29.md) | Freihandelsabkommen vom 17. Dezember 2004 zwischen den EFTA-Staaten und der Tunesischen Republik (mit Prot. und Anhängen) |  | 2005-06-01 | 2026-03-01 ([AS 2026 85](https://fedlex.data.admin.ch/eli/oc/2026/85)) |
 | [0.632.317.581.1](0.632.317.581.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20der%20Tunesischen%20Republik%20%C3%BCber%20den%20Handel%E2%80%A6%20%282004%29.md) | Vereinbarung in Form eines Briefwechsels vom 17. Dezember 2004 zwischen der Schweizerischen Eidgenossenschaft und der Tunesischen Republik über den Handel mit Agrarprodukten (mit Anhängen) |  | 2005-06-01 | 2026-03-01 ([AS 2026 79](https://fedlex.data.admin.ch/eli/oc/2026/79)) |
 | [0.632.317.631](0.632.317.631%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20T%C3%BCrkei%20%282018%29.md) | Freihandelsabkommen vom 25. Juni 2018 zwischen den EFTA-Staaten und der Türkei |  | 2021-10-01 | 2021-10-01 ([AS 2021 558](https://fedlex.data.admin.ch/eli/oc/2021/558)) |
