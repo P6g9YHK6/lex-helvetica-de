@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IX B/31/2"
 title: "Verordnung über die Entschädigung der Staatsgarantie für die Kantonalbank"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.31.2"
-version_date: "2022-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2010-10-05"
 in_force_since: "2010-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Entschädigung der Staatsgarantie für die Kantonalbank
 
-Vom 05.10.2010 (Stand 01.01.2022)
+Vom 05.10.2010 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -77,7 +77,7 @@ verordnet:
 
 <sup>1</sup> Die Kantonalbank berechnet jährlich die Entschädigung für die Staatsgarantie. Die Revisionsstelle hat Korrektheit zu bestätigen.
 
-<sup>2</sup> Die Entschädigung für die Staatsgarantie ist innerhalb von zehn Tagen nach der Genehmigung der Jahresrechnung durch die Generalversammlung an die Staatskasse des Kantons Glarus zu bezahlen.
+<sup>2</sup> Die Entschädigung für die Staatsgarantie ist innerhalb von zehn Tagen nach der Genehmigung der Jahresrechnung durch die Generalversammlung an den Kanton Glarus zu bezahlen.
 
 ### Art. 9 Herabsetzung des Entschädigungsbetrages und Stundung <a id="art-9"></a>
 
@@ -106,3 +106,4 @@ SBE XI/7 476
 | 18.09.2012 | 01.01.2013 | Art. 7 Abs. 4 | geändert | SBE XII/5 |
 | 18.09.2012 | 01.01.2013 | Art. 7 Abs. 5 | eingefügt | SBE XII/5 |
 | 04.10.2022 | 01.01.2022 | Art. 3 Abs. 1 | geändert | SBE 2022 44 |
+| 01.12.2026 | 01.01.2027 | Art. 8 Abs. 2 | geändert | SBE 2026 64 |

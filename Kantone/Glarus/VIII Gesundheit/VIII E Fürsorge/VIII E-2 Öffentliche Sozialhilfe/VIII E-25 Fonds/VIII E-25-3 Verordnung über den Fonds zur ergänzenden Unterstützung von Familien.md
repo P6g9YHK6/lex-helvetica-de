@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII E/25/3"
 title: "Verordnung über den Fonds zur ergänzenden Unterstützung von Familien"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.25.3"
-version_date: "2023-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2009-10-13"
 in_force_since: "1991-11-05"
@@ -14,7 +14,7 @@ source_format: "lexwork"
 
 Verordnung
 
-Vom 13.10.2009 (Stand 01.01.2023)
+Vom 13.10.2009 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -44,7 +44,7 @@ verordnet:
 
 <sup>2</sup> Es steht das ganze Kapital zur Verfügung.
 
-<sup>3</sup> Die Verwaltung obliegt der Staatskasse.
+<sup>3</sup> Die Verwaltung obliegt der Abteilung Finanzen.
 
 ## Art. 4 Kontrolle <a id="art-4"></a>
 
@@ -72,3 +72,4 @@ SBE XI/4 272
 | 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
 | 08.11.2022 | 01.01.2023 | Art. 4 Abs. 1 | geändert | SBE 2022 48 |
+| 01.12.2026 | 01.01.2027 | Art. 3 Abs. 3 | geändert | SBE 2026 64 |
