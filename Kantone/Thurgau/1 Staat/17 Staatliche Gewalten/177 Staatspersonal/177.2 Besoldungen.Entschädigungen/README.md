@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [177.22](177.22%20Verordnung%20des%20Grossen%20Rates%20%C3%BCber%20die%20Besoldung%20des%20Staatspersonals%20%28Besoldungsverordnung%3B%20BesVO%29.md) | Verordnung des Grossen Rates über die Besoldung des Staatspersonals | Besoldungsverordnung; BesVO | 2005-07-01 | 2025-10-01 |
+| [177.22](177.22%20Verordnung%20des%20Grossen%20Rates%20%C3%BCber%20die%20Besoldung%20des%20Staatspersonals%20%28Besoldungsverordnung%3B%20BesVO%29.md) | Verordnung des Grossen Rates über die Besoldung des Staatspersonals | Besoldungsverordnung; BesVO | 2005-07-01 | 2027-01-01 |
 | [177.223](177.223%20Verordnung%20des%20Regierungsrates%20zur%20Besoldungsverordnung%20%28RRV%20BesVO%29.md) | Verordnung des Regierungsrates zur Besoldungsverordnung | RRV BesVO | 2006-01-01 | 2026-01-01 |
 | [177.250](177.250%20Verordnung%20des%20Grossen%20Rates%20%C3%BCber%20die%20Besoldung%20der%20Lehrpersonen%20%28LBV%29.md) | Verordnung des Grossen Rates über die Besoldung der Lehrpersonen | LBV | 2006-01-01 | 2024-01-01 |
