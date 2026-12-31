@@ -4,7 +4,7 @@ nr: "II A/3/2"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsgesetz; RVOG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.2"
-version_date: "2023-01-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "2004-05-02"
 in_force_since: "2006-05-07"
@@ -15,9 +15,15 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsgesetz; RVOG)
 
-Vom 02.05.2004 (Stand 01.01.2023)
+Vom 02.05.2004 (Stand 01.01.2027)
 
-(Erlassen von der Landsgemeinde am 2. Mai 2004)
+Die Landsgemeinde,
+
+gestützt auf Artikel 95 Absatz 3 und 102 Absatz 2 der Kantonsverfassung[^preamble-1],
+
+erlässt:
+
+[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
 
 ## 1. Einleitung
 
@@ -73,6 +79,12 @@ Vom 02.05.2004 (Stand 01.01.2023)
 
 <sup>1</sup> Der Regierungsrat ist beschlussfähig, wenn mindestens drei Mitglieder anwesend sind.
 
+<sup>1a</sup> Der Regierungsrat bleibt beschlussfähig, auch wenn weniger als drei Mitglieder anwesend sind:
+
+- a. wenn mehrere Mitglieder in den Ausstand treten;
+- b. bei länger andauerndem Ausfall mehrerer Mitglieder;
+- c. in dringenden Fällen gemäss Artikel 10.
+
 <sup>2</sup> Die Abstimmungen und Wahlen werden offen durchgeführt. Stimmenthaltung ist zulässig.
 
 <sup>3</sup> Massgebend ist die Mehrheit der Stimmenden.
@@ -83,7 +95,7 @@ Vom 02.05.2004 (Stand 01.01.2023)
 
 <sup>1</sup> In dringenden Fällen kann ein Beschluss auf dem Zirkulationsweg, telefonisch oder auf ähnliche Weise gefasst werden, wenn die Abhaltung einer Sitzung innert nützlicher Frist nicht möglich ist. Hierzu muss die Meinung aller erreichbaren Regierungsmitglieder eingeholt werden.
 
-<sup>2</sup> Ein gültiger Beschluss setzt die Mitwirkung von wenigstens drei Mitgliedern voraus. Artikel 9 Absätze 3 und 4 sind anwendbar.
+<sup>2</sup> …
 
 <sup>3</sup> Im Falle von Katastrophen, Notlagen, Gewalt unterhalb der Kriegsschwelle und bewaffneten Konflikten bleiben abweichende Bestimmungen des Gesetzes über den Bevölkerungsschutz und seiner Ausführungsbestimmungen vorbehalten.
 
@@ -314,3 +326,6 @@ SBE IX/2 113
 | 05.09.2021 | 01.01.2023 | Art. 27 Abs. 4 | geändert | SBE 2022 47 |
 | 05.09.2021 | 01.01.2023 | Art. 29 Abs. 4 | geändert | SBE 2022 47 |
 | 01.05.2022 | 01.07.2022 | Art. 3 Abs. 2 | geändert | SBE 2022 30 |
+| 03.05.2026 | 01.01.2027 | Ingress | geändert | SBE 2026 55 |
+| 03.05.2026 | 01.01.2027 | Art. 9 Abs. 1a | eingefügt | SBE 2026 55 |
+| 03.05.2026 | 01.01.2027 | Art. 10 Abs. 2 | aufgehoben | SBE 2026 55 |
