@@ -4,7 +4,7 @@ nr: "IX B/25/2"
 title: "Verordnung zum Gesetz über die Handels- und Gewerbetätigkeiten"
 short: "HGV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.25.2"
-version_date: "2014-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2014-03-04"
 in_force_since: "1926-02-11"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (HGV)
 
-Vom 04.03.2014 (Stand 01.01.2014)
+Vom 04.03.2014 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -117,7 +117,7 @@ verordnet:
 
 <sup>1</sup> Der Eichmeister oder die Eichmeisterin führt die Buchhaltung nach den für die kaufmännische Geschäftsführung geltenden Grundsätzen und nimmt den Abschluss zuhanden der Aufsichtsbehörde auf Ende des Kalenderjahres vor.
 
-<sup>2</sup> Die Buchhaltung über das Eichwesen ist der Aufsichtsbehörde, der Finanzkontrolle und der Staatskasse auf Verlangen jederzeit offen zu legen.
+<sup>2</sup> Die Buchhaltung über das Eichwesen ist der Aufsichtsbehörde, der Finanzkontrolle und der Abteilung Finanzen auf Verlangen jederzeit offen zu legen.
 
 ### Art. 13 Mess- und Eichmittel <a id="art-13"></a>
 
@@ -183,3 +183,4 @@ SBE 2014 07
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 04.03.2014 | 01.01.2014 | Erlass | Erstfassung | SBE 2014 07 |
+| 01.12.2026 | 01.01.2027 | Art. 12 Abs. 2 | geändert | SBE 2026 64 |

@@ -4,7 +4,7 @@ nr: "VI A/1/2/2"
 title: "Richtlinie über die Beschaffung der Liquidität und die Anlage des Finanzvermögens"
 short: "Anlagerichtlinie, ARL"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-A.1.2.2"
-version_date: "2026-08-01"
+version_date: "2027-01-01"
 type: "Anderes"
 adopted: "2026-06-16"
 in_force_since: "2026-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Anlagerichtlinie, ARL)
 
-Vom 16.06.2026 (Stand 01.08.2026)
+Vom 16.06.2026 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -84,11 +84,11 @@ erlässt:
 - a. die Beschaffung notwendiger Mittel zur Sicherstellung der Liquidität (Art. 80 Abs. 1 Bst. c FHG);
 - b. die Anlage und Verwaltung des Finanzvermögens nach den grundsätzlichen Vorgaben des Regierungsrates (Art. 80 Abs. 1 Bst. d FHG).
 
-<sup>2</sup> Das Departement kann einzelne Aufgaben an die Finanzverwaltung delegieren.
+<sup>2</sup> Das Departement kann einzelne Aufgaben an die Abteilung Finanzen delegieren.
 
-### Art. 8 Finanzverwaltung <a id="art-8"></a>
+### Art. 8 Abteilung Finanzen <a id="art-8"></a>
 
-<sup>1</sup> Die Finanzverwaltung ist zuständig für:
+<sup>1</sup> Die Abteilung Finanzen ist zuständig für:
 
 - a. die Bewirtschaftung, Planung und Steuerung der Liquidität (Art. 9);
 - b. die Bewirtschaftung, Planung und Steuerung der Geldanlagen (Art. 10).
@@ -99,16 +99,16 @@ erlässt:
 
 ### Art. 9 Bewirtschaftung der Liquidität <a id="art-9"></a>
 
-<sup>1</sup> Die Finanzverwaltung führt eine Liquiditätsplanung über einen Zeithorizont von drei Monaten auf Tagesbasis beziehungsweise zwölf Monaten auf Monatsbasis.
+<sup>1</sup> Die Abteilung Finanzen führt eine Liquiditätsplanung über einen Zeithorizont von drei Monaten auf Tagesbasis beziehungsweise zwölf Monaten auf Monatsbasis.
 
 <sup>2</sup> Die mutmasslichen Zahlungsströme werden aufgrund der Meldungen der Verwaltungseinheiten, Erfahrungswerten, des Budgets, des Integrierten Aufgaben- und Finanzplans sowie des Fälligkeitsprofils der Finanzanlagen und Schulden ermittelt.
 
-<sup>3</sup> Die Verwaltungseinheiten melden der Finanzverwaltung bevorstehende Zahlungsausgänge und -eingänge:
+<sup>3</sup> Die Verwaltungseinheiten melden der Abteilung Finanzen bevorstehende Zahlungsausgänge und -eingänge:
 
 - a. über 5 Millionen Franken: · mindestens zwei Monate im Voraus;
 - b. zwischen 1 und 5 Millionen Franken: · mindestens zwei Wochen im Voraus.
 
-<sup>4</sup> Die Finanzverwaltung erstattet dem Departement Finanzen und Gesundheit und der Finanzkontrolle wöchentlich Bericht über den aktuellen Bestand und die geplante Entwicklung der Liquidität der folgenden vier Wochen.
+<sup>4</sup> Die Abteilung Finanzen erstattet dem Departement Finanzen und Gesundheit und der Finanzkontrolle wöchentlich Bericht über den aktuellen Bestand und die geplante Entwicklung der Liquidität der folgenden vier Wochen.
 
 <sup>5</sup> Überschüssige Liquidität wird primär für den Abbau von Schulden verwendet.
 
@@ -196,3 +196,9 @@ SBE 2026 22
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 16.06.2026 | 01.08.2026 | Erlass | Erstfassung | SBE 2026 22 |
+| 01.12.2026 | 01.01.2027 | Art. 7 Abs. 2 | geändert | SBE 2026 64 |
+| 01.12.2026 | 01.01.2027 | Art. 8 | Sachüberschrift geänd. | SBE 2026 64 |
+| 01.12.2026 | 01.01.2027 | Art. 8 Abs. 1 | geändert | SBE 2026 64 |
+| 01.12.2026 | 01.01.2027 | Art. 9 Abs. 1 | geändert | SBE 2026 64 |
+| 01.12.2026 | 01.01.2027 | Art. 9 Abs. 3 | geändert | SBE 2026 64 |
+| 01.12.2026 | 01.01.2027 | Art. 9 Abs. 4 | geändert | SBE 2026 64 |
