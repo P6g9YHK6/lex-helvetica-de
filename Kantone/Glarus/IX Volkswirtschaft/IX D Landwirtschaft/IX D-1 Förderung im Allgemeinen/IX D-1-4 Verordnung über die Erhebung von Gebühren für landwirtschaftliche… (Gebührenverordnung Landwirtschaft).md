@@ -4,7 +4,7 @@ nr: "IX D/1/4"
 title: "Verordnung über die Erhebung von Gebühren für landwirtschaftliche Beratungen des Kantons Glarus"
 short: "Gebührenverordnung Landwirtschaft"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.1.4"
-version_date: "2019-07-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2015-03-10"
 in_force_since: "2015-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gebührenverordnung Landwirtschaft)
 
-Vom 10.03.2015 (Stand 01.07.2019)
+Vom 10.03.2015 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -60,7 +60,7 @@ verordnet:
 
 ## Art. 5 Beratungen im teilweise öffentlichen Interesse (Kategorie 2) <a id="art-5"></a>
 
-<sup>1</sup> Beratungen im teilweise öffentlichen Interesse werden der Trägerschaft mit 54 Franken pro Stunde inklusive Mehrwertsteuer in Rechnung gestellt. Darunter fallen namentlich Beratungen in folgenden Bereichen:
+<sup>1</sup> Beratungen im teilweise öffentlichen Interesse werden der Trägerschaft mit 54 Franken pro Stunde in Rechnung gestellt. Darunter fallen namentlich Beratungen in folgenden Bereichen:
 
 - a. Betriebs- und Haushaltsführung;
 - b. Landwirtschaftliches Boden- und Pachtrecht;
@@ -75,11 +75,11 @@ verordnet:
 
 ## Art. 6 Beratungen im privaten Interesse (Kategorie 3) <a id="art-6"></a>
 
-<sup>1</sup> Die Gebühr für Beratungen im privaten Interesse des Auftraggebers beträgt 97 Franken pro Stunde inklusive Mehrwertsteuer. Darunter fallen insbesondere Gutachten für Private.
+<sup>1</sup> Die Gebühr für Beratungen im privaten Interesse des Auftraggebers beträgt 97 Franken pro Stunde. Darunter fallen insbesondere Gutachten für Private.
 
-<sup>2</sup> Für Beratungen im Zusammenhang mit Betriebsübergaben gilt der agrotreuhänderische Ansatz von 105 Franken pro Stunde inklusive Mehrwertsteuer.
+<sup>2</sup> Für Beratungen im Zusammenhang mit Betriebsübergaben gilt der agrotreuhänderische Ansatz von 105 Franken pro Stunde.
 
-<sup>3</sup> Für Beratungen im Zusammenhang mit Gutachten für Behörden und Gerichte gilt der Ansatz der Koordinationskonferenz der Bau- und Liegenschaftsorgane der öffentlichen Bauten (KBOB) von 140 Franken pro Stunde inklusive Mehrwertsteuer.
+<sup>3</sup> Für Beratungen im Zusammenhang mit Gutachten für Behörden und Gerichte gilt der Ansatz der Koordinationskonferenz der Bau- und Liegenschaftsorgane der öffentlichen Bauten (KBOB) von 140 Franken pro Stunde.
 
 ## Art. 7 Auslagen <a id="art-7"></a>
 
