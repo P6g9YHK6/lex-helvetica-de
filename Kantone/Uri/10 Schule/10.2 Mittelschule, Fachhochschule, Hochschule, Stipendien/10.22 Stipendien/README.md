@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [10.2201](10.2201%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Ausbildungsbeitr%C3%A4gen%20%28Stipendienverordnung%29.md) | Verordnung über die Ausrichtung von Ausbildungsbeiträgen | Stipendienverordnung | 2003-01-01 | 2016-01-01 |
-| [10.2205](10.2205%20Reglement%20%C3%BCber%20die%20Ausrichtung%20von%20Ausbildungsbeitr%C3%A4gen%20%28Stipendienreglement%29.md) | Reglement über die Ausrichtung von Ausbildungsbeiträgen | Stipendienreglement | 2004-04-01 | 2021-09-01 |
+| [10.2205](10.2205%20Reglement%20%C3%BCber%20die%20Ausrichtung%20von%20Ausbildungsbeitr%C3%A4gen%20%28Stipendienreglement%29.md) | Reglement über die Ausrichtung von Ausbildungsbeiträgen | Stipendienreglement | 2004-04-01 | 2027-01-01 ([UR 2026-20](https://rechtsbuch.ur.ch/api/de/change_documents/file_dictionaries/28/pdf_file)) |
