@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI E/31/2"
 title: "Verordnung über die Fischerei"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.2"
-version_date: "2026-01-01"
+version_date: "2027-01-01"
 type: "Dekret"
 adopted: "1997-11-12"
 in_force_since: "2003-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Fischerei
 
-Vom 12.11.1997 (Stand 01.01.2026)
+Vom 12.11.1997 (Stand 01.01.2027)
 
 Der Landrat,
 
@@ -123,6 +123,37 @@ beschliesst:
 
 <sup>4</sup> Vorsorglich entzogene Patente sind innert zehn Tagen mit einem entsprechenden Rapport der kantonalen Fischereibehörde zu übermitteln. Diese entscheidet über den Patententzug.
 
+## Art. 13a Abgabe für Bauten und Anlagen, a. Abgabepflicht <a id="art-13a"></a>
+
+<sup>1</sup> Eine Abgabe gemäss Artikel 21a Absatz 2 des kantonalen Fischereigesetzes entrichten Betreiber von:
+
+- a. Wasserkraftwerken;
+- b. Geschiebeentnahmestellen;
+- c. permanenten Furten;
+- d. Wasch- und Lagerplätzen mit Sedimenteintrag.
+
+## Art. 13b Abgabe für Bauten und Anlagen, b. Bemessung der Abgabe <a id="art-13b"></a>
+
+<sup>1</sup> Zur Bemessung der Abgabe sind die folgenden Angaben zu ermitteln:
+
+- a. quantitative Bewertung der Aspekte gemäss Artikel 21a Absatz 2 des kantonalen Fischereigesetzes auf Basis der Bewertungstabellen in Artikel A1-1–A1-6;
+- b. Breitenfaktor des betroffenen Gewässers gemäss Artikel A1-7;
+- c. Längen- bzw. Wanderfischfaktor des betroffenen Gewässers gemäss Artikel A1-8.
+
+<sup>2</sup> Die Bemessung der Abgabe erfolgt gemäss der Formel in Artikel A1-12, indem:
+
+- a. für jeden Aspekt die gewässerökologische Beeinträchtigung ermittelt wird durch:
+  - 1. Multiplikation der quantitativen Bewertung mit dem Längen- bzw. Wanderfischfaktor, dem Breitenfaktor und der Gewichtung gemäss Artikel A1-9; und
+  - 2. Addition eines Siebtels der Gewässergrössenbewertung gemäss Artikel A1-10;
+- b. die gewässerökologische Beeinträchtigung mit dem für den jeweiligen Aspekt geltenden Kostensatz gemäss Artikel A1-11 multipliziert wird; sowie
+- c. die für die jeweiligen Aspekte ermittelten Kosten addiert werden.
+
+<sup>3</sup> Bei ausserordentlichen Fällen, insbesondere bei Wasserkraftwerken, die aufgrund ihrer Zusammensetzung mit mehreren Anlageteilen eine hohe Komplexität aufweisen, kann die Veranlagungs- und Bezugsbehörde von der Bemessung nach Absatz 1 und 2 abweichen.
+
+## Art. 13c Abgabe für Bauten und Anlagen, c. Vollzug <a id="art-13c"></a>
+
+<sup>1</sup> Veranlagungs- und Bezugsbehörde ist das zuständige Departement.
+
 ## Art. 14 Aufhebung bisherigen Rechts <a id="art-14"></a>
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 29. Juni 1977 über die Fischerei aufgehoben.
@@ -138,6 +169,171 @@ beschliesst:
 <sup>1</sup> Der Regierungsrat bestimmt nach Genehmigung des Bundes[^art_15-1] das Inkrafttreten dieser Verordnung.
 
 [^art_15-1]: Genehmigt vom Eidgenössischen Departement des Innern am 11. Februar 1998 (bezieht sich auf Art. 1, 2, 3 Abs. 1, 5 Abs. 2, 6, 15)
+
+## A1. Anhang 1: Bemessung der Abgabe für Bauten und Anlagen
+
+### Art. A1-1 Bewertungstabelle Fischwanderung
+
+<sup>1</sup> Bewertungstabelle Fischaufstieg
+
+| Punkte | Auswirkung | Kriterium: Klassierung der Beeinträchtigung gemäss der Sanierung Fischgängigkeit (Fischaufstieg) |
+|---|---|---|
+| 0 | keine | kein Wanderhindernis oder kein Fischgewässer |
+| -1 | Beeinträchtigung klein | Fischaufstieg nicht sanierungspflichtig |
+| -2 | Beeinträchtigung mittel | Fischaufstieg sanierungspflichtig mit geringer Priorität |
+| -4 | Beeinträchtigung gross | Fischaufstieg sanierungspflichtig mit mittlerer Priorität |
+| -8 | Beeinträchtigung sehr gross | Fischaufstieg sanierungspflichtig mit hoher Priorität |
+
+<sup>2</sup> Bewertungstabelle Fischabstieg
+
+| Punkte | Auswirkung | Kriterium: Klassierung der Beeinträchtigung gemäss der Sanierung Fischgängigkeit (Fischabstieg) |
+|---|---|---|
+| 0 | keine | kein Wanderhindernis oder kein Fischgewässer |
+| -1 | Beeinträchtigung klein | Fischabstieg nicht sanierungspflichtig |
+| -2 | Beeinträchtigung mittel | Fischabstieg sanierungspflichtig mit geringer Priorität |
+| -4 | Beeinträchtigung gross | Fischabstieg sanierungspflichtig mit mittlerer Priorität |
+| -8 | Beeinträchtigung sehr gross | Fischabstieg sanierungspflichtig mit hoher Priorität |
+
+### Art. A1-2 Bewertungstabelle Restwasser-Lebensraum
+
+<sup>1</sup>
+
+| Punkte | Auswirkung | Kriterium: Beeinflussung der Restwassermenge |
+|---|---|---|
+| 0 | keine | keine Restwasserstrecke oder es werden zusammen mit anderen Entnahmen einem Fliessgewässer höchstens 20 % der Abflussmenge Q347 und nicht mehr als 1000 l/s entnommen (Art. 30 des Gewässerschutzgesetzes [GSchG][^art_a1_2_bewertungstabelle_restwasser_le-1]) |
+| -1 | Beeinträchtigung klein | Restwassermenge > natürliches Q347 oder Erhöhung Restwassermenge gemäss Art. 33 GSchG |
+| -2 | Beeinträchtigung mittel | **Gewässer mit Abflussmenge Q347 ≥ 60 l/s:** Restwassermenge < natürliches Q347 und ≥ Qmin; **Gewässer mit Abflussmenge Q347 < 60 l/s:** Restwassermenge < natürliches Q347 und ≥ 80 % Q347 |
+| -4 | Beeinträchtigung gross | **Gewässer mit Abflussmenge Q347 ≥ 60 l/s:** Restwassermenge < Qmin; **Gewässer mit Abflussmenge Q347 < 60 l/s:** Restwassermenge < 80 % Q347 |
+| -8 | Beeinträchtigung sehr gross | keine Restwasserabgabe |
+
+[^art_a1_2_bewertungstabelle_restwasser_le-1]: SR 814.20
+
+### Art. A1-3 Bewertungstabelle Hochwasserdynamik
+
+<sup>1</sup>
+
+| Punkte | Auswirkung | Kriterium: Grösse der nicht beeinflussten Hochwasser |
+|---|---|---|
+| 0 | keine | Hochwasser ≤ Q80 werden durchgelassen |
+| -1 | Beeinträchtigung klein | nur Hochwasser > Q80 werden durchgelassen |
+| -2 | Beeinträchtigung mittel | nur Hochwasser ≥ Q10 werden durchgelassen |
+| -4 | Beeinträchtigung gross | nur Hochwasser ≥ Q2 werden durchgelassen |
+| -8 | Beeinträchtigung sehr gross | nur Hochwasser ≥ Q1 werden durchgelassen |
+
+### Art. A1-4 Bewertungstabelle Geschiebehaushalt
+
+<sup>1</sup>
+
+| Punkte | Auswirkung | Kriterium: Klassierung der Beeinträchtigung gemäss Sanierung Geschiebe |
+|---|---|---|
+| 0 | keine | keine Beeinflussung des Geschiebetriebs durch Rückhalt oder Ablagerungen |
+| -1 | Beeinträchtigung klein | Sanierung Geschiebe abgeschlossen |
+| -2 | Beeinträchtigung mittel | Beeinträchtigung des Geschiebetriebs: gering |
+| -4 | Beeinträchtigung gross | Beeinträchtigung des Geschiebetriebs: mässig |
+| -8 | Beeinträchtigung sehr gross | Beeinträchtigung des Geschiebetriebs: stark |
+
+### Art. A1-5 Bewertungstabelle Schwall-Sunk
+
+<sup>1</sup>
+
+| Punkte | Auswirkung | Kriterium: Klassierung der Beeinträchtigung gemäss Sanierung Schwall-Sunk |
+|---|---|---|
+| 0 | keine | keine Beeinflussung durch Schwall-Sunk oder Wehrregulation; oder Sanierung Schwall-Sunk abgeschlossen |
+| -1 | Beeinträchtigung klein | Beeinträchtigung durch Schwall-Sunk oder Wehrregulation klein: Pegelstandschwankungen werden vom oberliegenden Kraftwerk unverändert weitergeleitet und Pegelstandänderungen in der Restwasserstrecke aufgrund der Wehrregulation halten die gesetzlichen Vorgaben ein |
+| -2 | Beeinträchtigung mittel | Beeinträchtigung durch Schwall-Sunk oder Wehrregulation mittel: Pegelstandschwankungen werden vom oberliegenden Kraftwerk unverändert weitergeleitet und Pegelstandänderungen in der Restwasserstrecke aufgrund der Wehrregulation halten die gesetzlichen Vorgaben nicht ein |
+| -4 | Beeinträchtigung gross | Beeinträchtigung durch Schwall-Sunk oder Wehrregulation stark: Pegelstandschwankungen werden vom oberliegenden Kraftwerk verstärkt weitergeleitet und Pegelstandänderungen in der Restwasserstrecke aufgrund der Wehrregulation halten die gesetzlichen Vorgaben ein |
+| -8 | Beeinträchtigung sehr gross | Beeinträchtigung durch Schwall-Sunk oder Wehrregulation sehr stark: Pegelstandschwankungen werden vom oberliegenden Kraftwerk verstärkt weitergeleitet und Pegelstandänderungen in der Restwasserstrecke aufgrund der Wehrregulation halten die gesetzlichen Vorgaben nicht ein |
+
+### Art. A1-6 Bewertungstabelle Staubereich
+
+<sup>1</sup>
+
+| Punkte | Auswirkung | Kriterium: Länge des Staubereichs |
+|---|---|---|
+| 0 | keine | kein Staubereich vorhanden |
+| -1 | Beeinträchtigung klein | Staubereich ≤ 10 m |
+| -2 | Beeinträchtigung mittel | Staubereich ≤ 20 m |
+| -4 | Beeinträchtigung gross | Staubereich ≤ 50 m |
+| -8 | Beeinträchtigung sehr gross | Staubereich > 50 m |
+
+### Art. A1-7 Breitenfaktor des betroffenen Gewässers
+
+<sup>1</sup>
+
+| Breitenfaktor | Breitenklasse |
+|---|---|
+| 0.25 | < 1 m |
+| 0.5 | 1–5 m |
+| 1 | 5–10 m |
+| 2 | 10–20 m |
+| 4 | > 20 m |
+
+### Art. A1-8 Längen- bzw. Wanderfischfaktor des betroffenen Gewässers
+
+<sup>1</sup> Längenfaktor des betroffenen Gewässers
+
+| Längenfaktor | Längenklasse |
+|---|---|
+| 0.25 | < 5 m |
+| 0.5 | 5–10 m |
+| 1 | 10–100 m |
+| 2 | 100–1000 m |
+| 4 | > 1 km |
+| 8 | > 10 km |
+
+<sup>2</sup> Wanderfischfaktor des betroffenen Gewässers
+
+| Wanderfischfaktor | Wanderfischarten |
+|---|---|
+| 0 | keine |
+| 4 | Bachforelle, Äsche |
+| 8 | Seeforelle, Lachs |
+
+### Art. A1-9 Gewichtung der Aspekte
+
+<sup>1</sup>
+
+| Aspekt | Gewichtung [in Prozent] |
+|---|---|
+| Fischaufstieg | 15 |
+| Fischabstieg | 5 |
+| Restwasser-Lebensraum | 35 |
+| Hochwasserdynamik | 10 |
+| Geschiebehaushalt | 10 |
+| Schwall-Sunk | 20 |
+| Staubereich | 5 |
+
+### Art. A1-10 Bewertung der Gewässergrösse
+
+<sup>1</sup>
+
+| Gewässergrössenbewertung | Klasse |
+|---|---|
+| 2 | MQ < 0.05 m³/s |
+| 4 | MQ 0.05–1 m³/s |
+| 8 | MQ > 1 m³/s |
+
+### Art. A1-11 Kostensätze für die Aspekte
+
+<sup>1</sup>
+
+| Aspekt | Kosten pro Punkt vor Sanierung [in Fr.] | Kosten pro Punkt nach Sanierung [in Fr.] |
+|---|---|---|
+| Fischaufstieg | 450 | 250 |
+| Fischabstieg | 450 | 250 |
+| Restwasser-Lebensraum | 400 | 400 |
+| Hochwasserdynamik | 300 | 300 |
+| Geschiebehaushalt | 450 | 300 |
+| Schwall-Sunk | 450 | 300 |
+| Staubereich | 300 | 300 |
+
+<sup>2</sup> Die Kostensätze nach Sanierung finden erst Anwendung, wenn die abgabepflichtige Baute und Anlage im betreffenden Aspekt nach Massgabe der einschlägigen Bewertungstabelle eine Bewertung von -1 oder 0 erreicht.
+
+### Art. A1-12 Formel zur Berechnung der Abgabe
+
+<sup>1</sup>
+
+![](../../../../../../assets/c159cee9d455ea37cb2e2d4c35b6339e6d96ac1fe1f1ca51ebacd6f9aec275d8.png)
 
 Datum des Inkrafttretens: 1. April 1998[^footer-1]
 
@@ -180,3 +376,19 @@ SBE VI/6 471
 | 04.02.2026 | 01.01.2026 | Art. 2 Abs. 1, 5. | eingefügt | SBE 2026 38 |
 | 04.02.2026 | 01.01.2026 | Art. 2 Abs. 2 | eingefügt | SBE 2026 38 |
 | 04.02.2026 | 01.01.2026 | Art. 4 Abs. 2 | geändert | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. 13a | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. 13b | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. 13c | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Titel A1. | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. A1-1 | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. A1-2 | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. A1-3 | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. A1-4 | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. A1-5 | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. A1-6 | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. A1-7 | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. A1-8 | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. A1-9 | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. A1-10 | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. A1-11 | eingefügt | SBE 2026 38 |
+| 04.02.2026 | 01.01.2027 | Art. A1-12 | eingefügt | SBE 2026 38 |
