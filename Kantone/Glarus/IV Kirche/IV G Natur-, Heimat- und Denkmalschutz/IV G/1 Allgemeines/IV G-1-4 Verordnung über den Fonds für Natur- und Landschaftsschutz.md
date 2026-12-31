@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV G/1/4"
 title: "Verordnung über den Fonds für Natur- und Landschaftsschutz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.1.4"
-version_date: "2014-09-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2009-05-05"
 in_force_since: "2009-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Fonds für Natur- und Landschaftsschutz
 
-Vom 05.05.2009 (Stand 01.09.2014)
+Vom 05.05.2009 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -44,7 +44,7 @@ verordnet:
 
 ## Art. 5 Verwaltung <a id="art-5"></a>
 
-<sup>1</sup> Die Verwaltung obliegt der Staatskasse.
+<sup>1</sup> Die Verwaltung obliegt der Abteilung Finanzen.
 
 ## Art. 6 Übergangsbestimmung <a id="art-6"></a>
 

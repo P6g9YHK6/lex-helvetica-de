@@ -4,7 +4,7 @@ nr: "VIII A/61/6"
 title: "Kantonale Verordnung über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie"
 short: "Schutzschirm-Verordnung, kSSV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.61.6"
-version_date: "2021-06-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2021-06-01"
 in_force_since: "2021-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Schutzschirm-Verordnung, kSSV)
 
-Vom 01.06.2021 (Stand 01.06.2021)
+Vom 01.06.2021 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -41,7 +41,7 @@ erlässt:
 
 ## Art. 3 Auszahlung der Beiträge <a id="art-3"></a>
 
-<sup>1</sup> Die Staatskasse zahlt die Beiträge aus.
+<sup>1</sup> Der Kanton zahlt die Beiträge aus.
 
 <sup>2</sup> Sie stellt dem Bund Rechnung über die Bundesbeteiligung nach Massgabe von Artikel 18 Covid-19-Verordnung Publikumsanlässe.
 

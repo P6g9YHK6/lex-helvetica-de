@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI C/1/10"
 title: "Verordnung über die Durchführung der pauschalen Steueranrechnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.10"
-version_date: "1976-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "1976-08-30"
 in_force_since: "1976-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Durchführung der pauschalen Steueranrechnung
 
-Vom 30.08.1976 (Stand 01.01.1976)
+Vom 30.08.1976 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -42,7 +42,7 @@ beschliesst:
 
 ### Art. 4 <a id="art-4"></a>
 
-<sup>1</sup> Die anrechenbaren Beträge werden dem Anspruchsberechtigten gemäss Weisung der kantonalen Steuerverwaltung durch die Staatskasse ausbezahlt.
+<sup>1</sup> Die anrechenbaren Beträge werden dem Anspruchsberechtigten gemäss Weisung der kantonalen Steuerverwaltung ausbezahlt.
 
 <sup>2</sup> In Sonderfällen kann die Verrechnung mit Steuern des Bundes, des Kantons und der Gemeinde angeordnet werden.
 
