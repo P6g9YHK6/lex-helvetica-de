@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [682](682%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Verwaltungsbeh%C3%B6rden%20%28GebO%29.md) | Gebührenordnung für die Verwaltungsbehörden | GebO | 2001-09-01 | 2018-01-01 |
+| [682](682%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Verwaltungsbeh%C3%B6rden%20%28GebO%29.md) | Gebührenordnung für die Verwaltungsbehörden | GebO | 2001-09-01 | 2027-01-01 |
