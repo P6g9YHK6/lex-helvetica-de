@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,5 @@
 | [495.241](495.241%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Legion%C3%A4rspfad%20Vindonissa.md) | Museum Aargau Benutzungs- und Gebührenreglement Legionärspfad Vindonissa |  | 2013-07-01 | 2015-01-01 |
 | [495.243](495.243%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Kloster%20K%C3%B6nigsfelden.md) | Museum Aargau Benutzungs- und Gebührenreglement Kloster Königsfelden |  | 2013-07-01 | 2015-01-01 |
 | [495.245](495.245%20Benutzungsordnung%20Staatsarchiv%20Aargau.md) | Benutzungsordnung Staatsarchiv Aargau |  | 2016-07-01 | 2016-07-01 ([AG 2016/3-22](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/978/pdf_file)) |
+| [495.247](495.247%20Geb%C3%BChrenreglement%20Museum%20Aargau.md) | Gebührenreglement Museum Aargau |  | 2027-01-01 | 2027-01-01 ([AG 2026/07-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1964/pdf_file)) |
 | [495.351](495.351%20Verordnung%20%C3%BCber%20die%20Verwaltung%20und%20Benutzung%20der%20Klosterkirche%20und%20das%20kulturtouristische%20Angebot%E2%80%A6.md) | Verordnung über die Verwaltung und Benutzung der Klosterkirche und das kulturtouristische Angebot auf der Klosterhalbinsel Wettingen | V Klosterkirche und Klosterhalbinsel Wettingen | 2005-09-01 | 2024-07-01 |
