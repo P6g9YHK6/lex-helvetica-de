@@ -3,7 +3,7 @@ canton: "GL"
 nr: "I C/21/3"
 title: "Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-C.21.3"
-version_date: "2026-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2014-08-12"
 in_force_since: "2014-09-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz
 
-Vom 12.08.2014 (Stand 01.01.2026)
+Vom 12.08.2014 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -29,7 +29,7 @@ verordnet:
 
 ## Art. 2 Zuständigkeit <a id="art-2"></a>
 
-<sup>1</sup> Die Abteilung Informatik ist für die Sicherstellung des Betriebs der kantonalen Datenplattform zuständig.
+<sup>1</sup> Die Hauptabteilung Informatik ist für die Sicherstellung des Betriebs der kantonalen Datenplattform zuständig.
 
 ## Art. 3 Datenlieferung an Datenplattform <a id="art-3"></a>
 
@@ -68,7 +68,7 @@ verordnet:
 
 ## Art. 8 Verantwortung <a id="art-8"></a>
 
-<sup>1</sup> Die Abteilung Informatik sorgt in technischer Hinsicht dafür, dass nur die nach Massgabe von Artikel 5 Absatz 2 bestimmten Zugriffsberechtigungen verfügbar sind.
+<sup>1</sup> Die Hauptabteilung Informatik sorgt in technischer Hinsicht dafür, dass nur die nach Massgabe von Artikel 5 Absatz 2 bestimmten Zugriffsberechtigungen verfügbar sind.
 
 <sup>2</sup> Die Leitung der zum Datenbezug berechtigten Verwaltungsstelle überwacht die korrekte Handhabung der gewährten Zugriffsrechte.
 
@@ -76,7 +76,7 @@ SBE 2014 42
 
 ## Anhänge
 
-- [Anhang Anhang 1: Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz](https://gesetze.gl.ch/api/annex_document_dictionaries/571)
+- [Anhang Anhang 1: Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz](https://gesetze.gl.ch/api/annex_document_dictionaries/883)
 
 ## Änderungstabelle - Nach Beschluss
 
@@ -95,3 +95,7 @@ SBE 2014 42
 | 11.03.2025 | 01.04.2025 | Anhang Anhang 1 | Inhalt geändert | SBE 2025 5 |
 | 30.09.2025 | 01.01.2026 | Anhang Anhang 1 | Inhalt geändert | SBE 2025 34 |
 | 10.12.2025 | 01.01.2026 | Anhang Anhang 1 | Inhalt geändert | SBE 2025 49 |
+| 01.12.2026 | 01.01.2027 | Art. 2 Abs. 1 | geändert | SBE 2026 64 |
+| 01.12.2026 | 01.01.2027 | Art. 8 Abs. 1 | geändert | SBE 2026 64 |
+| 01.12.2026 | 01.01.2027 | Anhang Anhang 1 | Inhalt geändert | SBE 2026 64 |
+| 15.12.2026 | 01.01.2027 | Anhang Anhang 1 | Inhalt geändert | SBE 2026 69 |
