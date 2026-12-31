@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 273](https://img.shields.io/badge/Erlasse-273-A3261F)
+![Erlasse: 274](https://img.shields.io/badge/Erlasse-274-A3261F)
 
 ## Erlasse
 
@@ -221,6 +221,7 @@
 | [412.101.222.08](412.101.222.08%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Malerpraktikerin-Malerpraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 22. Juli 2014 über die berufliche Grundbildung Malerpraktikerin/Malerpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2015-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.09](412.101.222.09%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Gipserin-Trockenbauerin%20EFZ-Gipser-Trockenbauer%E2%80%A6%20%282026%29.md) | Verordnung des SBFI vom 1. Oktober 2026 über die berufliche Grundbildung Gipserin-Trockenbauerin EFZ / Gipser-Trockenbauer EFZ |  | 2027-01-01 | 2027-01-01 ([AS 2026 565](https://fedlex.data.admin.ch/eli/oc/2026/565)) |
 | [412.101.222.09](412.101.222.09%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Gipserin-Trockenbauerin-Gipser-Trockenbauer%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 22. Juli 2014 über die berufliche Grundbildung Gipserin-Trockenbauerin/Gipser-Trockenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2015-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.222.10](412.101.222.10%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Gipserpraktikerin%20EBA-Gipserpraktiker%20EBA%20%282026%29.md) | Verordnung des SBFI vom 1. Oktober 2026 über die berufliche Grundbildung Gipserpraktikerin EBA / Gipserpraktiker EBA |  | 2027-01-01 | 2027-01-01 ([AS 2026 566](https://fedlex.data.admin.ch/eli/oc/2026/566)) |
 | [412.101.222.10](412.101.222.10%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Gipserpraktikerin-Gipserpraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 22. Juli 2014 über die berufliche Grundbildung Gipserpraktikerin/Gipserpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2015-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.11](412.101.222.11%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 22. Juli 2014 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung für den Doppelberuf Gipser und Maler |  | 2015-01-01 | 2015-01-01 ([AS 2014 2627](https://fedlex.data.admin.ch/eli/oc/2014/466)) |
 | [412.101.222.12](412.101.222.12%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Unterhaltspraktikerin-Unterhaltspraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI  vom 15. März 2022 über die berufliche Grundbildung Unterhaltspraktikerin/Unterhaltspraktiker mit eidgenössischem Berufsattest (EBA) |  | 2023-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
