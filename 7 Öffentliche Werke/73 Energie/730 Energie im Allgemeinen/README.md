@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [730.03](730.03%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Produktion%20von%20Elektrizit%C3%A4t%20aus%E2%80%A6%20%28Energief%C3%B6rderungsverordnung%2C%20EnFV%29.md) | Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV) | EnFV | 2018-01-01 | 2026-07-01 ([AS 2026 281](https://fedlex.data.admin.ch/eli/oc/2026/281)) |
 | [730.05](730.05%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20und%20Aufsichtsabgaben%20im%20Energiebereich%20%28GebV-En%29.md) | Verordnung vom 22. November 2006 über Gebühren und Aufsichtsabgaben im Energiebereich (GebV-En) | GebV-En | 2007-01-01 | 2025-01-01 ([AS 2024 702](https://fedlex.data.admin.ch/eli/oc/2024/702)) |
 | [730.2](730.2%20Bundesgesetz%20%C3%BCber%20die%20Aufsicht%20und%20Transparenz%20in%20den%20Energiegrosshandelsm%C3%A4rkten%20%28BATE%29.md) | Bundesgesetz vom 21. März 2025 über die Aufsicht und Transparenz in den Energiegrosshandelsmärkten (BATE) | BATE | 2027-01-01 | 2027-01-01 ([AS 2026 509](https://fedlex.data.admin.ch/eli/oc/2026/509)) |
+| [730.21](730.21%20Verordnung%20%C3%BCber%20die%20Aufsicht%20und%20Transparenz%20in%20den%20Energiegrosshandelsm%C3%A4rkten%20%28VATE%29.md) | Verordnung vom 2. Oktober 2026 über die Aufsicht und Transparenz in den Energiegrosshandelsmärkten (VATE) | VATE | 2027-01-01 | 2027-01-01 ([AS 2026 551](https://fedlex.data.admin.ch/eli/oc/2026/551)) |
