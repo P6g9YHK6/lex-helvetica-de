@@ -4,7 +4,7 @@ nr: "VIII A/61/5"
 title: "Verordnung zum Spezialfonds Härtefallunterstützungen für Unternehmen im Zusammenhang mit der Covid-19-Pandemie"
 short: "Kantonale Härtefallmassnahmenverordnung, KHFMV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.61.5"
-version_date: "2024-06-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2022-03-15"
 in_force_since: "2021-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Härtefallmassnahmenverordnung, KHFMV)
 
-Vom 15.03.2022 (Stand 01.06.2024)
+Vom 15.03.2022 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -103,13 +103,13 @@ erlässt:
 
 ## Art. 5 Gesuchprüfung, Auszahlung <a id="art-5"></a>
 
-<sup>1</sup> Die Kontaktstelle für Wirtschaft prüft die Gesuche, entscheidet über die Beiträge, gibt deren Auszahlung durch die Staatskasse frei und fordert gegebenenfalls Beiträge zurück (Art. 3 Abs. 2, Art. 4 Abs. 5). Sie kann dafür Dritte beiziehen oder beauftragen.
+<sup>1</sup> Die Kontaktstelle für Wirtschaft prüft die Gesuche, entscheidet über die Beiträge, gibt deren Auszahlung frei und fordert gegebenenfalls Beiträge zurück (Art. 3 Abs. 2, Art. 4 Abs. 5). Sie kann dafür Dritte beiziehen oder beauftragen.
 
 <sup>2</sup> Sie macht Plausibilitätschecks und stellt namentlich sicher, dass keine Doppelauszahlungen erfolgen.
 
 <sup>3</sup> Die Beiträge werden gemäss Entscheid einmalig oder gestaffelt ausbezahlt.
 
-<sup>4</sup> Die Staatskasse zeigt dem Bund die Auszahlung der Beiträge an und fordert den Bundesanteil ein.
+<sup>4</sup> Der Kanton zeigt dem Bund die Auszahlung der Beiträge an und fordert den Bundesanteil ein.
 
 ## Art. 6 Missbrauchbekämpfung <a id="art-6"></a>
 
@@ -140,3 +140,5 @@ SBE 2022 13
 | 29.03.2022 | 01.04.2022 | Art. 2 Abs. 3 | eingefügt | SBE 2022 16 |
 | 30.04.2024 | 01.06.2024 | Art. 6 Abs. 1 | geändert | SBE 2024 09 |
 | 30.04.2024 | 01.06.2024 | Art. 6 Abs. 2, b. | geändert | SBE 2024 09 |
+| 01.12.2026 | 01.01.2027 | Art. 5 Abs. 1 | geändert | SBE 2026 64 |
+| 01.12.2026 | 01.01.2027 | Art. 5 Abs. 4 | geändert | SBE 2026 64 |
