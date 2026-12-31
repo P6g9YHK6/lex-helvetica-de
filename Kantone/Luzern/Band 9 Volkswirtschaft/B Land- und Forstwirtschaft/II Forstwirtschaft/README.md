@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [945](945%20Kantonales%20Waldgesetz%20%28KWaG%29.md) | Kantonales Waldgesetz | KWaG | 2004-04-01 | 2020-01-01 ([LU 2019-043](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2386/pdf_file)) |
-| [946](946%20Kantonale%20Waldverordnung%20%28KWaV%29.md) | Kantonale Waldverordnung | KWaV | 2004-04-01 | 2020-01-01 ([LU 2019-044](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2387/pdf_file)) |
+| [946](946%20Kantonale%20Waldverordnung%20%28KWaV%29.md) | Kantonale Waldverordnung | KWaV | 2004-04-01 | 2027-01-01 ([LU 2026-088](https://srl.lu.ch/api/de/change_documents/file_dictionaries/3172/pdf_file)) |
