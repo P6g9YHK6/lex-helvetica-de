@@ -4,7 +4,7 @@ nr: "VII A/2/4"
 title: "Verordnung über die Gebühren für Zugang, Abgabe und Nutzung von Geodaten und Geodiensten"
 short: "Geodatengebührenverordnung, GeoGV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.2.4"
-version_date: "2012-09-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2012-08-21"
 in_force_since: "2012-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Geodatengebührenverordnung, GeoGV)
 
-Vom 21.08.2012 (Stand 01.09.2012)
+Vom 21.08.2012 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -55,9 +55,10 @@ beschliesst:
 
 <sup>1</sup> Beim Datenbezug über die Fachstelle Geoinformation oder über die Nachführungsstelle amtliche Vermessung (Nachführungsgeometer) werden für die Bereitstellung folgende Bearbeitungs- und Betriebskostengebühren erhoben:
 
-- a. Grundgebühr pro Bestellung einschliesslich des ersten Datensatzes: 100 Franken;
+- a. Grundgebühr pro Bestellung einschliesslich des ersten Datensatzes: 120 Franken;
 - b. für jeden weiteren Datensatz derselben Lieferung: 10 Franken;
-- c. Abgabe auf elektronischem Datenträger, Verpackung und Versand: 20 Franken.
+- c. …
+- d. Planauszug (analoger Datenbezug): 50 Franken.
 
 <sup>2</sup> Für Projekte kantonaler und kommunaler Verwaltungsbehörden sowie des Bundes ist der Datenbezug über die Fachstelle Geoinformation gebührenfrei.
 
@@ -71,9 +72,9 @@ beschliesst:
 - b. Leistungen, die über eine gewöhnliche Bereitstellung hinausgehen;
 - c. die Erstellung von Spezialprodukten.
 
-<sup>2</sup> Die Abrechnung nach Zeitaufwand richtet sich nach dem von der Koordination der Bau- und Liegenschaftsorgane der öffentlichen Bauherren jährlich festgelegten Mittelansatz pro Arbeitsstunde für Planungsgruppen.
+<sup>2</sup> Die Abrechnung nach Zeitaufwand richtet sich nach den Regieansätzen in dem vom Regierungsrat festgelegten Tarif.
 
-<sup>3</sup> Für die Beglaubigung wird von der Nachführungsstelle der amtlichen Vermessung eine Gebühr gemäss Technischer Verordnung über die amtliche Vermessung Artikel 73a erhoben.
+<sup>3</sup> Für die Beglaubigung wird von der Nachführungsstelle der amtlichen Vermessung eine Gebühr gemäss dem vom Regierungsrat festgelegten Tarif erhoben.
 
 ### Art. 8 Einwilligungsverfahren <a id="art-8"></a>
 
@@ -120,3 +121,8 @@ SBE XII/5
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.08.2012 | 01.09.2012 | Erlass | Erstfassung | SBE XII/5 |
+| 24.11.2026 | 01.01.2027 | Art. 6 Abs. 1, a. | geändert | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 6 Abs. 1, c. | aufgehoben | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 6 Abs. 1, d. | eingefügt | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 7 Abs. 2 | geändert | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 7 Abs. 3 | geändert | SBE 2026 61 |
