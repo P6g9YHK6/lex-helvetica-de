@@ -4,7 +4,7 @@ nr: "853"
 title: "Gesetz über die Behindertenhilfe"
 short: "Behindertenhilfegesetz, BHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/853"
-version_date: "2017-01-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "2016-09-29"
 in_force_since: "2017-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Behindertenhilfegesetz, BHG)
 
-Vom 29.09.2016 (Stand 01.01.2017)
+Vom 29.09.2016 (Stand 01.01.2027)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -75,7 +75,9 @@ beschliesst:[^preamble-2]
 - b. gemäss Art. 8 ATSG als invalid gelten;
 - c. keine Leistungen der Kinder- und Jugendhilfe in den Lebensbereichen Wohnen und Tagesstruktur beanspruchen können.
 
-<sup>4</sup> Personen mit Behinderung, die die Altersgrenze der Alters- und Hinterlassenenversicherung (AHV) erreicht haben, gelten im Lebensbereich Wohnen als Personen mit Behinderung für die unmittelbar vor Erreichen der Altersgrenze der AHV bezogenen Leistungen der Behindertenhilfe, solange der behinderungsbedingte Bedarf damit angemessen gedeckt werden kann und der altersbedingte Pflegebedarf nicht überwiegt. Im Lebensbereich Tagesstruktur richten sich die Leistungen in Art, Dauer und Umfang auf die Gleichstellung von Personen mit und ohne Behinderung im AHV-Alter aus.
+<sup>4</sup> Personen mit Behinderung, die das Referenzalter der Alters- und Hinterlassenenversicherung (AHV) erreicht haben, gelten im Lebensbereich Wohnen als Personen mit Behinderung für den unmittelbar vor Erreichen des Referenzalters der AHV bestehenden Bedarf an Leistungen der Behindertenhilfe, solange der behinderungsbedingte Bedarf damit angemessen gedeckt werden kann und der altersbedingte Pflegebedarf nicht überwiegt. Im Lebensbereich Tagesstruktur richten sich die Leistungen grundsätzlich in Art, Dauer und Umfang auf die Gleichstellung von Personen mit und ohne Behinderung im AHV-Alter aus.
+
+<sup>5</sup> Bei Leistungen in anerkannten Werkstätten sowie Leistungen, die der sozialen Teilhabe im Bereich Arbeit dienen, kann der Leistungsbezug gestützt auf eine erneute Bedarfsabklärung über das Referenzalter hinaus bis zur Vollendung des 70. Lebensjahrs ausgedehnt werden. Dabei können maximal die Leistungen zum Zeitpunkt des Erreichens des Referenzalters bezogen werden.
 
 [^art_4-1]: [SR 830.1](https://db.clex.ch/link/Bund/830.1/de)
 
@@ -87,9 +89,14 @@ beschliesst:[^preamble-2]
 - b. «Leistungsarten im Lebensbereich Wohnen» Leistungen in anerkannten Wohnheimen und anderen, ambulant betreuten und selbständigen Wohnformen sowie sämtliche anerkannten Leistungen, die die soziale Teilhabe in diesem Lebensbereich ermöglichen, inklusive der Freizeitgestaltung;
 - c. «Leistungsarten im Lebensbereich Tagesstruktur» Leistungen in anerkannten Werk- und Tagesstätten sowie sämtliche anerkannten Leistungen, die die soziale Teilhabe in den Bereichen Arbeit und Tagesgestaltung ermöglichen;
 - d. «IFEG-Leistungen» Leistungen in Wohnheimen, Werkstätten und Tagesstätten; Leistungen in Wohnheimen umfassen alle im Rahmen des Heimangebots möglichen Wohnformen, Leistungen in Werkstätten umfassen alle im Rahmen eines Werkstattangebots möglichen Formen von begleiteter Arbeit;
-- e. «ambulante Leistungen» Leistungen im Lebensbereich Wohnen, die ausserhalb von anerkannten Institutionen gemäss IFEG[^art_5-1] in selbständigen Wohnformen erbracht werden, sowie anerkannte Leistungen im Lebensbereich Tagesstruktur, die ausserhalb von anerkannten Institutionen gemäss IFEG erbracht werden und der Unterstützung des betreuenden familiären Umfelds dienen.
+- e. «ambulante Leistungen»:
+  - 1. Leistungen von anerkannten Leistungserbringenden im Lebensbereich Wohnen, die ausserhalb von anerkannten Institutionen gemäss IFEG[^art_5-1] in selbstständigen Wohnformen erbracht werden. Die Begleitung kann in Form von Fachleistungen, Assistenz und Bereitschaftsdienst erfolgen, wobei Assistenzleistungen auch von nicht anerkannten Leistungserbringenden erbracht werden können.
+  - 2. Leistungen von anerkannten Leistungserbringenden im Lebensbereich Tagesstruktur, die ausserhalb von anerkannten Institutionen gemäss IFEG[^art_5-2] im Bereich Arbeit erbracht werden und die ambulante Begleitung bei einem eigenständigen Anstellungsverhältnis im allgemeinen Arbeitsmarkt umfassen. Die Begleitung kann in Form von Fachleistungen und Assistenz erfolgen.
+  - 3. Leistungen von anerkannten Leistungserbringenden im Lebensbereich Tagesstruktur, die ausserhalb von anerkannten Institutionen gemäss IFEG[^art_5-3] im Bereich Tagesgestaltung erbracht werden. Die Begleitung kann in Form von Fachleistungen und Assistenz erfolgen.
 
 [^art_5-1]: [SR 831.26](https://db.clex.ch/link/Bund/831.26/de)
+[^art_5-2]: [SR 831.26](https://db.clex.ch/link/Bund/831.26/de)
+[^art_5-3]: [SR 831.26](https://db.clex.ch/link/Bund/831.26/de)
 
 ## 2 Leistungen der Behindertenhilfe
 
@@ -107,7 +114,7 @@ beschliesst:[^preamble-2]
 
 ### § 7 Personale Leistungen <a id="art-7"></a>
 
-<sup>1</sup> Personale Leistungen umfassen die behinderungsbedingt notwendigen Leistungen der Betreuung und persönlichen Assistenz an die Person mit Behinderung.
+<sup>1</sup> Personale Leistungen umfassen die behinderungsbedingt notwendigen Leistungen der Betreuung und Begleitung an die Person mit Behinderung.
 
 <sup>2</sup> Sie sind so ausgestaltet, dass sie die Wahlfreiheit der Person mit Behinderung fördern und deren Mitwirkung bei der Form und Gestaltung des Leistungsbezugs ermöglichen.
 
@@ -123,7 +130,7 @@ beschliesst:[^preamble-2]
 
 ### § 9 Weitere Leistungen <a id="art-9"></a>
 
-<sup>1</sup> Die weiteren Leistungen umfassen die Beratung und Unterstützung der Personen mit Behinderung bei der Ermittlung des individuellen Bedarfs. Sie unterstützen die Personen mit Behinderung in der sozialen Teilhabe und ermöglichen ihnen, die ihnen zustehenden individuell bemessenen Leistungen ihrem Bedarf entsprechend in Anspruch zu nehmen.
+<sup>1</sup> Die weiteren Leistungen umfassen die Beratung, Begleitung und Unterstützung der Personen mit Behinderung bei der Ermittlung des individuellen Bedarfs. Sie unterstützen die Personen mit Behinderung in der sozialen Teilhabe und ermöglichen ihnen, die ihnen zustehenden individuell bemessenen Leistungen ihrem Bedarf entsprechend in Anspruch zu nehmen.
 
 <sup>2</sup> Das Angebot umfasst insbesondere die behinderungsbedingte Begleitung der individuellen Unterstützungsplanung, Beratung, Selbsthilfe, Treffpunkte und Bildungsangebote.
 
@@ -137,7 +144,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Mit diesem Verfahren wird der individuelle Bedarf in den Lebensbereichen Wohnen bzw. Tagesstruktur festgestellt. Dieser kann auch einen zeitlich befristeten Zusatzbedarf im Hinblick auf einen Entwicklungsschritt beinhalten.
 
-<sup>3</sup> Die Durchführung des Verfahrens ist Voraussetzung für den Bezug von individuell bemessenen Leistungen. Vorbehalten sind vorsorgliche Massnahmen in dringenden Fällen.
+<sup>3</sup> Die Durchführung des Verfahrens ist Voraussetzung für den Bezug von individuell bemessenen Leistungen. Vorbehalten bleibt § 14 Abs. 1<sup>bis</sup>.
 
 <sup>4</sup> Die Person mit Behinderung wird bei Bedarf im Verfahren der Bedarfsermittlung durch weitere Leistungen gemäss § 9 beraten und unterstützt.
 
@@ -183,14 +190,14 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Im Rahmen der zugewiesenen Bedarfsstufe sind Personen mit Behinderung im Wohnsitzkanton sowie im örtlichen Geltungsbereich der IVSE[^art_13-1] grundsätzlich frei in der Wahl der Leistungserbringenden, wobei:
 
-- a. bei der Wahl eines Wohnheims, einer institutionellen Wohnbegleitung oder eines Arbeits- bzw. Tagesgestaltungsplatzes eine Anerkennung der Leistungserbringenden gemäss § 27 vorausgesetzt wird;
+- a. eine Anerkennung der Leistungserbringenden gemäss § 27 vorausgesetzt wird, mit Ausnahme des Bezugs von Assistenzleistungen im Bereich der Ambulanten Wohnbegleitung;
 - b. die Kostenträgerschaft des nach Massgabe der IVSE[^art_13-2] zuständigen Kantons dadurch nicht verändert werden darf.
 
 <sup>2</sup> Bei der Wahl von anerkannten Institutionen gemäss IFEG[^art_13-3] werden die Leistungen umfassend durch eine oder mehrere Institutionen erbracht. Eine Doppelfinanzierung ist nicht möglich.
 
 <sup>3</sup> Der Regierungsrat kann beim Bezug von IFEG-Leistungen die Wahl der möglichen Leistungserbringenden in Abhängigkeit zur Bedarfsstufe einschränken.
 
-<sup>4</sup> Bei der Wahl von ambulanten Leistungen ist die Person mit Behinderung im Rahmen von § 26 und § 27 frei in der Wahl der Leistungserbringenden.
+<sup>4</sup> …
 
 [^art_13-1]: [SGS 855.2](https://bl.clex.ch/data/855.2/de)
 [^art_13-2]: [SGS 855.2](https://bl.clex.ch/data/855.2/de)
@@ -200,17 +207,30 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die Person mit Behinderung beantragt bei der BKSD die Bewilligung des Leistungsbezugs.
 
+<sup>1<sup>bis</sup></sup> Ist ein sofortiger Leistungsbezug aufgrund der Schutzbedürftigkeit einer Person mit Behinderung zwingend erforderlich, so kann vor Abschluss der Bedarfsermittlung der Leistungsbezug bewilligt werden.
+
 <sup>2</sup> Bei einem gewünschten ausserkantonalen Leistungsbezug ist zudem ein Gesuch des Standortkantons betreffend Kostenübernahme notwendig.
 
 <sup>3</sup> Die BKSD prüft den Antrag, weist den ermittelten Bedarf einer Bedarfsstufe zu und bewilligt den Leistungsbezug bzw. lehnt diesen ab.
 
-<sup>4</sup> Der Bezug von ambulanten Leistungen kann nur bewilligt werden, wenn die Person mit Behinderung unmittelbar vor dem erstmaligen Leistungsbezug mindestens 12 Monate im Kanton Basel-Landschaft Wohnsitz hatte und nicht ein anderer Kanton in dieser Zeit nach Massgabe der IVSE[^art_14-1] zuständig war. Vorbehalten bleiben Regelungen gemäss § 38 Abs. 2.
+<sup>4</sup> Der Bezug von ambulanten Leistungen im Lebensbereich Wohnen kann nur bewilligt werden, wenn:
 
-<sup>5</sup> Die Bewilligung erfolgt ab Bezug der Leistung, frühestens ab Beginn des Monats, in dem die Anmeldung eingereicht worden ist, und endet mit Ablauf der Bewilligung oder mit Beendigung des Leistungsbezugs.
+- a. die Person mit Behinderung unmittelbar vor dem erstmaligen Leistungsbezug mindestens 12 Monate im Kanton Basel-Landschaft Wohnsitz hatte und
+- b. nicht ein anderer Kanton in dieser Zeit nach Massgabe der IVSE[^art_14-1] zuständig war.
 
-<sup>6</sup> Personen, die während des IV-Rentenantragsverfahrens das Verfahren zur individuellen Bedarfsermittlung durchlaufen haben, können ab dem Zeitpunkt des definitiven IV-Rentenentscheides die Bewilligung des Leistungsbezugs beantragen. Die Bewilligung erfolgt bei einem positiven IV-Rentenentscheid rückwirkend ab Datum der Rente.
+<sup>4<sup>bis</sup></sup> Der Bezug von ambulanten Leistungen im Lebensbereich Tagesstruktur kann bewilligt werden, wenn:
+
+- a. nicht ein anderer Kanton nach Massgabe der IVSE[^art_14-2] für den Lebensbereich Wohnen zuständig ist und
+- b. bei Wohnsitznahme im Kanton Basel-Landschaft eine allfällige Karenzfrist abgelaufen ist. Für die Festlegung der Karenzfrist ist der Regierungsrat zuständig.
+
+<sup>4<sup>ter</sup></sup> Vorbehalten zu Abs. 4 und 4<sup>bis</sup> bleiben Regelungen gemäss § 38 Abs. 2.
+
+<sup>5</sup> Die Bewilligung erfolgt ab Bezug der Leistung, frühestens ab Beginn des Monats, in dem der Antrag auf Bewilligung des Leistungsbezugs eingereicht worden ist, und endet mit Ablauf der Bewilligung oder mit Beendigung des Leistungsbezugs.
+
+<sup>6</sup> Bei Personen im IV-Rentenantragsverfahrens erfolgt die Bewilligung bei einem positiven IV-Rentenentscheid gemäss Abs. 5, frühestens aber ab Beginn der Rente.
 
 [^art_14-1]: [SGS 855.2](https://bl.clex.ch/data/855.2/de)
+[^art_14-2]: [SGS 855.2](https://bl.clex.ch/data/855.2/de)
 
 ### § 15 Zugang zu Leistungen für Personen mit Behinderung mit ausserkantonalem Wohnsitz <a id="art-15"></a>
 
@@ -236,7 +256,9 @@ beschliesst:[^preamble-2]
 
 #### § 18 Kosten und Vergütung der personalen Leistungen <a id="art-18"></a>
 
-<sup>1</sup> Die Kosten der personalen Leistungen werden unter Vorbehalt von § 20 durch die Kantonsbeiträge gedeckt.
+<sup>1</sup> Die Kosten der personalen Leistungen werden unter Vorbehalt von § 20 sowie Abs. 1<sup>bis</sup> durch die Kantonsbeiträge gedeckt.
+
+<sup>1<sup>bis</sup></sup> Assistenzleistungen für ambulantes Wohnen werden nicht durch Kantonsbeiträge finanziert. Vorbehalten bleibt § 21 Abs. 1.
 
 <sup>2</sup> Personale IFEG-Leistungen werden als Pauschalen je Bedarfsstufe vergütet. Die Pauschalen werden je Institution festgelegt und periodisch an für alle Institutionen einheitliche Normkosten angeglichen bzw. angenähert. Der Regierungsrat legt gestützt auf den Betreuungsbedarf und die Qualitätsanforderungen die Angleichungsparameter sowie die Normkosten fest. Diese können nach Zielgruppe unterschieden werden.
 
@@ -275,7 +297,7 @@ beschliesst:[^preamble-2]
 
 #### § 21 Kantonsbeiträge für Personen mit Behinderung ohne oder mit reduzierten Ergänzungsleistungen <a id="art-21"></a>
 
-<sup>1</sup> Sofern die Person mit Behinderung keine oder reduzierte Ergänzungsleistungen erhält und ihre finanzielle Leistungskraft nicht ausreicht, gewährt ihr der Kanton Beiträge zur Deckung des behinderungsbedingten Bedarfs bei nicht personalen Leistungen.
+<sup>1</sup> Sofern die Person mit Behinderung keine oder reduzierte Ergänzungsleistungen erhält und ihre finanzielle Leistungskraft nicht ausreicht, gewährt ihr der Kanton Beiträge zur Deckung des behinderungsbedingten Bedarfs bei nicht personalen Leistungen und Assistenz für ambulantes Wohnen.
 
 <sup>2</sup> Die Berechnung und die Anpassung der Beiträge sowie das weitere Beitragsverfahren richten sich sinngemäss nach dem Bundesgesetz vom 6. Oktober 2006[^art_21-1] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG).
 
@@ -299,7 +321,7 @@ beschliesst:[^preamble-2]
 
 #### § 23 Betriebsbeiträge an weitere Leistungen <a id="art-23"></a>
 
-<sup>1</sup> Der Kanton gewährleistet mit Betriebsbeiträgen an Leistungserbringende die Beratung und Unterstützung im Rahmen des Verfahrens zur individuellen Bedarfsermittlung.
+<sup>1</sup> Der Kanton gewährleistet mit Betriebsbeiträgen an Leistungserbringende die Beratung, Begleitung und Unterstützung im Rahmen des Verfahrens zur individuellen Bedarfsermittlung.
 
 <sup>2</sup> Er kann Leistungserbringenden Betriebsbeiträge an die übrigen weiteren Leistungen zugunsten der Personen mit Behinderung gemäss § 9 gewähren.
 
@@ -344,11 +366,13 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Der Regierungsrat legt die Mindestanforderungen an die Qualität und die baulichen Standards fest.
 
+<sup>2<sup>bis</sup></sup> Leistungserbringende von Assistenzleistungen im Bereich der ambulanten Wohnbegleitung unterliegen nicht den allgemeinen Anforderungen gemäss Abs. 1 und 2.
+
 <sup>3</sup> Nicht als Leistungserbringende gelten Angehörige. Angehörige einer Person mit Behinderung sind ihre Ehegattin oder ihr Ehegatte, ihre eingetragene Partnerin oder ihr eingetragener Partner, ihre faktische Lebenspartnerin oder ihr faktischer Lebenspartner, ihre Verwandten gerader Linie und ihre voll- und halbbürtigen Geschwister.
 
 ### § 27 Anerkennung <a id="art-27"></a>
 
-<sup>1</sup> Das Vorliegen einer Anerkennung ist Voraussetzung für die Gewährung von Kantonsbeiträgen an die Leistungserbringung in einem Wohnheim, durch institutionelle Anbietende von Wohnbegleitungen sowie von Arbeits- bzw. Tagesgestaltungsplätzen für mehr als 3 Personen mit Behinderung.
+<sup>1</sup> Das Vorliegen einer Anerkennung ist Voraussetzung für die Gewährung von Kantonsbeiträgen an die leistungserbringenden Wohnheime, Werkstätten und Tagesstätten sowie an die ambulanten Leistungserbringenden in den Lebensbereichen Wohnen und Tagesstruktur für mehr als 3 Personen mit Behinderung.
 
 <sup>2</sup> Die Anerkennung kann erteilt werden, wenn zusätzlich zu den allgemeinen Anforderungen gemäss § 26:
 
@@ -409,6 +433,14 @@ beschliesst:[^preamble-2]
 [^art_30-3]: [SR 831.26](https://db.clex.ch/link/Bund/831.26/de)
 [^art_30-4]: [SGS 855.2](https://bl.clex.ch/data/855.2/de)
 
+### § 30a Anerkennung von ausserkantonalen ambulanten Leistungsangeboten <a id="art-30a"></a>
+
+<sup>1</sup> Leistungserbringende für ambulante Leistungen, welche vom Kanton Basel-Stadt gemäss Behindertenhilfegesetzgebung anerkannt worden sind, gelten für den Kanton Basel-Landschaft ebenfalls als anerkannt.
+
+<sup>2</sup> Zur Anerkennung von Leistungserbringenden ambulanter Leistungen anderer Kantone können entsprechende Vereinbarungen abgeschlossen werden.
+
+<sup>3</sup> Zum Abschluss von Vereinbarungen mit anderen Kantonen gemäss Abs. 2 ist die BKSD zuständig.
+
 ### § 31 Anforderungen an Leistungserbringende weiterer Leistungen <a id="art-31"></a>
 
 <sup>1</sup> Die Anforderungen an Erbringende weiterer Leistungen werden in der Leistungsvereinbarung geregelt. Diese regelt die Anforderungen an Qualität und Betriebsführung. Sie kann zudem Anforderungen an die Optimierung der Leistungserbringung enthalten.
@@ -439,7 +471,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die BKSD erhebt die für die Bedarfsplanung notwendigen Daten.
 
-<sup>2</sup> Die für die Bedarfsplanung notwendigen Daten der Bedarfsermittlung werden ihr durch die Institutionen gemäss IFEG[^art_35-1] und die Abklärungsstelle in anonymisierter Form zur Verfügung gestellt.
+<sup>2</sup> Die für die Bedarfsplanung notwendigen Daten der Bedarfsermittlung werden ihr durch die Institutionen gemäss IFEG[^art_35-1], die Leistungserbringenden ambulanter Leistungen und die Abklärungsstelle in anonymisierter Form zur Verfügung gestellt.
 
 <sup>3</sup> Weitere für die Bedarfsplanung notwendige statistische und anderweitig aggregierte Daten werden ihr in anonymisierter Form vom Amt für Daten und Statistik und gegebenenfalls vom Durchführungsorgan der Ergänzungsleistungen zur Verfügung gestellt.
 
@@ -447,7 +479,7 @@ beschliesst:[^preamble-2]
 
 ### § 36 Mitwirkung <a id="art-36"></a>
 
-<sup>1</sup> Die Leistungserbringenden sowie die Personen mit Behinderung stellen auf Anfrage die zur Bedarfsplanung notwendigen Daten zur Verfügung.
+<sup>1</sup> Die Leistungserbringenden der weiteren Leistungen stellen auf Anfrage die zur Bedarfsplanung notwendigen Daten in anonymisierter Form zur Verfügung. Die Personen mit Behinderung stellen auf Anfrage die zur Bedarfsplanung notwendigen Daten zur Verfügung.
 
 ### § 37 Leistungsvereinbarungen <a id="art-37"></a>
 
@@ -456,6 +488,14 @@ beschliesst:[^preamble-2]
 <sup>2</sup> Die BKSD ist für den Abschluss und die Bewirtschaftung der Leistungsvereinbarungen zuständig.
 
 [^art_37-1]: [SR 831.26](https://db.clex.ch/link/Bund/831.26/de)
+
+### § 37a Pilotprojekte <a id="art-37a"></a>
+
+<sup>1</sup> Der Kanton kann auf der Basis der Bedarfsplanung befristete Pilotprojekte durchführen, um neue Leistungsarten, Abgeltungsformen oder Steuerungsinstrumente zu erproben.
+
+<sup>2</sup> Der Regierungsrat entscheidet über die Durchführung von Pilotprojekten. Er regelt die hierfür erforderlichen Abweichungen von der Behindertenhilfegesetzgebung jeweils durch eine befristete Verordnung.
+
+<sup>3</sup> Die BKSD schliesst zur Durchführung von Pilotprojekten Leistungsvereinbarungen ab.
 
 ## 7 Interkantonale Zusammenarbeit
 
@@ -518,10 +558,39 @@ Fundstelle: GS 2016.071
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/27074)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/29178)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 29.09.2016 | 01.01.2017 | Erlass | Erstfassung | GS 2016.071 |
+| 10.09.2026 | 01.01.2027 | § 4 Abs. 4 | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 4 Abs. 5 | eingefügt | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 5 Abs. 1, Bst. e. | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 5 Abs. 1, Bst. e., 1. | eingefügt | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 5 Abs. 1, Bst. e., 2. | eingefügt | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 5 Abs. 1, Bst. e., 3. | eingefügt | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 7 Abs. 1 | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 9 Abs. 1 | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 10 Abs. 3 | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 13 Abs. 1, Bst. a. | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 13 Abs. 4 | aufgehoben | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 14 Abs. 1<sup>bis</sup> | eingefügt | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 14 Abs. 4 | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 14 Abs. 4, Bst. a. | eingefügt | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 14 Abs. 4, Bst. b. | eingefügt | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 14 Abs. 4<sup>bis</sup> | eingefügt | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 14 Abs. 4<sup>ter</sup> | eingefügt | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 14 Abs. 5 | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 14 Abs. 6 | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 18 Abs. 1 | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 18 Abs. 1<sup>bis</sup> | eingefügt | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 21 Abs. 1 | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 23 Abs. 1 | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 26 Abs. 2<sup>bis</sup> | eingefügt | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 27 Abs. 1 | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 30a | eingefügt | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 35 Abs. 2 | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 36 Abs. 1 | geändert | 2026.077 |
+| 10.09.2026 | 01.01.2027 | § 37a | eingefügt | 2026.077 |
