@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [651.133](651.133%20Verordnung%20%C3%BCber%20die%20Anpassung%20des%20Steuergesetzes%20an%20die%20Teuerung%20%28Progressionsverordnung%202023%29.md) | Verordnung über die Anpassung des Steuergesetzes an die Teuerung | Progressionsverordnung 2023 | 2023-01-01 | 2023-01-01 |
 | [651.134](651.134%20Verordnung%20%C3%BCber%20die%20Anpassung%20des%20Steuergesetzes%20an%20die%20Teuerung%20%28Progressionsverordnung%202024%29.md) | Verordnung über die Anpassung des Steuergesetzes an die Teuerung | Progressionsverordnung 2024 | 2024-01-01 | 2024-01-01 |
 | [651.135](651.135%20Verordnung%20%C3%BCber%20die%20Anpassung%20des%20Steuergesetzes%20an%20die%20Teuerung%20%28Progressionsverordnung%202025%29.md) | Verordnung über die Anpassung des Steuergesetzes an die Teuerung | Progressionsverordnung 2025 | 2025-01-01 | 2026-01-01 ([AG 2025/08-11](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1908/pdf_file)) |
+| [651.136](651.136%20Verordnung%20%C3%BCber%20die%20Anpassung%20des%20Steuergesetzes%20an%20die%20Teuerung%20%28Progressionsverordnung%202027%29.md) | Verordnung über die Anpassung des Steuergesetzes an die Teuerung | Progressionsverordnung 2027 | 2027-01-01 | 2027-01-01 ([AG 2026/08-25](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1993/pdf_file)) |
 | [651.140](651.140%20Dekret%20%C3%BCber%20die%20Anpassung%20der%20Eigenmietwerte%20per%201.%20Januar%202016.md) | Dekret über die Anpassung der Eigenmietwerte per 1. Januar 2016 |  | 2016-01-01 | 2016-01-01 |
 | [651.217](651.217%20Verordnung%20%C3%BCber%20die%20Bewertung%20der%20Grundst%C3%BCcke%20%28VBG%29.md) | Verordnung über die Bewertung der Grundstücke | VBG | 2025-01-01 | 2025-01-01 ([AG 2024/10-12](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1820/pdf_file)) |
 | [651.271](651.271%20Verordnung%20%C3%BCber%20das%20Nachlassinventar.md) | Verordnung über das Nachlassinventar |  | 2005-09-01 | 2018-01-01 |
