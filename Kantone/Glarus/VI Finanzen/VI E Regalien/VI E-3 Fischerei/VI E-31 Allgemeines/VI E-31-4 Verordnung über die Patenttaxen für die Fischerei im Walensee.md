@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI E/31/4"
 title: "Verordnung über die Patenttaxen für die Fischerei im Walensee"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.4"
-version_date: "2014-09-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2010-11-30"
 in_force_since: "1992-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Patenttaxen für die Fischerei im Walensee
 
-Vom 30.11.2010 (Stand 01.09.2014)
+Vom 30.11.2010 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -29,7 +29,7 @@ verordnet:
 - a. Jugendpatent: Personen vom vollendeten 10. bis zum vollendeten 16. Altersjahr erhalten Patente aller Kategorien (exkl. Gästepatent) zum halben Preis. Massgebend ist das Kalenderjahr, in dem das Altersjahr erreicht wird.
 - b. Uferpatent: 90 Fr. je Kalenderjahr
 - c. Bootspatent (Ufer sowie stehendes und fahrendes Boot): 180 Fr. je Kalenderjahr; 40 Fr. für 7 aufeinander folgende Tage
-- d. grosses Bootspatent (Ufer sowie stehendes und fahrendes Boot): 220 Fr. je Kalenderjahr
+- d. grosses Bootspatent (Ufer sowie stehendes und fahrendes Boot): 250 Fr. je Kalenderjahr
 - e. Gästepatent: 50 Fr. je Kalenderjahr. Das Gästepatent berechtigt den Inhaber eines Jahresbootspatentes unter seiner Aufsicht einen Gast vom stehenden oder fahrenden Boot aus, ohne zusätzliches Gerät und bei gleich bleibenden Tagesfangzahlen mitfischen zu lassen.
 
 <sup>2</sup> Für die Berufsfischerei im Walensee werden folgende Patente abgegeben:
@@ -41,6 +41,8 @@ verordnet:
 ## Art. 2 <a id="art-2"></a>
 
 <sup>1</sup> Im Kanton Glarus wohnhafte Inhaber des grossen Bootspatentes gemäss Artikel 1 Absatz 1 Buchstabe d sind zur Ausübung der Fischerei auf dem ganzen Gebiet des Kantons Glarus berechtigt.
+
+<sup>1a</sup> Für Inhaber eines grossen Bootspatentes gemäss Artikel 1 Absatz 1 Buchstabe d gilt das Gästepatent auf dem ganzen Gebiet des Kantons Glarus.
 
 <sup>2</sup> Personen mit Wohnsitz in einem der Konkordatskantone St. Gallen, Zürich, Schwyz oder Glarus bezahlen die einfache Taxe; alle anderen Personen bezahlen die doppelte Taxe.
 
@@ -65,3 +67,5 @@ SBE XI/8 510
 | 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 25 |
 | 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 25 |
 | 22.04.2014 | 01.09.2014 | Art. 4 Abs. 2 | geändert | SBE 2014 25 |
+| 08.12.2026 | 01.01.2027 | Art. 1 Abs. 1, d. | geändert | SBE 2026 65 |
+| 08.12.2026 | 01.01.2027 | Art. 2 Abs. 1a | eingefügt | SBE 2026 65 |
