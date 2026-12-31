@@ -4,7 +4,7 @@ nr: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 short: "Lohnverordnung, LohnV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-C.1.1"
-version_date: "2026-08-01"
+version_date: "2027-01-01"
 type: "Dekret"
 adopted: "2017-06-28"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Lohnverordnung, LohnV)
 
-Vom 28.06.2017 (Stand 01.08.2026)
+Vom 28.06.2017 (Stand 01.01.2027)
 
 Der Landrat,
 
@@ -73,13 +73,13 @@ erlässt:
 
 #### Art. 4 Lohnbänder der Angestellten <a id="art-4"></a>
 
-<sup>1</sup> Die Lohnskala umfasst 16 Lohnbänder.
+<sup>1</sup> Die Lohnskala umfasst 12 Lohnbänder.
 
 <sup>2</sup> Jedes Lohnband umfasst eine Bandbreite von 100 bis 145 Prozent.
 
-<sup>3</sup> Die Differenz vom Minimum eines Lohnbands zum Minimum des nächsthöheren Lohnbands beträgt zwischen den Lohnbändern 1 und 12 je 7,3 Prozent und zwischen den Lohnbändern 12 und 16 je 6,6 Prozent.
+<sup>3</sup> Die Differenz vom Minimum eines Lohnbands zum Minimum des nächsthöheren Lohnbands beträgt zwischen den Lohnbändern je 10 Prozent.
 
-<sup>4</sup> Der minimale Jahreslohn des Lohnbands 1 beträgt mindestens 50 989 Franken.
+<sup>4</sup> Der minimale Jahreslohn des Lohnbands 1 beträgt mindestens 51 284 Franken.
 
 <sup>5</sup> Der Landrat passt das betragsmässige Minimum jedes Lohnbands mindestens alle vier Jahre und unter Mitberücksichtigung der Finanzlage des Kantons an die Arbeitsmarktentwicklung der Löhne an.
 
@@ -89,11 +89,11 @@ erlässt:
 
 <sup>1</sup> Die Lohnskala für die Lehrpersonen umfasst drei Lohnbänder.
 
-<sup>2</sup> Im ersten Lohnband beträgt der Jahreslohn mindestens 79 560 Franken und maximal 121 680 Franken.
+<sup>2</sup> Im ersten Lohnband beträgt der Jahreslohn mindestens 81 151 Franken und maximal 124 114 Franken.
 
-<sup>3</sup> Im zweiten Lohnband beträgt der Jahreslohn mindestens 92 456 Franken und maximal 147 680 Franken.
+<sup>3</sup> Im zweiten Lohnband beträgt der Jahreslohn mindestens 94 305 Franken und maximal 150 634 Franken.
 
-<sup>4</sup> Im dritten Lohnband beträgt der Jahreslohn mindestens 101 920 Franken und maximal 159 120 Franken.
+<sup>4</sup> Im dritten Lohnband beträgt der Jahreslohn mindestens 103 958 Franken und maximal 162 302 Franken.
 
 <sup>5</sup> Der Landrat passt das betragsmässige Minimum und Maximum jedes Lohnbands mindestens alle vier Jahre und unter Mitberücksichtigung der Finanzlage des Kantons an die Arbeitsmarktentwicklung der Löhne an.
 
@@ -216,7 +216,7 @@ erlässt:
 
 <sup>1</sup> Langjährige Angestellte haben ab dem vollendeten zehnten Dienstjahr alle fünf Jahre einen Anspruch auf eine Treueprämie.
 
-<sup>2</sup> Diese beträgt 1,5 Prozent des Maximums des Lohnbands 16.
+<sup>2</sup> Diese beträgt 1,5 Prozent des Maximums des Lohnbands 12.
 
 <sup>3</sup> Der Regierungsrat regelt:
 
@@ -239,7 +239,7 @@ erlässt:
 
 #### Art. 19 Jahreslohn <a id="art-19"></a>
 
-<sup>1</sup> Der Jahreslohn beträgt 216 000 Franken.
+<sup>1</sup> Der Jahreslohn beträgt 220 320 Franken.
 
 <sup>2</sup> Landammann und Landesstatthalter beziehen zusätzlich zum Jahreslohn eine Zulage, die sich in Prozenten desselben berechnet.
 
@@ -268,7 +268,7 @@ erlässt:
 
 #### Art. 22 Präsidium <a id="art-22"></a>
 
-<sup>1</sup> Der Jahreslohn für die vollamtlichen Präsidien beträgt 210 120 Franken.
+<sup>1</sup> Der Jahreslohn für die vollamtlichen Präsidien beträgt 214 322 Franken.
 
 <sup>2</sup> Das Pensum des Obergerichtspräsidiums umfasst mindestens 50 Prozent.
 
@@ -381,22 +381,18 @@ erlässt:
 
 | Lohnband | LB Minimum | LB Maximum |
 |---|---|---|
-| Lohnband 1 | 50 989 | 73 934 |
-| Lohnband 2 | 54 735 | 79 366 |
-| Lohnband 3 | 58 755 | 85 194 |
-| Lohnband 4 | 63 072 | 91 454 |
-| Lohnband 5 | 67 704 | 98 171 |
-| Lohnband 6 | 72 676 | 105 381 |
-| Lohnband 7 | 78 016 | 113 123 |
-| Lohnband 8 | 83 746 | 121 432 |
-| Lohnband 9 | 89 897 | 130 350 |
-| Lohnband 10 | 96 501 | 139 926 |
-| Lohnband 11 | 103 589 | 150 204 |
-| Lohnband 12 | 111 198 | 161 237 |
-| Lohnband 13 | 118 508 | 171 837 |
-| Lohnband 14 | 126 298 | 183 132 |
-| Lohnband 15 | 134 600 | 195 170 |
-| Lohnband 16 | 143 448 | 208 000 |
+| Lohnband 1 | 51 284 | 74 362 |
+| Lohnband 2 | 56 412 | 81 798 |
+| Lohnband 3 | 62 054 | 89 978 |
+| Lohnband 4 | 68 259 | 98 976 |
+| Lohnband 5 | 75 085 | 108 873 |
+| Lohnband 6 | 82 593 | 119 760 |
+| Lohnband 7 | 90 853 | 131 736 |
+| Lohnband 8 | 99 938 | 144 910 |
+| Lohnband 9 | 109 932 | 159 401 |
+| Lohnband 10 | 120 925 | 175 341 |
+| Lohnband 11 | 133 017 | 192 875 |
+| Lohnband 12 | 146 319 | 212 163 |
 
 ## A2. Anhang 2: Einreihungsplan
 
@@ -406,17 +402,14 @@ erlässt:
 
 | Lohnband | Funktion |
 |---|---|
-| 16 | Hauptabteilungsleiterin, Hauptabteilungsleiter 4 |
-| 15 | Hauptabteilungsleiterin, Hauptabteilungsleiter 3 |
-| 14 | Hauptabteilungsleiterin, Hauptabteilungsleiter 2; Abteilungsleiterin, Abteilungsleiter 5 |
-| 13 | Hauptabteilungsleiterin, Hauptabteilungsleiter 1; Abteilungsleiterin, Abteilungsleiter 4 |
-| 12 | Abteilungsleiterin, Abteilungsleiter 3 |
-| 11 | Abteilungsleiterin, Abteilungsleiter 2; Fachstellenleiterin, Fachstellenleiter 6 |
-| 10 | Abteilungsleiterin, Abteilungsleiter 1; Fachstellenleiterin, Fachstellenleiter 5 |
-| 9 | Fachstellenleiterin, Fachstellenleiter 4; Gruppenleiterin, Gruppenleiter 4 |
-| 8 | Fachstellenleiterin, Fachstellenleiter 3; Gruppenleiterin, Gruppenleiter 3 |
-| 7 | Fachstellenleiterin, Fachstellenleiter 2; Gruppenleiterin, Gruppenleiter 2 |
-| 6 | Fachstellenleiterin, Fachstellenleiter 1; Gruppenleiterin, Gruppenleiter 1 |
+| 12 | Hauptabteilungsleiterin, Hauptabteilungsleiter 2; Departementssekretärin, Departementssekretär; Ratsschreiberin, Ratsschreiber |
+| 11 | Hauptabteilungsleiterin, Hauptabteilungsleiter 1; Abteilungsleiterin, Abteilungsleiter 5 |
+| 10 | Abteilungsleiterin, Abteilungsleiter 4; Ratssekretärin, Ratssekretär |
+| 9 | Abteilungsleiterin, Abteilungsleiter 3; Fachstellenleiterin, Fachstellenleiter 5 |
+| 8 | Abteilungsleiterin, Abteilungsleiter 2; Fachstellenleiterin, Fachstellenleiter 4 |
+| 7 | Abteilungsleiterin, Abteilungsleiter 1; Fachstellenleiterin, Fachstellenleiter 3; Gruppenleiterin, Gruppenleiter 3 |
+| 6 | Fachstellenleiterin, Fachstellenleiter 2; Gruppenleiterin, Gruppenleiter 2 |
+| 5 | Fachstellenleiterin, Fachstellenleiter 1; Gruppenleiterin, Gruppenleiter 1 |
 
 ### Art. A2-2 Verwaltung
 
@@ -424,16 +417,14 @@ erlässt:
 
 | Lohnband | Funktion |
 |---|---|
-| 11 | Ingenieurin, Ingenieur 3; Juristin, Jurist / Ökonomin, Ökonom 3; Kaufm. Fachspezialistin, Fachspezialist 5; Techn. Fachspezialistin, Fachspezialist 5 |
-| 10 | Psychologin, Psychologe; Ingenieurin, Ingenieur 2; Juristin, Jurist / Ökonomin, Ökonom 2; Kaufm. Fachspezialistin, Fachspezialist 4; Techn. Fachspezialistin, Fachspezialist 4 |
-| 9 | Ingenieurin, Ingenieur 1; Juristin, Jurist / Ökonomin, Ökonom 1; Kaufm. Fachspezialistin, Fachspezialist 3; Techn. Fachspezialistin, Fachspezialist 3 |
-| 8 | Kaufm. Fachspezialistin, Fachspezialist 2; Techn. Fachspezialistin, Fachspezialist 2 |
-| 7 | Kaufm. Fachspezialistin, Fachspezialist 1; Techn. Fachspezialistin, Fachspezialist 1 |
-| 6 | Kaufm. Sachbearbeiterin, Sachbearbeiter 3; Techn. Sachbearbeiterin, Sachbearbeiter 3 |
-| 5 | Kaufm. Sachbearbeiterin, Sachbearbeiter 2; Techn. Sachbearbeiterin, Sachbearbeiter 2 |
-| 4 | Kaufm. Sachbearbeiterin, Sachbearbeiter 1; Techn. Sachbearbeiterin, Sachbearbeiter 1 |
-| 3 | Kaufm. Angestellte, Angestellter; Techn. Angestellte, Angestellter |
-| 2 | Betriebsangestellte, Betriebsangestellter |
+| 8 | Ingenieurin, Ingenieur 2; Juristin, Jurist 2; Ökonomin, Ökonom 2; Psychologin, Psychologe; Kaufm. Fachspezialistin, Fachspezialist 4; Techn. Fachspezialistin, Fachspezialist 4 |
+| 7 | Ingenieurin, Ingenieur 1; Juristin, Jurist 1; Ökonomin, Ökonom 1; Kaufm. Fachspezialistin, Fachspezialist 3; Techn. Fachspezialistin, Fachspezialist 3 |
+| 6 | Kaufm. Fachspezialistin, Fachspezialist 2; Techn. Fachspezialistin, Fachspezialist 2 |
+| 5 | Kaufm. Fachspezialistin, Fachspezialist 1; Techn. Fachspezialistin, Fachspezialist 1 |
+| 4 | Kaufm. Sachbearbeiterin, Sachbearbeiter 2; Techn. Sachbearbeiterin, Sachbearbeiter 2 |
+| 3 | Kaufm. Sachbearbeiterin, Sachbearbeiter 1; Techn. Sachbearbeiterin, Sachbearbeiter 1 |
+| 2 | Kaufm. Angestellte, Angestellter; Techn. Angestellte, Angestellter |
+| 1 | Betriebsangestellte, Betriebsangestellter |
 
 ### Art. A2-3 Sicherheit
 
@@ -441,12 +432,11 @@ erlässt:
 
 | Lohnband | Funktion |
 |---|---|
-| 16 | Kommandantin, Kommandant; Erste Staatsanwältin, Erster Staatsanwalt |
-| 14 | Leitende Staatsanwältin, Leitender Staatsanwalt |
-| 12 | Abteilungsleiterin, Abteilungsleiter Polizei; Staats- und Jugendanwältin, Staats- und Jugendanwalt |
-| 11 | Fachstellenleiterin, Fachstellenleiter Polizei; Gruppenleiterin, Gruppenleiter Polizei |
-| 9 | Sachbearbeiterin, Sachbearbeiter 3 Polizei |
-| 8 | Sachbearbeiterin, Sachbearbeiter 2 Polizei |
-| 7 | Sachbearbeiterin, Sachbearbeiter 1 Polizei |
+| 12 | Kommandantin, Kommandant; Erste Staatsanwältin, Erster Staatsanwalt |
+| 11 | Leitende Staatsanwältin, Leitender Staatsanwalt |
+| 10 | Abteilungsleiterin, Abteilungsleiter Polizei; Staats- und Jugendanwältin, Staats- und Jugendanwalt |
+| 9 | Fachstellenleiterin, Fachstellenleiter Polizei; Gruppenleiterin, Gruppenleiter Polizei |
+| 7 | Sachbearbeiterin, Sachbearbeiter 3 Polizei; Sachbearbeiterin, Sachbearbeiter 2 Polizei |
+| 6 | Sachbearbeiterin, Sachbearbeiter 1 Polizei |
 
 SBE 2018 14
