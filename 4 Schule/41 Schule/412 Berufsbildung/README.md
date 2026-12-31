@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 235](https://img.shields.io/badge/Erlasse-235-A3261F)
+![Erlasse: 236](https://img.shields.io/badge/Erlasse-236-A3261F)
 
 ## Erlasse
 
@@ -75,7 +75,8 @@
 | [412.101.220.80](412.101.220.80%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Berufsfeld%20Verkehrswegbau%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 1. November 2013 über die berufliche Grundbildung Berufsfeld Verkehrswegbau mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2014-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.81](412.101.220.81%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Berufsfeld%20%C2%ABVerkehrswegbau%C2%BB%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 1. November 2013 über die berufliche Grundbildung Berufsfeld «Verkehrswegbau» mit eidgenössischem Berufsattest (EBA) |  | 2014-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.83](412.101.220.83%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20der%20Berufe%20mit%20EFZ%20im%20Berufsfeld%E2%80%A6.md) | Verordnung des SBFI vom 23. Mai 2025 über die berufliche Grundbildung der Berufe mit EFZ im Berufsfeld «Landwirtschaft» |  | 2026-01-01 | 2026-01-01 ([AS 2025 367](https://fedlex.data.admin.ch/eli/oc/2025/367)) |
-| [412.101.220.84](412.101.220.84%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Orthop%C3%A4distin-Orthop%C3%A4dist%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 12. Juni 2008 über die berufliche Grundbildung Orthopädistin/Orthopädist mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.220.84](412.101.220.84%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Orthop%C3%A4distin%20EFZ-Orthop%C3%A4dist%20EFZ.md) | Verordnung des SBFI vom 13. August 2026 über die berufliche Grundbildung Orthopädistin EFZ / Orthopädist EFZ |  | 2027-01-01 | 2027-01-01 ([AS 2026 445](https://fedlex.data.admin.ch/eli/oc/2026/445)) |
+| [412.101.220.84](412.101.220.84%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Orthop%C3%A4distin-Orthop%C3%A4dist%E2%80%A6%20%28EFZ%29%20%282008%29.md) | Verordnung des SBFI vom 12. Juni 2008 über die berufliche Grundbildung Orthopädistin/Orthopädist mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | - |
 | [412.101.220.85](412.101.220.85%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau-Fachmann%20Information%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 5. Juli 2021 über die berufliche Grundbildung Fachfrau/Fachmann Information und Dokumentation mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2022-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.86](412.101.220.86%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Konstrukteurin%20EFZ-Konstrukteur%20EFZ.md) | Verordnung des SBFI vom 29. August 2025 über die berufliche Grundbildung Konstrukteurin EFZ / Konstrukteur EFZ |  | 2026-01-01 | 2026-01-01 ([AS 2025 570](https://fedlex.data.admin.ch/eli/oc/2025/570)) |
 | [412.101.220.87](412.101.220.87%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Mechanikpraktikerin%20EBA-Mechanikpraktiker%20EBA.md) | Verordnung des SBFI vom 29. August 2025 über die berufliche Grundbildung Mechanikpraktikerin EBA / Mechanikpraktiker EBA |  | 2026-01-01 | 2026-01-01 ([AS 2025 571](https://fedlex.data.admin.ch/eli/oc/2025/571)) |
