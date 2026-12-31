@@ -4,7 +4,7 @@ nr: "IX D/4/1"
 title: "Verordnung über die landwirtschaftlichen Strukturverbesserungen und die sozialen Begleitmassnahmen"
 short: "Strukturverbesserungsverordnung; kant. SVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.4.1"
-version_date: "2024-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2014-12-16"
 in_force_since: "2003-02-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Strukturverbesserungsverordnung; kant. SVV)
 
-Vom 16.12.2014 (Stand 01.01.2024)
+Vom 16.12.2014 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -88,14 +88,14 @@ erlässt:
 
 ### Art. 7 Auflagen und Bedingungen <a id="art-7"></a>
 
-<sup>1</sup> Die Zusicherung von Betriebshilfedarlehen und Investitionskrediten sowie die Gewährung von Beiträgen kann von speziellen Auflagen und Bedingungen abhängig gemacht werden, wenn namentlich die Nachhaltigkeit der Betriebs- bzw. Investitionshilfe ohne diese in Frage gestellt wäre.
+<sup>1</sup> Der Zusicherung von Betriebshilfedarlehen und Investitionskrediten sowie der Gewährung von Beiträgen wird eine Beurteilung der Wirtschaftlichkeit und der Verschuldung zu Grunde gelegt. Sie kann von entsprechenden Auflagen und Bedingungen abhängig gemacht werden, wenn namentlich die Nachhaltigkeit der Betriebs- bzw. Investitionshilfe ohne diese in Frage gestellt wäre.
 
 ### Art. 8 Mindesthöhe <a id="art-8"></a>
 
-<sup>1</sup> Die Mindesthöhe wird festgesetzt:
+<sup>1</sup> Die Mindesthöhe für Investitionshilfen beträgt:
 
-- a. bei Strukturverbesserungsbeiträgen für natürliche Personen auf 8000 Franken und für juristische Personen auf 12'000 Franken;
-- b. bei Investitionskrediten für einzelbetriebliche Massnahmen auf 20'000 Franken und für gemeinschaftliche Massnahmen auf 30'000 Franken.
+- a. bei Strukturverbesserungsbeiträgen des Bundes und des Kantons insgesamt 20'000 Franken;
+- b. bei Investitionskrediten für einzelbetriebliche Massnahmen 20'000 Franken und für gemeinschaftliche Massnahmen 30'000 Franken.
 
 <sup>2</sup> Die Mindesthöhe gilt nicht für Finanzhilfen für mobile Hirtenunterkünfte für den Herdenschutz.
 
@@ -211,3 +211,7 @@ SBE 2014 70
 | 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | SBE 2014 70 |
 | 19.12.2023 | 01.01.2024 | Art. 8 Abs. 1, b. | geändert | SBE 2023 48 |
 | 19.12.2023 | 01.01.2024 | Art. 8 Abs. 2 | eingefügt | SBE 2023 48 |
+| 24.11.2026 | 01.01.2027 | Art. 7 Abs. 1 | geändert | SBE 2026 60 |
+| 24.11.2026 | 01.01.2027 | Art. 8 Abs. 1 | geändert | SBE 2026 60 |
+| 24.11.2026 | 01.01.2027 | Art. 8 Abs. 1, a. | geändert | SBE 2026 60 |
+| 24.11.2026 | 01.01.2027 | Art. 8 Abs. 1, b. | geändert | SBE 2026 60 |
