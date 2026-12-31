@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [710.5](710.5%20Gesetz%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr%20%28G%C3%B6V%29.md) | Gesetz über den öffentlichen Verkehr | GöV | 1999-01-01 | 2016-01-01 ([SG 2016-015](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1601/pdf_file)) |
+| [710.5](710.5%20Gesetz%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr%20%28G%C3%B6V%29.md) | Gesetz über den öffentlichen Verkehr | GöV | 1999-01-01 | 2027-01-01 ([SG 2026-048](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2554/pdf_file)) |
 | [710.51](710.51%20Verordnung%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr%20%28V%C3%B6V%29.md) | Verordnung über den öffentlichen Verkehr | VöV | 2016-01-01 | 2026-01-01 ([SG 2025-080](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2487/pdf_file)) |
