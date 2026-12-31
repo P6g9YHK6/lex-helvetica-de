@@ -4,7 +4,7 @@ nr: "VII A/2/5"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 short: "kVAV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.2.5"
-version_date: "2014-04-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2012-08-21"
 in_force_since: "2012-09-01"
@@ -13,7 +13,9 @@ source_format: "lexwork"
 
 # Kantonale Verordnung über die amtliche Vermessung
 
-Vom 21.08.2012 (Stand 01.04.2014)
+(kVAV)
+
+Vom 21.08.2012 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -37,7 +39,7 @@ beschliesst:
 
 ### Art. 3 Bezeichnungen <a id="art-3"></a>
 
-<sup>1</sup> Alle Personen-, Funktions- und Berufsbezeichnungen beziehen sich auf beide Geschlechter.
+<sup>1</sup> Alle Personen-, Funktions- und Berufsbezeichnungen in dieser Verordnung beziehen sich auf beide Geschlechter, soweit sich aus dem Sinn der Verordnung nicht etwas anderes ergibt.
 
 ## 2. Organisation
 
@@ -51,21 +53,33 @@ beschliesst:
 
 <sup>2</sup> Diese ist zuständig für die amtliche Vermessung. Sie hat insbesondere folgende Aufgaben:
 
-- a. Festlegung der Planung der amtlichen Vermessung im Umsetzungsplan;
-- b. Festlegung der auszuführenden Vermessungsarbeiten mit der Eidgenössischen Vermessungsdirektion in jährlichen Leistungsvereinbarungen;
-- c. Koordination zwischen der Eidgenössischen Vermessungsdirektion, der kantonalen Vermessungsaufsicht und den kantonalen Verwaltungsstellen, insbesondere mit der kantonalen Fachstelle Geoinformation und dem Grundbuchamt;
+- a.–b. …
+- c. Koordination zwischen der Fachstelle Eidgenössische Vermessungsdirektion, der kantonalen Vermessungsaufsicht und den kantonalen Verwaltungsstellen, insbesondere mit der kantonalen Fachstelle Geoinformation und dem Grundbuchamt;
 - d. Kontakt mit Gemeinden, Nachführungsgeometer und Dritten;
 - e. Führung des Sekretariats der Nomenklaturkommission.
 
+<sup>3</sup> Die Fachstelle ist kantonale Koordinationsstelle für das Eidgenössische Gebäude- und Wohnungsregister (GWR).
+
 ### Art. 6 Kantonale Vermessungsaufsicht <a id="art-6"></a>
 
-<sup>1</sup> Die kantonale Vermessungsaufsicht ist an die eidgenössische Vermessungsdirektion delegiert.
+<sup>1</sup> Die kantonale Vermessungsaufsicht ist an die Fachstelle Eidgenössische Vermessungsdirektion delegiert.
 
 <sup>2</sup> Das Departement regelt mit der zuständigen Stelle des Bundes die Einzelheiten der Vermessungsaufsicht und deren Abgeltung durch Vereinbarung.
+
+<sup>3</sup> Die kantonale Vermessungsaufsicht steht unter der fachlichen Leitung eines weisungsfreien Ingenieur-Geometers, der im Geometerregister eingetragen ist.
+
+<sup>4</sup> Die kantonale Vermessungsaufsicht hat insbesondere folgende Aufgaben:
+
+- a. Planung der amtlichen Vermessung im Umsetzungsplan gemeinsam mit der Fachstelle Vermessung;
+- b. Festlegung der auszuführenden Vermessungsarbeiten gemeinsam mit der Fachstelle Vermessung in vierjährigen Programm- und jährlichen Leistungsvereinbarungen mit dem Bund;
+- c. Leitung, Überwachung und Verifikation der Arbeiten der amtlichen Vermessung;
+- d. Anmeldung der Lagefixpunkte der Kategorie 2 zur Anmerkung im Grundbuch.
 
 ### Art. 7 Gemeinden <a id="art-7"></a>
 
 <sup>1</sup> Die Gemeinde benennt Strassen, vergibt Hausnummern und sorgt für die offizielle und eindeutige Adressierung der Gebäude.
+
+<sup>1a</sup> Bei Differenzen zwischen den Gebäudeadressen der amtlichen Vermessung und dem Eidgenössischen Gebäude- und Wohnungsregister beteiligt sich die Gemeinde an der Bereinigung.
 
 <sup>2</sup> Sie beteiligt sich an der Ausscheidung von Gebieten mit dauernden Bodenverschiebungen.
 
@@ -83,10 +97,12 @@ beschliesst:
 
 <sup>3</sup> Die kantonale Nomenklaturkommission
 
-- a. überprüft die geografischen Namen der amtlichen Vermessung bei der Erhebung und Nachführung auf ihre sprachliche Richtigkeit, die geografische Abgrenzung und die Übereinstimmung mit den Vollzugsregelungen nach Artikel 6 der Verordnung über die geografischen Namen;
+- a. überprüft die geografischen Namen der amtlichen Vermessung bei der Erhebung und Nachführung auf ihre sprachliche Richtigkeit, die geografische Abgrenzung und die Übereinstimmung mit den Vollzugsregelungen nach Artikel 6 der Verordnung über die geografischen Namen[^art_8-1];
 - b. ist zuständig für Änderungen von Gemeindenamen nach Artikel 13 Absatz 1 der Verordnung über die geografischen Namen;
 - c. bestimmt nach Anhörung der Gemeinde und der Schweizerischen Post den Ortschaftsnamen und legt die Schreibweise fest;
 - d. kann von den Gemeinden bei der Festlegung der Strassennamen beratend beigezogen werden.
+
+[^art_8-1]: SR [510.625](https://db.clex.ch/link/Bund/510.625/de)
 
 ## 3. Nachführung
 
@@ -108,27 +124,37 @@ beschliesst:
 
 <sup>1</sup> Der Nachführungsgeometer ist für den originalen und massgeblichen Bestand der amtlichen Vermessung sowie die Beglaubigung von Auszügen aus den Daten der amtlichen Vermessung in analoger und digitaler Form zuständig.
 
-### Art. 12 Meldewesen Laufende Nachführung <a id="art-12"></a>
+<sup>2</sup> Die Vermessungsarbeiten sind gemäss den Anforderungen der Vermessungsaufsicht zu dokumentieren. Die Dokumente sind dem Landesarchiv gemäss der Ablieferungsvereinbarung anzubieten.
+
+### Art. 12 Laufende Nachführung <a id="art-12"></a>
 
 <sup>1</sup> Die Fachstelle bestimmt in Absprache mit der Vermessungsaufsicht und den Gemeinden das Meldewesen für die laufende Nachführung.
 
+<sup>2</sup> Die Bestandteile der amtlichen Vermessung, für deren Nachführung ein Meldewesen besteht, sind innert sechs Monaten nach Eintreten einer Veränderung nachzuführen.
+
 ### Art. 13 Fristsetzung für Anmeldung im Grundbuch <a id="art-13"></a>
 
-<sup>1</sup> Werden Mutationen, für welche der Nachführungsgeometer die Mutationsurkunde zugestellt hat, trotz schriftlicher Mahnung nicht innerhalb von sechs Monaten zum Eintrag in das Grundbuch angemeldet, so erlischt deren Verbindlichkeit. Die schriftliche Mahnung erfolgt durch das Grundbuchamt.
+<sup>1</sup> Werden Mutationen, für welche der Nachführungsgeometer die Mutationsurkunde zugestellt hat, trotz schriftlicher Mahnung nicht innerhalb von sechs Monaten zum Eintrag in das Grundbuch angemeldet, so erlischt deren Verbindlichkeit. Die schriftliche Mahnung erfolgt durch den Nachführungsgeometer.
 
 <sup>2</sup> Der Nachführungsgeometer ist verpflichtet, den bisher rechtsgültigen Zustand wieder herzustellen. Mutations- und Wiederherstellungskosten gehen zu Lasten des Verursachers.
 
+### Art. 13a Unterzeichnung Mutationsurkunden und Beglaubigung von Auszügen <a id="art-13a"></a>
+
+<sup>1</sup> Die Befugnis zur Unterzeichnung von Mutationsurkunden und Beglaubigung von Auszügen ist nur einem im Geometerregister eingetragenen Ingenieur-Geometer vorbehalten, mit welchem der Regierungsrat ein Nachführungsvertrag abgeschlossen hat.
+
 ### Art. 14 Periodische Nachführung <a id="art-14"></a>
 
-<sup>1</sup> Die Fachstelle bestimmt in Absprache mit der Vermessungsaufsicht den sachlichen und räumlichen Umfang sowie den Zeitpunkt der periodischen Nachführung der Objekte einzelner Informationsebenen, für welche nicht ein Meldewesen organisiert werden kann.
+<sup>1</sup> Die Fachstelle bestimmt in Absprache mit der Vermessungsaufsicht den sachlichen und räumlichen Umfang sowie den Zeitpunkt der periodischen Nachführung der Objekte der amtlichen Vermessung, für welche nicht ein Meldewesen organisiert werden kann.
 
 ### Art. 15 Amtliche Vermessung und Grundbuch <a id="art-15"></a>
 
-<sup>1</sup> Definitive Eintragungen, die mit der Informationsebene «Liegenschaften» in Zusammenhang stehen, dürfen im Vermessungswerk erst nach Vollzugsmeldung des Grundbuchamtes vorgenommen werden.
+<sup>1</sup> Definitive Eintragungen, die mit den Grundstücken in Zusammenhang stehen, dürfen im Vermessungswerk erst nach Vollzugsmeldung des Grundbuchamtes vorgenommen werden.
 
 <sup>2</sup> Das Grundbuchamt und der Nachführungsgeometer sind dafür verantwortlich, dass Grundbuch und Vermessungswerk übereinstimmen. Sie haben sich gegenseitig die erforderlichen Auskünfte zu erteilen.
 
-<sup>3</sup> Der Datenaustausch hat über die in der Technischen Grundbuchverordnung definierte Schnittstelle zu erfolgen.
+<sup>3</sup> Der Datenaustausch hat über die in der Technischen Verordnung des EJPD und des VBS über das Grundbuch[^art_15-1] definierte Schnittstelle zu erfolgen.
+
+[^art_15-1]: SR [211.432.11](https://db.clex.ch/link/Bund/211.432.11/de)
 
 ### Art. 16 Rechnungsstellung für die laufende Nachführung <a id="art-16"></a>
 
@@ -140,11 +166,11 @@ beschliesst:
 
 ### Art. 17 Grenzbereinigungen <a id="art-17"></a>
 
-<sup>1</sup> Bei Zweitvermessung, Erneuerung oder Nachführung der Informationsebene «Liegenschaften» sind unzweckmässige Grenzlinien nach Rücksprache mit dem Grundbuchamt nach Möglichkeit zu bereinigen.
+<sup>1</sup> Bei Zweitvermessung, Erneuerung oder Nachführung von Grundstücken sind unzweckmässige Grenzlinien nach Rücksprache mit dem Grundbuchamt nach Möglichkeit zu bereinigen.
 
 <sup>2</sup> Die Bereinigung bedarf der Zustimmung der betroffenen Grundeigentümer.
 
-<sup>3</sup> Die Vereinigung von Liegenschaften bedarf der Zustimmung des Grundbuchamtes.
+<sup>3</sup> …
 
 <sup>4</sup> Die Kosten sind durch den Verursacher zu tragen.
 
@@ -164,21 +190,9 @@ beschliesst:
 
 <sup>2</sup> Die Fachstelle bestimmt in Absprache mit der Vermessungsaufsicht Art, Beschaffenheit und Grösse der Grenzzeichen.
 
-### Art. 20 Verzicht auf Grenzzeichen <a id="art-20"></a>
+<sup>3</sup> Der Nachführungsgeometer ersetzt fehlende oder beschädigte Grenzzeichen von Amtes wegen.
 
-<sup>1</sup> Auf das Anbringen von Grenzzeichen kann verzichtet werden:
-
-- a. in Gebieten, in denen die Grenzen durch natürliche oder künstliche Abgrenzungen dauernd eindeutig erkennbar sind;
-- b. für Liegenschaften sowie flächenmässig ausgeschiedene selbstständige und dauernde Rechte, auf denen die Grenzzeichen durch landwirtschaftliche Nutzung oder durch andere Einwirkungen dauernd gefährdet sind;
-- c. in Landwirtschafts- und Forstwirtschaftsgebieten im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster, sowie in unproduktiven Gebieten.
-
-<sup>2</sup> Die Fachstelle kann in Absprache mit der Vermessungsaufsicht weitere Fälle bestimmen, in denen auf Grenzzeichen ganz oder vorläufig verzichtet werden kann.
-
-### Art. 21 Fehlende oder beschädigte Grenzzeichen <a id="art-21"></a>
-
-<sup>1</sup> Der Nachführungsgeometer ersetzt fehlende oder beschädigte Grenzzeichen von Amtes wegen.
-
-<sup>2</sup> Die anstossenden Grundeigentümer tragen die Kosten zu gleichen Teilen, soweit sie nicht dem Verursachenden belastet werden können.
+### Art. 20–21 … <a id="art-20"></a> <a id="art-21"></a>
 
 ### Art. 22 Hoheitsgrenzen <a id="art-22"></a>
 
@@ -196,7 +210,7 @@ beschliesst:
 
 <sup>3</sup> Befindet sich eine Liegenschaft in einem Gebiet mit dauernden Bodenverschiebungen, so wird dies durch das Departement im Grundbuch angemerkt.
 
-## 5. Einspracheverfahren, Genehmigung und Anerkennung
+## 5. Öffentliche Auflage, Einspracheverfahren, Genehmigung und Anerkennung
 
 ### Art. 24 Öffentliche Auflage <a id="art-24"></a>
 
@@ -214,15 +228,13 @@ beschliesst:
 
 ### Art. 26 Genehmigung <a id="art-26"></a>
 
-<sup>1</sup> Der Regierungsrat genehmigt nach erstinstanzlicher Erledigung der Einsprachen die Daten der amtlichen Vermessung und die daraus erstellten Auszüge ungeachtet der zivilrechtlich zu erledigenden Streitfälle.
+<sup>1</sup> Der Regierungsrat genehmigt nach erstinstanzlicher Erledigung der Einsprachen die Bestandteile der amtlichen Vermessung ungeachtet der zivilrechtlich zu erledigenden Streitfälle.
 
 <sup>2</sup> Der Regierungsrat veranlasst die Anerkennung des Vermessungswerks durch den Bund.
 
-## 6. Meldung der Befliegungen
+## 6.
 
-### Art. 27 <a id="art-27"></a>
-
-<sup>1</sup> Befliegungen für die Erfassung von Geobasisdaten müssen der Fachstelle Geoinformation gemeldet werden.
+### Art. 27 … <a id="art-27"></a>
 
 ## 7. Verwaltung der amtlichen Vermessung
 
@@ -230,11 +242,11 @@ beschliesst:
 
 <sup>1</sup> Die Fachstelle entscheidet über den Zugang zu den Daten der amtlichen Vermessung und deren Nutzung.
 
-<sup>2</sup> Der Nachführungsgeometer beglaubigt Auszüge aus den Daten der amtlichen Vermessung.
+<sup>2</sup> …
 
 <sup>3</sup> Der Datenbezug richtet sich grundsätzlich nach den Bestimmungen der Geoinformationsgesetzgebung.
 
-<sup>4</sup> Im Bedarfsfall können Pläne, insbesondere der Basisplan, beim Nachführungsgeometer bezogen werden.
+<sup>4</sup> …
 
 ## 8. Geografische Namen
 
@@ -248,7 +260,7 @@ beschliesst:
 
 ## 9. Gebäudeadressierung
 
-### Art. 31 Strassennamen <a id="art-31"></a>
+### Art. 31 <a id="art-31"></a>
 
 <sup>1</sup> Die Gebäudeadressen der amtlichen Vermessung, inkl. Schreibweise der Strassennamen, sind behördenverbindlich.
 
@@ -266,6 +278,8 @@ beschliesst:
 
 <sup>1</sup> Die Zuteilung des Nachführungskreises der amtlichen Vermessung im Verfahren der öffentlichen Ausschreibung (Art. 9 Abs. 3) erfolgt erstmals auf den 1. Januar 2018 oder bei einer vorher entstehenden Vakanz.
 
+<sup>2</sup> Die Einführung des neuen Datenmodells der amtlichen Vermessung DMAV Version 1.0 erfolgt bis zum 31. Dezember 2027.
+
 ### Art. 34 Aufhebung bisherigen Rechts <a id="art-34"></a>
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Erlasses werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere das Reglement vom 25. September 1978 über die Grundbuchvermessung im Kanton Glarus.
@@ -282,3 +296,35 @@ SBE XII/5
 |---|---|---|---|---|
 | 21.08.2012 | 01.09.2012 | Erlass | Erstfassung | SBE XII/5 |
 | 11.03.2014 | 01.04.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 08 |
+| 24.11.2026 | 01.01.2027 | Erlasstitel | geändert | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 3 Abs. 1 | geändert | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 5 Abs. 2, a. | aufgehoben | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 5 Abs. 2, b. | aufgehoben | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 5 Abs. 2, c. | geändert | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 5 Abs. 3 | eingefügt | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 6 Abs. 1 | geändert | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 6 Abs. 3 | eingefügt | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 6 Abs. 4 | eingefügt | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 7 Abs. 1a | eingefügt | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 8 Abs. 3, a. | geändert | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 11 Abs. 2 | eingefügt | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 12 | Sachüberschrift geänd. | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 12 Abs. 2 | eingefügt | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 13 Abs. 1 | geändert | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 13a | eingefügt | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 14 Abs. 1 | geändert | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 15 Abs. 1 | geändert | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 15 Abs. 3 | geändert | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 17 Abs. 1 | geändert | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 17 Abs. 3 | aufgehoben | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 19 Abs. 3 | eingefügt | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 20 | aufgehoben | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 21 | aufgehoben | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Titel 5. | geändert | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 26 Abs. 1 | geändert | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Titel 6. | aufgehoben | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 27 | aufgehoben | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 28 Abs. 2 | aufgehoben | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 28 Abs. 4 | aufgehoben | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 31 | Sachüberschrift geänd. | SBE 2026 61 |
+| 24.11.2026 | 01.01.2027 | Art. 33 Abs. 2 | eingefügt | SBE 2026 61 |
