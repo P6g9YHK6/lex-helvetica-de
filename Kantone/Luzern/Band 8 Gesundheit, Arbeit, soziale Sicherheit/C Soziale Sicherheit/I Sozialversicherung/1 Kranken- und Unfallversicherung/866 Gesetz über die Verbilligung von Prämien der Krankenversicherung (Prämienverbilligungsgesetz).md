@@ -4,7 +4,7 @@ nr: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/866"
-version_date: "2021-07-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "1995-01-24"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Prämienverbilligungsgesetz)
 
-vom 24.01.1995 (Stand 01.07.2021)
+vom 24.01.1995 (Stand 01.01.2027)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -84,7 +84,7 @@ beschliesst:
 
 <sup>1</sup> Anspruch auf Prämienverbilligung haben Personen mit steuerrechtlichem Wohnsitz im Kanton Luzern, die einem vom Bund anerkannten Krankenversicherer angeschlossen sind.
 
-<sup>2</sup> Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf Prämienverbilligung, der bei getrennter Auszahlung nach Anzahl der berechtigten Personen aufgeteilt wird. Eine Teilzahlung darf in keinem Fall die anrechenbare Prämie der berechtigten Person übersteigen.
+<sup>2</sup> Personen, die gemeinsam besteuert werden, und Eltern, die mit einem oder mehreren gemeinsamen Kindern bis zu deren vollendetem 25. Altersjahr im gemeinsamen Haushalt wohnen, haben einen Gesamtanspruch auf Prämienverbilligung, der bei getrennter Auszahlung nach Anzahl der berechtigten Personen aufgeteilt wird. Eine Teilzahlung darf in keinem Fall die anrechenbare Prämie der berechtigten Person übersteigen.
 
 <sup>3</sup> Massgebend sind die persönlichen und familiären Verhältnisse am 1. November des Jahres vor dem Jahr, für das Prämienverbilligung beansprucht wird. Für Personen, die aus dem Ausland zuziehen, sind die persönlichen und familiären Verhältnisse im Zeitpunkt des Zuzuges massgebend. Vorbehalten bleibt § 8a.
 
@@ -96,11 +96,11 @@ beschliesst:
 
 ### § 7 Anspruch auf Prämienverbilligung im Allgemeinen <a id="art-7"></a>
 
-<sup>1</sup> Anspruch auf Prämienverbilligung besteht unter Vorbehalt von Absatz 6, soweit die anrechenbaren Prämien einen bestimmten Prozentsatz des massgebenden Einkommens übersteigen. Dieser Prozentsatz darf höchstens 10 Prozent zuzüglich höchstens 0,00015 Prozentpunkten für jeden Franken des massgebenden Einkommens betragen. Die Prämien für Kinder und junge Erwachsene können unabhängig von den Einkommensverhältnissen verbilligt werden.
+<sup>1</sup> Anspruch auf Prämienverbilligung besteht unter Vorbehalt von Absatz 6, soweit die anrechenbaren Prämien einen bestimmten Prozentsatz des massgebenden Einkommens übersteigen. Dieser Prozentsatz darf höchstens 10 Prozent zuzüglich höchstens 0,00006 Prozentpunkten für jeden Franken des massgebenden Einkommens betragen. Die Prämien für Kinder und junge Erwachsene können unabhängig von den Einkommensverhältnissen verbilligt werden.
 
-<sup>1<sup>bis</sup></sup> Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Altersjahr leben, haben Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um mindestens 80 Prozent, sofern ihr massgebendes Einkommen im Sinn der Absätze 2–6 eine bestimmte Einkommensgrenze nicht überschreitet. Bei Eltern entspricht die Einkommensgrenze mindestens dem Median des Reineinkommens Verheirateter mit einem Kind gemäss der kantonalen Steuerstatistik abzüglich des geltenden Pauschalbetrages für ein Kind gemäss Absatz 2. Bei einem Elternteil beträgt die Einkommensgrenze mindestens 80 Prozent dieses Medians abzüglich des geltenden Pauschalbetrages für ein Kind.
+<sup>1<sup>bis</sup></sup> Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Altersjahr leben, haben Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um mindestens 80 Prozent, sofern ihr massgebendes Einkommen im Sinn der Absätze 2–6 eine bestimmte Einkommensgrenze nicht überschreitet. Bei Eltern entspricht die Einkommensgrenze mindestens dem 75. Perzentil des Reineinkommens Verheirateter mit einem Kind gemäss der kantonalen Steuerstatistik abzüglich des geltenden Pauschalbetrages für ein Kind gemäss Absatz 2. Bei einem Elternteil beträgt die Einkommensgrenze mindestens 80 Prozent des 75. Perzentils des Reineinkommens Verheirateter abzüglich des geltenden Pauschalbetrages für ein Kind.
 
-<sup>1<sup>ter</sup></sup> Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern oder einem unterhaltspflichtigen Elternteil wohnen, besteht ein Anspruch auf die Verbilligung der anrechenbaren Prämien für junge Erwachsene um mindestens 50 Prozent, wenn das gemeinsame massgebende Einkommen im Sinn der Absätze 2–6 eine bestimmte Einkommensgrenze nicht überschreitet. Bei Eltern entspricht die Einkommensgrenze mindestens dem Median des Reineinkommens Verheirateter mit einem Kind gemäss der kantonalen Steuerstatistik abzüglich des geltenden Pauschalbetrages für einen jungen Erwachsenen in Ausbildung gemäss Absatz 2. Bei einem Elternteil beträgt die Einkommensgrenze mindestens 80 Prozent dieses Medians abzüglich des geltenden Pauschalbetrages für einen jungen Erwachsenen in Ausbildung.
+<sup>1<sup>ter</sup></sup> Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern oder einem unterhaltspflichtigen Elternteil wohnen, besteht ein Anspruch auf die Verbilligung der anrechenbaren Prämien für junge Erwachsene um mindestens 50 Prozent, wenn das gemeinsame massgebende Einkommen im Sinn der Absätze 2–6 eine bestimmte Einkommensgrenze nicht überschreitet. Bei Eltern entspricht die Einkommensgrenze mindestens dem Median des Reineinkommens Verheirateter mit einem Kind gemäss der kantonalen Steuerstatistik abzüglich des geltenden Pauschalbetrages für eine junge erwachsene Person in Ausbildung gemäss Absatz 2. Bei einem Elternteil beträgt die Einkommensgrenze mindestens 80 Prozent dieses Medians abzüglich des geltenden Pauschalbetrages für eine junge erwachsene Person in Ausbildung.
 
 <sup>2</sup> Zur Bestimmung des massgebenden Einkommens im Sinn der Absätze 1–1<sup>ter</sup> ist vom Nettoeinkommen gemäss der Steuerveranlagung auszugehen. Als Nettoeinkommen gelten die um die Aufwendungen nach den §§ 33–39 sowie 40 Absatz 1a–g des Steuergesetzes vom 22. November 1999[^art_7-1] verminderten steuerbaren Einkünfte. Hinzuzuzählen sind
 
@@ -111,13 +111,13 @@ beschliesst:
 - d.<sup>bis</sup> Abzüge für die Unterhalts- und Verwaltungskosten von Liegenschaften im Privatvermögen, soweit sie 20 Prozent des Bruttomietertrages oder des steuerbaren Mietwerts von Gebäuden übersteigen (§ 39 Abs. 2 und 3 Steuergesetz),
 - e. 10 Prozent des Reinvermögens; als Reinvermögen gilt das Vermögen vor Abzug der steuerfreien Beträge gemäss § 52 des Steuergesetzes; vorbehalten bleibt Absatz 2<sup>ter</sup>.
 
-<sup>2<sup>ter</sup></sup> Übersteigt das Reinvermögen bei Verheirateten 200 000 Franken und bei Alleinstehenden 100 000 Franken, besteht kein Anspruch auf Prämienverbilligung. Wohnen Kinder oder junge Erwachsene in Ausbildung bei den Eltern oder einem Elternteil, erhöht sich diese Vermögensgrenze um 50 000 Franken pro Kind und jungen Erwachsenen in Ausbildung.
+<sup>2<sup>ter</sup></sup> Übersteigt das Reinvermögen bei Verheirateten und bei Eltern, die mit einem oder mehreren gemeinsamen Kindern bis zu deren vollendetem 25. Altersjahr im gemeinsamen Haushalt wohnen, 200 000 Franken und bei Alleinstehenden 100 000 Franken, besteht kein Anspruch auf Prämienverbilligung. Diese Vermögensgrenze erhöht sich um 50 000 Franken pro Kind und junge erwachsene Person in Ausbildung, die bei den Eltern oder einem Elternteil wohnen.
 
 <sup>3</sup> Der Regierungsrat regelt das Nähere durch Verordnung, insbesondere den Prozentsatz des massgebenden Einkommens, den Pauschalbetrag gemäss Absatz 2a und die Einzelheiten der Verbilligung von Prämien für Kinder und junge Erwachsene in Ausbildung. Er legt die Berechnung der Prämienverbilligung jährlich im Rahmen des Bundesrechts und des kantonalen Rechts sowie nach Massgabe der verfügbaren Mittel fest. Er hört die Gemeinden vorher in geeigneter Weise an.
 
 <sup>4</sup> Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss Steuergesetz. Liegt die Steuerveranlagung mehr als vier Jahre zurück, sistiert die Ausgleichskasse in der Regel das Verfahren. Liegen genügend zuverlässige Grundlagen vor, kann die Ausgleichskasse gestützt darauf die Prämienverbilligung ohne rechtskräftige Steuerveranlagung definitiv festlegen. Bei Personen, die aus dem Ausland zuziehen, ist die erste rechtsgültige Steuerveranlagung oder die Festsetzung des Quellensteuereinkommens des Zuzugsjahres abzuwarten.
 
-<sup>5</sup> Personen, die keine Steuererklärung einreichen, obwohl sie dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung.
+<sup>5</sup> Personen, die keine Steuererklärung einreichen, obwohl sie dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung. Vorbehalten bleibt § 8a.
 
 <sup>6</sup> Wird mit dem Abstellen auf die Steuerwerte der letzten rechtskräftigen Steuerveranlagung der Zweck der Prämienverbilligung offensichtlich nicht erreicht, können beim Entscheid die tatsächlichen Einkommens- und Vermögensverhältnisse berücksichtigt werden. Dies ist insbesondere der Fall, wenn steuerrechtlich bedingte Vorteile die tatsächliche wirtschaftliche Leistungsfähigkeit der gesuchstellenden Person offensichtlich verfälschen. Für Änderungen nach dem Entscheid bleibt § 8a vorbehalten.
 
@@ -131,16 +131,16 @@ beschliesst:
 
 <sup>2</sup> Personen, die Ergänzungsleistungen zur AHV/IV beziehen, haben Anspruch auf Verbilligung der Prämien gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^art_8-1]. Für das Verfahren gelten sinngemäss die Bestimmungen über die Ergänzungsleistungen. Die §§ 12, 13 Absatz 1, 14, 15 und 17 Absatz 1 finden keine Anwendung.
 
-<sup>3</sup> Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 27 Absatz 1, 53 Absatz 1 oder 54 Absatz 1 des Sozialhilfegesetzes vom 16. März 2015[^art_8-2] beziehen und deren Anspruch auf Prämienverbilligung von Bundesrechts wegen nicht sistiert ist, haben vorbehältlich § 7 Absatz 7 Anspruch auf Verbilligung der vollen Richtprämie. Der Anspruch besteht auch rückwirkend für die Zeit, für die die versicherte Person gestützt auf Artikel 64a Absatz 2 KVG betrieben wurde. Die §§ 12, 13 Absatz 1, 14 und 15 finden keine Anwendung. Diese Regelung gilt nicht für hilfebedürftige vorläufig aufgenommene Personen und für hilfebedürftige vorläufig aufgenommene Flüchtlinge, soweit die Kosten für die wirtschaftliche Sozialhilfe vom Bund übernommen werden.
+<sup>3</sup> Personen, die Anspruch auf wirtschaftliche Sozialhilfe gemäss den §§ 27 Absatz 1, 53 Absatz 1 oder 54 Absatz 1 des Sozialhilfegesetzes (SHG) vom 16. März 2015[^art_8-2] haben und deren Anspruch auf Prämienverbilligung von Bundesrechts wegen nicht sistiert ist, haben vorbehältlich § 7 Absatz 7 Anspruch auf Verbilligung der vollen Richtprämie. Die §§ 12, 13 Absatz 1, 14 und 15 finden keine Anwendung. Diese Regelung gilt nicht für Personen aus dem Asylbereich, soweit der Bund dem Kanton im Rahmen der Globalpauschalen einen Anteil für die Krankenversicherungsprämien vergütet.
 
 <sup>4</sup> In Ausbildung stehende Personen unter 25 Jahren, die bei ihren unterhaltspflichtigen Eltern wohnen, haben mit diesen zusammen einen gemeinsamen Anspruch auf Prämienverbilligung im Sinn von § 5 Absatz 2. Der Anspruch wird aufgrund der Einkommen und Vermögen sowie der Prämien der in Ausbildung stehenden Personen und ihrer Eltern berechnet.
 
 [^art_8-1]: SR [831.30](https://db.clex.ch/link/Bund/831.30/de)
-[^art_8-2]: G 2015 253 (SRL Nr. [892](https://srl.lu.ch/data/892/de)). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_8-2]: SRL Nr. [892](https://srl.lu.ch/data/892/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 8a Änderung der Verhältnisse <a id="art-8a"></a>
 
-<sup>1</sup> Haben sich die persönlichen, die familiären oder die wirtschaftlichen Verhältnisse seit dem 1. November des Jahres vor dem Jahr, für das Prämienverbilligung beansprucht wird, wesentlich geändert, wird die Prämienverbilligung auf begründetes Gesuch oder allenfalls von Amtes wegen angepasst.
+<sup>1</sup> Haben sich die persönlichen, die familiären oder die wirtschaftlichen Verhältnisse seit dem 1. November des Jahres vor dem Jahr, für das Prämienverbilligung beansprucht wird, wesentlich geändert oder wird bei fehlender Anspruchsvoraussetzung gemäss § 7 Absatz 5 für das Anspruchsjahr eine Steuererklärung eingereicht, wird die Prämienverbilligung auf begründetes Gesuch oder allenfalls von Amtes wegen angepasst.
 
 <sup>2</sup> Das Gesuch um Erhöhung der Prämienverbilligung ist spätestens am letzten Tag des Jahres einzureichen, für das eine Änderung der Verhältnisse geltend gemacht wird. Wird die Frist nicht eingehalten, wird die Änderung erst ab dem Jahr berücksichtigt, in dem das Gesuch eingereicht wurde.
 
@@ -154,9 +154,9 @@ beschliesst:
 
 ### § 10 Finanzierung <a id="art-10"></a>
 
-<sup>1</sup> Die aus der Durchführung des Gesetzes entstehenden Kosten werden durch die Beiträge des Bundes, des Kantons und der Gemeinden finanziert. Die Beiträge an Bezügerinnen und Bezüger von wirtschaftlicher Sozialhilfe gemäss § 8 Absatz 3 tragen vollumfänglich die Gemeinden. Die Beiträge an die übrigen Anspruchsberechtigten werden nach Abzug des Beitrages des Bundes je hälftig vom Kanton und den Gemeinden getragen.
+<sup>1</sup> Die aus der Durchführung des Gesetzes entstehenden Kosten werden durch die Beiträge des Bundes, des Kantons und der Gemeinden finanziert. Die Beiträge an Personen mit Anspruch auf wirtschaftliche Sozialhilfe gemäss § 8 Absatz 3 tragen vollumfänglich die Gemeinden. Die Beiträge an die übrigen Anspruchsberechtigten werden nach Abzug des Beitrages des Bundes je hälftig vom Kanton und von den Gemeinden getragen.
 
-<sup>1<sup>bis</sup></sup> Die Beiträge des Kantons und der Gemeinden haben jeweils mindestens den Beiträgen des Vorjahres zu entsprechen.
+<sup>1<sup>bis</sup></sup> …
 
 <sup>2</sup> Das Gesundheits- und Sozialdepartement[^art_10-1] macht die Bundesbeiträge geltend.
 
@@ -248,7 +248,7 @@ beschliesst:
 
 <sup>1</sup> Das Sozialversicherungszentrum hat Leistungen aufgrund dieses Gesetzes, die zu Unrecht ausgerichtet wurden, von dem Krankenversicherer zurückzufordern, dem sie ausbezahlt wurden.
 
-<sup>2</sup> Der Rückforderungsanspruch verjährt innert eines Jahres nach dem Zeitpunkt, in dem das Sozialversicherungszentrum vom Sachverhalt Kenntnis erhielt.
+<sup>2</sup> Der Rückforderungsanspruch verjährt innert drei Jahren nach dem Zeitpunkt, in dem das Sozialversicherungszentrum vom Sachverhalt Kenntnis erhielt.
 
 <sup>3</sup> Der Rückforderungsanspruch verwirkt in der Regel fünf Jahre nach der Auszahlung. Wurde die unrechtmässige Auszahlung durch eine strafbare Handlung verursacht, für welche eine längere strafrechtliche Verjährungsfrist gilt, ist diese Frist auch für die Verwirkung des Anspruchs auf Rückforderung der Prämienverbilligung massgebend.
 
@@ -277,33 +277,19 @@ beschliesst:
 
 [^art_23-2]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
 
-### § 25 Übergangsbestimmung <a id="art-25"></a>
+### § 25 Übergangsbestimmung zur Änderung vom [Datum] <a id="art-25"></a>
 
-<sup>1</sup> Der Anspruch auf Prämienverbilligung für das Jahr 1995 ist bis zum 31. Mai 1995 anzumelden.
+<sup>1</sup> Die Prämienverbilligung für das Jahr 2027 wird nach bisherigem Recht durchgeführt.
 
-<sup>2</sup> Die Anmeldefrist kann aus wichtigen Gründen bis zum 31. Juli 1995 verlängert werden.
+<sup>2</sup> …
 
-<sup>3</sup> Ansprüche, die nach Ablauf der Fristen angemeldet werden, sind verwirkt.
+<sup>3</sup> …
 
-### § 25a Übergangsbestimmung der Änderung vom 28. Januar 2013 <a id="art-25a"></a>
+### § 25a … <a id="art-25a"></a>
 
-<sup>1</sup> Der Regierungsrat kann die Aufgabe, die Gesuche um Prämienverbilligung entgegenzunehmen, durch Verordnung den AHV-Zweigstellen übertragen. In diesem Fall regelt er das Verfahren, insbesondere die damit verbundenen Aufgaben der AHV-Zweigstellen.
+### § 25b … <a id="art-25b"></a>
 
-<sup>2</sup> Die Prämienverbilligung für das Jahr 2013 wird nach bisherigem Recht durchgeführt.
-
-<sup>3</sup> Verfahren, die im Zeitpunkt des Inkrafttretens der Änderung vom 28. Januar 2013 beim Kantonsgericht hängig sind, sind nach bisherigem Verfahrensrecht zu erledigen.
-
-### § 25b Übergangsbestimmung der Änderung vom 21. Oktober 2019 <a id="art-25b"></a>
-
-<sup>1</sup> Die Prämienverbilligung für das Jahr 2020 wird nach bisherigem Recht durchgeführt.
-
-<sup>2</sup> Die Beiträge des Kantons und der Gemeinden gemäss § 10 Absatz 1<sup>bis</sup> für das Jahr 2021 haben mindestens den Beiträgen für das Jahr 2020 zu entsprechen.
-
-### § 25c Übergangsbestimmung zur Änderung vom 25. Januar 2021 <a id="art-25c"></a>
-
-<sup>1</sup> Für den Anspruch auf Prämienverbilligung für das Jahr 2021 sind die persönlichen und familiären Verhältnisse am 1. Januar 2021 massgebend.
-
-<sup>2</sup> Die Prämienverbilligung für das Jahr 2021 wird auf begründetes Gesuch oder allenfalls von Amtes wegen angepasst, wenn sich die persönlichen, die familiären oder die wirtschaftlichen Verhältnisse seit dem 1. Januar 2021 wesentlich geändert haben.
+### § 25c … <a id="art-25c"></a>
 
 ### § 26 Inkrafttreten <a id="art-26"></a>
 
@@ -399,3 +385,21 @@ K 1995 217 | G 1995 72
 | 21.10.2019 | 01.07.2021 | § 20 Abs. 2 | aufgehoben | G 2020-007 |
 | 21.10.2019 | 01.07.2020 | § 25b | eingefügt | G 2020-007 |
 | 21.10.2019 | 01.07.2021 | § 25c | eingefügt | G 2020-007 |
+| 07.09.2026 | 01.01.2027 | § 5 Abs. 2 | geändert | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 7 Abs. 1 | geändert | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 7 Abs. 1<sup>bis</sup> | geändert | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 7 Abs. 1<sup>ter</sup> | geändert | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 7 Abs. 2<sup>ter</sup> | geändert | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 7 Abs. 5 | geändert | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 8 Abs. 3 | geändert | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 8a Abs. 1 | geändert | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 10 Abs. 1 | geändert | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 10 Abs. 1<sup>bis</sup> | aufgehoben | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 21 Abs. 2 | geändert | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 25 | Titel geändert | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 25 Abs. 1 | geändert | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 25 Abs. 2 | aufgehoben | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 25 Abs. 3 | aufgehoben | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 25a | aufgehoben | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 25b | aufgehoben | 2026-075 |
+| 07.09.2026 | 01.01.2027 | § 25c | aufgehoben | 2026-075 |
