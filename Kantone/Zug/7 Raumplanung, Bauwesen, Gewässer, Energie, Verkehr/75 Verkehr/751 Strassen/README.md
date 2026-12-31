@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [751.22](751.22%20Gesetz%20%C3%BCber%20die%20Steuern%20im%20Strassenverkehr%20%28Strassenverkehrssteuergesetz%3B%20SVStG%29.md) | Gesetz über die Steuern im Strassenverkehr | Strassenverkehrssteuergesetz; SVStG | 1999-01-01 | 2027-01-01 ([ZG 2026/047](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3286/pdf_file)) |
 | [751.221](751.221%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Strassenverkehr%20%28VO%20GS%29.md) | Verordnung über die Gebühren im Strassenverkehr | VO GS | 2006-01-01 | 2026-01-01 ([ZG 2025/019](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3179/pdf_file)) |
 | [751.222](751.222%20Verordnung%20%C3%BCber%20die%20Kontrollschildnummern%20%28KnV%29.md) | Verordnung über die Kontrollschildnummern | KnV | 2018-01-01 | 2023-07-07 ([ZG 2023/037](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3015/pdf_file)) |
+| [751.223](751.223%20Verordnung%20%C3%BCber%20die%20Steuern%20im%20Strassenverkehr%20%28Strassenverkehrssteuerverordnung%2C%20SVStV%29.md) | Verordnung über die Steuern im Strassenverkehr | Strassenverkehrssteuerverordnung, SVStV | 2027-01-01 | 2027-01-01 ([ZG 2026/048](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3287/pdf_file)) |
 | [751.31](751.31%20Gesetz%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr.md) | Gesetz über den öffentlichen Verkehr |  | 2000-10-14 | 2019-03-23 |
 | [751.312](751.312%20Einf%C3%BChrungsverordnung%20zur%20Verordnung%20des%20Bundes%20%C3%BCber%20die%20Personenbef%C3%B6rderung.md) | Einführungsverordnung zur Verordnung des Bundes über die Personenbeförderung |  | 1999-09-01 | 2010-01-01 ([ZG 30/103](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/671/pdf_file)) |
 | [751.314](751.314%20Kantonsratsbeschluss%20betreffend%20Festlegung%20der%20Bahnhaltestellen%20und%20der%20Knotenpunkte%E2%80%A6.md) | Kantonsratsbeschluss betreffend Festlegung der Bahnhaltestellen und der Knotenpunkte des öffentlichen Verkehrs |  | 2007-12-09 | 2023-12-10 |
