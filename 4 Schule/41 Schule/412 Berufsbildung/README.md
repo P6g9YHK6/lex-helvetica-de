@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 268](https://img.shields.io/badge/Erlasse-268-A3261F)
+![Erlasse: 269](https://img.shields.io/badge/Erlasse-269-A3261F)
 
 ## Erlasse
 
@@ -95,6 +95,7 @@
 | [412.101.220.91](412.101.220.91%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Automatikerin%20EFZ-Automatiker%20EFZ.md) | Verordnung des SBFI vom 29. August 2025 über die berufliche Grundbildung Automatikerin EFZ / Automatiker EFZ |  | 2026-01-01 | 2026-01-01 ([AS 2025 575](https://fedlex.data.admin.ch/eli/oc/2025/575)) |
 | [412.101.220.92](412.101.220.92%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Automatikmonteurin%20EFZ-Automatikmonteur%20EFZ.md) | Verordnung des SBFI vom 29. August 2025 über die berufliche Grundbildung Automatikmonteurin EFZ / Automatikmonteur EFZ |  | 2026-01-01 | 2026-01-01 ([AS 2025 576](https://fedlex.data.admin.ch/eli/oc/2025/576)) |
 | [412.101.220.93](412.101.220.93%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Hufschmiedin-Hufschmied%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 11. November 2008 über die berufliche Grundbildung Hufschmiedin/Hufschmied mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.220.94](412.101.220.94%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Buchh%C3%A4ndlerin%20EFZ-Buchh%C3%A4ndler%20EFZ%20%282026%29.md) | Verordnung des SBFI vom 1. Oktober 2026 über die berufliche Grundbildung Buchhändlerin EFZ / Buchhändler EFZ |  | 2027-01-01 | 2027-01-01 ([AS 2026 523](https://fedlex.data.admin.ch/eli/oc/2026/523)) |
 | [412.101.220.94](412.101.220.94%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Buchh%C3%A4ndlerin-Buchh%C3%A4ndler%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 14. November 2008 über die berufliche Grundbildung Buchhändlerin/Buchhändler mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.95](412.101.220.95%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Agrarpraktikerin%20EBA-Agrarpraktiker%20EBA%20%282026%29.md) | Verordnung des SBFI vom 22. Mai 2026 über die berufliche Grundbildung Agrarpraktikerin EBA / Agrarpraktiker EBA |  | 2027-01-01 | 2027-01-01 ([AS 2026 293](https://fedlex.data.admin.ch/eli/oc/2026/293)) |
 | [412.101.220.95](412.101.220.95%20Verordnung%20des%20SBFIvom%2014.%20November%202008%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFIvom 14. November 2008 über die berufliche Grundbildung Agrarpraktikerin/Agrarpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2009-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
