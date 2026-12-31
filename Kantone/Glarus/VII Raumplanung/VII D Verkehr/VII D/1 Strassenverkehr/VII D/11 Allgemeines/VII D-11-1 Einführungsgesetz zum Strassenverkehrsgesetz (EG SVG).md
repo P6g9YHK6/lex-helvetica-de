@@ -4,18 +4,18 @@ nr: "VII D/11/1"
 title: "Einführungsgesetz zum Strassenverkehrsgesetz"
 short: "EG SVG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.11.1"
-version_date: "2026-01-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "1985-05-05"
 in_force_since: "2004-07-01"
 source_format: "lexwork"
 ---
 
-# Einführungsgesetz zum Bundesgesetz über den Strassenverkehr
+# Einführungsgesetz zum Strassenverkehrsgesetz
 
 (EG SVG)
 
-Vom 05.05.1985 (Stand 01.01.2026)
+Vom 05.05.1985 (Stand 01.01.2027)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1985)
 
@@ -37,10 +37,14 @@ Vom 05.05.1985 (Stand 01.01.2026)
 
 - a. alle Massnahmen im Zusammenhang mit der Zulassung von Führern und Fahrzeugen zum Strassenverkehr;
 - b. die Erteilung von Ausnahme- und Sonderbewilligungen für Fahrten, Fahrzeuge, Fahrzeugführer und Transporte auf öffentlichen Strassen sowie von Bewilligungen im Zusammenhang mit der Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer;
-- c. den Einzug von Strassenverkehrsabgaben und Gebühren;
+- c. …
 - d. den Entzug von Fahrzeugausweisen und Kontrollschildern und von Bewilligungen infolge Wegfalls der Zulassungserfordernisse oder Nichtbezahlung von Verkehrsabgaben, Gebühren und Versicherungsprämien.
 
 <sup>2</sup> Erstinstanzlich zuständig für die Anordnung von Administrativmassnahmen im Strassenverkehr ist die Staats- und Jugendanwaltschaft.
+
+### Art. 3a Delegation von Aufgaben <a id="art-3a"></a>
+
+<sup>1</sup> Der Regierungsrat kann bestimmte Aufgaben im Bereich des Strassenverkehrsrechts, insbesondere im Bereich der amtlichen technischen Nachprüfungen, mittels Vereinbarung an andere Kantone, öffentlich-rechtliche oder privatrechtliche Organisationen übertragen.
 
 ### Art. 4 Ortsgemeinden <a id="art-4"></a>
 
@@ -68,83 +72,39 @@ Vom 05.05.1985 (Stand 01.01.2026)
 
 <sup>3</sup> Der Regierungsrat regelt den Vollzug. Er kann diesen an die Gemeinde Glarus delegieren.
 
-## 2. Strassenverkehrsabgaben
+## 2.
 
-### Art. 6 Grundsatz <a id="art-6"></a>
+### Art. 6–11 … <a id="art-6"></a>
 
-<sup>1</sup> Die Halter von Motorfahrzeugen und Motorfahrzeuganhängern, die im Kanton Glarus ihren Standort haben und auf öffentlichen Strassen verkehren, haben eine Steuer zu entrichten.
+## 3. Besondere und Schlussbestimmungen
 
-<sup>2</sup> Der Landrat legt fest, für welche weitern Fahrzeugkategorien eine Steuer zu entrichten ist.
+### Art. 11a … <a id="art-11a"></a>
 
-### Art. 7 Höhe und Berechnung der allgemeinen Steuer <a id="art-7"></a>
+### Art. 11b Meldepflichten <a id="art-11b"></a>
 
-<sup>1</sup> Die Steuer für Motorwagen (Klassen M1, M2 und N1) bis 3,5 t Gesamtgewicht beträgt pro Jahr:
+<sup>1</sup> Personen mit einem Lern- oder Führerausweis haben der zuständigen Behörde unverzüglich Mitteilung zu machen, wenn sich nach der Erteilung des Ausweises körperliche oder geistige Gebrechen zeigen, welche das sichere Lenken eines Motorfahrzeuges beeinträchtigen können.
 
-- a. bis und mit 900 ccm Zylinderinhalt 220 Franken (Grundtaxe);
-- b. von 901–2700 ccm wird zum obigen Ansatz für je weitere 100 ccm ein Zuschlag von 17 Franken erhoben;
-- c. über 2701 ccm beträgt der Zuschlag für je weitere 100 ccm 19 Franken.
+<sup>2</sup> Verwaltungsbehörden sind berechtigt, Feststellungen oder Verdachtsgründe, welche berechtigte Zweifel an der Fahrtüchtigkeit einer Person mit einem Lern- oder Führerausweis begründen, der zuständigen Behörde zwecks Prüfung allfälliger Massnahmen zu melden. Die vereidigten Angestellten der Kantonspolizei sind dazu verpflichtet.
 
-<sup>2</sup> Die Steuer für Motorwagen (Klassen N2 oder N3) über 3,5 t Gesamtgewicht beträgt pro Jahr:
+### Art. 11c Kontrollschilder <a id="art-11c"></a>
 
-- a. bis 1500 kg Nutzlast 420 Franken;
-- b. Zuschlag für je weitere volle oder angebrochene 500 kg Nutzlast 95 Franken.
+<sup>1</sup> Die Kontrollschilder für Motorfahrzeuge und Anhänger werden für die Gültigkeitsdauer der Fahrzeugausweise an den Fahrzeughalter oder die Fahrzeughalterin abgegeben.
 
-<sup>3</sup> Für alle anderen Fahrzeugkategorien und die besonderen Immatrikulationsarten setzt der Landrat die entsprechenden Steuern fest.
+<sup>2</sup> Die zuständige Behörde kann Kontrollschilder versteigern oder freihändig gegen Entrichtung des ausgepriesenen Betrags abgeben.
 
-### Art. 8 Steuerbefreiung, Steuerermässigung nach Ermessen <a id="art-8"></a>
+<sup>3</sup> Kontrollschilder bleiben Eigentum des Kantons. Es besteht kein Anspruch auf eine bestimmte Kontrollschildnummer.
 
-<sup>1</sup> Von der Strassenverkehrssteuer sind befreit:
+<sup>4</sup> Ein Kontrollschild kann von der berechtigten Person auf einen anderen Halter oder eine andere Halterin übertragen werden.
 
-- a. der Bund, soweit das Bundesrecht es vorschreibt;
-- b. der Kanton für alle seine Fahrzeuge;
-- c. die Gemeinden, öffentlich-rechtlichen Korporationen und Zweckverbände für Fahrzeuge, die ausschliesslich der Feuerwehr, dem Krankentransport, dem Strassenunterhalt und Forstwesen oder dem Zivilschutz dienen.
+<sup>5</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere zur Übertragung, zur Rückgabe, zum Verlust und Entzug der Kontrollschilder sowie zu den geschuldeten Gebühren.
 
-<sup>2</sup> Für Fahrzeuge, die teilweise im öffentlichen Dienst stehen, kann die für den Einzug von Strassenverkehrsabgaben und Gebühren zuständige Behörde die Steuer entsprechend ermässigen oder erlassen.
+### Art. 11d Verknüpfung von Informationssystemen <a id="art-11d"></a>
 
-<sup>3</sup> Die für den Einzug von Strassenverkehrsabgaben und Gebühren zuständige Behörde kann ferner auf schriftliches Gesuch hin körperlich Behinderten, die wegen ihrer Invalidität auf die Benützung eines eigenen Motorfahrzeuges angewiesen sind, die Verkehrssteuer ganz oder teilweise erlassen; sie berücksichtigt deren wirtschaftliche Lage.
+<sup>1</sup> Das Informationssystem CARI der zuständigen Behörde darf zum Zweck einer vollständigen und aktuellen Datenhaltung mittels automatischem Abgleichverfahren mit der kantonalen Datenplattform der Einwohnerregister verknüpft werden.
 
-### Art. 8a Ökologische Steuerermässigung, ökologischer Steuerzuschlag <a id="art-8a"></a>
+<sup>2</sup> Der automatisierte Zugriff und Abgleich betrifft die Personendaten der Merkmalsgruppen 1, 3, 4 und 6 gemäss Anhang 1 der Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz[^art_11d-1].
 
-<sup>1</sup> Motorfahrzeuge bestimmter Klassen im Sinne von Artikel 7 Absatz 1, die ökologische Vorgaben insbesondere an die Energieeffizienz, Emissionsarmut oder Sparsamkeit erfüllen, können während maximal 36 Monaten, beginnend ab der Erstimmatrikulation, ganz oder teilweise von der Verkehrssteuer befreit werden.
-
-<sup>2</sup> Der Regierungsrat kann Elektrofahrzeuge, welche ausschliesslich mit Elektroenergie betrieben werden, ganz oder teilweise von der Bezahlung der Motorfahrzeugsteuern befreien.
-
-<sup>3</sup> Motorfahrzeuge bestimmter Klassen im Sinne von Artikel 7 Absatz 1, die aufgrund schlechter Abgaswerte oder hoher Umweltbelastungen ökologisch unerwünschte Wirkung entfalten, können beginnend ab Erstimmatrikulation mit einem Zuschlag (Malus) von maximal 30 Prozent der allgemeinen Verkehrssteuer belastet werden. Davon ausgenommen sind Veteranenfahrzeuge (Zulassungscode 180).
-
-<sup>4</sup> Der Regierungsrat legt bei Bedarf periodisch fest, für welche Fahrzeugklassen im Sinne von Artikel 7 Absatz 1 in welchem Umfang eine Ermässigung (Bonus) gewährt bzw. ein Zuschlag (Malus) erhoben wird. Er beachtet dabei den Grundsatz der Saldoneutralität von Ermässigungen und Zuschlägen.
-
-### Art. 9 Beginn und Ende der Steuerpflicht <a id="art-9"></a>
-
-<sup>1</sup> Die Steuerpflicht beginnt mit dem Tag, an dem das Kontrollschild ausgegeben wird, und endet mit dem Tag seiner Rückgabe. Die Verkehrssteuer ist jeweils bis Ende des Kalenderjahres im Voraus zu bezahlen.
-
-<sup>2</sup> Der Regierungsrat erlässt die näheren Vorschriften über die Steuerpflicht.
-
-### Art. 10 Verwendung des Steuerertrages <a id="art-10"></a>
-
-<sup>1</sup> Die Verkehrssteuern sind zur Deckung der mit dem Strassenverkehr zusammenhängenden Kosten zu verwenden.
-
-<sup>2</sup> Sie werden wie folgt aufgeteilt:
-
-- a. fünf Sechstel zugunsten des Kantons;
-- b. ein Sechstel zugunsten der Gemeinden.
-
-<sup>3</sup> Der den Gemeinden zustehende Anteil wird gemäss einem vom Landrat definierten Schlüssel verteilt.
-
-### Art. 11 Strassenverkehrsgebühren <a id="art-11"></a>
-
-<sup>1</sup> Der Kanton erhebt Gebühren für amtliche Verrichtungen im Zusammenhang mit dem Strassenverkehr, insbesondere für die Durchführung von Prüfungen, die Erteilung von Bewilligungen, den Erlass von Verfügungen und das Beschwerdeverfahren.
-
-<sup>2</sup> Der Regierungsrat erlässt einen Gebührentarif[^art_11-1].
-
-[^art_11-1]: GS [VII D/12/3](https://gesetze.gl.ch/data/VII-D.12.3/de)
-
-## 3. Schluss- und Übergangsbestimmungen
-
-### Art. 11a Strafbestimmungen <a id="art-11a"></a>
-
-<sup>1</sup> Wer nach Inanspruchnahme der Ermässigung gemäss Artikel 8a sein Fahrzeug so umbaut oder verändert, dass die Anspruchsvoraussetzungen nicht mehr gegeben sind, und es unterlässt, das Wegfallen der Anspruchsberechtigung der kantonalen Strassenverkehrsbehörde zu melden, hat neben der ordentlichen Steuer eine Busse im doppelten Umfang der Ermässigung zu bezahlen.
-
-<sup>2</sup> Wer sein Fahrzeug so umbaut oder verändert, dass es zum Zeitpunkt der Veränderung maluspflichtig wäre, und es unterlässt, das Entstehen der Zahlungspflicht der kantonalen Strassenverkehrsbehörde zu melden, hat neben der ordentlichen Steuer eine Busse im doppelten Umfang des Malus zu bezahlen.
+[^art_11d-1]: GS [I C/21/3](https://gesetze.gl.ch/data/I-C.21.3/de)
 
 ### Art. 12 Vorbehalt <a id="art-12"></a>
 
@@ -152,17 +112,17 @@ Vom 05.05.1985 (Stand 01.01.2026)
 
 [^art_12-1]: GS [VII D/11/3](https://gesetze.gl.ch/data/VII-D.11.3/de)
 
-### Art. 13 Verordnung <a id="art-13"></a>
-
-<sup>1</sup> Der Landrat erlässt eine Verordnung[^art_13-1] zu diesem Gesetz.
-
-[^art_13-1]: GS [VII D/11/2](https://gesetze.gl.ch/data/VII-D.11.2/de)
+### Art. 13 … <a id="art-13"></a>
 
 ### Art. 14 Vorschriften über die Beseitigung von Altautos <a id="art-14"></a>
 
 <sup>1</sup> Der Landrat ist ermächtigt, Vorschriften über die Beseitigung von Altautos zu erlassen und die Gebühren festzulegen, die zu diesem Zwecke erhoben werden können.
 
 ### Art. 15 … <a id="art-15"></a>
+
+### Art. 15a Dienstliche Fahrten <a id="art-15a"></a>
+
+<sup>1</sup> Für die Erfüllung öffentlicher Aufgaben ist der Motorfahrzeugverkehr auf dem ganzen Kantonsgebiet bewilligungsfrei gestattet.
 
 ### Art. 16 Inkrafttreten, Aufhebung bisherigen Rechtes <a id="art-16"></a>
 
