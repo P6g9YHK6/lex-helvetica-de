@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 231](https://img.shields.io/badge/Erlasse-231-A3261F)
+![Erlasse: 230](https://img.shields.io/badge/Erlasse-230-A3261F)
 
 ## Erlasse
 
@@ -24,7 +24,6 @@
 | [412.101.220.18](412.101.220.18%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Industrielackiererin-Industrielackierer%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 10. September 2015 über die berufliche Grundbildung Industrielackiererin/Industrielackierer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2016-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.19](412.101.220.19%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Schreinerpraktikerin-Schreinerpraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 1. Dezember 2005 über die berufliche Grundbildung Schreinerpraktikerin/Schreinerpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2006-01-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.20](412.101.220.20%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Coiffeuse-Coiffeur%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 6. Juli 2023 über die berufliche Grundbildung Coiffeuse/Coiffeur mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2024-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
-| [412.101.220.21](412.101.220.21%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Chemie-%20und%20Pharmatechnologin-Chemie%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 19. August 2014 über die berufliche Grundbildung Chemie- und Pharmatechnologin/Chemie- und Pharmatechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2015-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.22](412.101.220.22%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Milchpraktikerin-Milchpraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 11. Oktober 2019 über die berufliche Grundbildung Milchpraktikerin/Milchpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2020-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.23](412.101.220.23%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Seilbahnerin-Seilbahner%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 25. Juni 2019 über die berufliche Grundbildung Seilbahnerin/Seilbahner mit eidgenössischem Berufsattest (EBA) |  | 2020-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.25](412.101.220.25%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Reifenpraktikerin-Reifenpraktiker.md) | Verordnung des SBFI vom 6. Dezember 2005 über die berufliche Grundbildung Reifenpraktikerin/Reifenpraktiker |  | 2006-01-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
