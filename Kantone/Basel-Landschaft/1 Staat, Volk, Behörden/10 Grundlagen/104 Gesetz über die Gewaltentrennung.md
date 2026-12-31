@@ -3,7 +3,7 @@ canton: "BL"
 nr: "104"
 title: "Gesetz über die Gewaltentrennung"
 link: "https://bl.clex.ch/app/de/texts_of_law/104"
-version_date: "2023-07-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "1999-06-23"
 in_force_since: "2003-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Gewaltentrennung
 
-Vom 23.06.1999 (Stand 01.07.2023)
+Vom 23.06.1999 (Stand 01.01.2027)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -57,7 +57,7 @@ beschliesst:[^preamble-2]
 - b. die Leiterinnen und Leiter, ihre Stellvertreterinnen und Stellvertreter sowie die juristischen Mitarbeiterinnen und Mitarbeiter der Rechtsdienste der kantonalen Verwaltung;
 - c. die Fachpersonen im Controlling des Regierungsrats sowie im Controlling der Direktionen;
 - d. die Leiterinnen und Leiter der Informations- und Kommunikationsdienste der kantonalen Verwaltung sowie ihre Stellvertreterinnen und Stellvertreter;
-- e. die Jugendanwältinnen und Jugendanwälte.
+- e. …
 - f. …
 
 ## § 4 Besondere Behörden <a id="art-4"></a>
@@ -66,7 +66,7 @@ beschliesst:[^preamble-2]
 
 - a. die Landschreiberin oder der Landschreiber, die 2. Landschreiberin oder der 2. Landschreiber, die Leiterin oder der Leiter des Staatsarchivs und die Stellvertreterin oder der Stellvertreter sowie die Mitarbeiterinnen und Mitarbeiter der Parlamentsdienste des Landrats (Landeskanzlei, Finanzkontrolle, Rechtsdienst von Regierungsrat und Landrat); ausgenommen sind die Mitarbeiterinnen und Mitarbeiter des Staatsarchivs;
 - b. die oder der Datenschutzbeauftragte, die Stellvertreterin oder der Stellvertreter sowie die weiteren Fachpersonen der Aufsichtsstelle Datenschutz;
-- c. die Staatsanwältinnen und Staatsanwälte.
+- c. die Staatsanwältinnen und Staatsanwälte sowie Jugendanwältinnen und Jugendanwälte.
 
 ## § 5 Wahl zwischen den unvereinbaren Stellen <a id="art-5"></a>
 
@@ -84,7 +84,7 @@ Fundstelle: GS 33.0823
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16864)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/29125)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -120,3 +120,5 @@ Fundstelle: GS 33.0823
 | 11.05.2023 | 01.07.2023 | § 4 Abs. 1, Bst. c. | eingefügt | GS 2023.054 |
 | 11.05.2023 | 01.07.2023 | § 5 Abs. 1 | geändert | GS 2023.054 |
 | 11.05.2023 | 01.07.2023 | Anhang 1 | Inhalt geändert | GS 2023.054 |
+| 10.09.2026 | 01.01.2027 | § 3 Abs. 2, Bst. e. | aufgehoben | 2026.062 |
+| 10.09.2026 | 01.01.2027 | § 4 Abs. 1, Bst. c. | geändert | 2026.062 |
