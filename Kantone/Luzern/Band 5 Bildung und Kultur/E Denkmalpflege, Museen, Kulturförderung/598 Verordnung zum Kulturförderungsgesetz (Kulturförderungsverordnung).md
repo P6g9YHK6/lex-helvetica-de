@@ -4,7 +4,7 @@ nr: "598"
 title: "Verordnung zum Kulturförderungsgesetz"
 short: "Kulturförderungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/598"
-version_date: "2017-05-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2017-04-13"
 in_force_since: "2003-07-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (Kulturförderungsverordnung)
 
-vom 13.04.2017 (Stand 01.05.2017)
+vom 13.04.2017 (Stand 01.01.2027)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 6 des Kulturförderungsgesetzes vom 13. September 1994[^preamble-1],
+gestützt auf die §§ 6 und 7c Absatz 2 des Kulturförderungsgesetzes vom 13. September 1994[^preamble-1],
 
 auf Antrag des Bildungs- und Kulturdepartementes,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ### § 1 <a id="art-1"></a>
 
-<sup>1</sup> Diese Verordnung regelt die Vergabe der Beiträge der selektiven Produktionsförderung sowie des Kulturförderpreises und legt die Aufgaben der Kulturförderungskommission fest.
+<sup>1</sup> Diese Verordnung regelt die Vergabe der Beiträge der selektiven Produktionsförderung sowie des Kulturpreises und legt die Aufgaben der Kulturförderungskommission fest. Sie bestimmt weiter die Einzelheiten der regionalen Kulturförderung und der Strukturförderung mittelgrosser Kulturbetriebe, insbesondere die dafür notwendige Organisation und deren Finanzierung.
 
 ## 2 Beiträge der selektiven Produktionsförderung
 
@@ -65,25 +65,25 @@ beschliesst:
 
 <sup>1</sup> Die Jurys beurteilen die eingereichten Dossiers und vergeben die Beiträge mit der Stimmenmehrheit der anwesenden Mitglieder. Bei Stimmengleichheit hat der oder die Vorsitzende den Stichentscheid.
 
-## 3 Kulturförderpreis
+## 3 Kulturpreis
 
 ### § 6 Auszeichnung besonderer Leistungen <a id="art-6"></a>
 
-<sup>1</sup> Mit dem Kulturförderpreis kann die Kulturförderungskommission Personen auszeichnen, die mit ihrem Werk, ihrer Tätigkeit oder auf andere Weise eine besondere Leistung für das kulturelle Leben des Kantons Luzern erbringen.
+<sup>1</sup> Mit dem Kulturpreis kann die Kulturförderungskommission Personen auszeichnen, die mit ihrem Werk, ihrer Tätigkeit oder auf andere Weise eine besondere Leistung für das kulturelle Leben des Kantons Luzern erbringen.
 
-<sup>2</sup> Das Preisgeld des Kulturförderpreises beträgt höchstens 15 000 Franken.
+<sup>2</sup> Das Preisgeld des Kulturpreises beträgt höchstens 15 000 Franken.
 
-<sup>3</sup> Pro Jahr darf nur ein Kulturförderpreis vergeben werden.
+<sup>3</sup> Pro Jahr darf nur ein Kulturpreis vergeben werden.
 
-<sup>4</sup> Die Kulturförderungskommission vergibt den Kulturförderpreis mit mindestens der Hälfte der Stimmen der anwesenden Mitglieder. Bei Stimmengleichheit hat der oder die Vorsitzende den Stichentscheid.
+<sup>4</sup> Die Kulturförderungskommission vergibt den Kulturpreis mit mindestens der Hälfte der Stimmen der anwesenden Mitglieder. Bei Stimmengleichheit hat der oder die Vorsitzende den Stichentscheid.
 
 ## 4 Organe
 
 ### § 7 Dienststelle Kultur <a id="art-7"></a>
 
-<sup>1</sup> Die Dienststelle Kultur ist zuständig für alle Aufgaben im Bereich dieser Verordnung, die nicht durch Gesetz oder Verordnung einem anderen Organ übertragen sind.
+<sup>1</sup> Die Dienststelle Kultur ist zuständige Dienststelle gemäss § 6 Absatz 3 des Gesetzes.
 
-<sup>2</sup> Sie führt die Geschäftsstelle der Kulturförderungskommission.
+<sup>2</sup> Sie führt die Geschäftsstelle der Kulturförderungskommission und das Sekretariat der Kommission für die Strukturförderung mittelgrosser Kulturbetriebe.
 
 <sup>3</sup> Auf Antrag der Kulturförderungskommission bezeichnet sie die künstlerischen Sparten, in denen Wettbewerbe für die Vergabe der Beiträge der selektiven Produktionsförderung durchgeführt werden.
 
@@ -149,11 +149,83 @@ beschliesst:
 
 [^art_12-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
+### § 12a Kommission für die Strukturförderung mittelgrosser Kulturbetriebe <a id="art-12a"></a>
+
+<sup>1</sup> Der Regierungsrat wählt eine Kommission für die Strukturförderung mittelgrosser Kulturbetriebe für eine Amtsdauer von vier Jahren. Kulturschaffende sowie Persönlichkeiten aus Kulturvermittlung, Kulturwissenschaft, Kulturpädagogik, Wirtschaft und Gesellschaft sowie mit Kenntnissen der regionalen Kulturlandschaft des Kantons sollen darin ausgewogen vertreten sein.
+
+<sup>2</sup> Die Kommission besteht aus je fünf Vertreterinnen und Vertretern des Kantons und der Gemeinden. Die Gemeinden werden in der Regel durch je eine Person jedes regionalen Entwicklungsträgers und zusätzlich von einer Person der Stadt Luzern vertreten.
+
+<sup>3</sup> Der Vorsitz wechselt alle zwei Jahre zwischen einer kantonalen Vertretung und einer Vertretung der Gemeinden. Dem Vorsitz kommt der Stichentscheid zu. Das Vizepräsidium wird jeweils von einem anderen Gemeinwesen wahrgenommen als das Präsidium. Im Übrigen konstituiert sich die Kommission selbst.
+
+<sup>4</sup> Die Kommission für die Strukturförderung mittelgrosser Kulturbetriebe
+
+- a. berät die Dienststelle Kultur und das Bildungs- und Kulturdepartement in Fragen der Strukturförderung,
+- b. prüft die Leistungsvereinbarungen zur Strukturförderung und gibt dazu Empfehlungen ab,
+- c. unterstützt die Dienststelle Kultur bei der Berichterstattung zu Förderentscheiden, Mittelverwendung und Zielerreichung der Strukturförderung.
+
+## 4a Strukturförderung mittelgrosser Kulturbetriebe
+
+### § 12b Verfahren <a id="art-12b"></a>
+
+<sup>1</sup> Mittelgrosse Kulturbetriebe mit Standort im Kanton Luzern können sich auf Ausschreibung hin um Strukturbeiträge bewerben. Die Dienststelle Kultur bestimmt das Ausschreibungsverfahren.
+
+<sup>2</sup> Die Dienststelle Kultur prüft die Bewerbungen gemeinsam mit den jeweiligen Standortgemeinden und beantragt beim Bildungs- und Kulturdepartement die Auswahl der zu fördernden mittelgrossen Kulturbetriebe.
+
+<sup>3</sup> Die Dienststelle Kultur und die jeweilige Standortgemeinde verständigen sich über die zu leistenden Strukturbeiträge an die ausgewählten Kulturbetriebe. Sie erarbeiten die gemeinsame Leistungsvereinbarung und holen dazu die Empfehlungen der Kommission für die Strukturförderung mittelgrosser Kulturbetriebe ein.
+
+<sup>4</sup> Der Regierungsrat entscheidet unter Einbezug dieser Empfehlungen über die kantonalen Strukturbeiträge an die einzelnen Kulturbetriebe und schliesst zusammen mit der jeweiligen Standortgemeinde und dem betreffenden Kulturbetrieb die gemeinsame Leistungsvereinbarung für die Dauer von vier Jahren ab.
+
+### § 12c Förderkriterien <a id="art-12c"></a>
+
+<sup>1</sup> Für die Auswahl der Kulturbetriebe werden vor allem folgende Kriterien berücksichtigt:
+
+- a. qualitativ hochwertiges und eigenständiges Kulturangebot,
+- b. qualitativ hochwertiges und eigenständiges Kulturangebot,
+- c. keine Gewinnorientierung,
+- d. gefestigte betriebliche Strukturen.
+
+### § 12d Kostentragung <a id="art-12d"></a>
+
+<sup>1</sup> Der Kanton stellt den Standortgemeinden die Hälfte der angefallenen Kosten für die administrativen Aufwendungen und die Hälfte der Kosten der Kommission für die Strukturförderung mittelgrosser Kulturbetriebe zu gleichen Teilen jährlich in Rechnung.
+
+## 4b Regionale Kulturförderung
+
+### § 12e Organisation <a id="art-12e"></a>
+
+<sup>1</sup> Die Gemeinden schliessen sich zur Förderung der regionalen Kultur zu regionalen Gemeindeverbänden gemäss den Regelungen von § 48 ff. des Gemeindegesetzes (GG) vom 4. Mai 2004 zusammen. Sie können die Aufgabe der regionalen Kulturförderung an regionale Entwicklungsträger übertragen.
+
+<sup>2</sup> Jeder Gemeindeverband wählt eine regionale Kulturkommission für eine Amtsdauer von vier Jahren. Diese besteht aus mindestens fünf und höchstens neun Mitgliedern. Kulturschaffende sowie Persönlichkeiten aus Kultur, Wirtschaft und Gesellschaft sollen darin ausgewogen vertreten sein.
+
+<sup>3</sup> Die regionale Kulturkommission hat mindestens folgende Aufgaben:
+
+- a. Ausrichtung von Förderbeiträgen,
+- b. Erlass der Förderreglemente,
+- c. Mitwirkung bei der Koordination der regionalen Kulturförderung zwischen den Regionen,
+- d. Sicherung und Entwicklung der Qualität der Förderkriterien.
+
+<sup>4</sup> Die regionalen Kulturkommissionen erstatten den Gemeinden und der Dienststelle Kultur jährlich Bericht über ihre Tätigkeit in der regionalen Kulturförderung. Dieser Bericht enthält insbesondere Aussagen über Art und Anzahl der geförderten Projekte sowie Angaben zur Entwicklung der Kulturförderung gegenüber dem Vorjahr. Der Bericht ist zu veröffentlichen.
+
+### § 12f Förderkriterien <a id="art-12f"></a>
+
+<sup>1</sup> Die regionalen Kulturkommissionen fördern das regionale kulturelle Schaffen auf Gesuch hin vor allem nach den Kriterien:
+
+- a. Qualität,
+- b. Professionalität,
+- c. Bedeutung für die Region,
+- d. Vermittlung an möglichst viele und verschiedene Bevölkerungsgruppen,
+- e. Berücksichtigung der verschiedenen kulturellen Interessen.
+
+### § 12g Finanzierung <a id="art-12g"></a>
+
+<sup>1</sup> Die Gemeinden leisten zur Förderung regionaler Kultur jährlich mindestens einen Franken pro Kopf ihrer ständigen Wohnbevölkerung an den Gemeindeverband, dem sie angeschlossen sind.
+
+<sup>2</sup> Der Kanton leistet an die Gemeindeverbände einen Beitrag von einem Franken pro Einwohner und Einwohnerin der dem Verband angeschlossenen Gemeinden.
+
+<sup>3</sup> Die Dienststelle Kultur berechnet jährlich die kantonalen Beiträge pro Gemeindeverband und zahlt sie jeweils im ersten Quartal des Kalenderjahres aus. Für die Berechnung der Kantonsbeiträge ist die ständige Wohnbevölkerung des vorletzten Jahres nach den Erhebungen der Lustat Statistik Luzern massgebend.
+
 ## 5 Übergangsbestimmung
 
-### § 13 <a id="art-13"></a>
-
-<sup>1</sup> Die gewählten Mitglieder der Kulturförderungskommission und der Wettbewerbskommission bleiben bis zum Ende der Amtsdauer 2015–2019 im Amt und übernehmen die Aufgaben der Kulturförderungskommission gemäss dieser Verordnung. Der Vorsitz der zur neuen Kulturförderungskommission zusammengeführten Kommissionen liegt bei der Vorsitzenden der bisherigen Kulturförderungskommission.
+### § 13 … <a id="art-13"></a>
 
 G 2017-055
 
@@ -162,3 +234,22 @@ G 2017-055
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 13.04.2017 | 01.05.2017 | Erlass | Erstfassung | G 2017-055 |
+| 17.11.2026 | 01.01.2027 | Ingress | geändert | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 1 Abs. 1 | geändert | 2026-080 |
+| 17.11.2026 | 01.01.2027 | Titel 3 | geändert | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 6 Abs. 1 | geändert | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 6 Abs. 2 | geändert | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 6 Abs. 3 | geändert | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 6 Abs. 4 | geändert | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 7 Abs. 1 | geändert | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 7 Abs. 2 | geändert | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 12a | eingefügt | 2026-080 |
+| 17.11.2026 | 01.01.2027 | Titel 4a | eingefügt | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 12b | eingefügt | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 12c | eingefügt | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 12d | eingefügt | 2026-080 |
+| 17.11.2026 | 01.01.2027 | Titel 4b | eingefügt | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 12e | eingefügt | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 12f | eingefügt | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 12g | eingefügt | 2026-080 |
+| 17.11.2026 | 01.01.2027 | § 13 | aufgehoben | 2026-080 |
