@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [550.000](550.000%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2006-04-30 | 2027-01-01 ([AI 2026-33](https://ai.clex.ch/api/de/change_documents/file_dictionaries/425/pdf_file)) |
 | [550.010](550.010%20Verordnung%20zum%20Polizeigesetz%20%28PolV%29.md) | Verordnung zum Polizeigesetz | PolV | 2001-10-01 | 2027-01-01 ([AI 2026-32](https://ai.clex.ch/api/de/change_documents/file_dictionaries/424/pdf_file)) |
-| [550.011](550.011%20Standeskommissionsbeschluss%20%C3%BCber%20das%20Dienstreglement%20der%20Kantonspolizei.md) | Standeskommissionsbeschluss über das Dienstreglement der Kantonspolizei |  | 1990-06-19 | 2012-04-10 |
+| [550.011](550.011%20Standeskommissionsbeschluss%20%C3%BCber%20das%20Dienstreglement%20der%20Kantonspolizei.md) | Standeskommissionsbeschluss über das Dienstreglement der Kantonspolizei |  | 1990-06-19 | 2027-01-01 ([AI 2026-39](https://ai.clex.ch/api/de/change_documents/file_dictionaries/432/pdf_file)) |
 | [550.710](550.710%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2012-06-18 |
 | [550.711](550.711%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2008-06-16 | 2014-12-01 |
 | [550.720](550.720%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Verordnung über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2013-01-01 | 2013-01-01 |
