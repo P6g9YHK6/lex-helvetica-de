@@ -4,7 +4,7 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2026-10-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StG)
 
-vom 22.11.1999 (Stand 01.10.2026)
+vom 22.11.1999 (Stand 01.01.2027)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -249,7 +249,7 @@ beschliesst:
 
 <sup>3</sup> Die Steuer, die an die Stelle der Einkommenssteuer tritt, wird nach den jährlichen, in der Bemessungsperiode im In- und Ausland entstandenen Lebenshaltungskosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, mindestens aber nach dem höchsten der folgenden Beträge bemessen:
 
-- a. 647 100 Franken,
+- a. 650 100 Franken,
 - b. für Steuerpflichtige mit eigenem Haushalt: dem Siebenfachen des jährlichen Mietzinses oder des Mietwerts (100%) nach § 28 Absätze 2 und 3,
 - c. für die übrigen Steuerpflichtigen: dem Dreifachen des jährlichen Pensionspreises für Unterkunft und Verpflegung am Ort des Aufenthalts nach § 8.
 
@@ -423,7 +423,7 @@ beschliesst:
 
 <sup>2</sup> Als Einkünfte aus der beruflichen Vorsorge gelten insbesondere Leistungen aus Vorsorgekassen, aus Spar- und Gruppenversicherungen sowie aus Freizügigkeitspolicen.
 
-<sup>3</sup> Einkünfte aus Leibrenten sowie aus Verpfründung sind zu 40 Prozent steuerbar.
+<sup>3</sup> Leibrentenversicherungen sowie Leibrenten- und Verpfründungsverträge sind im Umfang ihres Ertragsanteils steuerbar. Der Ertragsanteil bestimmt sich nach den Vorgaben von Artikel 7 Absatz 2 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden.
 
 <sup>4</sup> § 31 Unterabsatz b bleibt vorbehalten.
 
@@ -454,7 +454,7 @@ beschliesst:
 - h. die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,
 - i. die Kapitalgewinne aus Veräusserung von Privatvermögen; vorbehalten bleiben die Bestimmungen des Grundstückgewinnsteuergesetzes,
 - k. die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach den Geldspielgesetz vom 29. September 2017[^art_31-1] (BGS) zugelassen sind, sofern diese Gewinne nicht aus selbständiger Erwerbstätigkeit stammen,
-- k<sup>bis</sup>. die einzelnen Gewinne bis zum Betrag von 1 071 000 Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind,
+- k<sup>bis</sup>. die einzelnen Gewinne bis zum Betrag von 1 076 100 Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind,
 - k<sup>ter</sup>. die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind,
 - l. der Sold der Milizfeuerwehrleute für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgabe der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenabwehr, Elementarschadenbewältigung und dergleichen) bis zum Betrag von jährlich 5400 Franken; ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt,
 - m. die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2d und e BGS diesem nicht unterstehen, sofern die Grenze von 1100 Franken nicht überschritten wird,
@@ -552,26 +552,26 @@ beschliesst:
 <sup>1</sup> Von den Einkünften werden abgezogen:
 
 - a. die privaten Schuldzinsen im Umfang der nach den §§ 27, 27a und 28 steuerbaren Vermögenserträge und weiterer 50 000 Franken; nicht abzugsfähig sind die Baukreditzinsen sowie die Zinsen für Darlehen, die eine Kapitalgesellschaft einer an ihrem Kapital massgeblich beteiligten oder ihr sonstwie nahestehenden natürlichen Person zu Bedingungen gewährt, die erheblich von den im Geschäftsverkehr unter Dritten üblichen Bedingungen abweichen,
-- b. die dauernden Lasten sowie 40 Prozent der bezahlten Leibrenten,
+- b. die dauernden Lasten sowie der Ertragsanteil der Leistungen aus Leibrenten- und Verpfründungsverträgen gemäss Artikel 7 Absatz 2c des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden,
 - c. die Unterhaltsbeiträge an den geschiedenen, gerichtlich oder tatsächlich getrennten Ehegatten sowie die Unterhaltsbeiträge an einen Elternteil für die unter dessen elterlicher Sorge oder Obhut stehenden Kinder, nicht jedoch Leistungen in Erfüllung anderer familienrechtlicher Unterhalts- oder Unterstützungspflichten,
 - d. die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung und an Einrichtungen der beruflichen Vorsorge,
 - e. Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus an-erkannten Formen der Selbstvorsorge im Sinn und im Umfang von Artikel 82 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge[^art_40-1],
 - f. die Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung,
-- g. die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter Absatz 1f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien der steuerpflichtigen Person und der von ihr unterhaltenen Personen bis zum Gesamtbetrag von 5200 Franken für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben; 2600 Franken für die übrigen Steuerpflichtigen; die Abzüge von 5200 Franken beziehungsweise 2600 Franken erhöhen sich um 1500 Franken beziehungsweise 700 Franken für steuerpflichtige Personen ohne Beiträge gemäss Absatz 1d und 1e sowie um 700 Franken für jedes im Sinn von § 42 Absatz 1a abzugsberechtigte Kind,
+- g. die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter Absatz 1f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien der steuerpflichtigen Person und der von ihr unterhaltenen Personen bis zum Gesamtbetrag von 5200 Franken für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben; 2700 Franken für die übrigen Steuerpflichtigen; die Abzüge von 5200 Franken beziehungsweise 2700 Franken erhöhen sich um 1500 Franken beziehungsweise 700 Franken für steuerpflichtige Personen ohne Beiträge gemäss Absatz 1d und 1e sowie um 700 Franken für jedes im Sinn von § 42 Absatz 1a abzugsberechtigte Kind,
 - h. die Krankheits- und Unfallkosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, soweit die steuerpflichtige Person die Kosten selber trägt und diese fünf Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte übersteigen, sowie die behinderungsbedingten Kosten der steuerpflichtigen Person oder der von ihr unterhaltenen Personen mit Behinderungen im Sinn des Behindertengleichstellungsgesetzes[^art_40-2], soweit die steuerpflichtige Person die Kosten selber trägt; der Regierungsrat ist ermächtigt, ergänzende Vorschriften zu erlassen; das Finanzdepartement kann für die anrechenbaren Kosten Pauschalansätze festlegen,
 - i. die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 70 Abs. 1h), wenn diese Leistungen in der Steuerperiode 100 Franken erreichen und insgesamt 20 Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte nicht übersteigen; im gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen an Bund, Kanton, Gemeinden und deren Anstalten (§ 70 Abs. 1 a–d); der Regierungsrat kann bei Vorliegen eines erheblichen öffentlichen Interesses einen höheren Abzug bewilligen für Zuwendungen an juristische Personen, die in beträchtlichem Mass durch den Kanton oder die Gemeinden unterstützt werden,
 - k. die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von 5600 Franken an politische Parteien, die
   - 1. im Parteienregister nach § 76a des Bundesgesetzes vom 17. Dezember 1976[^art_40-3] über die politischen Rechte eingetragen sind,
   - 2. in einem kantonalen Parlament vertreten sind,
   - 3. in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 Prozent der Stimmen erreicht haben,
-- l. die nachgewiesenen Kosten bis 20 200 Franken für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, der Ausbildung oder der Erwerbsunfähigkeit der steuerpflichtigen Person stehen,
-- m. die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, bis zum Gesamtbetrag von 13 000 Franken, sofern:
+- l. die nachgewiesenen Kosten bis 20 300 Franken für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, der Ausbildung oder der Erwerbsunfähigkeit der steuerpflichtigen Person stehen,
+- m. die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, bis zum Gesamtbetrag von 13 100 Franken, sofern:
   - 1. ein erster Abschluss auf der Sekundarstufe II vorliegt, oder
   - 2. das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf Sekundarstufe II handelt.
 
 <sup>2</sup> Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe, werden vom Erwerbseinkommen, das ein Ehegatte unabhängig vom Beruf, Geschäft oder Gewerbe des andern Ehegatten erzielt, 5000 Franken abgezogen. Ein gleicher Abzug ist zulässig bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten. Die beiden Abzüge können nicht gleichzeitig geltend gemacht werden.
 
-<sup>3</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach § 31 Absätze 1k–m steuerfrei sind, werden 5 Prozent, jedoch höchstens 5400 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach § 31 Absatz 1k<sup>bis</sup> werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 26 800 Franken abgezogen.
+<sup>3</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach § 31 Absätze 1k–m steuerfrei sind, werden 5 Prozent, jedoch höchstens 5400 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach § 31 Absatz 1k<sup>bis</sup> werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 26 900 Franken abgezogen.
 
 [^art_40-1]: SR [831.40](https://db.clex.ch/link/Bund/831.40/de)
 [^art_40-2]: SR [151.3](https://db.clex.ch/link/Bund/151.3/de)
@@ -596,12 +596,12 @@ beschliesst:
 - a. für jedes minderjährige oder in Ausbildung stehende Kind, für dessen Unterhalt die steuerpflichtige Person sorgt,
   - 1. 8 100 Franken,
   - 2. …
-  - 3. 13 200 Franken, wenn das Kind in schulischer oder beruflicher Ausbildung steht und sich dafür ständig am auswärtigen Ausbildungsort aufhalten muss,
-- b. für jedes im eigenen Haushalt lebende Kind, welches das 14. Altersjahr noch nicht vollendet hat, 2000 Franken für die eigene Betreuung; der Abzug erhöht sich auf höchstens 20 200 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit oder Ausbildung der steuerpflichtigen Person stehen,
+  - 3. 13 300 Franken, wenn das Kind in schulischer oder beruflicher Ausbildung steht und sich dafür ständig am auswärtigen Ausbildungsort aufhalten muss,
+- b. für jedes im eigenen Haushalt lebende Kind, welches das 14. Altersjahr noch nicht vollendet hat, 2000 Franken für die eigene Betreuung; der Abzug erhöht sich auf höchstens 20 300 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit oder Ausbildung der steuerpflichtigen Person stehen,
 - c. für jedes im eigenen Haushalt lebende Kind, welches das 14. Altersjahr noch nicht vollendet hat, 2000 Franken für die eigene Betreuung; der Abzug erhöht sich um die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbsunfähigkeit der steuerpflichtigen Person stehen,
 - d. für jede erwerbsunfähige oder beschränkt erwerbsfähige Person, an deren Unterhalt die steuerpflichtige Person mindestens einen Beitrag in der Höhe des Abzugs leistet, 2800 Franken; der Abzug kann nicht beansprucht werden für den Ehegatten oder für Kinder, für die der steuerpflichtigen Person ein Abzug gemäss Absatz 1a oder § 40 Absatz 1c zusteht; verwitweten, in getrennter Ehe lebenden, geschiedenen und ledigen Steuerpflichtigen ohne Kinder, denen der Tarif nach § 57 Absatz 2 zusteht, wird der Abzug nur für unterstützungsbedürftige Personen gewährt, die nicht im Haushalt der steuerpflichtigen Person leben,
-- e. 14 Prozent der Differenz zwischen 50 400 Franken und dem Reineinkommen bei Personen, die zum Einkommenssteuertarif nach § 57 Absatz 1 besteuert werden,
-- f. 14 Prozent der Differenz zwischen 80 700 Franken und dem Reineinkommen bei Personen, die zum Einkommenssteuertarif nach § 57 Absatz 2 besteuert werden.
+- e. 14 Prozent der Differenz zwischen 50 700 Franken und dem Reineinkommen bei Personen, die zum Einkommenssteuertarif nach § 57 Absatz 1 besteuert werden,
+- f. 14 Prozent der Differenz zwischen 81 100 Franken und dem Reineinkommen bei Personen, die zum Einkommenssteuertarif nach § 57 Absatz 2 besteuert werden.
 
 <sup>2</sup> Ehegatten in rechtlich und tatsächlich ungetrennter Ehe können die Abzüge gemäss Absatz 1a–d nur einmal beanspruchen. Werden die Eltern getrennt besteuert, wird der Abzug nach Absatz 1a, der Versicherungsabzug für Kinder nach § 40 Absatz 1g und der steuerfreie Betrag nach § 52 Absatz 1c hälftig geteilt, wenn das Kind unter gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach § 40 Absatz 1c für das Kind geltend gemacht werden.
 
@@ -779,30 +779,30 @@ beschliesst:
 
 <sup>1</sup> Die Steuer je Einheit beträgt für eine Steuerperiode
 
-- a. 0,00 Prozent der ersten: · Fr. 9 900.–
+- a. 0,00 Prozent der ersten: · Fr. 10 000.–
 - b. 0,50 Prozent der nächsten: · Fr. 2 400.–
 - c. 1,00 Prozent der nächsten: · Fr. 3 200.–
 - d. 2,00 Prozent der nächsten: · Fr. 1 200.–
-- e. 3,00 Prozent der nächsten: · Fr. 1 200.–
+- e. 3,00 Prozent der nächsten: · Fr. 1 100.–
 - f. 4,00 Prozent der nächsten: · Fr. 2 900.–
 - g. 4,50 Prozent der nächsten: · Fr. 4 300.–
-- h. 5,00 Prozent der nächsten: · Fr. 85 000.–
-- i. 5,25 Prozent der nächsten: · Fr. 53 800.–
-- k. 5,50 Prozent der nächsten: · Fr. 26 200.–
-- l. 5,80 Prozent der nächsten: · Fr. 1 906 700.–
+- h. 5,00 Prozent der nächsten: · Fr. 85 500.–
+- i. 5,25 Prozent der nächsten: · Fr. 54 100.–
+- k. 5,50 Prozent der nächsten: · Fr. 26 600.–
+- l. 5,80 Prozent der nächsten: · Fr. 1 915 300.–
 
 <sup>2</sup> Für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, beträgt die Steuer je Einheit für eine Steuerperiode
 
-- a. 0,00 Prozent der ersten: · Fr. 19 900.–
+- a. 0,00 Prozent der ersten: · Fr. 20 000.–
 - b. 0,50 Prozent der nächsten: · Fr. 4 100.–
 - c. 1,50 Prozent der nächsten: · Fr. 1 000.–
 - d. 2,50 Prozent der nächsten: · Fr. 1 200.–
 - e. 3,00 Prozent der nächsten: · Fr. 2 100.–
-- f. 3,50 Prozent der nächsten: · Fr. 4 200.–
-- g. 4,50 Prozent der nächsten: · Fr. 66 700.–
-- h. 5,00 Prozent der nächsten: · Fr. 38 900.–
-- i. 5,50 Prozent der nächsten: · Fr. 21 100.–
-- k. 5,80 Prozent der nächsten: · Fr. 1 266 300.–
+- f. 3,50 Prozent der nächsten: · Fr. 4 300.–
+- g. 4,50 Prozent der nächsten: · Fr. 66 900.–
+- h. 5,00 Prozent der nächsten: · Fr. 39 100.–
+- i. 5,50 Prozent der nächsten: · Fr. 21 300.–
+- k. 5,80 Prozent der nächsten: · Fr. 1 272 000.–
 
 <sup>3</sup> Ein Restbetrag von weniger als 100 Franken fällt bei der Festsetzung des steuerbaren Einkommens ausser Betracht.
 
@@ -885,7 +885,7 @@ beschliesst:
 - a. die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter Haftung) und die Genossenschaften;
 - b. die Vereine, die Stiftungen und die übrigen juristischen Personen.
 
-<sup>2</sup> Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Artikel 58 KAG. Die Investmentgesellschaften mit festem Kapital nach Artikel 110 KAG werden wie Kapitalgesellschaften besteuert.
+<sup>2</sup> Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Artikel 58 oder 118a KAG. Die Investmentgesellschaften mit festem Kapital nach Artikel 110 KAG werden wie Kapitalgesellschaften besteuert.
 
 <sup>3</sup> Ausländische juristische Personen sowie gemäss § 18 Absatz 2 steuerpflichtige ausländische Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit werden den inländischen juristischen Personen gleichgestellt, denen sie rechtlich oder tatsächlich am ähnlichsten sind.
 
@@ -1844,13 +1844,15 @@ beschliesst:
 - a. Arbeitgeberinnen und Arbeitgeber über ihre Leistungen an Arbeitnehmerinnen und Arbeitnehmer sowie über die vom Lohn abgezogenen Beiträge an Einrichtungen der beruflichen Vorsorge,
 - b. juristische Personen über ihre Leistungen an Mitglieder der Verwaltung oder anderer Organe,
 - c. Gläubigerinnen und Gläubiger, Schuldnerinnen und Schuldner über Bestand, Höhe, Verzinsung und Sicherstellung von Forderungen,
-- d. Versicherer über den Rückkaufswert von Versicherungen und über die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen,
+- d. Versicherungsunternehmen über den Rückkaufswert von Versicherungen und über die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen sowie bei Leibrentenversicherungen, die dem Bundesgesetz über den Versicherungsvertrag (VVG) vom 2. April 1908[^art_148-1] unterstehen, über das Abschlussjahr, die Höhe der garantierten Leibrente, den gesamten steuerbaren Ertragsteil, die Überschussleistungen und den Ertragsanteil aus diesen Leistungen nach § 29 Absatz 3,
 - e. Stiftungen über ihre Leistungen an Begünstigte,
 - f. Treuhänderinnen und Treuhänder, Vermögensverwalterinnen und -verwalter, Pfandgläubigerinnen und -gläubiger, Beauftragte und andere Personen, die Vermögen der steuerpflichtigen Person im Besitz oder in Verwaltung haben oder hatten, über dieses Vermögen und seine Erträge,
 - g. Personen, die mit der steuerpflichtigen Person Geschäfte tätigen oder getätigt haben, über die beidseitigen Ansprüche und Leistungen,
 - h. Einrichtungen der beruflichen Vorsorge, Versicherungseinrichtungen und Bankstiftungen über Einlagen, Prämien und Beiträge sowie über Leistungen aufgrund von Vorsorgeverhältnissen oder anerkannten Vorsorgeformen.
 
 <sup>2</sup> Reicht die steuerpflichtige Person die Bescheinigung trotz Mahnung nicht ein, kann sie die Veranlagungsbehörde von Dritten einfordern. Das gesetzlich geschützte Berufsgeheimnis bleibt vorbehalten.
+
+[^art_148-1]: SR [221.229.1](https://db.clex.ch/link/Bund/221.229.1/de)
 
 ###### § 149 Auskunftspflicht Dritter <a id="art-149"></a>
 
@@ -2888,7 +2890,7 @@ beschliesst:
 
 <sup>1</sup> In Abweichung von § 93 Absatz 1 beträgt die Steuer je Einheit in den drei Steuerjahren nach Inkrafttreten der Änderung vom 18. März 2024 0,25 Promille des steuerbaren Eigenkapitals. Vorbehalten bleibt § 93 Absatz 4 in der bis zur Änderung vom 18. März 2024 gültigen Fassung.
 
-#### 4.3.15 Beteiligung der Einwohnergemeinden am Ertrag der Mindestbesteuerung grosser Unternehmensgruppen und Abfederung der Ertragsausfälle aufgrund der Änderung vom 18. März 2024
+#### 4.3.15 Beteiligung der Einwohnergemeinden am Ertrag aus der Mindestbesteuerung grosser Unternehmensgruppen
 
 ##### § 259h <a id="art-259h"></a>
 
