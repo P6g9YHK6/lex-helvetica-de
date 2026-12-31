@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [173.190](173.190%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20Gesch%C3%A4ftsf%C3%BChrung%E2%80%A6%20%28Schlichtungsbeh%C3%B6rdenverordnung%2C%20SBV%29.md) | Verordnung über die Organisation und Geschäftsführung der Schlichtungsbehörden | Schlichtungsbehördenverordnung, SBV | 2025-01-01 | 2025-01-01 ([GR 2024-033](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37337/pdf_file)) |
 | [173.200](173.200%20Verordnung%20%C3%BCber%20die%20Justizaufsicht%20%28JAV%29.md) | Verordnung über die Justizaufsicht | JAV | 2025-01-01 | 2025-01-01 ([GR 2024-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37340/pdf_file)) |
 | [173.210](173.210%20Verordnung%20%C3%BCber%20das%20Finanz-%20und%20Rechnungswesen%20im%20Justizbereich%20%28FRJV%29.md) | Verordnung über das Finanz- und Rechnungswesen im Justizbereich | FRJV | 2025-01-01 | 2025-01-01 ([GR 2024-035](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37343/pdf_file)) |
+| [173.220](173.220%20Verordnung%20%C3%BCber%20die%20Pr%C3%BCfung%20der%20Eignung%20von%20Kandidierenden%20bei%E2%80%A6%20%28Eignungspr%C3%BCfungsverordnung%2C%20EPV%29.md) | Verordnung über die Prüfung der Eignung von Kandidierenden bei Regionalgerichtswahlen | Eignungsprüfungsverordnung, EPV | 2027-01-01 | 2027-01-01 ([GR 2026-041](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37763/pdf_file)) |
 | [173.400](173.400%20Verordnung%20%C3%BCber%20die%20elektronische%20Stimmabgabe%20und%20Wahl%20in%20den%20Leitungsorganen%20der%20Gerichte%20%28ESWV%29.md) | Verordnung über die elektronische Stimmabgabe und Wahl in den Leitungsorganen der Gerichte | ESWV | 2025-01-01 | 2025-01-01 ([GR 2024-036](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37346/pdf_file)) |
 | [173.510](173.510%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20nebenamtlichen%20Mitglieder%20richterlicher%E2%80%A6%20%28Besoldungsverordnung%2C%20BSV%29.md) | Verordnung über die Besoldung der nebenamtlichen Mitglieder richterlicher Behörden | Besoldungsverordnung, BSV | 2025-01-01 | 2025-01-01 ([GR 2024-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37349/pdf_file)) |
-| [173.520](173.520%20Verordnung%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%20die%20richterlichen%20Beh%C3%B6rden%20%28VI%C3%96%29.md) | Verordnung über die Information der Öffentlichkeit durch die richterlichen Behörden | VIÖ | 2025-01-01 | 2025-01-01 ([GR 2024-038](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37352/pdf_file)) |
+| [173.520](173.520%20Verordnung%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%20die%20richterlichen%20Beh%C3%B6rden%20%28VI%C3%96%29.md) | Verordnung über die Information der Öffentlichkeit durch die richterlichen Behörden | VIÖ | 2025-01-01 | 2027-01-01 ([GR 2026-041](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37763/pdf_file)) |
