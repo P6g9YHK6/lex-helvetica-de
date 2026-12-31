@@ -4,7 +4,7 @@ nr: "VI F/2"
 title: "Public Corporate Governance-Richtlinie"
 short: "PCG-RL"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-F.2"
-version_date: "2025-01-01"
+version_date: "2027-01-01"
 type: "Anderes"
 adopted: "2024-12-10"
 in_force_since: "2025-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PCG-RL)
 
-Vom 10.12.2024 (Stand 01.01.2025)
+Vom 10.12.2024 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -63,7 +63,9 @@ erlässt:
 <sup>2</sup> Nicht als Beteiligungen gelten:
 
 - a. die Sozialversicherungen Glarus;
-- b. Finanzanlagen gemäss Artikel 6 der Richtlinie über die Bewirtschaftung der liquiden Mittel, der Finanzanlagen und der Schulden.
+- b. Finanzanlagen gemäss Artikel 11 der Richtlinie über die Beschaffung der Liquidität und die Anlage des Finanzvermögens[^art_3-1].
+
+[^art_3-1]: GS [VI A/1/2/2](https://gesetze.gl.ch/data/VI-A.1.2.2/de)
 
 ### Art. 4 Kategorien von Beteiligungen <a id="art-4"></a>
 
@@ -304,3 +306,4 @@ SBE 2024 42
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 10.12.2024 | 01.01.2025 | Erlass | Erstfassung | SBE 2024 42 |
+| 22.12.2026 | 01.01.2027 | Art. 3 Abs. 2, b. | geändert | SBE 2026 73 |
