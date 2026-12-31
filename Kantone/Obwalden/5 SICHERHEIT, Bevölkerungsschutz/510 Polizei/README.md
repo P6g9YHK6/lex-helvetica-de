@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,6 @@
 | [510.4](510.4%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 2006-11-09 | 2025-01-01 ([OW OGS 2025, 017 - ABl 2025, 1340](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4565/pdf_file)) |
 | [510.5](510.5%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2013-03-21 | 2013-03-21 ([OW OGS 2013, 012 - ABl 2013, 499](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3855/pdf_file)) |
 | [510.511](510.511%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Ausführungsbestimmungen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2008-10-23 | 2013-03-21 ([OW OGS 2013, 014 - ABl 2013, 505](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3857/pdf_file)) |
-| [510.6](510.6%20Gesetz%20%C3%BCber%20den%20Schutz%20bei%20h%C3%A4uslicher%20Gewalt.md) | Gesetz über den Schutz bei häuslicher Gewalt |  | 2011-01-01 | 2015-03-01 |
 | [510.7](510.7%20Interkantonale%20Vereinbarung%20%28bzw.%20Konkordat%29%20%C3%BCber%20die%20computergest%C3%BCtzte%E2%80%A6%20%28ViCLAS-Konkordat%29.md) | Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten | ViCLAS-Konkordat | 2010-08-01 | 2010-08-01 ([OW OGS 2010, 044 - ABl 2010, 1406](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/538/pdf_file)) |
 | [510.711](510.711%20Ausf%C3%BChrungsbestimmungen%20zur%20interkantonalen%20Vereinbarung%20%28bzw.%20Konkordat%29%E2%80%A6%20%28ViCLAS-Konkordat%29.md) | Ausführungsbestimmungen zur interkantonalen Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) |  | 2010-08-01 | 2010-08-01 ([OW OGS 2010, 046 - ABl 2010, 1415](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/540/pdf_file)) |
 | [510.911](510.911%20Ausf%C3%BChrungsbestimmungen%20zum%20Waffengesetz.md) | Ausführungsbestimmungen zum Waffengesetz |  | 1981-09-11 | 2012-01-01 ([OW OGS 2011, 079 - ABl 2011, 2175](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/118/pdf_file)) |
