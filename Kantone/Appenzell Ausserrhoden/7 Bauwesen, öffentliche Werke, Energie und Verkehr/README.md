@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
+![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [71](71%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Allgemeine%20Bestimmungen/711%20Enteignung/">711</a> Enteignung (2)<br>📂 <a href="71%20Allgemeine%20Bestimmungen/712%20Beschaffungswesen/">712</a> Beschaffungswesen (3)</details> |
+| [71](71%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Allgemeine%20Bestimmungen/711%20Enteignung/">711</a> Enteignung (2)<br>📂 <a href="71%20Allgemeine%20Bestimmungen/712%20Beschaffungswesen/">712</a> Beschaffungswesen (2)</details> |
 | [72](72%20Raumplanung%20und%20Baupolizei/) | Raumplanung und Baupolizei | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Raumplanung%20und%20Baupolizei/721%20Grundlagen/">721</a> Grundlagen (5)<br>📂 <a href="72%20Raumplanung%20und%20Baupolizei/723%20Geoinformation/">723</a> Geoinformation (4)</details> |
 | [73](73%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20%C3%96ffentliche%20Werke/731%20Verkehrswege/">731</a> Verkehrswege (7)</details> |
 | [74](74%20Wasserbau%20und%20Wasserwirtschaft/) | Wasserbau und Wasserwirtschaft | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Wasserbau%20und%20Wasserwirtschaft/741%20Allgemeine%20Bestimmungen/">741</a> Allgemeine Bestimmungen (2)<br>📂 <a href="74%20Wasserbau%20und%20Wasserwirtschaft/742%20Gew%C3%A4sserunterhalt%20und%20Verbauung/">742</a> Gewässerunterhalt und Verbauung (1)</details> |
