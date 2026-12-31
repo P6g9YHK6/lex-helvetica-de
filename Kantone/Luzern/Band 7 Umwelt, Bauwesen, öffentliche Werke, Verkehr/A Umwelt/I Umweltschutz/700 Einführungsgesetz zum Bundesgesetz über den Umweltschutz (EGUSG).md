@@ -4,7 +4,7 @@ nr: "700"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 short: "EGUSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/700"
-version_date: "2025-01-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "1998-03-30"
 in_force_since: "2002-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EGUSG)
 
-vom 30.03.1998 (Stand 01.01.2025)
+vom 30.03.1998 (Stand 01.01.2027)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -143,25 +143,9 @@ beschliesst:
 
 <sup>4</sup> Die Gemeinden setzen den Massnahmenplan in ihrem Kompetenzbereich um.
 
-#### § 14 Massnahmen <a id="art-14"></a>
+#### § 14 … <a id="art-14"></a>
 
-<sup>1</sup> Die zuständige kantonale Behörde kann Grossemittenten, deren Anlagen mit Emissionen wie Stickoxiden (NOX) oder flüchtigen organischen Verbindungen (VOC) über den im Massnahmenplan festgelegten Emissionsfrachten liegen, zur Reduktion des Schadstoffausstosses verpflichten.
-
-#### § 15 Emissionsverbund <a id="art-15"></a>
-
-<sup>1</sup> Hat die zuständige kantonale Behörde die Emissionsbegrenzungen verschärft, können die Inhaberinnen oder Inhaber von Emissionsquellen, die von der Verschärfung betroffen sind, mit Zustimmung der zuständigen kantonalen Behörde einen Emissionsverbund bilden.
-
-<sup>2</sup> Bei einem Emissionsverbund wird nicht die Emission der einzelnen Anlage beurteilt, sondern die Summe aller Emissionen aus dem Verbund.
-
-<sup>3</sup> Die zuständige kantonale Behörde stimmt dem Verbund zu, wenn
-
-- a. der gesamte Ausstoss der betreffenden Schadstoffe mindestens 15 Prozent tiefer ist als die Summe der zulässigen Emissionen der einzelnen Emissionsquellen,
-- b. der Verbund gleiche oder ähnliche Schadstoffe betrifft,
-- c. die Emissionsquellen in einem für die Lufthygiene relevanten räumlichen Zusammenhang stehen,
-- d. die Kontrolle der Emissionen gewährleistet ist und
-- e. der Verbund nicht zu einer übermässigen regionalen Ballung von Emissionen führt.
-
-<sup>4</sup> Sie kann ihre Zustimmung zum Verbund entziehen, wenn die Bedingungen dafür nicht mehr gegeben sind.
+#### § 15 … <a id="art-15"></a>
 
 ## 4 Lärmschutz
 
@@ -196,7 +180,9 @@ beschliesst:
 
 ### § 18 Aufgaben der Strassenverwaltungsbehörden <a id="art-18"></a>
 
-<sup>1</sup> Bei der Errichtung oder Änderung von Strassenverkehrsanlagen sorgt die Strassenverwaltungsbehörde für die Einhaltung der Vorschriften gegen den Lärm. Sie führt auch die Sanierung bestehender Verkehrsanlagen durch und vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden.
+<sup>1</sup> Bei der Errichtung oder Änderung von Strassenverkehrsanlagen sorgt die Strassenverwaltungsbehörde für die Einhaltung der Vorschriften gegen den Lärm.
+
+<sup>2</sup> Sie führt die Sanierung bestehender Verkehrsanlagen durch und vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden. Dabei ist der Sanierungsbedarf der bestehenden Verkehrsanlagen spätestens alle 25 Jahre zu überprüfen.
 
 ### § 19 Aufgaben des Regierungsrates <a id="art-19"></a>
 
@@ -284,31 +270,33 @@ beschliesst:
 
 <sup>2</sup> Die Gebühren sind so zu bemessen, dass sie die gesamten Kosten der Abfallbewirtschaftung wie Erstellung, Betrieb, Unterhalt, Erweiterung, Ersatz, Abschluss und Nachsorge der Abfallanlagen und des Sammeldienstes sowie die Öffentlichkeitsarbeit und die Administration decken und eine angemessene Verzinsung und Abschreibung des Anlagekapitals ermöglichen.
 
-### 5.2 Sanierung von Deponien und anderen durch Abfälle belasteten Standorten
+### 5.2 Belastete Standorte
 
-#### § 31 Sanierung <a id="art-31"></a>
+#### § 31 Belastete Standorte <a id="art-31"></a>
 
-<sup>1</sup> Die zuständige kantonale Behörde entscheidet nach Anhören der betroffenen Gemeinden über Untersuchung, Sanierungsbedarf, Sanierungsprojekt, Sanierung und Überwachung von Deponien und anderen durch Abfälle belasteten Standorten sowie über weitere geeignete Massnahmen.
+<sup>1</sup> Die zuständige kantonale Behörde entscheidet über Untersuchung, Sanierungsbedarf, Sanierungsprojekt, Sanierung und Überwachung von belasteten Standorten sowie über weitere geeignete Massnahmen.
 
-<sup>2</sup> Der Regierungsrat erlässt die Verfügung über die Kostenverteilung.
+<sup>2</sup> Sie erlässt die Verfügung über die Kostenverteilung.
 
-#### § 32 Beiträge <a id="art-32"></a>
-
-<sup>1</sup> Der Kanton leistet im Rahmen der verfügbaren Mittel Beiträge an die anrechenbaren Sanierungskosten, wenn die Sanierung umweltverträglich und wirtschaftlich ist, dem Stand der Technik entspricht und wenn
-
-- a. die Verursacherinnen oder die Verursacher nach Bundesrecht keine Kosten der Untersuchung und Sanierung übernehmen müssen oder
-- b. …
-- c. eine Deponie oder ein Standort zu sanieren ist, wo zu einem wesentlichen Teil Siedlungsabfälle abgelagert worden sind.
-
-<sup>2</sup> Der Regierungsrat regelt das Verfahren und die Höhe der Beiträge sowie die anrechenbaren Sanierungskosten.
+#### § 32 … <a id="art-32"></a>
 
 #### § 32a Ausfallkosten <a id="art-32a"></a>
 
-<sup>1</sup> Können die Verursacherinnen und Verursacher nicht ermittelt werden oder sind sie zahlungsunfähig, tragen die Gemeinden deren Anteil an den anrechenbaren Sanierungskosten (Ausfallkosten).
+<sup>1</sup> Können die Verursacherinnen und Verursacher nicht ermittelt werden oder sind sie zahlungsunfähig, tragen der Kanton und die Gemeinden deren Anteil an den anrechenbaren Untersuchungs-, Überwachungs- und Sanierungskosten (Ausfallkosten).
 
-<sup>2</sup> Für die Finanzierung der Ausfallkosten sowie der Kosten, welche die Gemeinden als Verursacherinnen zu tragen haben, erheben die Gemeinden eine Sonderabgabe pro steuerpflichtige Person (natürliche und juristische Personen). Die Höhe der Sonderabgabe richtet sich nach den Ausfallkosten im ganzen Kanton. Die Erhebung der Sonderabgabe wird bis Ende Dezember 2026 befristet.
+<sup>2</sup> …
 
-<sup>3</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
+<sup>3</sup> …
+
+#### § 32b Finanzierung <a id="art-32b"></a>
+
+<sup>1</sup> Die Ausfallkosten und die Kosten, die der Kanton und die Gemeinden als Verursacher beziehungsweise Verursacherinnen zu tragen haben, sowie die Kosten für Untersuchungen von Standorten, an denen keine Belastungen festgestellt wurden, werden mit den Mitteln des vom Kanton treuhänderisch verwalteten Bilanzkontos Altlasten finanziert.
+
+<sup>2</sup> Dem Bilanzkonto Altlasten werden die noch nicht verwendeten Mittel der bis zum 31. Dezember 2026 bei den steuerpflichtigen Personen erhobenen Sonderabgabe gutgeschrieben. Der Kanton und die Gemeinden tätigen je zur Hälfte weitere jährliche Einzahlungen, soweit es der Stand des Bilanzkontos und die zu erwartenden Kosten erfordern. Der Regierungsrat bestimmt den Mittelbedarf jeweils zwei Jahre im Voraus für eine Dauer von vier Jahren.
+
+<sup>3</sup> Das Bilanzkonto Altlasten wird aufgelöst, sobald nach Abschluss der Untersuchungen, Überwachungen und Sanierungen keine weiteren Auszahlungen zu erfolgen haben.
+
+<sup>4</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
 
 ## 6 Bodenschutz
 
@@ -507,3 +495,16 @@ K 1998 894 | G 1998 521
 | 30.10.2017 | 01.02.2018 | § 39 Abs. 3 | geändert | G 2018-005 |
 | 06.12.2021 | 01.03.2022 | § 32a Abs. 2 | geändert | G 2022-011 |
 | 19.06.2023 | 01.01.2025 | § 19 Abs. 1 | geändert | G 2024-056 |
+| 07.09.2026 | 01.01.2027 | § 14 | aufgehoben | 2026-074 |
+| 07.09.2026 | 01.01.2027 | § 15 | aufgehoben | 2026-074 |
+| 07.09.2026 | 01.01.2027 | § 18 Abs. 1 | geändert | 2026-074 |
+| 07.09.2026 | 01.01.2027 | § 18 Abs. 2 | eingefügt | 2026-074 |
+| 07.09.2026 | 01.01.2027 | Titel 5.2 | geändert | 2026-074 |
+| 07.09.2026 | 01.01.2027 | § 31 | Titel geändert | 2026-074 |
+| 07.09.2026 | 01.01.2027 | § 31 Abs. 1 | geändert | 2026-074 |
+| 07.09.2026 | 01.01.2027 | § 31 Abs. 2 | geändert | 2026-074 |
+| 07.09.2026 | 01.01.2027 | § 32 | aufgehoben | 2026-074 |
+| 07.09.2026 | 01.01.2027 | § 32a Abs. 1 | geändert | 2026-074 |
+| 07.09.2026 | 01.01.2027 | § 32a Abs. 2 | aufgehoben | 2026-074 |
+| 07.09.2026 | 01.01.2027 | § 32a Abs. 3 | aufgehoben | 2026-074 |
+| 07.09.2026 | 01.01.2027 | § 32b | eingefügt | 2026-074 |
