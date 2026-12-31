@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.11](811.11%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 1996-01-01 | 2024-07-01 ([SO GS 2024, 13](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1593/pdf_file)) |
+| [811.11](811.11%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 1996-01-01 | 2027-01-01 ([SO GS 2026, 15](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1712/pdf_file)) |
 | [811.12](811.12%20Vollzugsverordnung%20zum%20Gesundheitsgesetz%20%28GesV%29.md) | Vollzugsverordnung zum Gesundheitsgesetz | GesV | 1992-05-01 | 2026-04-01 ([SO GS 2026, 1](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1694/pdf_file)) |
 | [811.121](811.121%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%20im%20ambulanten%E2%80%A6%20%28Zulassungsverordnung%2C%20ZulaV%29.md) | Verordnung über die Zulassung von Leistungserbringern im ambulanten Bereich zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung | Zulassungsverordnung, ZulaV | 2024-12-01 | 2024-12-01 ([SO GS 2024, 24](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1608/pdf_file)) |
 | [811.13](811.13%20Verordnung%20%C3%BCber%20die%20Amtei%C3%A4rzte%20und%20Amtei%C3%A4rztinnen%20sowie%20die%20Infektions%C3%A4rzte%20und%20Infektions%C3%A4rztinnen.md) | Verordnung über die Amteiärzte und Amteiärztinnen sowie die Infektionsärzte und Infektionsärztinnen |  | 2004-10-01 | 2023-10-01 ([SO GS 2023, 20](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1555/pdf_file)) |
