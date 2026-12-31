@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 243](https://img.shields.io/badge/Erlasse-243-A3261F)
+![Erlasse: 244](https://img.shields.io/badge/Erlasse-244-A3261F)
 
 ## Erlasse
 
@@ -206,7 +206,8 @@
 | [412.101.222.07](412.101.222.07%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Malerin-Maler%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29%20%282014%29.md) | Verordnung des SBFI vom 22. Juli 2014 über die berufliche Grundbildung Malerin/Maler mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2015-01-01 | - |
 | [412.101.222.08](412.101.222.08%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Malerpraktikerin%20EBA-Malerpraktiker%20EBA.md) | Verordnung des SBFI vom 1. Oktober 2026 über die berufliche Grundbildung Malerpraktikerin EBA / Malerpraktiker EBA |  | 2027-01-01 | 2027-01-01 ([AS 2026 563](https://fedlex.data.admin.ch/eli/oc/2026/563)) |
 | [412.101.222.08](412.101.222.08%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Malerpraktikerin-Malerpraktiker%E2%80%A6%20%28EBA%29%20%282014%29.md) | Verordnung des SBFI vom 22. Juli 2014 über die berufliche Grundbildung Malerpraktikerin/Malerpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2015-01-01 | - |
-| [412.101.222.09](412.101.222.09%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Gipserin-Trockenbauerin-Gipser-Trockenbauer%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 22. Juli 2014 über die berufliche Grundbildung Gipserin-Trockenbauerin/Gipser-Trockenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2015-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.222.09](412.101.222.09%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Gipserin-Trockenbauerin%20EFZ-Gipser-Trockenbauer%E2%80%A6.md) | Verordnung des SBFI vom 1. Oktober 2026 über die berufliche Grundbildung Gipserin-Trockenbauerin EFZ / Gipser-Trockenbauer EFZ |  | 2027-01-01 | 2027-01-01 ([AS 2026 565](https://fedlex.data.admin.ch/eli/oc/2026/565)) |
+| [412.101.222.09](412.101.222.09%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Gipserin-Trockenbauerin-Gipser-Trockenbauer%E2%80%A6%20%28EFZ%29%20%282014%29.md) | Verordnung des SBFI vom 22. Juli 2014 über die berufliche Grundbildung Gipserin-Trockenbauerin/Gipser-Trockenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2015-01-01 | - |
 | [412.101.222.10](412.101.222.10%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Gipserpraktikerin-Gipserpraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 22. Juli 2014 über die berufliche Grundbildung Gipserpraktikerin/Gipserpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2015-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.12](412.101.222.12%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Unterhaltspraktikerin-Unterhaltspraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI  vom 15. März 2022 über die berufliche Grundbildung Unterhaltspraktikerin/Unterhaltspraktiker mit eidgenössischem Berufsattest (EBA) |  | 2023-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.13](412.101.222.13%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau-Fachmann%20%C3%B6ffentlicher%20Verkehr%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 5. Januar 2021 über die berufliche Grundbildung Fachfrau/Fachmann öffentlicher Verkehr mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2022-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
