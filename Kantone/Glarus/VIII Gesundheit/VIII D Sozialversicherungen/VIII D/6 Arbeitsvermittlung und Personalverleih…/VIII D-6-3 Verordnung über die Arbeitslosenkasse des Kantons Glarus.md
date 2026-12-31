@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/6/3"
 title: "Verordnung über die Arbeitslosenkasse des Kantons Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.6.3"
-version_date: "2014-09-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "1984-06-18"
 in_force_since: "1984-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Arbeitslosenkasse des Kantons Glarus
 
-Vom 18.06.1984 (Stand 01.09.2014)
+Vom 18.06.1984 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -28,7 +28,7 @@ verordnet:
 
 ## Art. 2 Verwaltung und Zuständigkeit <a id="art-2"></a>
 
-<sup>1</sup> Die Arbeitslosenkasse des Kantons Glarus wird vom Arbeitsamt verwaltet und untersteht dem Departement Volkswirtschaft und Inneres.
+<sup>1</sup> Die Arbeitslosenkasse des Kantons Glarus ist der Hauptabteilung Wirtschaft und Arbeit angegliedert und untersteht dem Departement Volkswirtschaft und Inneres.
 
 ## Art. 3 Kassenführung <a id="art-3"></a>
 
