@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [952.034.1](952.034.1%20Verordnung%20der%20FINMA%20%C3%BCber%20die%20Risikoverteilung%20der%20Banken%20und%20Wertpapierh%C3%A4user%20%28RVV-FINMA%29.md) | Verordnung der FINMA vom 8. Mai 2026 über die Risikoverteilung der Banken und Wertpapierhäuser (RVV-FINMA) | RVV-FINMA | 2027-01-01 | 2027-01-01 ([AS 2026 247](https://fedlex.data.admin.ch/eli/oc/2026/247)) |
 | [952.05](952.05%20Verordnung%20der%20FINMA%20%C3%BCber%20das%20Insolvenzverfahren%20bei%E2%80%A6%20%28Insolvenzverordnung%20FINMA%2C%20InsV-FINMA%29.md) | Verordnung der FINMA vom 20. August 2025 über das Insolvenzverfahren bei Finanzmarktinstituten (Insolvenzverordnung FINMA, InsV-FINMA) | InsV-FINMA | 2025-10-01 | 2025-10-01 ([AS 2025 557](https://fedlex.data.admin.ch/eli/oc/2025/557)) |
 | [952.06](952.06%20Verordnung%20%C3%BCber%20die%20Liquidit%C3%A4t%20der%20Banken%20und%20Wertpapierh%C3%A4user%20%28Liquidit%C3%A4tsverordnung%2C%20LiqV%29.md) | Verordnung vom 30. November 2012 über die Liquidität der Banken und Wertpapierhäuser (Liquiditätsverordnung, LiqV) | LiqV | 2013-01-01 | 2027-01-01 ([AS 2026 207](https://fedlex.data.admin.ch/eli/oc/2026/207)) |
+| [952.061](952.061%20Verordnung%20der%20FINMA%20%C3%BCber%20die%20Liquidit%C3%A4t%20der%20Banken%20und%20Wertpapierh%C3%A4user%20%28LiqV-FINMA%29.md) | Verordnung der FINMA vom 24. Juni 2026 über die Liquidität der Banken und Wertpapierhäuser (LiqV-FINMA) | LiqV-FINMA | 2027-01-01 | 2027-01-01 ([AS 2026 383](https://fedlex.data.admin.ch/eli/oc/2026/383)) |
 | [952.111](952.111%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Finanzmarktaufsicht%E2%80%A6%20%28Auslandbankenverordnung-FINMA%2C%20ABV-FINMA%29.md) | Verordnung der Eidgenössischen Finanzmarktaufsicht vom 21. Oktober 1996 über die ausländischen Banken in der Schweiz (Auslandbankenverordnung-FINMA, ABV-FINMA) | ABV-FINMA | 1997-01-01 | 2015-01-01 ([AS 2014 4561](https://fedlex.data.admin.ch/eli/oc/2014/762)) |
 | [952.2](952.2%20Bundesbeschluss%20%C3%BCber%20die%20Auferlegung%20der%20Kosten%20f%C3%BCr%20die%20Behandlung%20zweier%20Amtshilfegesuche%E2%80%A6.md) | Bundesbeschluss vom 17. Dezember 2010 über die Auferlegung der Kosten für die Behandlung zweier Amtshilfegesuche des Internal Revenue Service der Vereinigten Staaten von Amerika auf die UBS AG |  | 2011-05-15 | 2011-05-15 ([AS 2011 1707](https://fedlex.data.admin.ch/eli/oc/2011/255)) |
 | [952.3](952.3%20Verordnung%20%C3%BCber%20zus%C3%A4tzliche%20Liquidit%C3%A4tshilfe-Darlehen%20und%20die%20Gew%C3%A4hrung%20von%20Ausfallgarantien%E2%80%A6.md) | Verordnung vom 16. März 2023 über zusätzliche Liquiditätshilfe-Darlehen und die Gewährung von Ausfallgarantien des Bundes für Liquiditätshilfe-Darlehen der Schweizerischen Nationalbank an systemrelevante Banken |  | 2023-03-16 | 2023-09-15 ([AS 2023 495](https://fedlex.data.admin.ch/eli/oc/2023/495)) |
