@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IX B/25/1"
 title: "Gesetz über die Handels- und Gewerbetätigkeiten"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.25.1"
-version_date: "2014-09-01"
+version_date: "2027-01-01"
 type: "Gesetz"
 adopted: "2013-05-05"
 in_force_since: "1987-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Handels- und Gewerbetätigkeiten
 
-Vom 05.05.2013 (Stand 01.09.2014)
+Vom 05.05.2013 (Stand 01.01.2027)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2013)
 
@@ -135,13 +135,9 @@ Vom 05.05.2013 (Stand 01.09.2014)
 
 <sup>1</sup> Öffentliche Filmvorführungen im Freien unterstehen der Meldepflicht an den Kanton und die betreffende Gemeinde. Diese sorgt dafür, dass die Anwohner frühzeitig über die vorgesehene Durchführung informiert werden.
 
-## 8. Handel mit Tabakwaren
+## 8.
 
-### Art. 19 <a id="art-19"></a>
-
-<sup>1</sup> Der Verkauf von Tabakwaren ist nur an Jugendliche erlaubt, die das 16. Altersjahr zurückgelegt haben.
-
-<sup>2</sup> Das Verkaufspersonal überprüft im Zweifelsfall das Alter der Kundschaft.
+### Art. 19 … <a id="art-19"></a>
 
 ## 9. Eichwesen
 
