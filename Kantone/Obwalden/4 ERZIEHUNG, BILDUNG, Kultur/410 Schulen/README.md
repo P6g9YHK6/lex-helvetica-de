@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [410.132](410.132%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Sonderp%C3%A4dagogik%20in%20den%20Bereichen%20Sonderschulung%2C%20F%C3%B6rderangebote%E2%80%A6.md) | Ausführungsbestimmungen über die Sonderpädagogik in den Bereichen Sonderschulung, Förderangebote und Nachteilsausgleich |  | 2011-01-01 | 2026-08-01 ([OW 2026, 009](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4593/pdf_file)) |
 | [410.133](410.133%20Ausf%C3%BChrungsbestimmungen%20zur%20Verordnung%20%C3%BCber%20Leistungsangebote%20in%20den%20Bereichen%20Sozialp%C3%A4dagogik%E2%80%A6.md) | Ausführungsbestimmungen zur Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen mit einer Behinderung |  | 2011-01-01 | 2026-08-01 ([OW 2026, 009](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4593/pdf_file)) |
 | [410.134](410.134%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Beteiligung%20an%20den%20Kosten%20des%20Grundschulunterrichts.md) | Ausführungsbestimmungen über die Beteiligung an den Kosten des Grundschulunterrichts |  | 2013-08-01 | 2026-08-01 ([OW 2026, 006](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4590/pdf_file)) |
+| [410.150](410.150%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20fr%C3%BChe%20Sprachf%C3%B6rderung.md) | Ausführungsbestimmungen über die frühe Sprachförderung |  | 2027-01-01 | 2027-01-01 ([OW 2026, 028](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4612/pdf_file)) |
 | [410.2](410.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 ([OW OGS 1971, 099 - LB XII, 280](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3209/pdf_file)) |
 | [410.3](410.3%20Regionales%20Schulabkommen%20Zentralschweiz%20%28RSZ%29.md) | Regionales Schulabkommen Zentralschweiz | RSZ | 2003-08-01 | 2012-08-01 ([OW OGS 2012, 034 - ABl 2012, 828](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1255/pdf_file)) |
 | [410.4](410.4%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1994-01-01 | 2025-07-01 ([OW OGS 2025, 013 - ABl 2025, 971](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4561/pdf_file)) |
