@@ -21,7 +21,7 @@
 | [711d](711d%20Verordnung%20zum%20Schutz%20des%20Rotsees%20und%20seiner%20Ufer.md) | Verordnung zum Schutz des Rotsees und seiner Ufer |  | 2004-04-01 | 2020-01-01 ([LU 2019-044](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2387/pdf_file)) |
 | [711e](711e%20Verordnung%20zum%20Schutze%20des%20Soppensees%20und%20seiner%20Umgebung.md) | Verordnung zum Schutze des Soppensees und seiner Umgebung |  | 2004-04-01 | 2014-01-01 |
 | [711g](711g%20Verordnung%20zum%20Schutz%20des%20Tuetensees%20und%20seiner%20Umgebung.md) | Verordnung zum Schutz des Tuetensees und seiner Umgebung |  | 1970-12-01 | 2020-01-01 ([LU 2019-044](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2387/pdf_file)) |
-| [712a](712a%20Verordnung%20zum%20Schutze%20des%20Breitenacherriedes%20in%20der%20Gemeinde%20Greppen.md) | Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen |  | 2004-04-01 | 2014-01-01 |
+| [712a](712a%20Verordnung%20zum%20Schutze%20des%20Breitenacherriedes%20in%20der%20Gemeinde%20Weggis.md) | Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Weggis |  | 2004-04-01 | 2027-01-01 ([LU 2026-071](https://srl.lu.ch/api/de/change_documents/file_dictionaries/3151/pdf_file)) |
 | [712b](712b%20Verordnung%20zum%20Schutz%20der%20W%C3%A4ssermatten%20an%20der%20Rot%20in%20den%20Gemeinden%20Grossdietwil%2C%20Altb%C3%BCron%E2%80%A6.md) | Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau |  | 2002-01-01 | 2014-04-01 ([LU 2014-23](https://srl.lu.ch/api/de/change_documents/file_dictionaries/612/pdf_file)) |
 | [712c](712c%20Verordnung%20zum%20Schutz%20der%20Moore.md) | Verordnung zum Schutz der Moore |  | 2005-04-01 | 2014-01-01 |
 | [712d](712d%20Verordnung%20zum%20Schutz%20des%20Mettlenmooses%20in%20der%20Gemeinde%20Eschenbach.md) | Verordnung zum Schutz des Mettlenmooses in der Gemeinde Eschenbach |  | 2002-01-01 | 2014-01-01 |
@@ -32,4 +32,4 @@
 | [714b](714b%20Verordnung%20zum%20Schutze%20des%20Wauwilermooses.md) | Verordnung zum Schutze des Wauwilermooses |  | 2004-04-01 | 2020-01-01 ([LU 2019-065](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2408/pdf_file)) |
 | [714c](714c%20Verordnung%20zum%20Schutze%20der%20Chestenenweid%20in%20der%20Gemeinde%20Weggis.md) | Verordnung zum Schutze der Chestenenweid in der Gemeinde Weggis |  | 2004-04-01 | 2014-01-01 |
 | [715c](715c%20Verordnung%20zum%20Schutz%20der%20Pilze.md) | Verordnung zum Schutz der Pilze |  | 2004-04-01 | 2010-01-01 |
-| [716a](716a%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Rigigebiet.md) | Verordnung über den Pflanzenschutz im Rigigebiet |  | 2004-04-01 | 2010-01-01 |
+| [716a](716a%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Rigigebiet.md) | Verordnung über den Pflanzenschutz im Rigigebiet |  | 2004-04-01 | 2027-01-01 ([LU 2026-071](https://srl.lu.ch/api/de/change_documents/file_dictionaries/3151/pdf_file)) |
