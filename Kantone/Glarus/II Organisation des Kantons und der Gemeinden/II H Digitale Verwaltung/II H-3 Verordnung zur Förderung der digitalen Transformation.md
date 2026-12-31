@@ -3,7 +3,7 @@ canton: "GL"
 nr: "II H/3"
 title: "Verordnung zur Förderung der digitalen Transformation"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-H.3"
-version_date: "2024-09-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2024-08-13"
 in_force_since: "2024-09-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zur Förderung der digitalen Transformation
 
-Vom 13.08.2024 (Stand 01.09.2024)
+Vom 13.08.2024 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -133,7 +133,7 @@ erlässt:
 
 ### Art. 10 Vollzug <a id="art-10"></a>
 
-<sup>1</sup> Die Kontaktstelle für Wirtschaft erstellt allfällige Leistungsvereinbarungen und gibt die gewährten Beiträge im Rahmen der bewilligten Kredite zur Auszahlung durch die Staatskasse frei.
+<sup>1</sup> Die Kontaktstelle für Wirtschaft erstellt allfällige Leistungsvereinbarungen und gibt die gewährten Beiträge im Rahmen der bewilligten Kredite zur Auszahlung frei.
 
 <sup>2</sup> Die Kontaktstelle für Wirtschaft kann Richtlinien für den Vollzug erlassen.
 

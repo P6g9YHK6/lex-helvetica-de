@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI C/2/1"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.2.1"
-version_date: "2016-01-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2000-11-21"
 in_force_since: "2001-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Bundesgesetz über die direkte Bundessteuer
 
-Vom 21.11.2000 (Stand 01.01.2016)
+Vom 21.11.2000 (Stand 01.01.2027)
 
 Der Regierungsrat,
 
@@ -219,7 +219,7 @@ beschliesst:
 
 ### Art. 25 Zahlstellen <a id="art-25"></a>
 
-<sup>1</sup> Zahlstellen sind die Poststellen und die Staatskasse des Kantons Glarus (Art. 163 Abs. 3 DBG).
+<sup>1</sup> Die direkte Bundessteuer kann bei den Poststellen oder durch Überweisung auf ein für den Steuerbezug bestimmtes Konto des Kantons Glarus bezahlt werden (Art. 163 Abs. 3 DBG).
 
 ### Art. 26 Eintrag im Grundbuch <a id="art-26"></a>
 
