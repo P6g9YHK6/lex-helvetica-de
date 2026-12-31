@@ -4,7 +4,7 @@ nr: "775a"
 title: "Verordnung über den öffentlichen Verkehr"
 short: "öVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/775a"
-version_date: "2025-06-01"
+version_date: "2027-01-01"
 type: "Verordnung"
 adopted: "2009-10-20"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (öVV)
 
-vom 20.10.2009 (Stand 01.06.2025)
+vom 20.10.2009 (Stand 01.01.2027)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -185,7 +185,7 @@ beschliesst:
 
 | Verkehrsmittel | Verkehrsmittelgewicht |
 |---|---|
-| Trolleybus | Faktor 0,5 |
+| Trolleybus | Faktor 0,7 |
 | Autobus | Faktor 1 |
 | Schiff | Faktor 2 |
 | Bahn (Eisenbahn, Seilbahn, Zahnradbahn) | Faktor 3 |
@@ -249,7 +249,7 @@ G 2009 309
 
 ## Anhänge
 
-- [Anhang 1: Anforderungsprofil für den Verbundrat (§ 2 Abs. 2)](https://srl.lu.ch/api/annex_document_dictionaries/5402)
+- [Anhang 1: Anforderungsprofil für den Verbundrat (§ 2 Abs. 2)](https://srl.lu.ch/api/annex_document_dictionaries/6432)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -276,3 +276,4 @@ G 2009 309
 | 19.10.2021 | 01.12.2021 | § 9 Abs. 2, a. | geändert | G 2021-071 |
 | 19.10.2021 | 01.12.2021 | § 17 Abs. 3 | eingefügt | G 2021-071 |
 | 15.04.2025 | 01.06.2025 | § 10 Abs. 2 | geändert | G 2025-042 |
+| 23.01.2026 | 01.01.2027 | § 18 Abs. 1, Tabelle, "Trolleybus" / "Verkehrsmittelgewicht" | geändert | G 2026-014 |
